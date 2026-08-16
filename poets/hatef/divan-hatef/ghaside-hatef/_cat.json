@@ -1,0 +1,50 @@
+{
+  "Id": 297,
+  "PoetId": 25,
+  "ParentId": 295,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/hatef/divan-hatef/ghaside-hatef",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 20365,
+      "Title": " Қасидаи шумораи 1 - қасидаи тлўъиаҳ",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh1"
+    },
+    {
+      "Id": 20366,
+      "Title": " Қасидаи шумораи 2 - таҷдиди матлаъ",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh2"
+    },
+    {
+      "Id": 20367,
+      "Title": " Қасидаи шумораи 3 - матлаъи дувум",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh3"
+    },
+    {
+      "Id": 20368,
+      "Title": " Қасидаи шумораи 4 - ба озари бигдилӣ ки дар сафар бӯда",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh4"
+    },
+    {
+      "Id": 20369,
+      "Title": " Қасидаи шумораи 5 - дар васфи зилзилае ки дар замони иқомати вай дар Кошони иттифоқи афтода",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh5"
+    },
+    {
+      "Id": 20370,
+      "Title": " Қасидаи шумораи 6",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh6"
+    },
+    {
+      "Id": 20371,
+      "Title": " Қасидаи шумораи 7",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh7"
+    },
+    {
+      "Id": 20372,
+      "Title": " Қасидаи шумораи 8 - дар ситоиши шаҳри Қум",
+      "FullUrl": "/hatef/divan-hatef/ghaside-hatef/sh8"
+    }
+  ]
+}

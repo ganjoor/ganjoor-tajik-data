@@ -1,0 +1,20 @@
+{
+  "Id": 2933,
+  "PoetId": 20,
+  "ParentId": 2931,
+  "TajikTitle": " мхмсот",
+  "FullUrl": "/khajoo/divan/sk/safar/mokhammas",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 127756,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khajoo/divan/sk/safar/mokhammas/sh1"
+    },
+    {
+      "Id": 127757,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khajoo/divan/sk/safar/mokhammas/sh2"
+    }
+  ]
+}

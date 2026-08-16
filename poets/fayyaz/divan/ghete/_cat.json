@@ -1,0 +1,75 @@
+{
+  "Id": 3044,
+  "PoetId": 172,
+  "ParentId": 2990,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/fayyaz/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 133326,
+      "Title": " Шумораи 1 - модаи таърих дар интисоби вазир",
+      "FullUrl": "/fayyaz/divan/ghete/sh1"
+    },
+    {
+      "Id": 133327,
+      "Title": " Шумораи 2 - дар таъриф аз ҳинд",
+      "FullUrl": "/fayyaz/divan/ghete/sh2"
+    },
+    {
+      "Id": 133328,
+      "Title": " Шумораи 3 - модаи таърихи сайли Қум",
+      "FullUrl": "/fayyaz/divan/ghete/sh3"
+    },
+    {
+      "Id": 133329,
+      "Title": " Шумораи 4 - хитоб ба қозии Саиди қумӣ",
+      "FullUrl": "/fayyaz/divan/ghete/sh4"
+    },
+    {
+      "Id": 133330,
+      "Title": " Шумораи 5 - ҷавоби файёз ба мирзои Муҳамади Саид",
+      "FullUrl": "/fayyaz/divan/ghete/sh5"
+    },
+    {
+      "Id": 133331,
+      "Title": " Шумораи 6 - шояд хитоб ба мирзои ҳабиби аллоҳ садр бошад",
+      "FullUrl": "/fayyaz/divan/ghete/sh6"
+    },
+    {
+      "Id": 133332,
+      "Title": " Шумораи 7 - дар мадҳи вазири мирзои рафеъи садр ё мирзои ҳабиби садр",
+      "FullUrl": "/fayyaz/divan/ghete/sh7"
+    },
+    {
+      "Id": 133333,
+      "Title": " Шумораи 8 - ишқи рӯҳонӣ",
+      "FullUrl": "/fayyaz/divan/ghete/sh8"
+    },
+    {
+      "Id": 133334,
+      "Title": " Шумораи 9 - модаи таърихи вазорати мирзои ҳабиби аллоҳи садр",
+      "FullUrl": "/fayyaz/divan/ghete/sh9"
+    },
+    {
+      "Id": 133335,
+      "Title": " Шумораи 10 - хитоб ба дӯстӣ",
+      "FullUrl": "/fayyaz/divan/ghete/sh10"
+    },
+    {
+      "Id": 133336,
+      "Title": " Шумораи 11 - хитоб ба дӯстӣ ки бе вафост",
+      "FullUrl": "/fayyaz/divan/ghete/sh11"
+    },
+    {
+      "Id": 133337,
+      "Title": " Шумораи 12 - шояд хитоб ба қозӣ Саид бошад",
+      "FullUrl": "/fayyaz/divan/ghete/sh12"
+    },
+    {
+      "Id": 133338,
+      "Title": " Шумораи 13 - мадҳи вазири мирзои толиби хон",
+      "FullUrl": "/fayyaz/divan/ghete/sh13"
+    }
+  ]
+}

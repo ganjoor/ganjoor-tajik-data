@@ -1,0 +1,1080 @@
+{
+  "Id": 2680,
+  "PoetId": 142,
+  "ParentId": 2679,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/ghatran/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115208,
+      "Title": " Шумораи 1 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh1"
+    },
+    {
+      "Id": 115209,
+      "Title": " Шумораи 2 - дар мадҳи абўолмзФри Фзлўн",
+      "FullUrl": "/ghatran/divan/ghaside/sh2"
+    },
+    {
+      "Id": 115210,
+      "Title": " Шумораи 3 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh3"
+    },
+    {
+      "Id": 115211,
+      "Title": " Шумораи 4 - дар мадҳи абӯи насри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh4"
+    },
+    {
+      "Id": 115212,
+      "Title": " Шумораи 5 - дар ситоиши устоди қавоми аддӣни Абулмаъолии Фхролмлк",
+      "FullUrl": "/ghatran/divan/ghaside/sh5"
+    },
+    {
+      "Id": 115213,
+      "Title": " Шумораи 6 - дар мадҳи абўолҳиҷои манӯчеҳри бен амири аҷали абӯи Мансуру ҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh6"
+    },
+    {
+      "Id": 115214,
+      "Title": " Шумораи 7 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh7"
+    },
+    {
+      "Id": 115215,
+      "Title": " Шумораи 8 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh8"
+    },
+    {
+      "Id": 115216,
+      "Title": " Шумораи 9 - дар мадҳи абўолмзФри Фзлўн",
+      "FullUrl": "/ghatran/divan/ghaside/sh9"
+    },
+    {
+      "Id": 115217,
+      "Title": " Шумораи 10 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh10"
+    },
+    {
+      "Id": 115218,
+      "Title": " Шумораи 11 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh11"
+    },
+    {
+      "Id": 115219,
+      "Title": " Шумораи 12 - дар мадҳи абўолисри сипаҳдор арон дар иди наврӯзу Фитр",
+      "FullUrl": "/ghatran/divan/ghaside/sh12"
+    },
+    {
+      "Id": 115220,
+      "Title": " Шумораи 13 - дар мадҳи амири аҷал АбуМансур гуяд",
+      "FullUrl": "/ghatran/divan/ghaside/sh13"
+    },
+    {
+      "Id": 115221,
+      "Title": " Шумораи 14 - дар мадҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh14"
+    },
+    {
+      "Id": 115222,
+      "Title": " Шумораи 15 - дар мадҳи абўолмзФри Сурхоб",
+      "FullUrl": "/ghatran/divan/ghaside/sh15"
+    },
+    {
+      "Id": 115223,
+      "Title": " Шумораи 16 - дар мадҳи амири ҷустону Абулмаъолӣ дар иди қурбон",
+      "FullUrl": "/ghatran/divan/ghaside/sh16"
+    },
+    {
+      "Id": 115224,
+      "Title": " Шумораи 17 - дар мадҳи фазли бен қоўрд",
+      "FullUrl": "/ghatran/divan/ghaside/sh17"
+    },
+    {
+      "Id": 115225,
+      "Title": " Шумораи 18 - дар мадҳи шоҳи абўолмзФри Сурхоб",
+      "FullUrl": "/ghatran/divan/ghaside/sh18"
+    },
+    {
+      "Id": 115226,
+      "Title": " Шумораи 19 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh19"
+    },
+    {
+      "Id": 115227,
+      "Title": " Шумораи 20 - дар мадҳи мейри Сайиди Абулфазли ҷъФрбни алӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh20"
+    },
+    {
+      "Id": 115228,
+      "Title": " Шумораи 21 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh21"
+    },
+    {
+      "Id": 115229,
+      "Title": " Шумораи 22 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh22"
+    },
+    {
+      "Id": 115230,
+      "Title": " Шумораи 23 - дар мадҳи шоҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh23"
+    },
+    {
+      "Id": 115231,
+      "Title": " Шумораи 24 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh24"
+    },
+    {
+      "Id": 115232,
+      "Title": " Шумораи 25 - дар мадеҳа",
+      "FullUrl": "/ghatran/divan/ghaside/sh25"
+    },
+    {
+      "Id": 115233,
+      "Title": " Шумораи 26 - дар мадҳи абўолисри сипаҳдор арон",
+      "FullUrl": "/ghatran/divan/ghaside/sh26"
+    },
+    {
+      "Id": 115234,
+      "Title": " Шумораи 27 - дар мадҳи шоҳи АбуАлхалӣл",
+      "FullUrl": "/ghatran/divan/ghaside/sh27"
+    },
+    {
+      "Id": 115235,
+      "Title": " Шумораи 28 - дар мадҳи Сайиди алўзроءи ъмидолмлки Абунаср",
+      "FullUrl": "/ghatran/divan/ghaside/sh28"
+    },
+    {
+      "Id": 115236,
+      "Title": " Шумораи 29 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh29"
+    },
+    {
+      "Id": 115237,
+      "Title": " Шумораи 30 - қасида",
+      "FullUrl": "/ghatran/divan/ghaside/sh30"
+    },
+    {
+      "Id": 115238,
+      "Title": " Шумораи 31 - дар мадҳи Абунасри Муҳамад ( ммлон )",
+      "FullUrl": "/ghatran/divan/ghaside/sh31"
+    },
+    {
+      "Id": 115239,
+      "Title": " Шумораи 32 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh32"
+    },
+    {
+      "Id": 115240,
+      "Title": " Шумораи 33 - дар мадҳи Абулҳасани алии лашкарӣ дар иди азҳӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh33"
+    },
+    {
+      "Id": 115241,
+      "Title": " Шумораи 34 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh34"
+    },
+    {
+      "Id": 115242,
+      "Title": " Шумораи 35 - дар мадҳи мейри Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh35"
+    },
+    {
+      "Id": 115243,
+      "Title": " Шумораи 36 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh36"
+    },
+    {
+      "Id": 115244,
+      "Title": " Шумораи 37 - дар мадҳи Абунасри Муҳамад ( ммлон )",
+      "FullUrl": "/ghatran/divan/ghaside/sh37"
+    },
+    {
+      "Id": 115245,
+      "Title": " Шумораи 38 - дар мадҳи мейри абўолҳиҷои манӯчеҳр",
+      "FullUrl": "/ghatran/divan/ghaside/sh38"
+    },
+    {
+      "Id": 115246,
+      "Title": " Шумораи 39 - дар мадҳи абўдлФи ҳангоми шикаст додани душман дар қалъаи Нахҷувон",
+      "FullUrl": "/ghatran/divan/ghaside/sh39"
+    },
+    {
+      "Id": 115247,
+      "Title": " Шумораи 40 - дар мадҳи АбуМансури вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh40"
+    },
+    {
+      "Id": 115248,
+      "Title": " Шумораи 41 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh41"
+    },
+    {
+      "Id": 115249,
+      "Title": " Шумораи 42 - дар мадҳи АбуМансуру ҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh42"
+    },
+    {
+      "Id": 115250,
+      "Title": " Шумораи 43 - дар мадҳи абўолиср",
+      "FullUrl": "/ghatran/divan/ghaside/sh43"
+    },
+    {
+      "Id": 115251,
+      "Title": " Шумораи 44 - дар мадҳи абўолмзФри Фзлўн",
+      "FullUrl": "/ghatran/divan/ghaside/sh44"
+    },
+    {
+      "Id": 115252,
+      "Title": " Шумораи 45 - дар мадҳи амири Абулҳасани алии лашкарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh45"
+    },
+    {
+      "Id": 115253,
+      "Title": " Шумораи 46 - дар мадҳи ъмидолмлки бўнср",
+      "FullUrl": "/ghatran/divan/ghaside/sh46"
+    },
+    {
+      "Id": 115254,
+      "Title": " Шумораи 47 - дар мадҳи малики ҷустон",
+      "FullUrl": "/ghatran/divan/ghaside/sh47"
+    },
+    {
+      "Id": 115255,
+      "Title": " Шумораи 48 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh48"
+    },
+    {
+      "Id": 115256,
+      "Title": " Шумораи 49 - дар мадҳи мейри абўолҳиҷои мнўчҳрбни вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh49"
+    },
+    {
+      "Id": 115257,
+      "Title": " Шумораи 50 - дар мадҳи шоҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh50"
+    },
+    {
+      "Id": 115258,
+      "Title": " Шумораи 51 - дар мадҳи АбуМансури вҳсўдони бен ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh51"
+    },
+    {
+      "Id": 115259,
+      "Title": " Шумораи 52 - дар мадҳи абўолмзФри Фзлўн",
+      "FullUrl": "/ghatran/divan/ghaside/sh52"
+    },
+    {
+      "Id": 115260,
+      "Title": " Шумораи 53 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh53"
+    },
+    {
+      "Id": 115261,
+      "Title": " Шумораи 54 - дар мадҳи абўолисри сипаҳдор арон",
+      "FullUrl": "/ghatran/divan/ghaside/sh54"
+    },
+    {
+      "Id": 115262,
+      "Title": " Шумораи 55 - дар мадҳи малики ҷустону Абулмаъолии қавоми аддӣн",
+      "FullUrl": "/ghatran/divan/ghaside/sh55"
+    },
+    {
+      "Id": 115263,
+      "Title": " Шумораи 56 - дар мадҳи абўолФтҳи алӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh56"
+    },
+    {
+      "Id": 115264,
+      "Title": " Шумораи 57 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh57"
+    },
+    {
+      "Id": 115265,
+      "Title": " Шумораи 58 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh58"
+    },
+    {
+      "Id": 115266,
+      "Title": " Шумораи 59 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh59"
+    },
+    {
+      "Id": 115267,
+      "Title": " Шумораи 60 - дар мадҳи шоҳи Абунасри ҷустону писараши Абулмаъолии шамси аддӣн",
+      "FullUrl": "/ghatran/divan/ghaside/sh60"
+    },
+    {
+      "Id": 115268,
+      "Title": " Шумораи 61 - дар мадҳи Абунасри Муҳамад ( ммлон )",
+      "FullUrl": "/ghatran/divan/ghaside/sh61"
+    },
+    {
+      "Id": 115269,
+      "Title": " Шумораи 62 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh62"
+    },
+    {
+      "Id": 115270,
+      "Title": " Шумораи 63 - дар мадҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh63"
+    },
+    {
+      "Id": 115271,
+      "Title": " Шумораи 64 - дар мадҳи абўдлФ",
+      "FullUrl": "/ghatran/divan/ghaside/sh64"
+    },
+    {
+      "Id": 115272,
+      "Title": " Шумораи 65 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh65"
+    },
+    {
+      "Id": 115273,
+      "Title": " Шумораи 66 - дар мадҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh66"
+    },
+    {
+      "Id": 115274,
+      "Title": " Шумораи 67 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh67"
+    },
+    {
+      "Id": 115275,
+      "Title": " Шумораи 68 - дар мадҳи абўдлФи шоҳи Нахҷувон",
+      "FullUrl": "/ghatran/divan/ghaside/sh68"
+    },
+    {
+      "Id": 115276,
+      "Title": " Шумораи 69 - дар мадҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh69"
+    },
+    {
+      "Id": 115277,
+      "Title": " Шумораи 70 - дар мадҳи шамси алкФоти Абӯалии ҳасан",
+      "FullUrl": "/ghatran/divan/ghaside/sh70"
+    },
+    {
+      "Id": 115278,
+      "Title": " Шумораи 71 - дар мадҳи шоҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh71"
+    },
+    {
+      "Id": 115279,
+      "Title": " Шумораи 72 - дар мадҳи шоҳи АбуАлхалӣл",
+      "FullUrl": "/ghatran/divan/ghaside/sh72"
+    },
+    {
+      "Id": 115280,
+      "Title": " Шумораи 73 - дар таҳнияти арӯсии Гӯдарзу манӯчеҳри ду фарзанди Абулҳасани алии лашгарӣ ки аз салотини шаддодён ганҷа бӯда аст",
+      "FullUrl": "/ghatran/divan/ghaside/sh73"
+    },
+    {
+      "Id": 115281,
+      "Title": " Шумораи 74 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh74"
+    },
+    {
+      "Id": 115282,
+      "Title": " Шумораи 75 - дар мадҳи АбуАлхалӣли ҷаъфару амири ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh75"
+    },
+    {
+      "Id": 115283,
+      "Title": " Шумораи 76 - дар мадҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh76"
+    },
+    {
+      "Id": 115284,
+      "Title": " Шумораи 77 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh77"
+    },
+    {
+      "Id": 115285,
+      "Title": " Шумораи 78 - дар мадҳи буъалӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh78"
+    },
+    {
+      "Id": 115286,
+      "Title": " Шумораи 79 - дар мадҳи АбуМансури вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh79"
+    },
+    {
+      "Id": 115287,
+      "Title": " Шумораи 80 - дар мадҳи Абунаср",
+      "FullUrl": "/ghatran/divan/ghaside/sh80"
+    },
+    {
+      "Id": 115288,
+      "Title": " Шумораи 81 - дар мадҳи АбуМансури вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh81"
+    },
+    {
+      "Id": 115289,
+      "Title": " Шумораи 82 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh82"
+    },
+    {
+      "Id": 115290,
+      "Title": " Шумораи 83 - дар мадҳи абўолисри сипаҳсолор арон",
+      "FullUrl": "/ghatran/divan/ghaside/sh83"
+    },
+    {
+      "Id": 115291,
+      "Title": " Шумораи 84 - дар мадҳи мейри АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh84"
+    },
+    {
+      "Id": 115292,
+      "Title": " Шумораи 85 - дар мадҳи лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh85"
+    },
+    {
+      "Id": 115293,
+      "Title": " Шумораи 86 - дар мадҳи абўолисри сипаҳсолор",
+      "FullUrl": "/ghatran/divan/ghaside/sh86"
+    },
+    {
+      "Id": 115294,
+      "Title": " Шумораи 87 - дар мадҳи АбуМансури ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh87"
+    },
+    {
+      "Id": 115295,
+      "Title": " Шумораи 88 - дар мадҳи абўолиср",
+      "FullUrl": "/ghatran/divan/ghaside/sh88"
+    },
+    {
+      "Id": 115296,
+      "Title": " Шумораи 89 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh89"
+    },
+    {
+      "Id": 115297,
+      "Title": " Шумораи 90 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh90"
+    },
+    {
+      "Id": 115298,
+      "Title": " Шумораи 91 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh91"
+    },
+    {
+      "Id": 115299,
+      "Title": " Шумораи 92 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh92"
+    },
+    {
+      "Id": 115300,
+      "Title": " Шумораи 93 - дар мадҳи шоҳи Абунасри Муҳамад дар таҳнияти ид",
+      "FullUrl": "/ghatran/divan/ghaside/sh93"
+    },
+    {
+      "Id": 115301,
+      "Title": " Шумораи 94 - дар мадҳи абўолиср",
+      "FullUrl": "/ghatran/divan/ghaside/sh94"
+    },
+    {
+      "Id": 115302,
+      "Title": " Шумораи 95 - қасида",
+      "FullUrl": "/ghatran/divan/ghaside/sh95"
+    },
+    {
+      "Id": 115303,
+      "Title": " Шумораи 96 - дар мадҳи Абунасри съдбни Меҳдӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh96"
+    },
+    {
+      "Id": 115304,
+      "Title": " Шумораи 97 - дар мадҳи амири Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh97"
+    },
+    {
+      "Id": 115305,
+      "Title": " Шумораи 98 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh98"
+    },
+    {
+      "Id": 115306,
+      "Title": " Шумораи 99 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh99"
+    },
+    {
+      "Id": 115307,
+      "Title": " Шумораи 100 - дар мадҳи Абунасри съдбни Меҳдӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh100"
+    },
+    {
+      "Id": 115308,
+      "Title": " Шумораи 101 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh101"
+    },
+    {
+      "Id": 115309,
+      "Title": " Шумораи 102 - дар мадҳи иброҳӣми ибни шариф",
+      "FullUrl": "/ghatran/divan/ghaside/sh102"
+    },
+    {
+      "Id": 115310,
+      "Title": " Шумораи 103 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh103"
+    },
+    {
+      "Id": 115311,
+      "Title": " Шумораи 104 - дар мадҳи шамси аддӣну Абулмаъолӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh104"
+    },
+    {
+      "Id": 115312,
+      "Title": " Шумораи 105 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh105"
+    },
+    {
+      "Id": 115313,
+      "Title": " Шумораи 106 - дар мадҳи мейри абўолҳиҷои манӯчеҳр",
+      "FullUrl": "/ghatran/divan/ghaside/sh106"
+    },
+    {
+      "Id": 115314,
+      "Title": " Шумораи 107 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh107"
+    },
+    {
+      "Id": 115315,
+      "Title": " Шумораи 108 - дар мадҳи Абунасри Муҳамад ( ммлон )",
+      "FullUrl": "/ghatran/divan/ghaside/sh108"
+    },
+    {
+      "Id": 115316,
+      "Title": " Шумораи 109 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh109"
+    },
+    {
+      "Id": 115317,
+      "Title": " Шумораи 110 - қасида",
+      "FullUrl": "/ghatran/divan/ghaside/sh110"
+    },
+    {
+      "Id": 115318,
+      "Title": " Шумораи 111 - дар мадҳи шамси аддӣн",
+      "FullUrl": "/ghatran/divan/ghaside/sh111"
+    },
+    {
+      "Id": 115319,
+      "Title": " Шумораи 112 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh112"
+    },
+    {
+      "Id": 115320,
+      "Title": " Шумораи 113 - дар зилзилаи табризу мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh113"
+    },
+    {
+      "Id": 115321,
+      "Title": " Шумораи 114 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh114"
+    },
+    {
+      "Id": 115322,
+      "Title": " Шумораи 115 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh115"
+    },
+    {
+      "Id": 115323,
+      "Title": " Шумораи 116 - дар мадҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh116"
+    },
+    {
+      "Id": 115324,
+      "Title": " Шумораи 117 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh117"
+    },
+    {
+      "Id": 115325,
+      "Title": " Шумораи 118 - дар мадҳи абўолиср",
+      "FullUrl": "/ghatran/divan/ghaside/sh118"
+    },
+    {
+      "Id": 115326,
+      "Title": " Шумораи 119 - дар мадҳи ъмидолмлки Абунаср",
+      "FullUrl": "/ghatran/divan/ghaside/sh119"
+    },
+    {
+      "Id": 115327,
+      "Title": " Шумораи 120 - қасида",
+      "FullUrl": "/ghatran/divan/ghaside/sh120"
+    },
+    {
+      "Id": 115328,
+      "Title": " Шумораи 121 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh121"
+    },
+    {
+      "Id": 115329,
+      "Title": " Шумораи 122 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh122"
+    },
+    {
+      "Id": 115330,
+      "Title": " Шумораи 123 - дар мадҳи АбуАлхалӣл",
+      "FullUrl": "/ghatran/divan/ghaside/sh123"
+    },
+    {
+      "Id": 115331,
+      "Title": " Шумораи 124 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh124"
+    },
+    {
+      "Id": 115332,
+      "Title": " Шумораи 125 - дар мадҳи абўолиср",
+      "FullUrl": "/ghatran/divan/ghaside/sh125"
+    },
+    {
+      "Id": 115333,
+      "Title": " Шумораи 126 - дар мадҳи шоҳи АбуАлхалӣл",
+      "FullUrl": "/ghatran/divan/ghaside/sh126"
+    },
+    {
+      "Id": 115334,
+      "Title": " Шумораи 127 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh127"
+    },
+    {
+      "Id": 115335,
+      "Title": " Шумораи 128 - дар мадҳи амири абўолФтҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh128"
+    },
+    {
+      "Id": 115336,
+      "Title": " Шумораи 129 - дар мадҳи шарафи аддӣни малики ҷустон",
+      "FullUrl": "/ghatran/divan/ghaside/sh129"
+    },
+    {
+      "Id": 115337,
+      "Title": " Шумораи 130 - баҳорӣау хитоб ба абр",
+      "FullUrl": "/ghatran/divan/ghaside/sh130"
+    },
+    {
+      "Id": 115338,
+      "Title": " Шумораи 131 - дар таҳнияти арӯсии Абулҳасани лашкарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh131"
+    },
+    {
+      "Id": 115339,
+      "Title": " Шумораи 132 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh132"
+    },
+    {
+      "Id": 115340,
+      "Title": " Шумораи 133 - дар зилзилаи табризу мадҳи Абунасри ммлону писараш",
+      "FullUrl": "/ghatran/divan/ghaside/sh133"
+    },
+    {
+      "Id": 115341,
+      "Title": " Шумораи 134 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh134"
+    },
+    {
+      "Id": 115342,
+      "Title": " Шумораи 135 - дар мадҳи Бахтиёри бен салмон",
+      "FullUrl": "/ghatran/divan/ghaside/sh135"
+    },
+    {
+      "Id": 115343,
+      "Title": " Шумораи 136 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh136"
+    },
+    {
+      "Id": 115344,
+      "Title": " Шумораи 137 - дар мадҳи амири ъздолдин",
+      "FullUrl": "/ghatran/divan/ghaside/sh137"
+    },
+    {
+      "Id": 115345,
+      "Title": " Шумораи 138 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh138"
+    },
+    {
+      "Id": 115346,
+      "Title": " Шумораи 139 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh139"
+    },
+    {
+      "Id": 115347,
+      "Title": " Шумораи 140 - дар шикоят аз маъшӯқ",
+      "FullUrl": "/ghatran/divan/ghaside/sh140"
+    },
+    {
+      "Id": 115348,
+      "Title": " Шумораи 141 - дар таърифи биркау мадҳи амири ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh141"
+    },
+    {
+      "Id": 115349,
+      "Title": " Шумораи 142 - дар мадҳи абўолмъмр",
+      "FullUrl": "/ghatran/divan/ghaside/sh142"
+    },
+    {
+      "Id": 115350,
+      "Title": " Шумораи 143 - дар мадҳи шарафи аддӣн",
+      "FullUrl": "/ghatran/divan/ghaside/sh143"
+    },
+    {
+      "Id": 115351,
+      "Title": " Шумораи 144 - дар мадҳи Абунасри ҷустон",
+      "FullUrl": "/ghatran/divan/ghaside/sh144"
+    },
+    {
+      "Id": 115352,
+      "Title": " Шумораи 145 - дар мадҳи АбуМансури вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh145"
+    },
+    {
+      "Id": 115353,
+      "Title": " Шумораи 146 - дар мадҳи шоҳи Абулҳасану шоҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh146"
+    },
+    {
+      "Id": 115354,
+      "Title": " Шумораи 147 - дар мадҳи амири вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh147"
+    },
+    {
+      "Id": 115355,
+      "Title": " Шумораи 148 - дар мадҳи амири шамси аддӣну Абулмаъолӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh148"
+    },
+    {
+      "Id": 115356,
+      "Title": " Шумораи 149 - дар мадҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh149"
+    },
+    {
+      "Id": 115357,
+      "Title": " Шумораи 150 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh150"
+    },
+    {
+      "Id": 115358,
+      "Title": " Шумораи 151 - дар мадҳи амири Абулҳасану амири Абулфазл",
+      "FullUrl": "/ghatran/divan/ghaside/sh151"
+    },
+    {
+      "Id": 115359,
+      "Title": " Шумораи 152 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh152"
+    },
+    {
+      "Id": 115360,
+      "Title": " Шумораи 153 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh153"
+    },
+    {
+      "Id": 115361,
+      "Title": " Шумораи 154 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh154"
+    },
+    {
+      "Id": 115362,
+      "Title": " Шумораи 155 - дар мадҳи амири Абунасру таҳнияти иди Фитр",
+      "FullUrl": "/ghatran/divan/ghaside/sh155"
+    },
+    {
+      "Id": 115363,
+      "Title": " Шумораи 156 - дар мадҳи амири Абулфазл",
+      "FullUrl": "/ghatran/divan/ghaside/sh156"
+    },
+    {
+      "Id": 115364,
+      "Title": " Шумораи 157 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh157"
+    },
+    {
+      "Id": 115365,
+      "Title": " Шумораи 158 - дар мадҳи амири ҷустон",
+      "FullUrl": "/ghatran/divan/ghaside/sh158"
+    },
+    {
+      "Id": 115366,
+      "Title": " Шумораи 159 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh159"
+    },
+    {
+      "Id": 115367,
+      "Title": " Шумораи 160 - дар мадҳи АбуМансури ҷустон",
+      "FullUrl": "/ghatran/divan/ghaside/sh160"
+    },
+    {
+      "Id": 115368,
+      "Title": " Шумораи 161 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh161"
+    },
+    {
+      "Id": 115369,
+      "Title": " Шумораи 162 - дар мадҳи абўолҳиҷои манӯчеҳри бен вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh162"
+    },
+    {
+      "Id": 115370,
+      "Title": " Шумораи 163 - дар мадҳи мейри Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh163"
+    },
+    {
+      "Id": 115371,
+      "Title": " Шумораи 164 - дар мадҳи абии алҳиҷо",
+      "FullUrl": "/ghatran/divan/ghaside/sh164"
+    },
+    {
+      "Id": 115372,
+      "Title": " Шумораи 165 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh165"
+    },
+    {
+      "Id": 115373,
+      "Title": " Шумораи 166 - дар мадҳи АбуМансури вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh166"
+    },
+    {
+      "Id": 115374,
+      "Title": " Шумораи 167 - дар мадҳи АбуМансури вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh167"
+    },
+    {
+      "Id": 115375,
+      "Title": " Шумораи 168 - дар мадҳи шоҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh168"
+    },
+    {
+      "Id": 115376,
+      "Title": " Шумораи 169 - дар мадҳи амири Абулқосими Абдуллоҳи бен вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh169"
+    },
+    {
+      "Id": 115377,
+      "Title": " Шумораи 170 - дар мадҳи АбуМансури вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh170"
+    },
+    {
+      "Id": 115378,
+      "Title": " Шумораи 171 - дар мадҳи ъмидолмлки Абунаср",
+      "FullUrl": "/ghatran/divan/ghaside/sh171"
+    },
+    {
+      "Id": 115379,
+      "Title": " Шумораи 172 - дар мадҳи шарафи аддӣну шамси аддӣн",
+      "FullUrl": "/ghatran/divan/ghaside/sh172"
+    },
+    {
+      "Id": 115380,
+      "Title": " Шумораи 173 - дар мадҳи Абунасри ммлони бен вҳсўдон",
+      "FullUrl": "/ghatran/divan/ghaside/sh173"
+    },
+    {
+      "Id": 115381,
+      "Title": " Шумораи 174 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh174"
+    },
+    {
+      "Id": 115382,
+      "Title": " Шумораи 175 - дар мадҳи амири абўолФтҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh175"
+    },
+    {
+      "Id": 115383,
+      "Title": " Шумораи 176 - дар мадҳи шоҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh176"
+    },
+    {
+      "Id": 115384,
+      "Title": " Шумораи 177 - дар мадҳи шарафи аддӣну шамси аддӣн",
+      "FullUrl": "/ghatran/divan/ghaside/sh177"
+    },
+    {
+      "Id": 115385,
+      "Title": " Шумораи 178 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh178"
+    },
+    {
+      "Id": 115386,
+      "Title": " Шумораи 179 - дар мадҳи шоҳи АбуМансури ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh179"
+    },
+    {
+      "Id": 115387,
+      "Title": " Шумораи 180 - дар мадҳи шоҳи ҷустону амири шамси аддӣн",
+      "FullUrl": "/ghatran/divan/ghaside/sh180"
+    },
+    {
+      "Id": 115388,
+      "Title": " Шумораи 181 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh181"
+    },
+    {
+      "Id": 115389,
+      "Title": " Шумораи 182 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh182"
+    },
+    {
+      "Id": 115390,
+      "Title": " Шумораи 183 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh183"
+    },
+    {
+      "Id": 115391,
+      "Title": " Шумораи 184 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh184"
+    },
+    {
+      "Id": 115392,
+      "Title": " Шумораи 185 - дар мадҳи амири ҷустону амири Абулмаъолӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh185"
+    },
+    {
+      "Id": 115393,
+      "Title": " Шумораи 186 - дар мадҳи шоҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh186"
+    },
+    {
+      "Id": 115394,
+      "Title": " Шумораи 187 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh187"
+    },
+    {
+      "Id": 115395,
+      "Title": " Шумораи 188 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh188"
+    },
+    {
+      "Id": 115396,
+      "Title": " Шумораи 189 - дар мадҳи ъмодолдини Абунаср",
+      "FullUrl": "/ghatran/divan/ghaside/sh189"
+    },
+    {
+      "Id": 115397,
+      "Title": " Шумораи 190 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh190"
+    },
+    {
+      "Id": 115398,
+      "Title": " Шумораи 191 - дар мадҳи амири ҷўоншир",
+      "FullUrl": "/ghatran/divan/ghaside/sh191"
+    },
+    {
+      "Id": 115399,
+      "Title": " Шумораи 192 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh192"
+    },
+    {
+      "Id": 115400,
+      "Title": " Шумораи 193 - дар мадҳи шоҳи Абулҳасан",
+      "FullUrl": "/ghatran/divan/ghaside/sh193"
+    },
+    {
+      "Id": 115401,
+      "Title": " Шумораи 194 - дар мадҳи Фхроломроءи амири Абулмаъолӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh194"
+    },
+    {
+      "Id": 115402,
+      "Title": " Шумораи 195 - фии алрсоء",
+      "FullUrl": "/ghatran/divan/ghaside/sh195"
+    },
+    {
+      "Id": 115403,
+      "Title": " Шумораи 196 - дар мадҳи Абунасри Муҳамад",
+      "FullUrl": "/ghatran/divan/ghaside/sh196"
+    },
+    {
+      "Id": 115404,
+      "Title": " Шумораи 197 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh197"
+    },
+    {
+      "Id": 115405,
+      "Title": " Шумораи 198 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh198"
+    },
+    {
+      "Id": 115406,
+      "Title": " Шумораи 199 - дар мадҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh199"
+    },
+    {
+      "Id": 115407,
+      "Title": " Шумораи 200 - дар мадҳи амири Абунасри ҷустон",
+      "FullUrl": "/ghatran/divan/ghaside/sh200"
+    },
+    {
+      "Id": 115408,
+      "Title": " Шумораи 201 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh201"
+    },
+    {
+      "Id": 115409,
+      "Title": " Шумораи 202 - дар таҳнияти ид",
+      "FullUrl": "/ghatran/divan/ghaside/sh202"
+    },
+    {
+      "Id": 115410,
+      "Title": " Шумораи 203 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh203"
+    },
+    {
+      "Id": 115411,
+      "Title": " Шумораи 204 - дар мадҳи амири ҷўоншир",
+      "FullUrl": "/ghatran/divan/ghaside/sh204"
+    },
+    {
+      "Id": 115412,
+      "Title": " Шумораи 205 - дар мадҳи шоҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/ghaside/sh205"
+    },
+    {
+      "Id": 115413,
+      "Title": " Шумораи 206 - дар мадҳи амири абўолФрҷ",
+      "FullUrl": "/ghatran/divan/ghaside/sh206"
+    },
+    {
+      "Id": 115414,
+      "Title": " Шумораи 207 - дар мадҳи АбуАлхалӣл",
+      "FullUrl": "/ghatran/divan/ghaside/sh207"
+    },
+    {
+      "Id": 115415,
+      "Title": " Шумораи 208 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh208"
+    },
+    {
+      "Id": 115416,
+      "Title": " Шумораи 209 - дар мадҳи Абунасри ммлону таҳнияти иди азҳӣ",
+      "FullUrl": "/ghatran/divan/ghaside/sh209"
+    },
+    {
+      "Id": 115417,
+      "Title": " Шумораи 210 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh210"
+    },
+    {
+      "Id": 115418,
+      "Title": " Шумораи 211 - дар мадҳи Абунасри ммлон",
+      "FullUrl": "/ghatran/divan/ghaside/sh211"
+    },
+    {
+      "Id": 115419,
+      "Title": " Шумораи 212 - дар мадҳи абўолмзФри Фзлўну шикоят аз дард нақарс",
+      "FullUrl": "/ghatran/divan/ghaside/sh212"
+    },
+    {
+      "Id": 115420,
+      "Title": " Шумораи 213 - дар мадҳи шоҳи АбуМансур",
+      "FullUrl": "/ghatran/divan/ghaside/sh213"
+    },
+    {
+      "Id": 115421,
+      "Title": " Шумораи 214 - фии алмдиҳаҳ",
+      "FullUrl": "/ghatran/divan/ghaside/sh214"
+    }
+  ]
+}

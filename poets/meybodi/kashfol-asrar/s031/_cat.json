@@ -1,0 +1,40 @@
+{
+  "Id": 1936,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 31 - сӯраи луқмон - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s031",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67511,
+      "Title": " 1 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s031/sh1"
+    },
+    {
+      "Id": 67512,
+      "Title": " 1 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s031/sh2"
+    },
+    {
+      "Id": 67513,
+      "Title": " 1 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s031/sh3"
+    },
+    {
+      "Id": 67514,
+      "Title": " 2 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s031/sh4"
+    },
+    {
+      "Id": 67515,
+      "Title": " 2 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s031/sh5"
+    },
+    {
+      "Id": 67516,
+      "Title": " 2 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s031/sh6"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 1790,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби одобҳми фии алсҳбаҳ",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab22",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49976,
+      "Title": " Бахши 1 - боби одобҳми фии алсҳбаҳ",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab22/sh1"
+    },
+    {
+      "Id": 49977,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab22/sh2"
+    }
+  ]
+}

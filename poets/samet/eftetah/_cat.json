@@ -1,0 +1,25 @@
+{
+  "Id": 2099,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Ифтитоҳи риёзи алшҳодаҳ ( девони сомит )",
+  "FullUrl": "/samet/eftetah",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76584,
+      "Title": " Шумораи 1 - баҳри тавил",
+      "FullUrl": "/samet/eftetah/sh1"
+    },
+    {
+      "Id": 76585,
+      "Title": " Шумораи 2 - рубоӣ дар ифтитоҳи риёзи алшҳодаҳ",
+      "FullUrl": "/samet/eftetah/sh2"
+    },
+    {
+      "Id": 76586,
+      "Title": " Шумораи 3 - таркиби банди қасд дар тавҳиди бории ъзосмаҳ",
+      "FullUrl": "/samet/eftetah/sh3"
+    }
+  ]
+}

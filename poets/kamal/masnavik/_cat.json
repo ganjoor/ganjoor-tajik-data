@@ -1,0 +1,20 @@
+{
+  "Id": 2066,
+  "PoetId": 67,
+  "ParentId": 2059,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/kamal/masnavik",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 73205,
+      "Title": " Шумораи 1 - вела аизои фии сифатҳо",
+      "FullUrl": "/kamal/masnavik/sh1"
+    },
+    {
+      "Id": 73208,
+      "Title": " Шумораи 2 -у қоли аизои фии ҳаҷви шаҳоби аддӣни умри аллнбонӣ ( маснавӣ )",
+      "FullUrl": "/kamal/masnavik/sh2"
+    }
+  ]
+}

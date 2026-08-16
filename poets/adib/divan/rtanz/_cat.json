@@ -1,0 +1,455 @@
+{
+  "Id": 2728,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " Рубоиёти танз",
+  "FullUrl": "/adib/divan/rtanz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118328,
+      "Title": " Шумораи 1 - ҳамоил",
+      "FullUrl": "/adib/divan/rtanz/sh1"
+    },
+    {
+      "Id": 118329,
+      "Title": " Шумораи 2",
+      "FullUrl": "/adib/divan/rtanz/sh2"
+    },
+    {
+      "Id": 118330,
+      "Title": " Шумораи 3 - ангуштар",
+      "FullUrl": "/adib/divan/rtanz/sh3"
+    },
+    {
+      "Id": 118331,
+      "Title": " Шумораи 4",
+      "FullUrl": "/adib/divan/rtanz/sh4"
+    },
+    {
+      "Id": 118332,
+      "Title": " Шумораи 5 - гӯшвора",
+      "FullUrl": "/adib/divan/rtanz/sh5"
+    },
+    {
+      "Id": 118333,
+      "Title": " Шумораи 6",
+      "FullUrl": "/adib/divan/rtanz/sh6"
+    },
+    {
+      "Id": 118334,
+      "Title": " Шумораи 7 - дасти бандау халхол",
+      "FullUrl": "/adib/divan/rtanz/sh7"
+    },
+    {
+      "Id": 118335,
+      "Title": " Шумораи 8",
+      "FullUrl": "/adib/divan/rtanz/sh8"
+    },
+    {
+      "Id": 118336,
+      "Title": " Шумораи 9 - себ",
+      "FullUrl": "/adib/divan/rtanz/sh9"
+    },
+    {
+      "Id": 118337,
+      "Title": " Шумораи 10",
+      "FullUrl": "/adib/divan/rtanz/sh10"
+    },
+    {
+      "Id": 118338,
+      "Title": " Шумораи 11 - бозӯбанд",
+      "FullUrl": "/adib/divan/rtanz/sh11"
+    },
+    {
+      "Id": 118339,
+      "Title": " Шумораи 12",
+      "FullUrl": "/adib/divan/rtanz/sh12"
+    },
+    {
+      "Id": 118340,
+      "Title": " Шумораи 13 - сӯзан",
+      "FullUrl": "/adib/divan/rtanz/sh13"
+    },
+    {
+      "Id": 118341,
+      "Title": " Шумораи 14",
+      "FullUrl": "/adib/divan/rtanz/sh14"
+    },
+    {
+      "Id": 118342,
+      "Title": " Шумораи 15 - пероҳан",
+      "FullUrl": "/adib/divan/rtanz/sh15"
+    },
+    {
+      "Id": 118343,
+      "Title": " Шумораи 16",
+      "FullUrl": "/adib/divan/rtanz/sh16"
+    },
+    {
+      "Id": 118344,
+      "Title": " Шумораи 17 - сардорӣ",
+      "FullUrl": "/adib/divan/rtanz/sh17"
+    },
+    {
+      "Id": 118345,
+      "Title": " Шумораи 18",
+      "FullUrl": "/adib/divan/rtanz/sh18"
+    },
+    {
+      "Id": 118346,
+      "Title": " Шумораи 19 - қабо",
+      "FullUrl": "/adib/divan/rtanz/sh19"
+    },
+    {
+      "Id": 118347,
+      "Title": " Шумораи 20",
+      "FullUrl": "/adib/divan/rtanz/sh20"
+    },
+    {
+      "Id": 118348,
+      "Title": " Шумораи 21 - кулоҳ",
+      "FullUrl": "/adib/divan/rtanz/sh21"
+    },
+    {
+      "Id": 118349,
+      "Title": " Шумораи 22",
+      "FullUrl": "/adib/divan/rtanz/sh22"
+    },
+    {
+      "Id": 118350,
+      "Title": " Шумораи 23 - кафш",
+      "FullUrl": "/adib/divan/rtanz/sh23"
+    },
+    {
+      "Id": 118351,
+      "Title": " Шумораи 24",
+      "FullUrl": "/adib/divan/rtanz/sh24"
+    },
+    {
+      "Id": 118352,
+      "Title": " Шумораи 25 - чодар",
+      "FullUrl": "/adib/divan/rtanz/sh25"
+    },
+    {
+      "Id": 118353,
+      "Title": " Шумораи 26",
+      "FullUrl": "/adib/divan/rtanz/sh26"
+    },
+    {
+      "Id": 118354,
+      "Title": " Шумораи 27 - рӯбанда",
+      "FullUrl": "/adib/divan/rtanz/sh27"
+    },
+    {
+      "Id": 118355,
+      "Title": " Шумораи 28",
+      "FullUrl": "/adib/divan/rtanz/sh28"
+    },
+    {
+      "Id": 118356,
+      "Title": " Шумораи 29 - камарбанд",
+      "FullUrl": "/adib/divan/rtanz/sh29"
+    },
+    {
+      "Id": 118357,
+      "Title": " Шумораи 30",
+      "FullUrl": "/adib/divan/rtanz/sh30"
+    },
+    {
+      "Id": 118358,
+      "Title": " Шумораи 31 - гул",
+      "FullUrl": "/adib/divan/rtanz/sh31"
+    },
+    {
+      "Id": 118359,
+      "Title": " Шумораи 32",
+      "FullUrl": "/adib/divan/rtanz/sh32"
+    },
+    {
+      "Id": 118360,
+      "Title": " Шумораи 33 - беди машк",
+      "FullUrl": "/adib/divan/rtanz/sh33"
+    },
+    {
+      "Id": 118361,
+      "Title": " Шумораи 34",
+      "FullUrl": "/adib/divan/rtanz/sh34"
+    },
+    {
+      "Id": 118362,
+      "Title": " Шумораи 35 - ёс",
+      "FullUrl": "/adib/divan/rtanz/sh35"
+    },
+    {
+      "Id": 118363,
+      "Title": " Шумораи 36",
+      "FullUrl": "/adib/divan/rtanz/sh36"
+    },
+    {
+      "Id": 118364,
+      "Title": " Шумораи 37 - ҳиндӯона",
+      "FullUrl": "/adib/divan/rtanz/sh37"
+    },
+    {
+      "Id": 118365,
+      "Title": " Шумораи 38",
+      "FullUrl": "/adib/divan/rtanz/sh38"
+    },
+    {
+      "Id": 118366,
+      "Title": " Шумораи 39 - хрбўзаҳ",
+      "FullUrl": "/adib/divan/rtanz/sh39"
+    },
+    {
+      "Id": 118367,
+      "Title": " Шумораи 40 - нилӯфар",
+      "FullUrl": "/adib/divan/rtanz/sh40"
+    },
+    {
+      "Id": 118368,
+      "Title": " Шумораи 41",
+      "FullUrl": "/adib/divan/rtanz/sh41"
+    },
+    {
+      "Id": 118369,
+      "Title": " Шумораи 42 - наргис",
+      "FullUrl": "/adib/divan/rtanz/sh42"
+    },
+    {
+      "Id": 118370,
+      "Title": " Шумораи 43",
+      "FullUrl": "/adib/divan/rtanz/sh43"
+    },
+    {
+      "Id": 118371,
+      "Title": " Шумораи 44 - норанҷ",
+      "FullUrl": "/adib/divan/rtanz/sh44"
+    },
+    {
+      "Id": 118372,
+      "Title": " Шумораи 45",
+      "FullUrl": "/adib/divan/rtanz/sh45"
+    },
+    {
+      "Id": 118373,
+      "Title": " Шумораи 46 - туранҷ",
+      "FullUrl": "/adib/divan/rtanz/sh46"
+    },
+    {
+      "Id": 118374,
+      "Title": " Шумораи 47",
+      "FullUrl": "/adib/divan/rtanz/sh47"
+    },
+    {
+      "Id": 118375,
+      "Title": " Шумораи 48 - лиму",
+      "FullUrl": "/adib/divan/rtanz/sh48"
+    },
+    {
+      "Id": 118376,
+      "Title": " Шумораи 49",
+      "FullUrl": "/adib/divan/rtanz/sh49"
+    },
+    {
+      "Id": 118377,
+      "Title": " Шумораи 50 - норангӣ",
+      "FullUrl": "/adib/divan/rtanz/sh50"
+    },
+    {
+      "Id": 118378,
+      "Title": " Шумораи 51",
+      "FullUrl": "/adib/divan/rtanz/sh51"
+    },
+    {
+      "Id": 118379,
+      "Title": " Шумораи 52 - себ",
+      "FullUrl": "/adib/divan/rtanz/sh52"
+    },
+    {
+      "Id": 118380,
+      "Title": " Шумораи 53",
+      "FullUrl": "/adib/divan/rtanz/sh53"
+    },
+    {
+      "Id": 118381,
+      "Title": " Шумораи 54 - ангур",
+      "FullUrl": "/adib/divan/rtanz/sh54"
+    },
+    {
+      "Id": 118382,
+      "Title": " Шумораи 55",
+      "FullUrl": "/adib/divan/rtanz/sh55"
+    },
+    {
+      "Id": 118383,
+      "Title": " Шумораи 56 - хурмо",
+      "FullUrl": "/adib/divan/rtanz/sh56"
+    },
+    {
+      "Id": 118384,
+      "Title": " Шумораи 57",
+      "FullUrl": "/adib/divan/rtanz/sh57"
+    },
+    {
+      "Id": 118385,
+      "Title": " Шумораи 58 - гулоб",
+      "FullUrl": "/adib/divan/rtanz/sh58"
+    },
+    {
+      "Id": 118386,
+      "Title": " Шумораи 59",
+      "FullUrl": "/adib/divan/rtanz/sh59"
+    },
+    {
+      "Id": 118387,
+      "Title": " Шумораи 60 - шароб",
+      "FullUrl": "/adib/divan/rtanz/sh60"
+    },
+    {
+      "Id": 118388,
+      "Title": " Шумораи 61",
+      "FullUrl": "/adib/divan/rtanz/sh61"
+    },
+    {
+      "Id": 118389,
+      "Title": " Шумораи 62 - арақ",
+      "FullUrl": "/adib/divan/rtanz/sh62"
+    },
+    {
+      "Id": 118390,
+      "Title": " Шумораи 63",
+      "FullUrl": "/adib/divan/rtanz/sh63"
+    },
+    {
+      "Id": 118391,
+      "Title": " Шумораи 64 - қанд",
+      "FullUrl": "/adib/divan/rtanz/sh64"
+    },
+    {
+      "Id": 118392,
+      "Title": " Шумораи 65",
+      "FullUrl": "/adib/divan/rtanz/sh65"
+    },
+    {
+      "Id": 118393,
+      "Title": " Шумораи 66 - чоӣӣ",
+      "FullUrl": "/adib/divan/rtanz/sh66"
+    },
+    {
+      "Id": 118394,
+      "Title": " Шумораи 67",
+      "FullUrl": "/adib/divan/rtanz/sh67"
+    },
+    {
+      "Id": 118395,
+      "Title": " Шумораи 68 - туршӣ",
+      "FullUrl": "/adib/divan/rtanz/sh68"
+    },
+    {
+      "Id": 118396,
+      "Title": " Шумораи 69",
+      "FullUrl": "/adib/divan/rtanz/sh69"
+    },
+    {
+      "Id": 118397,
+      "Title": " Шумораи 70 - газ",
+      "FullUrl": "/adib/divan/rtanz/sh70"
+    },
+    {
+      "Id": 118398,
+      "Title": " Шумораи 71",
+      "FullUrl": "/adib/divan/rtanz/sh71"
+    },
+    {
+      "Id": 118399,
+      "Title": " Шумораи 72 - нақл",
+      "FullUrl": "/adib/divan/rtanz/sh72"
+    },
+    {
+      "Id": 118400,
+      "Title": " Шумораи 73",
+      "FullUrl": "/adib/divan/rtanz/sh73"
+    },
+    {
+      "Id": 118401,
+      "Title": " Шумораи 74 - қурс",
+      "FullUrl": "/adib/divan/rtanz/sh74"
+    },
+    {
+      "Id": 118402,
+      "Title": " Шумораи 75",
+      "FullUrl": "/adib/divan/rtanz/sh75"
+    },
+    {
+      "Id": 118403,
+      "Title": " Шумораи 76 - шикор",
+      "FullUrl": "/adib/divan/rtanz/sh76"
+    },
+    {
+      "Id": 118404,
+      "Title": " Шумораи 77",
+      "FullUrl": "/adib/divan/rtanz/sh77"
+    },
+    {
+      "Id": 118405,
+      "Title": " Шумораи 78 - барра",
+      "FullUrl": "/adib/divan/rtanz/sh78"
+    },
+    {
+      "Id": 118406,
+      "Title": " Шумораи 79",
+      "FullUrl": "/adib/divan/rtanz/sh79"
+    },
+    {
+      "Id": 118407,
+      "Title": " Шумораи 80 - моҳӣ",
+      "FullUrl": "/adib/divan/rtanz/sh80"
+    },
+    {
+      "Id": 118408,
+      "Title": " Шумораи 81",
+      "FullUrl": "/adib/divan/rtanz/sh81"
+    },
+    {
+      "Id": 118409,
+      "Title": " Шумораи 82 - чоқу",
+      "FullUrl": "/adib/divan/rtanz/sh82"
+    },
+    {
+      "Id": 118410,
+      "Title": " Шумораи 83",
+      "FullUrl": "/adib/divan/rtanz/sh83"
+    },
+    {
+      "Id": 118411,
+      "Title": " Шумораи 84 - тасбеҳ",
+      "FullUrl": "/adib/divan/rtanz/sh84"
+    },
+    {
+      "Id": 118412,
+      "Title": " Шумораи 85",
+      "FullUrl": "/adib/divan/rtanz/sh85"
+    },
+    {
+      "Id": 118413,
+      "Title": " Шумораи 86 - тасбеҳи иср",
+      "FullUrl": "/adib/divan/rtanz/sh86"
+    },
+    {
+      "Id": 118414,
+      "Title": " Шумораи 87",
+      "FullUrl": "/adib/divan/rtanz/sh87"
+    },
+    {
+      "Id": 118415,
+      "Title": " Шумораи 88 - шона",
+      "FullUrl": "/adib/divan/rtanz/sh88"
+    },
+    {
+      "Id": 118416,
+      "Title": " Шумораи 89",
+      "FullUrl": "/adib/divan/rtanz/sh89"
+    }
+  ]
+}

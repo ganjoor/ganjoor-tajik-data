@@ -1,0 +1,500 @@
+{
+  "Id": 177,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Узр овардани мурғон",
+  "FullUrl": "/attar/manteghotteyr/ozr-morghan",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11905,
+      "Title": " Ҳикояти масъӯду кӯдаки моҳигир",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh1"
+    },
+    {
+      "Id": 11906,
+      "Title": " Ҳикояти хӯне ки ба биҳишт рафт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh2"
+    },
+    {
+      "Id": 11907,
+      "Title": " Ҳикояти султони Маҳмӯду хоркн",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh3"
+    },
+    {
+      "Id": 11908,
+      "Title": " Ҳикояти шайхи навқонӣ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh4"
+    },
+    {
+      "Id": 11909,
+      "Title": " Ҳикояти девонае бараҳна ки ҷбаҳ эй жанда ба ӯ бахшиданд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh5"
+    },
+    {
+      "Id": 11910,
+      "Title": " Ба каъба рафтани робиъа",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh6"
+    },
+    {
+      "Id": 11911,
+      "Title": " Ҳикояти девонае ки аз магасу кейк дар азоб буд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh7"
+    },
+    {
+      "Id": 11912,
+      "Title": " Ҳикояти марди тавбаи шикан",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh8"
+    },
+    {
+      "Id": 11913,
+      "Title": " Ҳикояти марди бути парастӣ ки бутро хитоб мекарду худои хитобашро лаббайк гуфт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh9"
+    },
+    {
+      "Id": 11914,
+      "Title": " Ҳикояти сӯфӣу ангабини фуруш",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh10"
+    },
+    {
+      "Id": 11915,
+      "Title": " Ҳикояти Мӯсоу қорун",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh11"
+    },
+    {
+      "Id": 11916,
+      "Title": " Ҳикояти зоҳидии худписанд ки аз мурдае эҳтирози ҷуст",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh12"
+    },
+    {
+      "Id": 11917,
+      "Title": " Гуфта аббоса дарбора рӯзи растхез",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh13"
+    },
+    {
+      "Id": 11918,
+      "Title": " Гум шудани шблӣ аз Бағдод",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh14"
+    },
+    {
+      "Id": 11919,
+      "Title": " Хусумати ду мураққаъи пӯш",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh15"
+    },
+    {
+      "Id": 11920,
+      "Title": " Ҳикояти муфлисӣ ки ошиқи шоҳ Миср шуд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh16"
+    },
+    {
+      "Id": 11921,
+      "Title": " Ҳикоят гӯр кунӣ ки умр дароз ёфт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh17"
+    },
+    {
+      "Id": 11922,
+      "Title": " Гуфтори аббоса дарбора нафас",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh18"
+    },
+    {
+      "Id": 11923,
+      "Title": " Гуфтугӯии солики жандаи пӯш бо подшоҳ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh19"
+    },
+    {
+      "Id": 11924,
+      "Title": " Ҳикояти ду рӯбоҳ ки шикор хусрав шуданд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh20"
+    },
+    {
+      "Id": 11925,
+      "Title": " Ҳикояти ғофилӣ ки аз Иблис гила дошт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh21"
+    },
+    {
+      "Id": 11926,
+      "Title": " Аҳволи молики динор",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh22"
+    },
+    {
+      "Id": 11927,
+      "Title": " Панди девонае бо хоҷае носипос",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh23"
+    },
+    {
+      "Id": 11928,
+      "Title": " Гуфтори мардии поки дайн",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh24"
+    },
+    {
+      "Id": 11929,
+      "Title": " Ҳикояти нўмридӣ ки зар аз шайхи худ пинҳон ме дошт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh25"
+    },
+    {
+      "Id": 11930,
+      "Title": " Нуктае ки шайхи Басра аз робиъа пурсед",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh26"
+    },
+    {
+      "Id": 11931,
+      "Title": " Обидӣ ки пас аз солҳо ибодат ба навой мурғии дил хуш карда буд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh27"
+    },
+    {
+      "Id": 11932,
+      "Title": " Ҳикояти шаҳриёрӣ ки қасрӣ зарнигор кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh28"
+    },
+    {
+      "Id": 11933,
+      "Title": " Ҳикояти бозоре ки сарой зарнигор кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh29"
+    },
+    {
+      "Id": 11934,
+      "Title": " Ҳикояти анкабуту хона ӯ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh30"
+    },
+    {
+      "Id": 11935,
+      "Title": " Ҳикояти мардии гарони ҷон ки дар биёбон ба дарвешӣ расед",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh31"
+    },
+    {
+      "Id": 11936,
+      "Title": " Сӯгвории мардӣ ки беқарору панди бедилӣ ба ӯ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh32"
+    },
+    {
+      "Id": 11937,
+      "Title": " Ҳикояти ғофилӣ ки авд май сӯхт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh33"
+    },
+    {
+      "Id": 11938,
+      "Title": " Ҳикояти дардмандӣ ки аз марги дӯсташи пеши шблӣ гиря ме кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh34"
+    },
+    {
+      "Id": 11939,
+      "Title": " Ҳикояти тоҷирӣ ки аз фурӯхтани канизи худ пушаймон шуд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh35"
+    },
+    {
+      "Id": 11940,
+      "Title": " Ҳикояти хусравӣ ки саги тозии худро раҳо кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh36"
+    },
+    {
+      "Id": 11941,
+      "Title": " Ҳикояти ҳаллоҷ ки дар дами марг рӯй худро ба хӯни худ сурх кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh37"
+    },
+    {
+      "Id": 11942,
+      "Title": " Ҳикояти ҷунайд ки сари писарашро буриданд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh38"
+    },
+    {
+      "Id": 11943,
+      "Title": " Ҳикояти марги ққнс",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh39"
+    },
+    {
+      "Id": 11944,
+      "Title": " Сӯгвории писарӣ ки дар марги падар",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh40"
+    },
+    {
+      "Id": 11945,
+      "Title": " Гуфтори нойибӣ дар дами марг",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh41"
+    },
+    {
+      "Id": 11946,
+      "Title": " Гуфтугӯии исо бо хами об",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh42"
+    },
+    {
+      "Id": 11947,
+      "Title": " Гуфтугӯии суқрот бо шогирдаш дар дами марг",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh43"
+    },
+    {
+      "Id": 11948,
+      "Title": " Роҳи бинӣ ки аз даст касе шарбат наме хӯрд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh44"
+    },
+    {
+      "Id": 11949,
+      "Title": " Ҳикояти чокарӣ ки аз дасти шоҳи миваи талхиро бо рағбат хӯрд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh45"
+    },
+    {
+      "Id": 11950,
+      "Title": " Гуфтори мардии сӯфӣ аз рӯзгори худ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh46"
+    },
+    {
+      "Id": 11951,
+      "Title": " Ҳикояти перзанӣ ки аз шайхи мҳнаҳи дуои хўшдлии хост",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh47"
+    },
+    {
+      "Id": 11952,
+      "Title": " Гуфтори ҷунайд дарбора хўшдлӣ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh48"
+    },
+    {
+      "Id": 11953,
+      "Title": " Ҳикояти хФошӣ ки ба талаби хуршед парвоз ме кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh49"
+    },
+    {
+      "Id": 11954,
+      "Title": " Ҳикояти хусравӣ ки ба истиқболаши шаҳрро ороста буданд ва ӯ фақат ба ороиши зиндониён тавваҷуҳ кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh50"
+    },
+    {
+      "Id": 11955,
+      "Title": " Ҳикояти хоҷае ки боязиду тирмизиро дар хоб дид",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh51"
+    },
+    {
+      "Id": 11956,
+      "Title": " Гуфтори шайхи хрқон дар дами охир",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh52"
+    },
+    {
+      "Id": 11957,
+      "Title": " Ҳикояти бандае ки бо халъати шоҳи гирди роҳ аз худ пок кард ва бурдораш карданд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh53"
+    },
+    {
+      "Id": 11958,
+      "Title": " Ду чизе ки пери туркистон дӯст медошт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh54"
+    },
+    {
+      "Id": 11959,
+      "Title": " Ҳикояти бодинҷон хӯрдани шайхи хрқонӣ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh55"
+    },
+    {
+      "Id": 11960,
+      "Title": " Ҳикояти золнўн ки чиҳил мураққаъи пӯшро ки ҷон дода буданд дид",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh56"
+    },
+    {
+      "Id": 11961,
+      "Title": " Давлатӣ ки саҳара фиръавн ёфтанд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh57"
+    },
+    {
+      "Id": 11962,
+      "Title": " Ҳикояти перзанӣ ки ба даҳ клоўаҳи ресмони харидор Юсуф шуд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh58"
+    },
+    {
+      "Id": 11963,
+      "Title": " Гуфтугӯии мардии дарвеш бо иброҳӣми адҳам дарбора фақр",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh59"
+    },
+    {
+      "Id": 11964,
+      "Title": " Гуфтугӯии шайхи ғӯрӣ бо санҷар",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh60"
+    },
+    {
+      "Id": 11965,
+      "Title": " Сухани девонае дарбора олам",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh61"
+    },
+    {
+      "Id": 11966,
+      "Title": " Ҳикояти Аҳмади ҳанбал ки пеши башар ҳоФӣ ме рафт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh62"
+    },
+    {
+      "Id": 11967,
+      "Title": " Ҳикояти подшоҳи ҳиндӯон ки асири Маҳмӯди гашт ва мусулмон шуд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh63"
+    },
+    {
+      "Id": 11968,
+      "Title": " Ҳикояти мардии ғозӣу мардии кофар ки муҳлати намоз ба якдигар доданд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh64"
+    },
+    {
+      "Id": 11969,
+      "Title": " Ҳикояти Юсуф ва даҳ бародараш ки дар қаҳтӣ ба чораи ҷӯии пеш ӯ омаданду гуфтугӯии онҳо",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh65"
+    },
+    {
+      "Id": 11970,
+      "Title": " Ҳикояти ғуломони амиди хуросону девонаи жандаи пӯш",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh66"
+    },
+    {
+      "Id": 11971,
+      "Title": " Ҳикояти девонае ки аз сармо ба вайронае паноҳи бараду хиштӣ бар сараш хӯрд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh67"
+    },
+    {
+      "Id": 11972,
+      "Title": " Ҳикояти мардӣ ки харӣ ба орият гирифту онро гург дарид",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh68"
+    },
+    {
+      "Id": 11973,
+      "Title": " Қаҳтии Мисру мурдани мардум ва гуфта марди девона",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh69"
+    },
+    {
+      "Id": 11974,
+      "Title": " Ҳикояти девонае ки тагаргӣ бар сараш хӯрду гумони баради кӯдакон бар сар ӯ санг ме зананд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh70"
+    },
+    {
+      "Id": 11975,
+      "Title": " Гуфта воситӣ ки гузораш бар гӯр ҷуҳудон афтод",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh71"
+    },
+    {
+      "Id": 11976,
+      "Title": " Посухи боязид ба накиру мункир",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh72"
+    },
+    {
+      "Id": 11977,
+      "Title": " Ҳикояти дарвеши ҳақи ҷӯу розу ниёз ӯ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh73"
+    },
+    {
+      "Id": 11978,
+      "Title": " Ҳикояти Маҳмӯд ки меҳмони гулхан тоб шуд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh74"
+    },
+    {
+      "Id": 11979,
+      "Title": " Саққое ки аз саққои дигари оби хост",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh75"
+    },
+    {
+      "Id": 11980,
+      "Title": " Ҳикояти шайхи бўбкри ншобўрӣ ки хараш бар лоф задан ӯ бодӣ раҳо кард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh76"
+    },
+    {
+      "Id": 11981,
+      "Title": " Ҳикояти розҷўиии Мӯсо аз Иблис",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh77"
+    },
+    {
+      "Id": 11982,
+      "Title": " Ақидаи мардии поки дайн дарбора мубтадӣ",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh78"
+    },
+    {
+      "Id": 11983,
+      "Title": " Шайхӣ ки аз сегӣ палиди доман дар начед",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh79"
+    },
+    {
+      "Id": 11984,
+      "Title": " Ҳикояти обидӣ ки дар замони Мӯсои машғӯли риши худ буд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh80"
+    },
+    {
+      "Id": 11985,
+      "Title": " Ҳикояти аблаҳӣ ки дар об афтоду риши бузургаши вабол ӯ буд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh81"
+    },
+    {
+      "Id": 11986,
+      "Title": " Ҳикояти суфе ки ҳаргоҳи ҷома май шаст борон ме омад",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh82"
+    },
+    {
+      "Id": 11987,
+      "Title": " Ҳикояти девонае ки дар кӯҳсор бо палангон инс карда буд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh83"
+    },
+    {
+      "Id": 11988,
+      "Title": " Ҳикояти азизӣ ки аз доштани худованд шодӣ мекард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh84"
+    },
+    {
+      "Id": 11989,
+      "Title": " Ҳикояти мастӣ ки масти дигарро бар мастӣ маломат мекард",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh85"
+    },
+    {
+      "Id": 11990,
+      "Title": " Ҳикояти ошиқӣ ки айби чашми ёрро пас аз нуқсон ишқ дид",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh86"
+    },
+    {
+      "Id": 11991,
+      "Title": " Ҳикояти мӯҳтасибӣ ки мастиро мезаду гуфтори он маст",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh87"
+    },
+    {
+      "Id": 11992,
+      "Title": " Гуфта буъалии рӯдбор дар вақти марг",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh88"
+    },
+    {
+      "Id": 11993,
+      "Title": " Паёми худованд ба бандагони тавассути Довӯд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh89"
+    },
+    {
+      "Id": 11994,
+      "Title": " Норизо бӯдани Аёз аз инки Маҳмӯди салтанатро ба ӯ дод",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh90"
+    },
+    {
+      "Id": 11995,
+      "Title": " Муноҷоти робиъа бо худованд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh91"
+    },
+    {
+      "Id": 11996,
+      "Title": " Хитоби холиқ бо Довӯд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh92"
+    },
+    {
+      "Id": 11997,
+      "Title": " Ҳикояти Маҳмӯд ки лоатро ба ҳиндӯон нафурухт ва онро сӯзанд",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh93"
+    },
+    {
+      "Id": 11998,
+      "Title": " Ҳикояти Маҳмӯд ки барои фатҳи ғазнӣн назр кард ғиноемро ба даравишон бидиҳад",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh94"
+    },
+    {
+      "Id": 11999,
+      "Title": " Ҳикояти чӯб хӯрдани Юсуф ба дастури Зулайхо",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh95"
+    },
+    {
+      "Id": 12000,
+      "Title": " Ҳикояти хоҷае ки аз ғуломаши хост ӯро барои намоз бедор кунад",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh96"
+    },
+    {
+      "Id": 12001,
+      "Title": " Гуфтори буъалии тӯсӣ дарбора аҳли ҷинату аҳли дӯзах",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh97"
+    },
+    {
+      "Id": 12002,
+      "Title": " Ҳикояти мардӣ ки аз набии иҷозаи намоз бар мусаллое гирифт",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan/sh98"
+    }
+  ]
+}

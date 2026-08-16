@@ -1,0 +1,45 @@
+{
+  "Id": 1702,
+  "PoetId": 49,
+  "ParentId": 1690,
+  "TajikTitle": " Боби алмалики волтоӣри Фнзаҳ",
+  "FullUrl": "/monshi/kelile-demni/paadorpar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45204,
+      "Title": " Бахши 1 - боби подшоҳу Фнзаҳ",
+      "FullUrl": "/monshi/kelile-demni/paadorpar/sh1"
+    },
+    {
+      "Id": 45205,
+      "Title": " Бахши 2 - ҳикояти мурғи подшоҳ",
+      "FullUrl": "/monshi/kelile-demni/paadorpar/sh2"
+    },
+    {
+      "Id": 45206,
+      "Title": " Бахши 3",
+      "FullUrl": "/monshi/kelile-demni/paadorpar/sh3"
+    },
+    {
+      "Id": 45207,
+      "Title": " Бахши 4",
+      "FullUrl": "/monshi/kelile-demni/paadorpar/sh4"
+    },
+    {
+      "Id": 45208,
+      "Title": " Бахши 5",
+      "FullUrl": "/monshi/kelile-demni/paadorpar/sh5"
+    },
+    {
+      "Id": 45209,
+      "Title": " Бахши 6",
+      "FullUrl": "/monshi/kelile-demni/paadorpar/sh6"
+    },
+    {
+      "Id": 45210,
+      "Title": " Бахши 7",
+      "FullUrl": "/monshi/kelile-demni/paadorpar/sh7"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "Id": 206,
+  "PoetId": 11,
+  "ParentId": 197,
+  "TajikTitle": " Хулди барин",
+  "FullUrl": "/vahshi/khold-barin",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 13739,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/vahshi/khold-barin/sh1"
+    },
+    {
+      "Id": 13740,
+      "Title": " Бахши 2 - оғози сухан",
+      "FullUrl": "/vahshi/khold-barin/sh2"
+    },
+    {
+      "Id": 13741,
+      "Title": " Бахши 3 - дар сипосгузорӣ",
+      "FullUrl": "/vahshi/khold-barin/sh3"
+    },
+    {
+      "Id": 13742,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/vahshi/khold-barin/sh4"
+    },
+    {
+      "Id": 13743,
+      "Title": " Бахши 5 - ҳикоят",
+      "FullUrl": "/vahshi/khold-barin/sh5"
+    },
+    {
+      "Id": 13744,
+      "Title": " Бахши 6 - ҳикоят",
+      "FullUrl": "/vahshi/khold-barin/sh6"
+    },
+    {
+      "Id": 13745,
+      "Title": " Бахши 7 - ҳикоят",
+      "FullUrl": "/vahshi/khold-barin/sh7"
+    },
+    {
+      "Id": 13746,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/vahshi/khold-barin/sh8"
+    },
+    {
+      "Id": 13747,
+      "Title": " Бахши 9 - ҳикоят",
+      "FullUrl": "/vahshi/khold-barin/sh9"
+    }
+  ]
+}

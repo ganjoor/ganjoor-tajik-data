@@ -1,0 +1,65 @@
+{
+  "Id": 2256,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " Мадоеҳу мросии абии алҳсни алии алокбри саломи аллоҳи алайҳ",
+  "FullUrl": "/moftagher/divan/madayeh/b9",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86140,
+      "Title": " Шумораи 1 - фии мадҳи абии алҳсни алии алокбру рсоӣаҳи саломи аллоҳи алайҳ",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh1"
+    },
+    {
+      "Id": 86141,
+      "Title": " Шумораи 2 - фии рсоӣаҳи алайҳи ассаломи ани лисони أбии Абдуллоҳи алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh2"
+    },
+    {
+      "Id": 86142,
+      "Title": " Шумораи 3 - фии рсоӣаҳи алайҳи ассаломи ани лисони ИМА",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh3"
+    },
+    {
+      "Id": 86143,
+      "Title": " Шумораи 4 - أизои фии рсоӣаҳи алайҳи ассаломи ани лисони ИМА",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh4"
+    },
+    {
+      "Id": 86144,
+      "Title": " Шумораи 5 - أизои фии рсоӣаҳи алайҳи ассаломи ани лисони ИМА",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh5"
+    },
+    {
+      "Id": 86145,
+      "Title": " Шумораи 6 - аизои фии рсоӣаҳи алайҳи ассаломи ани лисонҳо",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh6"
+    },
+    {
+      "Id": 86146,
+      "Title": " Шумораи 7 - аизои фии рсоӣаҳи алайҳи ассаломи ани лисони ИМА",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh7"
+    },
+    {
+      "Id": 86147,
+      "Title": " Шумораи 8 - фии рсоءи алии бен алҳусайн алокбри алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh8"
+    },
+    {
+      "Id": 86148,
+      "Title": " Шумораи 9 - фии рсоءи алии алокбри саломи аллоҳи алайҳ",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh9"
+    },
+    {
+      "Id": 86149,
+      "Title": " Шумораи 10 - фии рсоءи абии алҳсни алии бен алҳусайн алокбри саломи аллоҳи алайҳ",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh10"
+    },
+    {
+      "Id": 86150,
+      "Title": " Шумораи 11 - фии рсоءи алии бен алҳусайн алокбри алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b9/sh11"
+    }
+  ]
+}

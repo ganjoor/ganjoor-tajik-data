@@ -1,0 +1,25 @@
+{
+  "Id": 1958,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 53 - сӯраи алнҷм‏",
+  "FullUrl": "/meybodi/kashfol-asrar/s053",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67700,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s053/sh1"
+    },
+    {
+      "Id": 67701,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s053/sh2"
+    },
+    {
+      "Id": 67702,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s053/sh3"
+    }
+  ]
+}

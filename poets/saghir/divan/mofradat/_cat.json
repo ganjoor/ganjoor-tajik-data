@@ -1,0 +1,60 @@
+{
+  "Id": 3084,
+  "PoetId": 182,
+  "ParentId": 3075,
+  "TajikTitle": " муфрадот",
+  "FullUrl": "/saghir/divan/mofradat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 136079,
+      "Title": " Шумораи 1",
+      "FullUrl": "/saghir/divan/mofradat/sh1"
+    },
+    {
+      "Id": 136080,
+      "Title": " Шумораи 2",
+      "FullUrl": "/saghir/divan/mofradat/sh2"
+    },
+    {
+      "Id": 136081,
+      "Title": " Шумораи 3",
+      "FullUrl": "/saghir/divan/mofradat/sh3"
+    },
+    {
+      "Id": 136082,
+      "Title": " Шумораи 4",
+      "FullUrl": "/saghir/divan/mofradat/sh4"
+    },
+    {
+      "Id": 136083,
+      "Title": " Шумораи 5",
+      "FullUrl": "/saghir/divan/mofradat/sh5"
+    },
+    {
+      "Id": 136084,
+      "Title": " Шумораи 6",
+      "FullUrl": "/saghir/divan/mofradat/sh6"
+    },
+    {
+      "Id": 136085,
+      "Title": " Шумораи 7",
+      "FullUrl": "/saghir/divan/mofradat/sh7"
+    },
+    {
+      "Id": 136086,
+      "Title": " Шумораи 8",
+      "FullUrl": "/saghir/divan/mofradat/sh8"
+    },
+    {
+      "Id": 136087,
+      "Title": " Шумораи 9",
+      "FullUrl": "/saghir/divan/mofradat/sh9"
+    },
+    {
+      "Id": 136088,
+      "Title": " Шумораи 10",
+      "FullUrl": "/saghir/divan/mofradat/sh10"
+    }
+  ]
+}

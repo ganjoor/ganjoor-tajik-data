@@ -1,0 +1,29 @@
+{
+  "Id": 2805,
+  "PoetId": 155,
+  "TajikTitle": " Илҳомии Кирмоншоҳӣ",
+  "FullUrl": "/elhami",
+  "ChildCats": [
+    {
+      "Id": 2806,
+      "Title": " Шоҳдномаҳ ( чаҳор хиёбони боғи фирдавс )",
+      "FullUrl": "/elhami/shahedname"
+    },
+    {
+      "Id": 2811,
+      "Title": " Гузидаи ашъор",
+      "FullUrl": "/elhami/gozide"
+    },
+    {
+      "Id": 2814,
+      "Title": " Гузидаи манзӯма « ҳасани манзар »",
+      "FullUrl": "/elhami/hm"
+    },
+    {
+      "Id": 2815,
+      "Title": " Гузидаи манзӯма « бустони мотам »",
+      "FullUrl": "/elhami/bm"
+    }
+  ],
+  "Poems": []
+}

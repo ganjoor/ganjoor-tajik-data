@@ -1,0 +1,25 @@
+{
+  "Id": 2303,
+  "PoetId": 93,
+  "ParentId": 2302,
+  "TajikTitle": " Тазкираи риёзи алъорФин",
+  "FullUrl": "/rhedayat/riazolarefin",
+  "ChildCats": [
+    {
+      "Id": 2304,
+      "Title": " Равзаи аввал дар нигориши аҳволи машойих ва орифин",
+      "FullUrl": "/rhedayat/riazolarefin/rowze1"
+    },
+    {
+      "Id": 2305,
+      "Title": " Равзаи дувум дар зикри фузало ва муҳаққиқин ҳукамо",
+      "FullUrl": "/rhedayat/riazolarefin/rowze2"
+    },
+    {
+      "Id": 2306,
+      "Title": " Фирдавс дар шарҳи аҳволи мтأхрин ва муосирин",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,600 @@
+{
+  "Id": 2688,
+  "PoetId": 143,
+  "ParentId": 2687,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/akhsikati/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115742,
+      "Title": " Шумораи 1",
+      "FullUrl": "/akhsikati/divan/ghaside/sh1"
+    },
+    {
+      "Id": 115743,
+      "Title": " Шумораи 2 - мадҳи хоҷаи асири аддӣни тўроншоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh2"
+    },
+    {
+      "Id": 115744,
+      "Title": " Шумораи 3 - мадҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh3"
+    },
+    {
+      "Id": 115745,
+      "Title": " Шумораи 4 - мадҳи султони Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh4"
+    },
+    {
+      "Id": 115746,
+      "Title": " Шумораи 5 - мадҳи фахриддини закариё",
+      "FullUrl": "/akhsikati/divan/ghaside/sh5"
+    },
+    {
+      "Id": 115747,
+      "Title": " Шумораи 6 - мадҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh6"
+    },
+    {
+      "Id": 115748,
+      "Title": " Шумораи 7 - мадҳи султони Музаффариддӣни қизили Арсалони салҷӯқӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh7"
+    },
+    {
+      "Id": 115749,
+      "Title": " Шумораи 8 - мадҳи хоҷаи эмоми сафии аддӣни исфаҳонӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh8"
+    },
+    {
+      "Id": 115750,
+      "Title": " Шумораи 9 - мадҳи баҳоуддӣн",
+      "FullUrl": "/akhsikati/divan/ghaside/sh9"
+    },
+    {
+      "Id": 115751,
+      "Title": " Шумораи 10 - мадҳи хоҷаи фахриддин",
+      "FullUrl": "/akhsikati/divan/ghaside/sh10"
+    },
+    {
+      "Id": 115752,
+      "Title": " Шумораи 11 - мадҳи ълоءи аддавлаи фахриддини ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh11"
+    },
+    {
+      "Id": 115753,
+      "Title": " Шумораи 12 - мадҳи хоҷаи шамси аддӣн",
+      "FullUrl": "/akhsikati/divan/ghaside/sh12"
+    },
+    {
+      "Id": 115754,
+      "Title": " Шумораи 13 - таассуф аз ҷавонӣу ёд аз гузашта",
+      "FullUrl": "/akhsikati/divan/ghaside/sh13"
+    },
+    {
+      "Id": 115755,
+      "Title": " Шумораи 14 - мадҳи имоди аддӣни Муҳамад",
+      "FullUrl": "/akhsikati/divan/ghaside/sh14"
+    },
+    {
+      "Id": 115756,
+      "Title": " Шумораи 15 - мадҳи яке аз судӯр - дар баҳри хафиф",
+      "FullUrl": "/akhsikati/divan/ghaside/sh15"
+    },
+    {
+      "Id": 115757,
+      "Title": " Шумораи 16 - мадҳи мзФролдўлаҳи қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh16"
+    },
+    {
+      "Id": 115758,
+      "Title": " Шумораи 17 - мадҳи султони қизили Арсалони салҷӯқӣ ( мзФролдўлаҳу аддӣни бен шамси аддӣни элад каз )",
+      "FullUrl": "/akhsikati/divan/ghaside/sh17"
+    },
+    {
+      "Id": 115759,
+      "Title": " Шумораи 18 - васфи базму мадҳи атобаки Музаффариддӣни қизили Арсалону султони Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh18"
+    },
+    {
+      "Id": 115760,
+      "Title": " Шумораи 19 - мадҳи сайфи аддӣни ҳасани ҷондор",
+      "FullUrl": "/akhsikati/divan/ghaside/sh19"
+    },
+    {
+      "Id": 115761,
+      "Title": " Шумораи 20 - мадҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh20"
+    },
+    {
+      "Id": 115762,
+      "Title": " Шумораи 21 - дар марги шарафи аддӣни муваффақи гирди бозу",
+      "FullUrl": "/akhsikati/divan/ghaside/sh21"
+    },
+    {
+      "Id": 115763,
+      "Title": " Шумораи 22 - мадҳи султони туғрули бен Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh22"
+    },
+    {
+      "Id": 115764,
+      "Title": " Шумораи 23 - фахрия",
+      "FullUrl": "/akhsikati/divan/ghaside/sh23"
+    },
+    {
+      "Id": 115765,
+      "Title": " Шумораи 24 - таслият аз даргузашт модари султони Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh24"
+    },
+    {
+      "Id": 115766,
+      "Title": " Шумораи 25 - рсои султони Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh25"
+    },
+    {
+      "Id": 115767,
+      "Title": " Шумораи 26 - мадҳи ақзии алқазти хоҷаи рукни аддӣни ҳофизи ҳамадонӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh26"
+    },
+    {
+      "Id": 115768,
+      "Title": " Шумораи 27 - мадҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh27"
+    },
+    {
+      "Id": 115769,
+      "Title": " Шумораи 28 - мадҳи абўолбркоти ҳибаи аддӣни алии табиб",
+      "FullUrl": "/akhsikati/divan/ghaside/sh28"
+    },
+    {
+      "Id": 115770,
+      "Title": " Шумораи 29 - мадҳи султони Арсалони бен туғрул , пас аз фатҳи абхоз",
+      "FullUrl": "/akhsikati/divan/ghaside/sh29"
+    },
+    {
+      "Id": 115771,
+      "Title": " Шумораи 30 - мадҳи хоҷаи эмоми шайхи алисломи зҳиролдини балхӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh30"
+    },
+    {
+      "Id": 115772,
+      "Title": " Шумораи 31 - таассуф аз даргузашт садриддини Абдуллатифи Хуҷандӣу таҳният ба ҷамоли аддӣни Хуҷандӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh31"
+    },
+    {
+      "Id": 115773,
+      "Title": " Шумораи 32 - мадҳи яке аз судӯр",
+      "FullUrl": "/akhsikati/divan/ghaside/sh32"
+    },
+    {
+      "Id": 115774,
+      "Title": " Шумораи 33 - мадҳи хоҷаи садриддини қозии Мароғаи вазири султони туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh33"
+    },
+    {
+      "Id": 115775,
+      "Title": " Шумораи 34 - мадҳи султони Арсалони бен туғрул - матлаъи нахуст",
+      "FullUrl": "/akhsikati/divan/ghaside/sh34"
+    },
+    {
+      "Id": 115776,
+      "Title": " Шумораи 35 - мадҳи султони Арсалони бен туғрул - матлаъи дувум",
+      "FullUrl": "/akhsikati/divan/ghaside/sh35"
+    },
+    {
+      "Id": 115777,
+      "Title": " Шумораи 36 - мадҳи султони Арсалони бен туғрул - матлаъи сеюм",
+      "FullUrl": "/akhsikati/divan/ghaside/sh36"
+    },
+    {
+      "Id": 115778,
+      "Title": " Шумораи 37 - мадҳи хоҷаи ҷамоли аддӣни Хуҷандӣ аз руасои шофиӣаи Исфаҳон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh37"
+    },
+    {
+      "Id": 115779,
+      "Title": " Шумораи 38 - мадҳи наҷми аддӣни лоҷини волии Ҳамадон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh38"
+    },
+    {
+      "Id": 115780,
+      "Title": " Шумораи 39 - таассуф аз даргузашт сайфи аддӣни сунқури ҳамадонии маърӯф ба хумори такин",
+      "FullUrl": "/akhsikati/divan/ghaside/sh39"
+    },
+    {
+      "Id": 115781,
+      "Title": " Шумораи 40 - таассуф аз даргузашт ақзии алқазти хоҷаи эмоми зҳиролдин",
+      "FullUrl": "/akhsikati/divan/ghaside/sh40"
+    },
+    {
+      "Id": 115782,
+      "Title": " Шумораи 41 - мадҳи баҳоуддӣни Муҳамади вазир",
+      "FullUrl": "/akhsikati/divan/ghaside/sh41"
+    },
+    {
+      "Id": 115783,
+      "Title": " Шумораи 42 - мадҳи Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh42"
+    },
+    {
+      "Id": 115784,
+      "Title": " Шумораи 43 - дар мақом ишқ фармоед",
+      "FullUrl": "/akhsikati/divan/ghaside/sh43"
+    },
+    {
+      "Id": 115785,
+      "Title": " Шумораи 44 - мадҳи атобаки алоиддини Муҳамади худованди Мароға",
+      "FullUrl": "/akhsikati/divan/ghaside/sh44"
+    },
+    {
+      "Id": 115786,
+      "Title": " Шумораи 45 - шод бош мелоди хоҷаи саъди аддӣни масъӯду мадҳи султони қизили Арсалони салҷӯқӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh45"
+    },
+    {
+      "Id": 115787,
+      "Title": " Шумораи 46 - мадҳи султони Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh46"
+    },
+    {
+      "Id": 115788,
+      "Title": " Шумораи 47 - мадҳи наҷми аддӣни лоҷин",
+      "FullUrl": "/akhsikati/divan/ghaside/sh47"
+    },
+    {
+      "Id": 115789,
+      "Title": " Шумораи 48 - мадҳи атобаки алоиддини Муҳамад",
+      "FullUrl": "/akhsikati/divan/ghaside/sh48"
+    },
+    {
+      "Id": 115790,
+      "Title": " Шумораи 49 - мадҳи ҷамоли аддӣни Маҳмӯди бен Абдуллатифи бен Муҳамади бен собити Хуҷандӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh49"
+    },
+    {
+      "Id": 115791,
+      "Title": " Шумораи 50 - мадҳи ҳуҷҷати алисломи рукни аддӣни ҳофизи ҳамадонӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh50"
+    },
+    {
+      "Id": 115792,
+      "Title": " Шумораи 51 - мадҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh51"
+    },
+    {
+      "Id": 115793,
+      "Title": " Шумораи 52 - мадҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh52"
+    },
+    {
+      "Id": 115794,
+      "Title": " Шумораи 53 - дар таҷреду тФриду мақоми шомихи инсону манзалати ирфон :",
+      "FullUrl": "/akhsikati/divan/ghaside/sh53"
+    },
+    {
+      "Id": 115795,
+      "Title": " Шумораи 54 - мадҳи султони рукни аддӣни Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh54"
+    },
+    {
+      "Id": 115796,
+      "Title": " Шумораи 55 - васфи шикору шикоргоҳу мадҳи Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh55"
+    },
+    {
+      "Id": 115797,
+      "Title": " Шумораи 56 - мадҳи хоҷаи ҷалоли аддӣни Абулфазли бен қавоми аддӣни даргазинии вазири султони Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh56"
+    },
+    {
+      "Id": 115798,
+      "Title": " Шумораи 57 - васфи димоаҳу таърифи оташу тавсифи маҷлиси базми хоҷаи асиролдини тўроншоаҳи вазир",
+      "FullUrl": "/akhsikati/divan/ghaside/sh57"
+    },
+    {
+      "Id": 115799,
+      "Title": " Шумораи 58 - васфи хазону мадҳи абӯи Мансури вазир",
+      "FullUrl": "/akhsikati/divan/ghaside/sh58"
+    },
+    {
+      "Id": 115800,
+      "Title": " Шумораи 59 - дар зму қадаҳи аҳли нифоқу шикоят аз мардуми Ироқу тахаллус дар мадҳи хоҷаи ҷамоли аддӣни Усмон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh59"
+    },
+    {
+      "Id": 115801,
+      "Title": " Шумораи 60 - тавсифи ҷашну таърифи шҳрўду рубобу мадҳи фахриддини ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh60"
+    },
+    {
+      "Id": 115802,
+      "Title": " Шумораи 61 - мадҳи хоҷаи ҷалоли аддӣни Абулфазл дар гузинӣ маърӯф ба низоми алмалики вазир",
+      "FullUrl": "/akhsikati/divan/ghaside/sh61"
+    },
+    {
+      "Id": 115803,
+      "Title": " Шумораи 62 - мадҳи фахриддини ълоءолдўлаҳи ърбшоаҳи худованди қаҳистон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh62"
+    },
+    {
+      "Id": 115804,
+      "Title": " Шумораи 63 - тавсифи рубоб , чанг , камонча , даф , барбат - мадҳи Сайиди иззуддини хсрўшоаҳи фарзанди ълоءи аддавлаи фахриддини ърбшоаҳи раиси Ҳамадон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh63"
+    },
+    {
+      "Id": 115805,
+      "Title": " Шумораи 64 - тавсифи субҳу мадҳи Музаффариддӣни қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh64"
+    },
+    {
+      "Id": 115806,
+      "Title": " Шумораи 65 - мадҳи амири ҷамоли аддӣни бклр",
+      "FullUrl": "/akhsikati/divan/ghaside/sh65"
+    },
+    {
+      "Id": 115807,
+      "Title": " Шумораи 66 - мадҳи султони Музаффариддӣни қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh66"
+    },
+    {
+      "Id": 115808,
+      "Title": " Шумораи 67 - мадҳи султони Музаффариддӣни қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh67"
+    },
+    {
+      "Id": 115809,
+      "Title": " Шумораи 68 - васфи субҳу мадҳи султони Музаффари аддӣни қизили Арсалони салҷӯқӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh68"
+    },
+    {
+      "Id": 115810,
+      "Title": " Шумораи 69 - мадҳи малики Музаффариддӣни қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh69"
+    },
+    {
+      "Id": 115811,
+      "Title": " Шумораи 70 - мадҳи Низомии Ганҷавӣ ва яке аз донишмандони замон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh70"
+    },
+    {
+      "Id": 115812,
+      "Title": " Шумораи 71 - мадҳи султони Музаффариддӣни қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh71"
+    },
+    {
+      "Id": 115813,
+      "Title": " Шумораи 72 - мадҳи султони қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh72"
+    },
+    {
+      "Id": 115814,
+      "Title": " Шумораи 73 - мадҳи шарафи аддӣни алби арғўн",
+      "FullUrl": "/akhsikati/divan/ghaside/sh73"
+    },
+    {
+      "Id": 115815,
+      "Title": " Шумораи 74 - тавсифи шабу мадҳи Сайиди фахриддини ърбшоаҳи амири қаҳистон « ълоءолдўлаҳ »",
+      "FullUrl": "/akhsikati/divan/ghaside/sh74"
+    },
+    {
+      "Id": 115816,
+      "Title": " Шумораи 75 - мадҳи султони Музаффариддӣни қизили Арсалони салҷӯқӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh75"
+    },
+    {
+      "Id": 115817,
+      "Title": " Шумораи 76 - мадҳи султони ғиоси аддӣн",
+      "FullUrl": "/akhsikati/divan/ghaside/sh76"
+    },
+    {
+      "Id": 115818,
+      "Title": " Шумораи 77 - мадҳи султони алби Арсалони бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh77"
+    },
+    {
+      "Id": 115819,
+      "Title": " Шумораи 78 - мадҳи рукни аддӣни арслоншоаҳи ғозӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh78"
+    },
+    {
+      "Id": 115820,
+      "Title": " Шумораи 79 - мадҳи камоли аддӣни занҷонии маърӯф ба таъҷилӣ , вазири султони рукни аддӣни туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh79"
+    },
+    {
+      "Id": 115821,
+      "Title": " Шумораи 80 - мадҳи Сайиди фахриддини ърбшоаҳ « ълоءолдўлаҳ »",
+      "FullUrl": "/akhsikati/divan/ghaside/sh80"
+    },
+    {
+      "Id": 115822,
+      "Title": " Шумораи 81 - мадҳи шоҳи ълоءолдўлаҳи фахриддини ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh81"
+    },
+    {
+      "Id": 115823,
+      "Title": " Шумораи 82 - мадҳи шарафи алисломи садриддини Хуҷандии раиси шофиӣаи Исфаҳон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh82"
+    },
+    {
+      "Id": 115824,
+      "Title": " Шумораи 83 - мадҳи ақзии алқазти рукни аддӣни ҳофизи ҳамадонӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh83"
+    },
+    {
+      "Id": 115825,
+      "Title": " Шумораи 84 - мадҳи Сайиди ъмодолдини мрдоншоаҳи бен ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh84"
+    },
+    {
+      "Id": 115826,
+      "Title": " Шумораи 85 - мадҳи Сайиди фахриддини ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh85"
+    },
+    {
+      "Id": 115827,
+      "Title": " Шумораи 86 - фахрияу мадҳи фахриддини ърбшоаҳи подшоҳи кҳстон « ълоءолдўлаҳ »",
+      "FullUrl": "/akhsikati/divan/ghaside/sh86"
+    },
+    {
+      "Id": 115828,
+      "Title": " Шумораи 87 - мадҳи наҷми аддӣни лоҷину султони қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh87"
+    },
+    {
+      "Id": 115829,
+      "Title": " Шумораи 88 - васфи субҳу мадҳи султони Музаффариддӣни қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh88"
+    },
+    {
+      "Id": 115830,
+      "Title": " Шумораи 89 - дар тавҳиду чигунагии хилқати ҷаҳону инсон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh89"
+    },
+    {
+      "Id": 115831,
+      "Title": " Шумораи 90 - мадҳи ълоءолдўлаҳи фахриддини ърбшоаҳи подшоҳи кҳстон - матлаъи нахуст",
+      "FullUrl": "/akhsikati/divan/ghaside/sh90"
+    },
+    {
+      "Id": 115832,
+      "Title": " Шумораи 91 - мадҳи ълоءолдўлаҳи фахриддини ърбшоаҳи подшоҳи кҳстон - матлаъи дувум",
+      "FullUrl": "/akhsikati/divan/ghaside/sh91"
+    },
+    {
+      "Id": 115833,
+      "Title": " Шумораи 92 - мадҳи ълоءолдўлаҳи фахриддини ърбшоаҳи подшоҳи кҳстон - матлаъи сеюм",
+      "FullUrl": "/akhsikati/divan/ghaside/sh92"
+    },
+    {
+      "Id": 115834,
+      "Title": " Шумораи 93 - мадҳи ълоءолдўлаҳи фахриддини ърбшоаҳи подшоҳи кҳстон - матлаъи чаҳорум",
+      "FullUrl": "/akhsikati/divan/ghaside/sh93"
+    },
+    {
+      "Id": 115835,
+      "Title": " Шумораи 94 - мадҳи ълоءолдўлаҳи фахриддини ърбшоаҳи подшоҳи кҳстон - матлаъи панҷум",
+      "FullUrl": "/akhsikati/divan/ghaside/sh94"
+    },
+    {
+      "Id": 115836,
+      "Title": " Шумораи 95 - дар наъти расӯли акрами слии аллоҳи алайҳи волаҳи вслму санои мавлои муттақеони алии ибни абии толиби алайҳи ассалом",
+      "FullUrl": "/akhsikati/divan/ghaside/sh95"
+    },
+    {
+      "Id": 115837,
+      "Title": " Шумораи 96 - мадҳи ъмодолдини абдураҳими Аҳмади қоид",
+      "FullUrl": "/akhsikati/divan/ghaside/sh96"
+    },
+    {
+      "Id": 115838,
+      "Title": " Шумораи 97 - мадҳи ақзии алқазти хоҷаи рукни аддӣни ҳофизи ҳамадонӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh97"
+    },
+    {
+      "Id": 115839,
+      "Title": " Шумораи 98 - мадҳи хоҷаи эмоми зҳиролдини балхӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh98"
+    },
+    {
+      "Id": 115840,
+      "Title": " Шумораи 99 - мадҳи хоҷаи рукни аддӣни ҳасан",
+      "FullUrl": "/akhsikati/divan/ghaside/sh99"
+    },
+    {
+      "Id": 115841,
+      "Title": " Шумораи 100 - мадҳи хоҷаи эмоми рукни аддӣни ҳасан",
+      "FullUrl": "/akhsikati/divan/ghaside/sh100"
+    },
+    {
+      "Id": 115842,
+      "Title": " Шумораи 101 - мадҳи атобаки элади газ ( шамси аддӣн )",
+      "FullUrl": "/akhsikati/divan/ghaside/sh101"
+    },
+    {
+      "Id": 115843,
+      "Title": " Шумораи 102 - мадҳи фахриддини ърбшоаҳи подшоҳи кҳстон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh102"
+    },
+    {
+      "Id": 115844,
+      "Title": " Шумораи 103 - мадҳи қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh103"
+    },
+    {
+      "Id": 115845,
+      "Title": " Шумораи 104 - мадҳи Улуғи ҷондори нури аддӣни ҳасан",
+      "FullUrl": "/akhsikati/divan/ghaside/sh104"
+    },
+    {
+      "Id": 115846,
+      "Title": " Шумораи 105 - таассуф аз даргузашт ъмодолдини мрдоншоаҳи бен фахриддини ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh105"
+    },
+    {
+      "Id": 115847,
+      "Title": " Шумораи 106 - мадҳи ъмодолдини мрдоншоаҳи фарзанди фахриддини ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh106"
+    },
+    {
+      "Id": 115848,
+      "Title": " Шумораи 107 - мадҳи хоҷаи асиролдини тўроншоаҳи вазир",
+      "FullUrl": "/akhsikati/divan/ghaside/sh107"
+    },
+    {
+      "Id": 115849,
+      "Title": " Шумораи 108 - мадҳи султони рукни аддӣни Абӯтолиби туғрули бен Арсалони салҷӯқӣ ( қасими амӣралмуъминӣн )",
+      "FullUrl": "/akhsikati/divan/ghaside/sh108"
+    },
+    {
+      "Id": 115850,
+      "Title": " Шумораи 109 - васфи шамъу мадҳи ҷамоли аддӣни Маҳмӯди бен Абдуллатифи бен Муҳамади бен собити Хуҷандӣ аз руасои шофиӣаи Исфаҳон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh109"
+    },
+    {
+      "Id": 115851,
+      "Title": " Шумораи 110 - мадҳи имоди аддӣни тғлўо . Волии Ҳамадон",
+      "FullUrl": "/akhsikati/divan/ghaside/sh110"
+    },
+    {
+      "Id": 115852,
+      "Title": " Шумораи 111 - мадҳи султони рукни аддӣни арслоншоаҳи бен туғрул",
+      "FullUrl": "/akhsikati/divan/ghaside/sh111"
+    },
+    {
+      "Id": 115853,
+      "Title": " Шумораи 112 - мадҳи амири фахриддини зангӣ аз умарои султони Муҳамади салҷӯқӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh112"
+    },
+    {
+      "Id": 115854,
+      "Title": " Шумораи 113 - мадҳи асиролдини тўроншоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh113"
+    },
+    {
+      "Id": 115855,
+      "Title": " Шумораи 114 - мадҳи султони қизили Арсалони салҷӯқӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh114"
+    },
+    {
+      "Id": 115856,
+      "Title": " Шумораи 115 - мадҳи хоҷаи асиролдини нўроншоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh115"
+    },
+    {
+      "Id": 115857,
+      "Title": " Шумораи 116 - таҳнияти мелоди яке аз взроء",
+      "FullUrl": "/akhsikati/divan/ghaside/sh116"
+    },
+    {
+      "Id": 115858,
+      "Title": " Шумораи 117 - мадҳи хоҷаи эмоми сафии аддӣни исфаҳонӣ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh117"
+    },
+    {
+      "Id": 115859,
+      "Title": " Шумораи 118 - мадҳи фахриддини ърбшоаҳ",
+      "FullUrl": "/akhsikati/divan/ghaside/sh118"
+    }
+  ]
+}

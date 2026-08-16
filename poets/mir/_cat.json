@@ -1,0 +1,14 @@
+{
+  "Id": 3116,
+  "PoetId": 186,
+  "TajikTitle": " мирдомод",
+  "FullUrl": "/mir",
+  "ChildCats": [
+    {
+      "Id": 3117,
+      "Title": " Девони ишроқ",
+      "FullUrl": "/mir/divan"
+    }
+  ],
+  "Poems": []
+}

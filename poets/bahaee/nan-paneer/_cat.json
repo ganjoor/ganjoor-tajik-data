@@ -1,0 +1,85 @@
+{
+  "Id": 333,
+  "PoetId": 30,
+  "ParentId": 326,
+  "TajikTitle": " Нону панир",
+  "FullUrl": "/bahaee/nan-paneer",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 22780,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/bahaee/nan-paneer/sh1"
+    },
+    {
+      "Id": 22781,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/bahaee/nan-paneer/sh2"
+    },
+    {
+      "Id": 22782,
+      "Title": " Бахши 3 - фии алъқл",
+      "FullUrl": "/bahaee/nan-paneer/sh3"
+    },
+    {
+      "Id": 22783,
+      "Title": " Бахши 4 - қоли алмўлўии алмънўӣ",
+      "FullUrl": "/bahaee/nan-paneer/sh4"
+    },
+    {
+      "Id": 22784,
+      "Title": " Бахши 5 - фии ихтилофи алъқўл",
+      "FullUrl": "/bahaee/nan-paneer/sh5"
+    },
+    {
+      "Id": 22785,
+      "Title": " Бахши 6 - фии алълми вҳдаҳ",
+      "FullUrl": "/bahaee/nan-paneer/sh6"
+    },
+    {
+      "Id": 22786,
+      "Title": " Бахши 7 - тамсил",
+      "FullUrl": "/bahaee/nan-paneer/sh7"
+    },
+    {
+      "Id": 22787,
+      "Title": " Бахши 8 - фии алтҳқиқ",
+      "FullUrl": "/bahaee/nan-paneer/sh8"
+    },
+    {
+      "Id": 22788,
+      "Title": " Бахши 9 - фии алФтраҳ",
+      "FullUrl": "/bahaee/nan-paneer/sh9"
+    },
+    {
+      "Id": 22789,
+      "Title": " Бахши 10 - дар тавҳид",
+      "FullUrl": "/bahaee/nan-paneer/sh10"
+    },
+    {
+      "Id": 22790,
+      "Title": " Бахши 11 - боқии сухан дар тавҳид",
+      "FullUrl": "/bahaee/nan-paneer/sh11"
+    },
+    {
+      "Id": 22791,
+      "Title": " Бахши 12 - фии алтклиФи волшўқ",
+      "FullUrl": "/bahaee/nan-paneer/sh12"
+    },
+    {
+      "Id": 22792,
+      "Title": " Бахши 13 - фии моҳӣаи алзўот",
+      "FullUrl": "/bahaee/nan-paneer/sh13"
+    },
+    {
+      "Id": 22793,
+      "Title": " Бахши 14 - фии мҷонсаҳи алзўоти болсФот",
+      "FullUrl": "/bahaee/nan-paneer/sh14"
+    },
+    {
+      "Id": 22794,
+      "Title": " Бахши 15 - фии алмноҷот",
+      "FullUrl": "/bahaee/nan-paneer/sh15"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 1704,
+  "PoetId": 49,
+  "ParentId": 1690,
+  "TajikTitle": " Боби алноблу аллбўаҳ",
+  "FullUrl": "/monshi/kelile-demni/tirandaz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45225,
+      "Title": " Бахши 1",
+      "FullUrl": "/monshi/kelile-demni/tirandaz/sh1"
+    },
+    {
+      "Id": 45226,
+      "Title": " Бахши 2 - афсонаи шеру марди тирандоз",
+      "FullUrl": "/monshi/kelile-demni/tirandaz/sh2"
+    },
+    {
+      "Id": 45227,
+      "Title": " Бахши 3",
+      "FullUrl": "/monshi/kelile-demni/tirandaz/sh3"
+    }
+  ]
+}

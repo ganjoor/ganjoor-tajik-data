@@ -1,0 +1,35 @@
+{
+  "Id": 2916,
+  "PoetId": 164,
+  "ParentId": 2913,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/kermani/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126876,
+      "Title": " Шумораи 1",
+      "FullUrl": "/kermani/divan/ghete/sh1"
+    },
+    {
+      "Id": 126877,
+      "Title": " Шумораи 2",
+      "FullUrl": "/kermani/divan/ghete/sh2"
+    },
+    {
+      "Id": 126878,
+      "Title": " Шумораи 3",
+      "FullUrl": "/kermani/divan/ghete/sh3"
+    },
+    {
+      "Id": 126879,
+      "Title": " Шумораи 4",
+      "FullUrl": "/kermani/divan/ghete/sh4"
+    },
+    {
+      "Id": 126880,
+      "Title": " Шумораи 5",
+      "FullUrl": "/kermani/divan/ghete/sh5"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Id": 2876,
+  "PoetId": 158,
+  "ParentId": 2837,
+  "TajikTitle": " мъмёт",
+  "FullUrl": "/vaez/divan/moammiyat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125527,
+      "Title": " Шумораи 1",
+      "FullUrl": "/vaez/divan/moammiyat/sh1"
+    },
+    {
+      "Id": 125528,
+      "Title": " Шумораи 2",
+      "FullUrl": "/vaez/divan/moammiyat/sh2"
+    },
+    {
+      "Id": 125529,
+      "Title": " Шумораи 3",
+      "FullUrl": "/vaez/divan/moammiyat/sh3"
+    },
+    {
+      "Id": 125530,
+      "Title": " Шумораи 4",
+      "FullUrl": "/vaez/divan/moammiyat/sh4"
+    },
+    {
+      "Id": 125531,
+      "Title": " Шумораи 5",
+      "FullUrl": "/vaez/divan/moammiyat/sh5"
+    }
+  ]
+}

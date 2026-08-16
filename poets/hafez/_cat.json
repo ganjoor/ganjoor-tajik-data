@@ -1,0 +1,34 @@
+{
+  "Id": 9,
+  "PoetId": 2,
+  "TajikTitle": " ҳофиз",
+  "FullUrl": "/hafez",
+  "ChildCats": [
+    {
+      "Id": 24,
+      "Title": " ғазалиёт",
+      "FullUrl": "/hafez/ghazal"
+    },
+    {
+      "Id": 25,
+      "Title": " қатаъот",
+      "FullUrl": "/hafez/ghete"
+    },
+    {
+      "Id": 26,
+      "Title": " рубоиёт",
+      "FullUrl": "/hafez/robaee2"
+    },
+    {
+      "Id": 27,
+      "Title": " қасоид",
+      "FullUrl": "/hafez/ghaside"
+    },
+    {
+      "Id": 674,
+      "Title": " Ашъори мунтасаб",
+      "FullUrl": "/hafez/montasab"
+    }
+  ],
+  "Poems": []
+}

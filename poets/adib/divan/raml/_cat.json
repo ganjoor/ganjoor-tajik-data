@@ -1,0 +1,50 @@
+{
+  "Id": 2730,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " Истилоҳоти илми рамл",
+  "FullUrl": "/adib/divan/raml",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118423,
+      "Title": " Шумораи 1 - қитъа",
+      "FullUrl": "/adib/divan/raml/sh1"
+    },
+    {
+      "Id": 118424,
+      "Title": " Шумораи 2",
+      "FullUrl": "/adib/divan/raml/sh2"
+    },
+    {
+      "Id": 118425,
+      "Title": " Шумораи 3 - қисми дигари блсони рамз",
+      "FullUrl": "/adib/divan/raml/sh3"
+    },
+    {
+      "Id": 118426,
+      "Title": " Шумораи 4 - қисми дигари бтртиби табиӣ",
+      "FullUrl": "/adib/divan/raml/sh4"
+    },
+    {
+      "Id": 118427,
+      "Title": " Шумораи 5 - Фимои итълқи болкўокб",
+      "FullUrl": "/adib/divan/raml/sh5"
+    },
+    {
+      "Id": 118428,
+      "Title": " Шумораи 6 - дар истилоҳоти рамл",
+      "FullUrl": "/adib/divan/raml/sh6"
+    },
+    {
+      "Id": 118429,
+      "Title": " Шумораи 7 - аизо",
+      "FullUrl": "/adib/divan/raml/sh7"
+    },
+    {
+      "Id": 140651,
+      "Title": " Шумораи 8 - аизо",
+      "FullUrl": "/adib/divan/raml/sh8"
+    }
+  ]
+}

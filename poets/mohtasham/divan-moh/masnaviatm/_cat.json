@@ -1,0 +1,70 @@
+{
+  "Id": 324,
+  "PoetId": 29,
+  "ParentId": 318,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/mohtasham/divan-moh/masnaviatm",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 22524,
+      "Title": " Шумораи 1",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh1"
+    },
+    {
+      "Id": 22525,
+      "Title": " Шумораи 2 - вела фии алмснўӣ",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh2"
+    },
+    {
+      "Id": 22526,
+      "Title": " Шумораи 3 - фии марсияи эмоми ҳусайни алайҳи ассалом",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh3"
+    },
+    {
+      "Id": 22527,
+      "Title": " Шумораи 4 - аизои фии мадҳа",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh4"
+    },
+    {
+      "Id": 22528,
+      "Title": " Шумораи 5 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh5"
+    },
+    {
+      "Id": 22529,
+      "Title": " Шумораи 6 - ин чанд байти дигари ҷиҳати нақши хулосаи хумсае ки бхти мирмъзолдин марқӯм гардӣда аст гуфта",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh6"
+    },
+    {
+      "Id": 22530,
+      "Title": " Шумораи 7 - ин чанд байти бҷҳт тазвиҷӣ гуфта ки бҳсби истеъдоди миёни эшон набӯда",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh7"
+    },
+    {
+      "Id": 22531,
+      "Title": " Шумораи 8 - ин абёти маснавии ҳасб улҳол гуфта дар узри ирсоли шеър ба бузургӣ ки шеър ме гуфта",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh8"
+    },
+    {
+      "Id": 22532,
+      "Title": " Шумораи 9 - маснавӣ дар марги ҳайратии шоир",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh9"
+    },
+    {
+      "Id": 22533,
+      "Title": " Шумораи 10",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh10"
+    },
+    {
+      "Id": 31462,
+      "Title": " Шумораи 11",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh11"
+    },
+    {
+      "Id": 31463,
+      "Title": " Шумораи 12",
+      "FullUrl": "/mohtasham/divan-moh/masnaviatm/sh12"
+    }
+  ]
+}

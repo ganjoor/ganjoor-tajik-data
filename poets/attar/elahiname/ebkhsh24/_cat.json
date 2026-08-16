@@ -1,0 +1,25 @@
+{
+  "Id": 773,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Ривояти дигари дебочаи алҳи‏номаҳ",
+  "FullUrl": "/attar/elahiname/ebkhsh24",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33542,
+      "Title": " Абёти баргузӣда аз ривояти дувуми дебочаи илоҳии нома аз рӯй нусхаҳои дигар",
+      "FullUrl": "/attar/elahiname/ebkhsh24/sh1"
+    },
+    {
+      "Id": 33543,
+      "Title": " Дар оғози ?алаии нома",
+      "FullUrl": "/attar/elahiname/ebkhsh24/sh2"
+    },
+    {
+      "Id": 33544,
+      "Title": " Фии наът алнабӣ слии аллоҳи алайҳу ?алау сҳбаҳу силам",
+      "FullUrl": "/attar/elahiname/ebkhsh24/sh3"
+    }
+  ]
+}

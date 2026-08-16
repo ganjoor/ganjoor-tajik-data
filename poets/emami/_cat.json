@@ -1,0 +1,14 @@
+{
+  "Id": 2490,
+  "PoetId": 116,
+  "TajikTitle": " Имомии ҳрўӣ",
+  "FullUrl": "/emami",
+  "ChildCats": [
+    {
+      "Id": 2491,
+      "Title": " Девони ашъор",
+      "FullUrl": "/emami/divan"
+    }
+  ],
+  "Poems": []
+}

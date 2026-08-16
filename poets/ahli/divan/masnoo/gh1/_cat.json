@@ -1,0 +1,65 @@
+{
+  "Id": 2555,
+  "PoetId": 122,
+  "ParentId": 2554,
+  "TajikTitle": " Қасидаи аввали баноми амири Алишер",
+  "FullUrl": "/ahli/divan/masnoo/gh1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105518,
+      "Title": " Бахши 1",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh1"
+    },
+    {
+      "Id": 105519,
+      "Title": " Бахши 2",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh2"
+    },
+    {
+      "Id": 105520,
+      "Title": " Бахши 3",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh3"
+    },
+    {
+      "Id": 105521,
+      "Title": " Бахши 4 - доираи тдўир",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh4"
+    },
+    {
+      "Id": 105522,
+      "Title": " Бахши 5 - доираи мураккаби мудаввар",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh5"
+    },
+    {
+      "Id": 105523,
+      "Title": " Бахши 6 - доираи мураккаби мудаввар",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh6"
+    },
+    {
+      "Id": 105524,
+      "Title": " Бахши 7 - доираи мураккаби мудаввар",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh7"
+    },
+    {
+      "Id": 105525,
+      "Title": " Бахши 8 - доираи мураккаби мудаввар",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh8"
+    },
+    {
+      "Id": 105526,
+      "Title": " Бахши 9 - аз тўшиҳи аввали абёти ин қасидаи ин қитъа бар май хезад",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh9"
+    },
+    {
+      "Id": 105527,
+      "Title": " Бахши 10 - аз ҳшўи мсоръи аввали ин қасидаи ин қитъа бар май хезад",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh10"
+    },
+    {
+      "Id": 105528,
+      "Title": " Бахши 11 - ин қитъа ки ҳуруфаши ғайр мнқўтаст аз ҳшў",
+      "FullUrl": "/ahli/divan/masnoo/gh1/sh11"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "Id": 3121,
+  "PoetId": 186,
+  "ParentId": 3117,
+  "TajikTitle": " Машриқи алонвор",
+  "FullUrl": "/mir/divan/mashregh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 138337,
+      "Title": " Бахши 1 - машриқи алнўор",
+      "FullUrl": "/mir/divan/mashregh/sh1"
+    },
+    {
+      "Id": 138338,
+      "Title": " Бахши 2 - муноҷоту тамҷид",
+      "FullUrl": "/mir/divan/mashregh/sh2"
+    },
+    {
+      "Id": 138339,
+      "Title": " Бахши 3 - муноҷот",
+      "FullUrl": "/mir/divan/mashregh/sh3"
+    },
+    {
+      "Id": 138340,
+      "Title": " Бахши 4 - муноҷот",
+      "FullUrl": "/mir/divan/mashregh/sh4"
+    },
+    {
+      "Id": 138341,
+      "Title": " Бахши 5 - дрнъти расӯли акрам ( с )",
+      "FullUrl": "/mir/divan/mashregh/sh5"
+    },
+    {
+      "Id": 138342,
+      "Title": " Бахши 6 - наът",
+      "FullUrl": "/mir/divan/mashregh/sh6"
+    },
+    {
+      "Id": 138343,
+      "Title": " Бахши 7 - манқибати алӣ ( ъ )",
+      "FullUrl": "/mir/divan/mashregh/sh7"
+    },
+    {
+      "Id": 138344,
+      "Title": " Бахши 8 - аизо дар манқибат",
+      "FullUrl": "/mir/divan/mashregh/sh8"
+    },
+    {
+      "Id": 138345,
+      "Title": " Бахши 9 - манқибати аъиммаи атҳор",
+      "FullUrl": "/mir/divan/mashregh/sh9"
+    },
+    {
+      "Id": 138346,
+      "Title": " Бахши 10 - манқибати эмоми замон",
+      "FullUrl": "/mir/divan/mashregh/sh10"
+    },
+    {
+      "Id": 138347,
+      "Title": " Бахши 11 - сабаби назми ин дафтар",
+      "FullUrl": "/mir/divan/mashregh/sh11"
+    }
+  ]
+}

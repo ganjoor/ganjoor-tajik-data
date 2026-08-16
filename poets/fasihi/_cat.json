@@ -1,0 +1,14 @@
+{
+  "Id": 3106,
+  "PoetId": 185,
+  "TajikTitle": " Фасеҳии ҳрўӣ",
+  "FullUrl": "/fasihi",
+  "ChildCats": [
+    {
+      "Id": 3107,
+      "Title": " Девони ашъор",
+      "FullUrl": "/fasihi/divan"
+    }
+  ],
+  "Poems": []
+}

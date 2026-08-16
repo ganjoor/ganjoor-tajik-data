@@ -1,0 +1,50 @@
+{
+  "Id": 2869,
+  "PoetId": 161,
+  "ParentId": 2863,
+  "TajikTitle": " Мақолати сим дар сиёсати мдн",
+  "FullUrl": "/khajenasir/akhlagh/m3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125405,
+      "Title": " Фасли аввал",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh1"
+    },
+    {
+      "Id": 125406,
+      "Title": " Фасли дувум",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh2"
+    },
+    {
+      "Id": 125407,
+      "Title": " Фасли сим",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh3"
+    },
+    {
+      "Id": 125408,
+      "Title": " Фасли чаҳорум",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh4"
+    },
+    {
+      "Id": 125409,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh5"
+    },
+    {
+      "Id": 125410,
+      "Title": " Фасли шашум",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh6"
+    },
+    {
+      "Id": 125411,
+      "Title": " Фасли ҳафтум",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh7"
+    },
+    {
+      "Id": 125412,
+      "Title": " Фасли ҳаштум",
+      "FullUrl": "/khajenasir/akhlagh/m3/sh8"
+    }
+  ]
+}

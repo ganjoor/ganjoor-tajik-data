@@ -1,0 +1,40 @@
+{
+  "Id": 798,
+  "PoetId": 9,
+  "ParentId": 748,
+  "TajikTitle": " Боби сеюм : дар фазилати саҳобаи разии аллоҳи анҳуам аҷмъин",
+  "FullUrl": "/attar/mokhtarname/bb3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 34071,
+      "Title": " Шумораи 1",
+      "FullUrl": "/attar/mokhtarname/bb3/sh1"
+    },
+    {
+      "Id": 34072,
+      "Title": " Шумораи 2",
+      "FullUrl": "/attar/mokhtarname/bb3/sh2"
+    },
+    {
+      "Id": 34073,
+      "Title": " Шумораи 3",
+      "FullUrl": "/attar/mokhtarname/bb3/sh3"
+    },
+    {
+      "Id": 34074,
+      "Title": " Шумораи 4",
+      "FullUrl": "/attar/mokhtarname/bb3/sh4"
+    },
+    {
+      "Id": 34075,
+      "Title": " Шумораи 5",
+      "FullUrl": "/attar/mokhtarname/bb3/sh5"
+    },
+    {
+      "Id": 34076,
+      "Title": " Шумораи 6",
+      "FullUrl": "/attar/mokhtarname/bb3/sh6"
+    }
+  ]
+}

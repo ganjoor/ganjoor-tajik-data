@@ -1,0 +1,14 @@
+{
+  "Id": 2718,
+  "PoetId": 147,
+  "TajikTitle": " Адиби алмамолик",
+  "FullUrl": "/adib",
+  "ChildCats": [
+    {
+      "Id": 2719,
+      "Title": " Девони ашъор",
+      "FullUrl": "/adib/divan"
+    }
+  ],
+  "Poems": []
+}

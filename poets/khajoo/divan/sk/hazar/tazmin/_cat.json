@@ -1,0 +1,20 @@
+{
+  "Id": 2928,
+  "PoetId": 20,
+  "ParentId": 2925,
+  "TajikTitle": " тазмин",
+  "FullUrl": "/khajoo/divan/sk/hazar/tazmin",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 127455,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khajoo/divan/sk/hazar/tazmin/sh1"
+    },
+    {
+      "Id": 127456,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khajoo/divan/sk/hazar/tazmin/sh2"
+    }
+  ]
+}

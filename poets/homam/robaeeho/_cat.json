@@ -1,0 +1,505 @@
+{
+  "Id": 2116,
+  "PoetId": 75,
+  "ParentId": 2114,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/homam/robaeeho",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 77819,
+      "Title": " Шумораи 1",
+      "FullUrl": "/homam/robaeeho/sh1"
+    },
+    {
+      "Id": 77820,
+      "Title": " Шумораи 2",
+      "FullUrl": "/homam/robaeeho/sh2"
+    },
+    {
+      "Id": 77821,
+      "Title": " Шумораи 3",
+      "FullUrl": "/homam/robaeeho/sh3"
+    },
+    {
+      "Id": 77822,
+      "Title": " Шумораи 4",
+      "FullUrl": "/homam/robaeeho/sh4"
+    },
+    {
+      "Id": 77823,
+      "Title": " Шумораи 5",
+      "FullUrl": "/homam/robaeeho/sh5"
+    },
+    {
+      "Id": 77824,
+      "Title": " Шумораи 6",
+      "FullUrl": "/homam/robaeeho/sh6"
+    },
+    {
+      "Id": 77825,
+      "Title": " Шумораи 7",
+      "FullUrl": "/homam/robaeeho/sh7"
+    },
+    {
+      "Id": 77826,
+      "Title": " Шумораи 8",
+      "FullUrl": "/homam/robaeeho/sh8"
+    },
+    {
+      "Id": 77827,
+      "Title": " Шумораи 9",
+      "FullUrl": "/homam/robaeeho/sh9"
+    },
+    {
+      "Id": 77828,
+      "Title": " Шумораи 10",
+      "FullUrl": "/homam/robaeeho/sh10"
+    },
+    {
+      "Id": 77829,
+      "Title": " Шумораи 11",
+      "FullUrl": "/homam/robaeeho/sh11"
+    },
+    {
+      "Id": 77830,
+      "Title": " Шумораи 12",
+      "FullUrl": "/homam/robaeeho/sh12"
+    },
+    {
+      "Id": 77831,
+      "Title": " Шумораи 13",
+      "FullUrl": "/homam/robaeeho/sh13"
+    },
+    {
+      "Id": 77832,
+      "Title": " Шумораи 14",
+      "FullUrl": "/homam/robaeeho/sh14"
+    },
+    {
+      "Id": 77833,
+      "Title": " Шумораи 15",
+      "FullUrl": "/homam/robaeeho/sh15"
+    },
+    {
+      "Id": 77834,
+      "Title": " Шумораи 16",
+      "FullUrl": "/homam/robaeeho/sh16"
+    },
+    {
+      "Id": 77835,
+      "Title": " Шумораи 17",
+      "FullUrl": "/homam/robaeeho/sh17"
+    },
+    {
+      "Id": 77836,
+      "Title": " Шумораи 18",
+      "FullUrl": "/homam/robaeeho/sh18"
+    },
+    {
+      "Id": 77837,
+      "Title": " Шумораи 19",
+      "FullUrl": "/homam/robaeeho/sh19"
+    },
+    {
+      "Id": 77838,
+      "Title": " Шумораи 20",
+      "FullUrl": "/homam/robaeeho/sh20"
+    },
+    {
+      "Id": 77839,
+      "Title": " Шумораи 21",
+      "FullUrl": "/homam/robaeeho/sh21"
+    },
+    {
+      "Id": 77840,
+      "Title": " Шумораи 22",
+      "FullUrl": "/homam/robaeeho/sh22"
+    },
+    {
+      "Id": 77841,
+      "Title": " Шумораи 23",
+      "FullUrl": "/homam/robaeeho/sh23"
+    },
+    {
+      "Id": 77842,
+      "Title": " Шумораи 24",
+      "FullUrl": "/homam/robaeeho/sh24"
+    },
+    {
+      "Id": 77843,
+      "Title": " Шумораи 25",
+      "FullUrl": "/homam/robaeeho/sh25"
+    },
+    {
+      "Id": 77844,
+      "Title": " Шумораи 26",
+      "FullUrl": "/homam/robaeeho/sh26"
+    },
+    {
+      "Id": 77845,
+      "Title": " Шумораи 27",
+      "FullUrl": "/homam/robaeeho/sh27"
+    },
+    {
+      "Id": 77846,
+      "Title": " Шумораи 28",
+      "FullUrl": "/homam/robaeeho/sh28"
+    },
+    {
+      "Id": 77847,
+      "Title": " Шумораи 29",
+      "FullUrl": "/homam/robaeeho/sh29"
+    },
+    {
+      "Id": 77848,
+      "Title": " Шумораи 30",
+      "FullUrl": "/homam/robaeeho/sh30"
+    },
+    {
+      "Id": 77849,
+      "Title": " Шумораи 31",
+      "FullUrl": "/homam/robaeeho/sh31"
+    },
+    {
+      "Id": 77850,
+      "Title": " Шумораи 32",
+      "FullUrl": "/homam/robaeeho/sh32"
+    },
+    {
+      "Id": 77851,
+      "Title": " Шумораи 33",
+      "FullUrl": "/homam/robaeeho/sh33"
+    },
+    {
+      "Id": 77852,
+      "Title": " Шумораи 34",
+      "FullUrl": "/homam/robaeeho/sh34"
+    },
+    {
+      "Id": 77853,
+      "Title": " Шумораи 35",
+      "FullUrl": "/homam/robaeeho/sh35"
+    },
+    {
+      "Id": 77854,
+      "Title": " Шумораи 36",
+      "FullUrl": "/homam/robaeeho/sh36"
+    },
+    {
+      "Id": 77855,
+      "Title": " Шумораи 37",
+      "FullUrl": "/homam/robaeeho/sh37"
+    },
+    {
+      "Id": 77856,
+      "Title": " Шумораи 38",
+      "FullUrl": "/homam/robaeeho/sh38"
+    },
+    {
+      "Id": 77857,
+      "Title": " Шумораи 39",
+      "FullUrl": "/homam/robaeeho/sh39"
+    },
+    {
+      "Id": 77858,
+      "Title": " Шумораи 40",
+      "FullUrl": "/homam/robaeeho/sh40"
+    },
+    {
+      "Id": 77859,
+      "Title": " Шумораи 41",
+      "FullUrl": "/homam/robaeeho/sh41"
+    },
+    {
+      "Id": 77860,
+      "Title": " Шумораи 42",
+      "FullUrl": "/homam/robaeeho/sh42"
+    },
+    {
+      "Id": 77861,
+      "Title": " Шумораи 43",
+      "FullUrl": "/homam/robaeeho/sh43"
+    },
+    {
+      "Id": 77862,
+      "Title": " Шумораи 44",
+      "FullUrl": "/homam/robaeeho/sh44"
+    },
+    {
+      "Id": 77863,
+      "Title": " Шумораи 45",
+      "FullUrl": "/homam/robaeeho/sh45"
+    },
+    {
+      "Id": 77864,
+      "Title": " Шумораи 46",
+      "FullUrl": "/homam/robaeeho/sh46"
+    },
+    {
+      "Id": 77865,
+      "Title": " Шумораи 47",
+      "FullUrl": "/homam/robaeeho/sh47"
+    },
+    {
+      "Id": 77866,
+      "Title": " Шумораи 48",
+      "FullUrl": "/homam/robaeeho/sh48"
+    },
+    {
+      "Id": 77867,
+      "Title": " Шумораи 49",
+      "FullUrl": "/homam/robaeeho/sh49"
+    },
+    {
+      "Id": 77868,
+      "Title": " Шумораи 50",
+      "FullUrl": "/homam/robaeeho/sh50"
+    },
+    {
+      "Id": 77869,
+      "Title": " Шумораи 51",
+      "FullUrl": "/homam/robaeeho/sh51"
+    },
+    {
+      "Id": 77870,
+      "Title": " Шумораи 52",
+      "FullUrl": "/homam/robaeeho/sh52"
+    },
+    {
+      "Id": 77871,
+      "Title": " Шумораи 53",
+      "FullUrl": "/homam/robaeeho/sh53"
+    },
+    {
+      "Id": 77872,
+      "Title": " Шумораи 54",
+      "FullUrl": "/homam/robaeeho/sh54"
+    },
+    {
+      "Id": 77873,
+      "Title": " Шумораи 55",
+      "FullUrl": "/homam/robaeeho/sh55"
+    },
+    {
+      "Id": 77874,
+      "Title": " Шумораи 56",
+      "FullUrl": "/homam/robaeeho/sh56"
+    },
+    {
+      "Id": 77875,
+      "Title": " Шумораи 57",
+      "FullUrl": "/homam/robaeeho/sh57"
+    },
+    {
+      "Id": 77876,
+      "Title": " Шумораи 58",
+      "FullUrl": "/homam/robaeeho/sh58"
+    },
+    {
+      "Id": 77877,
+      "Title": " Шумораи 59",
+      "FullUrl": "/homam/robaeeho/sh59"
+    },
+    {
+      "Id": 77878,
+      "Title": " Шумораи 60",
+      "FullUrl": "/homam/robaeeho/sh60"
+    },
+    {
+      "Id": 77879,
+      "Title": " Шумораи 61",
+      "FullUrl": "/homam/robaeeho/sh61"
+    },
+    {
+      "Id": 77880,
+      "Title": " Шумораи 62",
+      "FullUrl": "/homam/robaeeho/sh62"
+    },
+    {
+      "Id": 77881,
+      "Title": " Шумораи 63",
+      "FullUrl": "/homam/robaeeho/sh63"
+    },
+    {
+      "Id": 77882,
+      "Title": " Шумораи 64",
+      "FullUrl": "/homam/robaeeho/sh64"
+    },
+    {
+      "Id": 77883,
+      "Title": " Шумораи 65",
+      "FullUrl": "/homam/robaeeho/sh65"
+    },
+    {
+      "Id": 77884,
+      "Title": " Шумораи 66",
+      "FullUrl": "/homam/robaeeho/sh66"
+    },
+    {
+      "Id": 77885,
+      "Title": " Шумораи 67",
+      "FullUrl": "/homam/robaeeho/sh67"
+    },
+    {
+      "Id": 77886,
+      "Title": " Шумораи 68",
+      "FullUrl": "/homam/robaeeho/sh68"
+    },
+    {
+      "Id": 77887,
+      "Title": " Шумораи 69",
+      "FullUrl": "/homam/robaeeho/sh69"
+    },
+    {
+      "Id": 77888,
+      "Title": " Шумораи 70",
+      "FullUrl": "/homam/robaeeho/sh70"
+    },
+    {
+      "Id": 77889,
+      "Title": " Шумораи 71 - мавлонои қутби аддӣни атиқии рост",
+      "FullUrl": "/homam/robaeeho/sh71"
+    },
+    {
+      "Id": 77890,
+      "Title": " Шумораи 72 - дар ҷавоби мавлонои қутби аддӣни атиқӣ",
+      "FullUrl": "/homam/robaeeho/sh72"
+    },
+    {
+      "Id": 77891,
+      "Title": " Шумораи 73",
+      "FullUrl": "/homam/robaeeho/sh73"
+    },
+    {
+      "Id": 77892,
+      "Title": " Шумораи 74",
+      "FullUrl": "/homam/robaeeho/sh74"
+    },
+    {
+      "Id": 77893,
+      "Title": " Шумораи 75",
+      "FullUrl": "/homam/robaeeho/sh75"
+    },
+    {
+      "Id": 77894,
+      "Title": " Шумораи 76",
+      "FullUrl": "/homam/robaeeho/sh76"
+    },
+    {
+      "Id": 77895,
+      "Title": " Шумораи 77",
+      "FullUrl": "/homam/robaeeho/sh77"
+    },
+    {
+      "Id": 77896,
+      "Title": " Шумораи 78",
+      "FullUrl": "/homam/robaeeho/sh78"
+    },
+    {
+      "Id": 77897,
+      "Title": " Шумораи 79",
+      "FullUrl": "/homam/robaeeho/sh79"
+    },
+    {
+      "Id": 77898,
+      "Title": " Шумораи 80",
+      "FullUrl": "/homam/robaeeho/sh80"
+    },
+    {
+      "Id": 77899,
+      "Title": " Шумораи 81",
+      "FullUrl": "/homam/robaeeho/sh81"
+    },
+    {
+      "Id": 77900,
+      "Title": " Шумораи 82",
+      "FullUrl": "/homam/robaeeho/sh82"
+    },
+    {
+      "Id": 77901,
+      "Title": " Шумораи 83",
+      "FullUrl": "/homam/robaeeho/sh83"
+    },
+    {
+      "Id": 77902,
+      "Title": " Шумораи 84",
+      "FullUrl": "/homam/robaeeho/sh84"
+    },
+    {
+      "Id": 77903,
+      "Title": " Шумораи 85",
+      "FullUrl": "/homam/robaeeho/sh85"
+    },
+    {
+      "Id": 77904,
+      "Title": " Шумораи 86",
+      "FullUrl": "/homam/robaeeho/sh86"
+    },
+    {
+      "Id": 77905,
+      "Title": " Шумораи 87",
+      "FullUrl": "/homam/robaeeho/sh87"
+    },
+    {
+      "Id": 77906,
+      "Title": " Шумораи 88",
+      "FullUrl": "/homam/robaeeho/sh88"
+    },
+    {
+      "Id": 77907,
+      "Title": " Шумораи 89",
+      "FullUrl": "/homam/robaeeho/sh89"
+    },
+    {
+      "Id": 77908,
+      "Title": " Шумораи 90",
+      "FullUrl": "/homam/robaeeho/sh90"
+    },
+    {
+      "Id": 77909,
+      "Title": " Шумораи 91",
+      "FullUrl": "/homam/robaeeho/sh91"
+    },
+    {
+      "Id": 77910,
+      "Title": " Шумораи 92",
+      "FullUrl": "/homam/robaeeho/sh92"
+    },
+    {
+      "Id": 77911,
+      "Title": " Шумораи 93",
+      "FullUrl": "/homam/robaeeho/sh93"
+    },
+    {
+      "Id": 77912,
+      "Title": " Шумораи 94",
+      "FullUrl": "/homam/robaeeho/sh94"
+    },
+    {
+      "Id": 77913,
+      "Title": " Шумораи 95",
+      "FullUrl": "/homam/robaeeho/sh95"
+    },
+    {
+      "Id": 77914,
+      "Title": " Шумораи 96",
+      "FullUrl": "/homam/robaeeho/sh96"
+    },
+    {
+      "Id": 77915,
+      "Title": " Шумораи 97",
+      "FullUrl": "/homam/robaeeho/sh97"
+    },
+    {
+      "Id": 77916,
+      "Title": " Шумораи 98",
+      "FullUrl": "/homam/robaeeho/sh98"
+    },
+    {
+      "Id": 77917,
+      "Title": " Шумораи 99",
+      "FullUrl": "/homam/robaeeho/sh99"
+    }
+  ]
+}

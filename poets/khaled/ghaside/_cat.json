@@ -1,0 +1,35 @@
+{
+  "Id": 2414,
+  "PoetId": 104,
+  "ParentId": 2412,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/khaled/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92204,
+      "Title": " Дар васфи ҳазрати ризо ( алайҳи ассалом ) ҳангоми зиёрат",
+      "FullUrl": "/khaled/ghaside/sh1"
+    },
+    {
+      "Id": 92205,
+      "Title": " Ҳангом дидани кӯҳҳои Мадинаи Мунаввара",
+      "FullUrl": "/khaled/ghaside/sh2"
+    },
+    {
+      "Id": 92206,
+      "Title": " Дар мадҳи яке аз амирон",
+      "FullUrl": "/khaled/ghaside/sh3"
+    },
+    {
+      "Id": 92207,
+      "Title": " Дар васфи боғи боқуллаи ъбдолон",
+      "FullUrl": "/khaled/ghaside/sh4"
+    },
+    {
+      "Id": 92208,
+      "Title": " Дар мадҳи шоҳи Абдуллоҳ",
+      "FullUrl": "/khaled/ghaside/sh5"
+    }
+  ]
+}

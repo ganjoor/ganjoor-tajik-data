@@ -1,0 +1,201 @@
+{
+  "Id": 2274,
+  "PoetId": 88,
+  "ParentId": 2271,
+  "TajikTitle": " Маснавӣ ҳо",
+  "FullUrl": "/iraj/masnavi",
+  "ChildCats": [
+    {
+      "Id": 2275,
+      "Title": " Орифи нома",
+      "FullUrl": "/iraj/masnavi/arefname"
+    },
+    {
+      "Id": 2276,
+      "Title": " Зуҳрау манӯчеҳр",
+      "FullUrl": "/iraj/masnavi/zohre-va-manoochehr"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 86437,
+      "Title": " Шумораи 2 - шоҳу ҷом",
+      "FullUrl": "/iraj/masnavi/sh2"
+    },
+    {
+      "Id": 86438,
+      "Title": " Шумораи 3 - мукотибаи манзум",
+      "FullUrl": "/iraj/masnavi/sh3"
+    },
+    {
+      "Id": 86439,
+      "Title": " Шумораи 4 - насиҳат ба фарзанд",
+      "FullUrl": "/iraj/masnavi/sh4"
+    },
+    {
+      "Id": 86440,
+      "Title": " Шумораи 5 - мактуби манзум",
+      "FullUrl": "/iraj/masnavi/sh5"
+    },
+    {
+      "Id": 86441,
+      "Title": " Шумораи 6 - достони ду мӯш",
+      "FullUrl": "/iraj/masnavi/sh6"
+    },
+    {
+      "Id": 86442,
+      "Title": " Шумораи 7 - хирсу сайёдон",
+      "FullUrl": "/iraj/masnavi/sh7"
+    },
+    {
+      "Id": 86443,
+      "Title": " Шумораи 8 - барои китоби оқои мухбир ассалтана гуфта шуд дар хаёлоти олии Тифл",
+      "FullUrl": "/iraj/masnavi/sh8"
+    },
+    {
+      "Id": 86444,
+      "Title": " Шумораи 9 - шеру мӯш",
+      "FullUrl": "/iraj/masnavi/sh9"
+    },
+    {
+      "Id": 86445,
+      "Title": " Шумораи 10 - шоири ин байтҳоро гирдогирди тасвири хеш навишта аст",
+      "FullUrl": "/iraj/masnavi/sh10"
+    },
+    {
+      "Id": 86446,
+      "Title": " Шумораи 11 - кору кӯшиши сармоя пирӯзӣ аст",
+      "FullUrl": "/iraj/masnavi/sh11"
+    },
+    {
+      "Id": 86447,
+      "Title": " Шумораи 12 - ҳадяи ошиқ",
+      "FullUrl": "/iraj/masnavi/sh12"
+    },
+    {
+      "Id": 86448,
+      "Title": " Шумораи 13 - интиқод",
+      "FullUrl": "/iraj/masnavi/sh13"
+    },
+    {
+      "Id": 86449,
+      "Title": " Шумораи 14 - ҷавоб ба хурдаи гир",
+      "FullUrl": "/iraj/masnavi/sh14"
+    },
+    {
+      "Id": 86450,
+      "Title": " Шумораи 15 - мазоҳ бо яке аз вазирон",
+      "FullUrl": "/iraj/masnavi/sh15"
+    },
+    {
+      "Id": 86451,
+      "Title": " Шумораи 16 - бар санги мазор",
+      "FullUrl": "/iraj/masnavi/sh16"
+    },
+    {
+      "Id": 86452,
+      "Title": " Шумораи 17 - шикваи шогирд",
+      "FullUrl": "/iraj/masnavi/sh17"
+    },
+    {
+      "Id": 86453,
+      "Title": " Шумораи 18 - калоғу рӯбоҳ",
+      "FullUrl": "/iraj/masnavi/sh18"
+    },
+    {
+      "Id": 86454,
+      "Title": " Шумораи 19 - шавқи дарси хондан",
+      "FullUrl": "/iraj/masnavi/sh19"
+    },
+    {
+      "Id": 86455,
+      "Title": " Шумораи 20 - наврӯзи кӯдакон",
+      "FullUrl": "/iraj/masnavi/sh20"
+    },
+    {
+      "Id": 86456,
+      "Title": " Шумораи 21 - интиқод аз мусташорон",
+      "FullUrl": "/iraj/masnavi/sh21"
+    },
+    {
+      "Id": 86457,
+      "Title": " Шумораи 22 - писар бе ҳунар",
+      "FullUrl": "/iraj/masnavi/sh22"
+    },
+    {
+      "Id": 86458,
+      "Title": " Шумораи 23 - дар ҳаҷви аътмодолтҷори исфаҳонӣ",
+      "FullUrl": "/iraj/masnavi/sh23"
+    },
+    {
+      "Id": 86459,
+      "Title": " Шумораи 24 - ситоиши сниъи аддавла",
+      "FullUrl": "/iraj/masnavi/sh24"
+    },
+    {
+      "Id": 86460,
+      "Title": " Шумораи 25 - хару ъзб",
+      "FullUrl": "/iraj/masnavi/sh25"
+    },
+    {
+      "Id": 86461,
+      "Title": " Шумораи 26 - нукта",
+      "FullUrl": "/iraj/masnavi/sh26"
+    },
+    {
+      "Id": 86462,
+      "Title": " Шумораи 27 - қиблаи омол",
+      "FullUrl": "/iraj/masnavi/sh27"
+    },
+    {
+      "Id": 86463,
+      "Title": " Шумораи 28 - тӯтӣ",
+      "FullUrl": "/iraj/masnavi/sh28"
+    },
+    {
+      "Id": 86464,
+      "Title": " Шумораи 29 - орзӯии хари дами бурӣда",
+      "FullUrl": "/iraj/masnavi/sh29"
+    },
+    {
+      "Id": 86465,
+      "Title": " Шумораи 30 - ду қучи ҷангӣ",
+      "FullUrl": "/iraj/masnavi/sh30"
+    },
+    {
+      "Id": 86466,
+      "Title": " Шумораи 31 - гуфтугӯ бо ҷавони фарангии моб",
+      "FullUrl": "/iraj/masnavi/sh31"
+    },
+    {
+      "Id": 86467,
+      "Title": " Шумораи 32 - сӯъи занн",
+      "FullUrl": "/iraj/masnavi/sh32"
+    },
+    {
+      "Id": 86468,
+      "Title": " Шумораи 33 - ғалаба бар хашм",
+      "FullUrl": "/iraj/masnavi/sh33"
+    },
+    {
+      "Id": 86469,
+      "Title": " Шумораи 34 - дуздони нодон",
+      "FullUrl": "/iraj/masnavi/sh34"
+    },
+    {
+      "Id": 86470,
+      "Title": " Шумораи 35 - табиии гӯйӣ",
+      "FullUrl": "/iraj/masnavi/sh35"
+    },
+    {
+      "Id": 86471,
+      "Title": " Шумораи 36 - ҳурмати рибо",
+      "FullUrl": "/iraj/masnavi/sh36"
+    },
+    {
+      "Id": 86472,
+      "Title": " Шумораи 37 - саҷъи меҳри шутур",
+      "FullUrl": "/iraj/masnavi/sh37"
+    }
+  ]
+}

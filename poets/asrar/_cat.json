@@ -1,0 +1,14 @@
+{
+  "Id": 2209,
+  "PoetId": 80,
+  "TajikTitle": " Ҳакими сабзиворӣ",
+  "FullUrl": "/asrar",
+  "ChildCats": [
+    {
+      "Id": 2210,
+      "Title": " Девони ашъор",
+      "FullUrl": "/asrar/divanhs"
+    }
+  ],
+  "Poems": []
+}

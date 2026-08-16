@@ -1,0 +1,25 @@
+{
+  "Id": 1971,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 66 - сӯраи алтҳрим - маданӣа",
+  "FullUrl": "/meybodi/kashfol-asrar/s066",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67754,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s066/sh1"
+    },
+    {
+      "Id": 67755,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s066/sh2"
+    },
+    {
+      "Id": 67756,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s066/sh3"
+    }
+  ]
+}

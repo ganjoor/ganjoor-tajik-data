@@ -1,0 +1,370 @@
+{
+  "Id": 2306,
+  "PoetId": 93,
+  "ParentId": 2303,
+  "TajikTitle": " Фирдавс дар шарҳи аҳволи мтأхрин ва муосирин",
+  "FullUrl": "/rhedayat/riazolarefin/ferdows",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 88391,
+      "Title": " Бахши 1 - фирдавс дар шарҳи аҳволу ақволи ҷамъӣ аз урафоу фузалоу ҳукамоу фуқароу уламоу шуъарои мтأхрин ва муосирин",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh1"
+    },
+    {
+      "Id": 88392,
+      "Title": " Бахши 2 - огаҳи широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh2"
+    },
+    {
+      "Id": 88393,
+      "Title": " Бахши 3 - асрори сабзивории слмаҳи аллоҳи таъолӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh3"
+    },
+    {
+      "Id": 88394,
+      "Title": " Бахши 4 - ахгари кирмонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh4"
+    },
+    {
+      "Id": 88395,
+      "Title": " Бахши 5 - озоди Кашмӣрӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh5"
+    },
+    {
+      "Id": 88396,
+      "Title": " Бахши 6 - Аёзи толиш",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh6"
+    },
+    {
+      "Id": 88397,
+      "Title": " Бахши 7 - бсмли широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh7"
+    },
+    {
+      "Id": 88398,
+      "Title": " Бахши 8 - баҳори доробӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh8"
+    },
+    {
+      "Id": 88399,
+      "Title": " Бахши 9 - баҳҷати широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh9"
+    },
+    {
+      "Id": 88400,
+      "Title": " Бахши 10 - тамкини Ширвонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh10"
+    },
+    {
+      "Id": 88401,
+      "Title": " Бахши 11 - таслими исфаҳонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh11"
+    },
+    {
+      "Id": 88402,
+      "Title": " Бахши 12 - ҳусайнии қазвӣнӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh12"
+    },
+    {
+      "Id": 88403,
+      "Title": " Бахши 13 - ҳасрати ҳамадонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh13"
+    },
+    {
+      "Id": 88404,
+      "Title": " Бахши 14 - ҳайрони яздӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh14"
+    },
+    {
+      "Id": 88405,
+      "Title": " Бахши 15 - ҳасани Наҳовандӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh15"
+    },
+    {
+      "Id": 88406,
+      "Title": " Бахши 16 - хокии хуросонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh16"
+    },
+    {
+      "Id": 88407,
+      "Title": " Бахши 17 - холиди сулаймония",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh17"
+    },
+    {
+      "Id": 88408,
+      "Title": " Бахши 18 - ховарӣ кӯза куноне",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh18"
+    },
+    {
+      "Id": 88409,
+      "Title": " Бахши 19 - хокии широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh19"
+    },
+    {
+      "Id": 88410,
+      "Title": " Бахши 20 - рози широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh20"
+    },
+    {
+      "Id": 88411,
+      "Title": " Бахши 21 - раҳмат кӯза куноне",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh21"
+    },
+    {
+      "Id": 88412,
+      "Title": " Бахши 22 - рзоълии шоҳи дкнӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh22"
+    },
+    {
+      "Id": 88413,
+      "Title": " Бахши 23 - равнақи кирмонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh23"
+    },
+    {
+      "Id": 88414,
+      "Title": " Бахши 24 - ризои Ҳиротӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh24"
+    },
+    {
+      "Id": 88415,
+      "Title": " Бахши 25 - зоҳиди гӣлонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh25"
+    },
+    {
+      "Id": 88416,
+      "Title": " Бахши 26 - соғари широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh26"
+    },
+    {
+      "Id": 88417,
+      "Title": " Бахши 27 - шаҳоби тршизӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh27"
+    },
+    {
+      "Id": 88418,
+      "Title": " Бахши 28 - шикеби исфаҳонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh28"
+    },
+    {
+      "Id": 88419,
+      "Title": " Бахши 29 - шоҳиди эзади хостӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh29"
+    },
+    {
+      "Id": 88420,
+      "Title": " Бахши 30 - шаҳнаи хуросонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh30"
+    },
+    {
+      "Id": 88421,
+      "Title": " Бахши 31 - сабои кошонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh31"
+    },
+    {
+      "Id": 88422,
+      "Title": " Бахши 32 - сафойии нароқӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh32"
+    },
+    {
+      "Id": 88423,
+      "Title": " Бахши 33 - самади ҳамадонии қудси сира",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh33"
+    },
+    {
+      "Id": 88424,
+      "Title": " Бахши 34 - сидқии кирмонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh34"
+    },
+    {
+      "Id": 88425,
+      "Title": " Бахши 35 - табиби широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh35"
+    },
+    {
+      "Id": 88426,
+      "Title": " Бахши 36 - зафари кирмонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh36"
+    },
+    {
+      "Id": 88427,
+      "Title": " Бахши 37 - аёнии ҷаҳрумӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh37"
+    },
+    {
+      "Id": 88428,
+      "Title": " Бахши 38 - алии кирмонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh38"
+    },
+    {
+      "Id": 88429,
+      "Title": " Бахши 39 - орифи исфаҳонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh39"
+    },
+    {
+      "Id": 88430,
+      "Title": " Бахши 40 - ғолиби тҳронӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh40"
+    },
+    {
+      "Id": 88431,
+      "Title": " Бахши 41 - фахрии Еревании қудси сира",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh41"
+    },
+    {
+      "Id": 88432,
+      "Title": " Бахши 42 - фонии исфаҳонии раҳмаи аллоҳ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh42"
+    },
+    {
+      "Id": 88433,
+      "Title": " Бахши 43 - қонеъи широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh43"
+    },
+    {
+      "Id": 88434,
+      "Title": " Бахши 44 - қутби широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh44"
+    },
+    {
+      "Id": 88435,
+      "Title": " Бахши 45 - комили хуросонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh45"
+    },
+    {
+      "Id": 88436,
+      "Title": " Бахши 46 - кавсари ҳамадонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh46"
+    },
+    {
+      "Id": 88437,
+      "Title": " Бахши 47 - кавсари ҳиндӯстонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh47"
+    },
+    {
+      "Id": 88438,
+      "Title": " Бахши 48 - маҳвии Астарободӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh48"
+    },
+    {
+      "Id": 88439,
+      "Title": " Бахши 49 - муҳаррами широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh49"
+    },
+    {
+      "Id": 88440,
+      "Title": " Бахши 50 - Музаффари кирмонии қудси сира",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh50"
+    },
+    {
+      "Id": 88441,
+      "Title": " Бахши 51 - маҷзӯби ҳамадонии қудси сира",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh51"
+    },
+    {
+      "Id": 88442,
+      "Title": " Бахши 52 - мунаввари розӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh52"
+    },
+    {
+      "Id": 88443,
+      "Title": " Бахши 53 - маҳҷӯби тршизӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh53"
+    },
+    {
+      "Id": 88444,
+      "Title": " Бахши 54 - муаттари кирмонии алайҳи алрҳмаҳ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh54"
+    },
+    {
+      "Id": 88445,
+      "Title": " Бахши 55 - миҷмари исфаҳонии раҳмаи аллоҳи алайҳ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh55"
+    },
+    {
+      "Id": 88446,
+      "Title": " Бахши 56 - манзури широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh56"
+    },
+    {
+      "Id": 88447,
+      "Title": " Бахши 57 - мазҳари алии шоҳи тунии хуросонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh57"
+    },
+    {
+      "Id": 88448,
+      "Title": " Бахши 58 - нодири мозандаронӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh58"
+    },
+    {
+      "Id": 88449,
+      "Title": " Бахши 59 - нишоти исфаҳонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh59"
+    },
+    {
+      "Id": 88450,
+      "Title": " Бахши 60 - нодарии Козирӯнӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh60"
+    },
+    {
+      "Id": 88451,
+      "Title": " Бахши 61 - нағмаи хуросонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh61"
+    },
+    {
+      "Id": 88452,
+      "Title": " Бахши 62 - нурии мозандаронӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh62"
+    },
+    {
+      "Id": 88453,
+      "Title": " Бахши 63 - назари нойинӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh63"
+    },
+    {
+      "Id": 88454,
+      "Title": " Бахши 64 - нури алии шоҳи исфаҳонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh64"
+    },
+    {
+      "Id": 88455,
+      "Title": " Бахши 65 - низоми кирмонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh65"
+    },
+    {
+      "Id": 88456,
+      "Title": " Бахши 66 - ниёзи широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh66"
+    },
+    {
+      "Id": 88457,
+      "Title": " Бахши 67 - Носири исфаҳонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh67"
+    },
+    {
+      "Id": 88458,
+      "Title": " Бахши 68 - висоли широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh68"
+    },
+    {
+      "Id": 88459,
+      "Title": " Бахши 69 - ваҳдати ҳиндӯстонӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh69"
+    },
+    {
+      "Id": 88460,
+      "Title": " Бахши 70 - ҳошими широзии қудси сира",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh70"
+    },
+    {
+      "Id": 88461,
+      "Title": " Бахши 71 - ҳамдами широзӣ",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh71"
+    },
+    {
+      "Id": 88462,
+      "Title": " Бахши 72 - хулд - дар хотимаи китобу зикри ҳолоту мақолоти муаллиф",
+      "FullUrl": "/rhedayat/riazolarefin/ferdows/sh72"
+    }
+  ]
+}

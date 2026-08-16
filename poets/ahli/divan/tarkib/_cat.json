@@ -1,0 +1,65 @@
+{
+  "Id": 2547,
+  "PoetId": 122,
+  "ParentId": 2544,
+  "TajikTitle": " Ашъори таркибӣ",
+  "FullUrl": "/ahli/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 104626,
+      "Title": " Шумораи 1 - таркиби банд дар наъти ҳазрати рисолат ваема аснои ъушр",
+      "FullUrl": "/ahli/divan/tarkib/sh1"
+    },
+    {
+      "Id": 104627,
+      "Title": " Шумораи 2 - таркиби банд дар мадҳи эмоми зодаи воҷиби алтъзим",
+      "FullUrl": "/ahli/divan/tarkib/sh2"
+    },
+    {
+      "Id": 104628,
+      "Title": " Шумораи 3 - таркиби банд дар мадҳи имомзодаи воҷиби алтъзими Аҳмади бен Мӯсои алкозм",
+      "FullUrl": "/ahli/divan/tarkib/sh3"
+    },
+    {
+      "Id": 104629,
+      "Title": " Шумораи 4 - таркиби банд дар марсияи афзал аддӣн мерук гуяд",
+      "FullUrl": "/ahli/divan/tarkib/sh4"
+    },
+    {
+      "Id": 104630,
+      "Title": " Шумораи 5 - таркиби банд дар марсияи зафари алислом соидӣ гуяд",
+      "FullUrl": "/ahli/divan/tarkib/sh5"
+    },
+    {
+      "Id": 104631,
+      "Title": " Шумораи 6 - тарҷеъи банд",
+      "FullUrl": "/ahli/divan/tarkib/sh6"
+    },
+    {
+      "Id": 104632,
+      "Title": " Шумораи 7 - мхмс",
+      "FullUrl": "/ahli/divan/tarkib/sh7"
+    },
+    {
+      "Id": 104633,
+      "Title": " Шумораи 8 - мхмс",
+      "FullUrl": "/ahli/divan/tarkib/sh8"
+    },
+    {
+      "Id": 104634,
+      "Title": " Шумораи 9 - мхмс",
+      "FullUrl": "/ahli/divan/tarkib/sh9"
+    },
+    {
+      "Id": 104635,
+      "Title": " Шумораи 10 - мустазод",
+      "FullUrl": "/ahli/divan/tarkib/sh10"
+    },
+    {
+      "Id": 104636,
+      "Title": " Шумораи 11 - рубои мустазод",
+      "FullUrl": "/ahli/divan/tarkib/sh11"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Id": 327,
+  "PoetId": 30,
+  "ParentId": 326,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/bahaee/divan-baha",
+  "ChildCats": [
+    {
+      "Id": 328,
+      "Title": " ғазалиёт",
+      "FullUrl": "/bahaee/divan-baha/ghazal-baha"
+    },
+    {
+      "Id": 329,
+      "Title": " Маснавӣоти пароканда",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha"
+    },
+    {
+      "Id": 330,
+      "Title": " рубоиёт",
+      "FullUrl": "/bahaee/divan-baha/robaee-baha"
+    },
+    {
+      "Id": 374,
+      "Title": " мақтаот",
+      "FullUrl": "/bahaee/divan-baha/moghattaat"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 22747,
+      "Title": " мхмс",
+      "FullUrl": "/bahaee/divan-baha/mokhammas"
+    },
+    {
+      "Id": 22748,
+      "Title": " мустазод",
+      "FullUrl": "/bahaee/divan-baha/mostazad"
+    }
+  ]
+}

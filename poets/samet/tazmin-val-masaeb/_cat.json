@@ -1,0 +1,95 @@
+{
+  "Id": 2105,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Китоби алтзмину алмсоӣб",
+  "FullUrl": "/samet/tazmin-val-masaeb",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76860,
+      "Title": " Шумораи 1 - китоби алтзмини волмсоӣб",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh1"
+    },
+    {
+      "Id": 76861,
+      "Title": " Шумораи 2 - мусӣбат",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh2"
+    },
+    {
+      "Id": 76862,
+      "Title": " Шумораи 3 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh3"
+    },
+    {
+      "Id": 76863,
+      "Title": " Шумораи 4 - марсия дар харобаи шом",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh4"
+    },
+    {
+      "Id": 76864,
+      "Title": " Шумораи 5 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh5"
+    },
+    {
+      "Id": 76865,
+      "Title": " Шумораи 6 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh6"
+    },
+    {
+      "Id": 76866,
+      "Title": " Шумораи 7 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh7"
+    },
+    {
+      "Id": 76867,
+      "Title": " Шумораи 8 - ҳамчунин ман афкора",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh8"
+    },
+    {
+      "Id": 76868,
+      "Title": " Шумораи 9 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh9"
+    },
+    {
+      "Id": 76869,
+      "Title": " Шумораи 10 - ва барои ӯ раҳмаи аллоҳи алайҳ",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh10"
+    },
+    {
+      "Id": 76870,
+      "Title": " Шумораи 11 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh11"
+    },
+    {
+      "Id": 76871,
+      "Title": " Шумораи 12 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh12"
+    },
+    {
+      "Id": 76872,
+      "Title": " Шумораи 13 - ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh13"
+    },
+    {
+      "Id": 76873,
+      "Title": " Шумораи 14 - ва барои ӯ алайҳи алрҳмаҳ",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh14"
+    },
+    {
+      "Id": 76874,
+      "Title": " Шумораи 15 - ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh15"
+    },
+    {
+      "Id": 76875,
+      "Title": " Шумораи 16 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh16"
+    },
+    {
+      "Id": 76876,
+      "Title": " Шумораи 17 - ва барои ӯ",
+      "FullUrl": "/samet/tazmin-val-masaeb/sh17"
+    }
+  ]
+}

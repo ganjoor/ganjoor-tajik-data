@@ -1,0 +1,60 @@
+{
+  "Id": 1139,
+  "PoetId": 40,
+  "ParentId": 1133,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/salman/divanss/tarkibatss",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 39191,
+      "Title": " Шумораи 1 - дар наъти ҳазрати расӯл ( с )",
+      "FullUrl": "/salman/divanss/tarkibatss/sh1"
+    },
+    {
+      "Id": 39192,
+      "Title": " Шумораи 2 - рояти султони Увайс",
+      "FullUrl": "/salman/divanss/tarkibatss/sh2"
+    },
+    {
+      "Id": 39193,
+      "Title": " Шумораи 3 - ҳуққаи лаъл",
+      "FullUrl": "/salman/divanss/tarkibatss/sh3"
+    },
+    {
+      "Id": 39194,
+      "Title": " Шумораи 4 - таъзияти хур",
+      "FullUrl": "/salman/divanss/tarkibatss/sh4"
+    },
+    {
+      "Id": 39195,
+      "Title": " Шумораи 5 - мадҳу санои ростин",
+      "FullUrl": "/salman/divanss/tarkibatss/sh5"
+    },
+    {
+      "Id": 39196,
+      "Title": " Шумораи 6 - доғи нестӣ",
+      "FullUrl": "/salman/divanss/tarkibatss/sh6"
+    },
+    {
+      "Id": 39197,
+      "Title": " Шумораи 7 - дар лоФтӣ",
+      "FullUrl": "/salman/divanss/tarkibatss/sh7"
+    },
+    {
+      "Id": 39198,
+      "Title": " Шумораи 8 - сайли ҳодиса",
+      "FullUrl": "/salman/divanss/tarkibatss/sh8"
+    },
+    {
+      "Id": 39199,
+      "Title": " Шумораи 9 - заволи офтоб",
+      "FullUrl": "/salman/divanss/tarkibatss/sh9"
+    },
+    {
+      "Id": 39200,
+      "Title": " Шумораи 10 - хаданги мсоиб",
+      "FullUrl": "/salman/divanss/tarkibatss/sh10"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Id": 789,
+  "PoetId": 9,
+  "ParentId": 727,
+  "TajikTitle": " Бахши шонздаҳум",
+  "FullUrl": "/attar/asrarname/abkhsh16",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33786,
+      "Title": " Бахши 1 - алмқолаҳи алсодсаҳи ъушр",
+      "FullUrl": "/attar/asrarname/abkhsh16/sh1"
+    },
+    {
+      "Id": 33787,
+      "Title": " Бахши 2 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/asrarname/abkhsh16/sh2"
+    },
+    {
+      "Id": 33788,
+      "Title": " Бахши 3 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/asrarname/abkhsh16/sh3"
+    },
+    {
+      "Id": 33789,
+      "Title": " Бахши 4 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/asrarname/abkhsh16/sh4"
+    },
+    {
+      "Id": 33790,
+      "Title": " Бахши 5 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/asrarname/abkhsh16/sh5"
+    }
+  ]
+}

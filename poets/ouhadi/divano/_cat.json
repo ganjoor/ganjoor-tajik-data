@@ -1,0 +1,46 @@
+{
+  "Id": 249,
+  "PoetId": 19,
+  "ParentId": 248,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/ouhadi/divano",
+  "ChildCats": [
+    {
+      "Id": 250,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ouhadi/divano/ghazalo"
+    },
+    {
+      "Id": 251,
+      "Title": " қасоид",
+      "FullUrl": "/ouhadi/divano/ghasideo"
+    },
+    {
+      "Id": 252,
+      "Title": " тарҷеъот",
+      "FullUrl": "/ouhadi/divano/tarjeeato"
+    },
+    {
+      "Id": 253,
+      "Title": " таркибот",
+      "FullUrl": "/ouhadi/divano/tarkibato"
+    },
+    {
+      "Id": 254,
+      "Title": " рубоиёт",
+      "FullUrl": "/ouhadi/divano/robaeeo"
+    },
+    {
+      "Id": 2911,
+      "Title": " Фии лисони алосФҳониаҳ",
+      "FullUrl": "/ouhadi/divano/esfahani"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 17886,
+      "Title": " мураббаъ",
+      "FullUrl": "/ouhadi/divano/morabba"
+    }
+  ]
+}

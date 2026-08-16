@@ -1,0 +1,20 @@
+{
+  "Id": 2385,
+  "PoetId": 97,
+  "ParentId": 2382,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/asiri/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91405,
+      "Title": " Шумораи 1",
+      "FullUrl": "/asiri/divan/tarjee/sh1"
+    },
+    {
+      "Id": 91406,
+      "Title": " Шумораи 2",
+      "FullUrl": "/asiri/divan/tarjee/sh2"
+    }
+  ]
+}

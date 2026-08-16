@@ -1,0 +1,30 @@
+{
+  "Id": 905,
+  "PoetId": 9,
+  "ParentId": 873,
+  "TajikTitle": " Бахши бисту шашум",
+  "FullUrl": "/attar/mosibatname/mbkhsh26",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 36953,
+      "Title": " Бахши 1 - алмқолаҳи алсодсаҳу алъшрўн",
+      "FullUrl": "/attar/mosibatname/mbkhsh26/sh1"
+    },
+    {
+      "Id": 36954,
+      "Title": " Бахши 2 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh26/sh2"
+    },
+    {
+      "Id": 36955,
+      "Title": " Бахши 3 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh26/sh3"
+    },
+    {
+      "Id": 36956,
+      "Title": " Бахши 4 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh26/sh4"
+    }
+  ]
+}

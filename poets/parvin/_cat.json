@@ -1,0 +1,14 @@
+{
+  "Id": 146,
+  "PoetId": 8,
+  "TajikTitle": " Парвини эътисомӣ",
+  "FullUrl": "/parvin",
+  "ChildCats": [
+    {
+      "Id": 147,
+      "Title": " Девони ашъор",
+      "FullUrl": "/parvin/divanp"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 266,
+  "PoetId": 21,
+  "ParentId": 260,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/eraghi/divane/tarkibate",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 19723,
+      "Title": " Шумораи 1",
+      "FullUrl": "/eraghi/divane/tarkibate/sh1"
+    },
+    {
+      "Id": 19724,
+      "Title": " Шумораи 2",
+      "FullUrl": "/eraghi/divane/tarkibate/sh2"
+    },
+    {
+      "Id": 19725,
+      "Title": " Шумораи 3 - дар марсияи бҳоءи аддӣни закариё",
+      "FullUrl": "/eraghi/divane/tarkibate/sh3"
+    }
+  ]
+}

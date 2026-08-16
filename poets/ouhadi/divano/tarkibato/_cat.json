@@ -1,0 +1,20 @@
+{
+  "Id": 253,
+  "PoetId": 19,
+  "ParentId": 249,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/ouhadi/divano/tarkibato",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 17884,
+      "Title": " Шумораи 1 - дар орзӯии каъбау зиёрати марқади расӯл",
+      "FullUrl": "/ouhadi/divano/tarkibato/sh1"
+    },
+    {
+      "Id": 17885,
+      "Title": " Шумораи 2 - вела аизо",
+      "FullUrl": "/ouhadi/divano/tarkibato/sh2"
+    }
+  ]
+}

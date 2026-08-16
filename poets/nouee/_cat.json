@@ -1,0 +1,14 @@
+{
+  "Id": 2517,
+  "PoetId": 111,
+  "TajikTitle": " Навъе хбўшонӣ",
+  "FullUrl": "/nouee",
+  "ChildCats": [
+    {
+      "Id": 2518,
+      "Title": " Маснавии сӯзу гудоз",
+      "FullUrl": "/nouee/suzogodaz"
+    }
+  ],
+  "Poems": []
+}

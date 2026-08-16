@@ -1,0 +1,35 @@
+{
+  "Id": 1730,
+  "PoetId": 51,
+  "ParentId": 1722,
+  "TajikTitle": " мутафарриқот",
+  "FullUrl": "/shahnematollah/motsh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 48366,
+      "Title": " Ҳўи алӣ",
+      "FullUrl": "/shahnematollah/motsh/sh1"
+    },
+    {
+      "Id": 48367,
+      "Title": " Дар зикри номи баъзе аз машойих",
+      "FullUrl": "/shahnematollah/motsh/sh2"
+    },
+    {
+      "Id": 48368,
+      "Title": " Таҳқиқи рубои шайхи абӯи Саиди абўолхири алайҳи алрҳмаҳу алғФрон",
+      "FullUrl": "/shahnematollah/motsh/sh3"
+    },
+    {
+      "Id": 48369,
+      "Title": " Ва ман калома",
+      "FullUrl": "/shahnematollah/motsh/sh4"
+    },
+    {
+      "Id": 48370,
+      "Title": " Вела аизо",
+      "FullUrl": "/shahnematollah/motsh/sh5"
+    }
+  ]
+}

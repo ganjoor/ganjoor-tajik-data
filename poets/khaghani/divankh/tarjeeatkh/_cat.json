@@ -1,0 +1,45 @@
+{
+  "Id": 234,
+  "PoetId": 16,
+  "ParentId": 229,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/khaghani/divankh/tarjeeatkh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 15476,
+      "Title": " Шумораи 1 - дар мадҳи ҷалоли аддӣни ахстони ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh/sh1"
+    },
+    {
+      "Id": 15477,
+      "Title": " Шумораи 2 - дар мадҳи хоқони аъзами ҷалоли аддӣни ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh/sh2"
+    },
+    {
+      "Id": 15478,
+      "Title": " Шумораи 3 - дар мадҳи султони Музаффари аддӣни қизили Арсалон",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh/sh3"
+    },
+    {
+      "Id": 15479,
+      "Title": " Шумораи 4 - дар мадҳи эмоми алшоръи ваҳиди аддӣни абӯи алмФохри Усмони писари кофии аддӣни умри писар ъаму домоди хоқонӣ",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh/sh4"
+    },
+    {
+      "Id": 15480,
+      "Title": " Шумораи 5 - дар мадҳи хоқони кабӣри ҷалоли аддӣни абӯи алмзФри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh/sh5"
+    },
+    {
+      "Id": 15481,
+      "Title": " Шумораи 6 - дар мадҳи ҷалоли аддӣни ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh/sh6"
+    },
+    {
+      "Id": 15482,
+      "Title": " Шумораи 7 - дар мадҳи ҷалоли аддӣни ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh/sh7"
+    }
+  ]
+}

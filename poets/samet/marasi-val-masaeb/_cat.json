@@ -1,0 +1,395 @@
+{
+  "Id": 2103,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Китоби алмросӣу алмсоӣб",
+  "FullUrl": "/samet/marasi-val-masaeb",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76749,
+      "Title": " Шумораи 1 - китоби алмросӣ ( волмсоӣб )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh1"
+    },
+    {
+      "Id": 76750,
+      "Title": " Шумораи 2 - забони ҳоли ълёҷноби сидиқаи суғро",
+      "FullUrl": "/samet/marasi-val-masaeb/sh2"
+    },
+    {
+      "Id": 76751,
+      "Title": " Шумораи 3 - забони ҳоли Фотимаи сғрои замони ҳаракати ҳазрати Сайидошуҳадо ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh3"
+    },
+    {
+      "Id": 76752,
+      "Title": " Шумораи 4 - дар бе вафоеи днёри гурез ба мусӣбат",
+      "FullUrl": "/samet/marasi-val-masaeb/sh4"
+    },
+    {
+      "Id": 76753,
+      "Title": " Шумораи 5 - забони ҳоли шоҳи авлиёъ бо зайнаби духтари стмкши худ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh5"
+    },
+    {
+      "Id": 76754,
+      "Title": " Шумораи 6 - дар шикоят аз сипеҳру гурез ба мусӣбат",
+      "FullUrl": "/samet/marasi-val-masaeb/sh6"
+    },
+    {
+      "Id": 76755,
+      "Title": " Шумораи 7 - забони ҳоли ҳазрати сакина",
+      "FullUrl": "/samet/marasi-val-masaeb/sh7"
+    },
+    {
+      "Id": 76756,
+      "Title": " Шумораи 8 - вақойиъи рӯзи ёздаҳуми ошуро",
+      "FullUrl": "/samet/marasi-val-masaeb/sh8"
+    },
+    {
+      "Id": 76757,
+      "Title": " Шумораи 9 - дар мусӣбати ошуро",
+      "FullUrl": "/samet/marasi-val-masaeb/sh9"
+    },
+    {
+      "Id": 76758,
+      "Title": " Шумораи 10 - забони ҳоли ҳозири ҳазрати эмоми ҳусайн ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh10"
+    },
+    {
+      "Id": 76759,
+      "Title": " Шумораи 11 - забони ҳоли хотуни маҳшар дар хонаи хўлӣ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh11"
+    },
+    {
+      "Id": 76760,
+      "Title": " Шумораи 12 - забони ҳазрати эмоми ҳусайн ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh12"
+    },
+    {
+      "Id": 76761,
+      "Title": " Шумораи 13 - видоъи ҳазрати зайнаб ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh13"
+    },
+    {
+      "Id": 76762,
+      "Title": " Шумораи 14 - ҷавоби эмоми алайҳи ассалом ба хоҳар",
+      "FullUrl": "/samet/marasi-val-masaeb/sh14"
+    },
+    {
+      "Id": 76763,
+      "Title": " Шумораи 15 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh15"
+    },
+    {
+      "Id": 76764,
+      "Title": " Шумораи 16 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh16"
+    },
+    {
+      "Id": 76765,
+      "Title": " Шумораи 17 - дар масоиби ошуро",
+      "FullUrl": "/samet/marasi-val-masaeb/sh17"
+    },
+    {
+      "Id": 76766,
+      "Title": " Шумораи 18 - гуфтугӯии ҳазрати саҷҷод бо саҳл дар шом",
+      "FullUrl": "/samet/marasi-val-masaeb/sh18"
+    },
+    {
+      "Id": 76767,
+      "Title": " Шумораи 19 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh19"
+    },
+    {
+      "Id": 76768,
+      "Title": " Шумораи 20 - фии алмрсиаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh20"
+    },
+    {
+      "Id": 76769,
+      "Title": " Шумораи 21 - ҳамчунин фии алмрсиаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh21"
+    },
+    {
+      "Id": 76770,
+      "Title": " Шумораи 22 - тазмини видоъи улёи ҷаноби зайнаби хотун",
+      "FullUrl": "/samet/marasi-val-masaeb/sh22"
+    },
+    {
+      "Id": 76771,
+      "Title": " Шумораи 23 - расӣдани хабари шуҳадои Карбало ба Мадина",
+      "FullUrl": "/samet/marasi-val-masaeb/sh23"
+    },
+    {
+      "Id": 76772,
+      "Title": " Шумораи 24 - забони ҳоли эмом бар сари турбати ҷадаш",
+      "FullUrl": "/samet/marasi-val-masaeb/sh24"
+    },
+    {
+      "Id": 76773,
+      "Title": " Шумораи 25 - видоъи сакинаи хотун бо эмом",
+      "FullUrl": "/samet/marasi-val-masaeb/sh25"
+    },
+    {
+      "Id": 76774,
+      "Title": " Шумораи 26 - дар ишқу гурези мусӣбат",
+      "FullUrl": "/samet/marasi-val-masaeb/sh26"
+    },
+    {
+      "Id": 76775,
+      "Title": " Шумораи 27 - забони ҳоли ҳазрати зайнаб ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh27"
+    },
+    {
+      "Id": 76776,
+      "Title": " Шумораи 28 - забони ҳоли зайнаби хотун ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh28"
+    },
+    {
+      "Id": 76777,
+      "Title": " Шумораи 29 - забони ҳоли ҳазрати зайнаб ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh29"
+    },
+    {
+      "Id": 76778,
+      "Title": " Шумораи 30 - забони ҳоли сакинаи мазлӯма бо куштаи падар",
+      "FullUrl": "/samet/marasi-val-masaeb/sh30"
+    },
+    {
+      "Id": 76779,
+      "Title": " Шумораи 31 - вуруди оли исмат ба замини Карбало",
+      "FullUrl": "/samet/marasi-val-masaeb/sh31"
+    },
+    {
+      "Id": 76780,
+      "Title": " Шумораи 32 - мусӣбати муламмаъ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh32"
+    },
+    {
+      "Id": 76781,
+      "Title": " Шумораи 33 - забони ҳоли сидиқаи сғро",
+      "FullUrl": "/samet/marasi-val-masaeb/sh33"
+    },
+    {
+      "Id": 76782,
+      "Title": " Шумораи 34 - баёни олами зру қабули шаҳодати эмом ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh34"
+    },
+    {
+      "Id": 76783,
+      "Title": " Шумораи 35 - ҳамчунин марсия",
+      "FullUrl": "/samet/marasi-val-masaeb/sh35"
+    },
+    {
+      "Id": 76784,
+      "Title": " Шумораи 36 - мусӣбати алии Акбар ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh36"
+    },
+    {
+      "Id": 76785,
+      "Title": " Шумораи 37 - масоибам алоъма",
+      "FullUrl": "/samet/marasi-val-masaeb/sh37"
+    },
+    {
+      "Id": 76786,
+      "Title": " Шумораи 38 - марсия",
+      "FullUrl": "/samet/marasi-val-masaeb/sh38"
+    },
+    {
+      "Id": 76787,
+      "Title": " Шумораи 39 - мусӣбати арбаъӣни Карбало",
+      "FullUrl": "/samet/marasi-val-masaeb/sh39"
+    },
+    {
+      "Id": 76788,
+      "Title": " Шумораи 40 - ҳамчунин мрсбаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh40"
+    },
+    {
+      "Id": 76789,
+      "Title": " Шумораи 41 - дар улуввау днўи ҷунуди ақлу ҷаҳл",
+      "FullUrl": "/samet/marasi-val-masaeb/sh41"
+    },
+    {
+      "Id": 76790,
+      "Title": " Шумораи 42 - хитоб ба ҷаноби алии Акбар ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh42"
+    },
+    {
+      "Id": 76791,
+      "Title": " Шумораи 43 - мусӣбати эмоми ҳусайн ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh43"
+    },
+    {
+      "Id": 76792,
+      "Title": " Шумораи 44 - мусӣбати арбаъӣн",
+      "FullUrl": "/samet/marasi-val-masaeb/sh44"
+    },
+    {
+      "Id": 76793,
+      "Title": " Шумораи 45 - ҷавоби язиди лъин ба насронӣ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh45"
+    },
+    {
+      "Id": 76794,
+      "Title": " Шумораи 46 - ҳамчунин марсия",
+      "FullUrl": "/samet/marasi-val-masaeb/sh46"
+    },
+    {
+      "Id": 76795,
+      "Title": " Шумораи 47 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh47"
+    },
+    {
+      "Id": 76796,
+      "Title": " Шумораи 48 - забони ҳоли зайнаби мазлӯмаи саломи аллоҳи алайҳо",
+      "FullUrl": "/samet/marasi-val-masaeb/sh48"
+    },
+    {
+      "Id": 76797,
+      "Title": " Шумораи 49 -у ?лаи фии алмрсиаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh49"
+    },
+    {
+      "Id": 76798,
+      "Title": " Шумораи 50 -у ?лаи фии алмрсиаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh50"
+    },
+    {
+      "Id": 76799,
+      "Title": " Шумораи 51 - дар иштиёқ ба атабот",
+      "FullUrl": "/samet/marasi-val-masaeb/sh51"
+    },
+    {
+      "Id": 76800,
+      "Title": " Шумораи 52 - хуши он дилӣ ки ба сари шавқ Карбало дорад",
+      "FullUrl": "/samet/marasi-val-masaeb/sh52"
+    },
+    {
+      "Id": 76801,
+      "Title": " Шумораи 53 - забони ҳоли эмоми барсари наъши бародар",
+      "FullUrl": "/samet/marasi-val-masaeb/sh53"
+    },
+    {
+      "Id": 76802,
+      "Title": " Шумораи 54 - мусӣбати сидиқаи кубро ( саломи аллоҳи алайҳо )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh54"
+    },
+    {
+      "Id": 76803,
+      "Title": " Шумораи 55 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh55"
+    },
+    {
+      "Id": 76804,
+      "Title": " Шумораи 56 - дар мусӣбати Сайидошуҳадо ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh56"
+    },
+    {
+      "Id": 76805,
+      "Title": " Шумораи 57 - забони ҳоли қосими бен ҳасан ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh57"
+    },
+    {
+      "Id": 76806,
+      "Title": " Шумораи 58 - забон ҳолам Лайло бо ҷавони нокоми худ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh58"
+    },
+    {
+      "Id": 76807,
+      "Title": " Шумораи 59 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh59"
+    },
+    {
+      "Id": 76808,
+      "Title": " Шумораи 60 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh60"
+    },
+    {
+      "Id": 76809,
+      "Title": " Шумораи 61 - забони ҳоли сидиқаи сғро ( с )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh61"
+    },
+    {
+      "Id": 76810,
+      "Title": " Шумораи 62 - хитоби эмом ( ъ ) боби уқоб",
+      "FullUrl": "/samet/marasi-val-masaeb/sh62"
+    },
+    {
+      "Id": 76811,
+      "Title": " Шумораи 63 - фии алмрсиаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh63"
+    },
+    {
+      "Id": 76812,
+      "Title": " Шумораи 64 - ва барои ӯ фии алмрсиаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh64"
+    },
+    {
+      "Id": 76813,
+      "Title": " Шумораи 65 - забони ҳоли духтари пайғамбар ба шавҳари бузургвори худ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh65"
+    },
+    {
+      "Id": 76814,
+      "Title": " Шумораи 66 - забони ҳоли зайнаби мазлӯма ( с )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh66"
+    },
+    {
+      "Id": 76815,
+      "Title": " Шумораи 67 - фии алмрсиаҳ",
+      "FullUrl": "/samet/marasi-val-masaeb/sh67"
+    },
+    {
+      "Id": 76816,
+      "Title": " Шумораи 68 - забони ҳоли алии Муртазо бо Фотимаи Заҳро ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh68"
+    },
+    {
+      "Id": 76817,
+      "Title": " Шумораи 69 - забони ҳоли эмом ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh69"
+    },
+    {
+      "Id": 76818,
+      "Title": " Шумораи 70 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh70"
+    },
+    {
+      "Id": 76819,
+      "Title": " Шумораи 71 - забони ҳоли зайнаби хотун ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh71"
+    },
+    {
+      "Id": 76820,
+      "Title": " Шумораи 72 - марсияи шоҳи хуросон ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh72"
+    },
+    {
+      "Id": 76821,
+      "Title": " Шумораи 73 - ҳамчунин забони ҳоли зайнаби хотун ( ъ )",
+      "FullUrl": "/samet/marasi-val-masaeb/sh73"
+    },
+    {
+      "Id": 76822,
+      "Title": " Шумораи 74 - истиғосаи эмом ( ъ ) дар рӯзи ошуро",
+      "FullUrl": "/samet/marasi-val-masaeb/sh74"
+    },
+    {
+      "Id": 76823,
+      "Title": " Шумораи 75 - ҳамчунин дар мусӣбат",
+      "FullUrl": "/samet/marasi-val-masaeb/sh75"
+    },
+    {
+      "Id": 76824,
+      "Title": " Шумораи 76 - марсияи дигар",
+      "FullUrl": "/samet/marasi-val-masaeb/sh76"
+    },
+    {
+      "Id": 76825,
+      "Title": " Шумораи 77 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/marasi-val-masaeb/sh77"
+    }
+  ]
+}

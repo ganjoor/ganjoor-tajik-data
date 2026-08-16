@@ -1,0 +1,20 @@
+{
+  "Id": 3136,
+  "PoetId": 188,
+  "ParentId": 3134,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/soofi/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 139436,
+      "Title": " Шумораи 1 - фии маноқибати Амиралмӯъминин",
+      "FullUrl": "/soofi/divan/ghaside/sh1"
+    },
+    {
+      "Id": 139437,
+      "Title": " Шумораи 2 - фии алқсидаҳ",
+      "FullUrl": "/soofi/divan/ghaside/sh2"
+    }
+  ]
+}

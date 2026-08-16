@@ -1,0 +1,45 @@
+{
+  "Id": 3179,
+  "PoetId": 195,
+  "ParentId": 3173,
+  "TajikTitle": " Ҳафт байтӣ ҳо",
+  "FullUrl": "/pazevari/divan/7beyti",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 141702,
+      "Title": " Шумораи 1",
+      "FullUrl": "/pazevari/divan/7beyti/sh1"
+    },
+    {
+      "Id": 141703,
+      "Title": " Шумораи 2",
+      "FullUrl": "/pazevari/divan/7beyti/sh2"
+    },
+    {
+      "Id": 141704,
+      "Title": " Шумораи 3",
+      "FullUrl": "/pazevari/divan/7beyti/sh3"
+    },
+    {
+      "Id": 141705,
+      "Title": " Шумораи 4",
+      "FullUrl": "/pazevari/divan/7beyti/sh4"
+    },
+    {
+      "Id": 141706,
+      "Title": " Шумораи 5",
+      "FullUrl": "/pazevari/divan/7beyti/sh5"
+    },
+    {
+      "Id": 141707,
+      "Title": " Шумораи 6",
+      "FullUrl": "/pazevari/divan/7beyti/sh6"
+    },
+    {
+      "Id": 141708,
+      "Title": " Шумораи 7",
+      "FullUrl": "/pazevari/divan/7beyti/sh7"
+    }
+  ]
+}

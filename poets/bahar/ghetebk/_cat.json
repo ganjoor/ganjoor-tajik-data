@@ -1,0 +1,960 @@
+{
+  "Id": 1833,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/bahar/ghetebk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51390,
+      "Title": " Шумораи 1 - тарҷумаи як шъртркӣ",
+      "FullUrl": "/bahar/ghetebk/sh1"
+    },
+    {
+      "Id": 51391,
+      "Title": " Шумораи 2 - Кариму лӣим",
+      "FullUrl": "/bahar/ghetebk/sh2"
+    },
+    {
+      "Id": 51392,
+      "Title": " Шумораи 3 - таърихи вафоти Эраҷи мирзо",
+      "FullUrl": "/bahar/ghetebk/sh3"
+    },
+    {
+      "Id": 51393,
+      "Title": " Шумораи 4 - дар марсияу модаи таърихи фӯти падар",
+      "FullUrl": "/bahar/ghetebk/sh4"
+    },
+    {
+      "Id": 51394,
+      "Title": " Шумораи 5 - ҳашт шоир дар арабу аҷам",
+      "FullUrl": "/bahar/ghetebk/sh5"
+    },
+    {
+      "Id": 51395,
+      "Title": " Шумораи 6 - модари завқу адаб",
+      "FullUrl": "/bahar/ghetebk/sh6"
+    },
+    {
+      "Id": 51396,
+      "Title": " Шумораи 7 - дар ҳаҷви рӯзномаи Исфаҳону номаи ноҳид",
+      "FullUrl": "/bahar/ghetebk/sh7"
+    },
+    {
+      "Id": 51397,
+      "Title": " Шумораи 8",
+      "FullUrl": "/bahar/ghetebk/sh8"
+    },
+    {
+      "Id": 51398,
+      "Title": " Шумораи 9 - қудрати рӯҳ",
+      "FullUrl": "/bahar/ghetebk/sh9"
+    },
+    {
+      "Id": 51399,
+      "Title": " Шумораи 10 - шурӣ",
+      "FullUrl": "/bahar/ghetebk/sh10"
+    },
+    {
+      "Id": 51400,
+      "Title": " Шумораи 11 - хонаи охират",
+      "FullUrl": "/bahar/ghetebk/sh11"
+    },
+    {
+      "Id": 51401,
+      "Title": " Шумораи 12 - интихобот",
+      "FullUrl": "/bahar/ghetebk/sh12"
+    },
+    {
+      "Id": 51402,
+      "Title": " Шумораи 13 - дар васфи маҷаллаи фурӯғи тарбият",
+      "FullUrl": "/bahar/ghetebk/sh13"
+    },
+    {
+      "Id": 51403,
+      "Title": " Шумораи 14 - куҷост ?",
+      "FullUrl": "/bahar/ghetebk/sh14"
+    },
+    {
+      "Id": 51404,
+      "Title": " Шумораи 15 - барасари тавқифи рӯзномаи навбаҳор",
+      "FullUrl": "/bahar/ghetebk/sh15"
+    },
+    {
+      "Id": 51405,
+      "Title": " Шумораи 16 - фитна бедор шуд",
+      "FullUrl": "/bahar/ghetebk/sh16"
+    },
+    {
+      "Id": 51406,
+      "Title": " Шумораи 17 - сафоӣ ҳар чаман",
+      "FullUrl": "/bahar/ghetebk/sh17"
+    },
+    {
+      "Id": 51407,
+      "Title": " Шумораи 18 - духтари ноком",
+      "FullUrl": "/bahar/ghetebk/sh18"
+    },
+    {
+      "Id": 51408,
+      "Title": " Шумораи 19 - баъди азкнораҳгирӣ аз вазорат",
+      "FullUrl": "/bahar/ghetebk/sh19"
+    },
+    {
+      "Id": 51409,
+      "Title": " Шумораи 20 - дар васфи доноу ҷоҳил",
+      "FullUrl": "/bahar/ghetebk/sh20"
+    },
+    {
+      "Id": 51410,
+      "Title": " Шумораи 21 - дар васфи ҷавоҳири лаъли наҳруи нахусти вазири фақиди ҳинд",
+      "FullUrl": "/bahar/ghetebk/sh21"
+    },
+    {
+      "Id": 51411,
+      "Title": " Шумораи 22 - тоқи нусрат",
+      "FullUrl": "/bahar/ghetebk/sh22"
+    },
+    {
+      "Id": 51412,
+      "Title": " Шумораи 23 - дар зиндон",
+      "FullUrl": "/bahar/ghetebk/sh23"
+    },
+    {
+      "Id": 51413,
+      "Title": " Шумораи 24 - ахлоқ",
+      "FullUrl": "/bahar/ghetebk/sh24"
+    },
+    {
+      "Id": 51414,
+      "Title": " Шумораи 25 - ба яке аз мудӣрони ҷароид",
+      "FullUrl": "/bahar/ghetebk/sh25"
+    },
+    {
+      "Id": 51415,
+      "Title": " Шумораи 26 - аз як ғазал",
+      "FullUrl": "/bahar/ghetebk/sh26"
+    },
+    {
+      "Id": 51416,
+      "Title": " Шумораи 27 - ба шоҳзодаи нсрҳолдўлаҳ",
+      "FullUrl": "/bahar/ghetebk/sh27"
+    },
+    {
+      "Id": 51417,
+      "Title": " Шумораи 28 - дар зиндони шаҳрбонӣ",
+      "FullUrl": "/bahar/ghetebk/sh28"
+    },
+    {
+      "Id": 51418,
+      "Title": " Шумораи 29 - ба мункири ишқ",
+      "FullUrl": "/bahar/ghetebk/sh29"
+    },
+    {
+      "Id": 51419,
+      "Title": " Шумораи 30 - сафоҳон агар нест Широз ҳаст",
+      "FullUrl": "/bahar/ghetebk/sh30"
+    },
+    {
+      "Id": 51420,
+      "Title": " Шумораи 31 - дар даврони гирифторӣ",
+      "FullUrl": "/bahar/ghetebk/sh31"
+    },
+    {
+      "Id": 51421,
+      "Title": " Шумораи 32 - ба муносибати суқӯти императории усмонӣ",
+      "FullUrl": "/bahar/ghetebk/sh32"
+    },
+    {
+      "Id": 51422,
+      "Title": " Шумораи 33 - шиква",
+      "FullUrl": "/bahar/ghetebk/sh33"
+    },
+    {
+      "Id": 51423,
+      "Title": " Шумораи 34 - шӯхи чашми порисӣ",
+      "FullUrl": "/bahar/ghetebk/sh34"
+    },
+    {
+      "Id": 51424,
+      "Title": " Шумораи 35 - шърўи назм",
+      "FullUrl": "/bahar/ghetebk/sh35"
+    },
+    {
+      "Id": 51425,
+      "Title": " Шумораи 36 - гули сурх",
+      "FullUrl": "/bahar/ghetebk/sh36"
+    },
+    {
+      "Id": 51426,
+      "Title": " Шумораи 37 - парвона",
+      "FullUrl": "/bahar/ghetebk/sh37"
+    },
+    {
+      "Id": 51427,
+      "Title": " Шумораи 38 - хитоб ба шоҳ",
+      "FullUrl": "/bahar/ghetebk/sh38"
+    },
+    {
+      "Id": 51428,
+      "Title": " Шумораи 39 - барф",
+      "FullUrl": "/bahar/ghetebk/sh39"
+    },
+    {
+      "Id": 51429,
+      "Title": " Шумораи 40 - ошӯби Бағдод",
+      "FullUrl": "/bahar/ghetebk/sh40"
+    },
+    {
+      "Id": 51430,
+      "Title": " Шумораи 41 - лашкари мунҳазим",
+      "FullUrl": "/bahar/ghetebk/sh41"
+    },
+    {
+      "Id": 51431,
+      "Title": " Шумораи 42 - венис",
+      "FullUrl": "/bahar/ghetebk/sh42"
+    },
+    {
+      "Id": 51432,
+      "Title": " Шумораи 43 - ҳадяи дӯст дар зиндон",
+      "FullUrl": "/bahar/ghetebk/sh43"
+    },
+    {
+      "Id": 51433,
+      "Title": " Шумораи 44 - қавлу ғазал",
+      "FullUrl": "/bahar/ghetebk/sh44"
+    },
+    {
+      "Id": 51434,
+      "Title": " Шумораи 45 - пофишории мех",
+      "FullUrl": "/bahar/ghetebk/sh45"
+    },
+    {
+      "Id": 51435,
+      "Title": " Шумораи 46 - бидон ва бигӯӣ",
+      "FullUrl": "/bahar/ghetebk/sh46"
+    },
+    {
+      "Id": 51436,
+      "Title": " Шумораи 47 - модаи таърихи марги сабо",
+      "FullUrl": "/bahar/ghetebk/sh47"
+    },
+    {
+      "Id": 51437,
+      "Title": " Шумораи 48",
+      "FullUrl": "/bahar/ghetebk/sh48"
+    },
+    {
+      "Id": 51438,
+      "Title": " Шумораи 49 - талаби омурзиш",
+      "FullUrl": "/bahar/ghetebk/sh49"
+    },
+    {
+      "Id": 51439,
+      "Title": " Шумораи 50 - қитъа",
+      "FullUrl": "/bahar/ghetebk/sh50"
+    },
+    {
+      "Id": 51440,
+      "Title": " Шумораи 51 - дар ҳаҷви мардии кўсҷу качал",
+      "FullUrl": "/bahar/ghetebk/sh51"
+    },
+    {
+      "Id": 51441,
+      "Title": " Шумораи 52 - ғами ватан",
+      "FullUrl": "/bahar/ghetebk/sh52"
+    },
+    {
+      "Id": 51442,
+      "Title": " Шумораи 53 - таърихи вафот « мустағнӣ » донишманди афғон",
+      "FullUrl": "/bahar/ghetebk/sh53"
+    },
+    {
+      "Id": 51443,
+      "Title": " Шумораи 54 - қитъаи ҳиндӣ",
+      "FullUrl": "/bahar/ghetebk/sh54"
+    },
+    {
+      "Id": 51444,
+      "Title": " Шумораи 55 - хайроти Маҳмадӣ",
+      "FullUrl": "/bahar/ghetebk/sh55"
+    },
+    {
+      "Id": 51445,
+      "Title": " Шумораи 56 - дар марсияи ишқӣ",
+      "FullUrl": "/bahar/ghetebk/sh56"
+    },
+    {
+      "Id": 51446,
+      "Title": " Шумораи 57 - қувваи барқу каҳрабо",
+      "FullUrl": "/bahar/ghetebk/sh57"
+    },
+    {
+      "Id": 51447,
+      "Title": " Шумораи 58 - дар мазаммати хомӯш",
+      "FullUrl": "/bahar/ghetebk/sh58"
+    },
+    {
+      "Id": 51448,
+      "Title": " Шумораи 59 - ҷои заҳмат",
+      "FullUrl": "/bahar/ghetebk/sh59"
+    },
+    {
+      "Id": 51449,
+      "Title": " Шумораи 60 - бад макун",
+      "FullUrl": "/bahar/ghetebk/sh60"
+    },
+    {
+      "Id": 51450,
+      "Title": " Шумораи 61 - ҷоизаи ҷавоби дмоўндиаҳ",
+      "FullUrl": "/bahar/ghetebk/sh61"
+    },
+    {
+      "Id": 51451,
+      "Title": " Шумораи 62 - ҳасби ҳол",
+      "FullUrl": "/bahar/ghetebk/sh62"
+    },
+    {
+      "Id": 51452,
+      "Title": " Шумораи 63 - таърихи баннои дабиристони паҳлавӣ дар шаҳри Бобул",
+      "FullUrl": "/bahar/ghetebk/sh63"
+    },
+    {
+      "Id": 51453,
+      "Title": " Шумораи 64 - аз як мазмуни арабӣ",
+      "FullUrl": "/bahar/ghetebk/sh64"
+    },
+    {
+      "Id": 51454,
+      "Title": " Шумораи 65 - ашки ғам",
+      "FullUrl": "/bahar/ghetebk/sh65"
+    },
+    {
+      "Id": 51455,
+      "Title": " Шумораи 66 - баҳору Темуртош",
+      "FullUrl": "/bahar/ghetebk/sh66"
+    },
+    {
+      "Id": 51456,
+      "Title": " Шумораи 67 - сабру сабот",
+      "FullUrl": "/bahar/ghetebk/sh67"
+    },
+    {
+      "Id": 51457,
+      "Title": " Шумораи 68 - ба ёдгор дар дафтари яке аз дӯстон навишта шуд",
+      "FullUrl": "/bahar/ghetebk/sh68"
+    },
+    {
+      "Id": 51458,
+      "Title": " Шумораи 69 - мутояба",
+      "FullUrl": "/bahar/ghetebk/sh69"
+    },
+    {
+      "Id": 51459,
+      "Title": " Шумораи 70 - ин ҳам намонад",
+      "FullUrl": "/bahar/ghetebk/sh70"
+    },
+    {
+      "Id": 51460,
+      "Title": " Шумораи 71 - ба муносибати кӯтоҳ кардани занони гесувони худ ро",
+      "FullUrl": "/bahar/ghetebk/sh71"
+    },
+    {
+      "Id": 51461,
+      "Title": " Шумораи 72 - дар ҳаҷви яке аз занҳои Теҳрон",
+      "FullUrl": "/bahar/ghetebk/sh72"
+    },
+    {
+      "Id": 51462,
+      "Title": " Шумораи 73 - нури махфӣ",
+      "FullUrl": "/bahar/ghetebk/sh73"
+    },
+    {
+      "Id": 51463,
+      "Title": " Шумораи 74 - хӯни ноҳақ !",
+      "FullUrl": "/bahar/ghetebk/sh74"
+    },
+    {
+      "Id": 51464,
+      "Title": " Шумораи 75 - қитъа",
+      "FullUrl": "/bahar/ghetebk/sh75"
+    },
+    {
+      "Id": 51465,
+      "Title": " Шумораи 76 - ғӯл",
+      "FullUrl": "/bahar/ghetebk/sh76"
+    },
+    {
+      "Id": 51466,
+      "Title": " Шумораи 77 - аз мо чаҳ мехоҳанд ?",
+      "FullUrl": "/bahar/ghetebk/sh77"
+    },
+    {
+      "Id": 51467,
+      "Title": " Шумораи 78 - забони сурх",
+      "FullUrl": "/bahar/ghetebk/sh78"
+    },
+    {
+      "Id": 51468,
+      "Title": " Шумораи 79",
+      "FullUrl": "/bahar/ghetebk/sh79"
+    },
+    {
+      "Id": 51469,
+      "Title": " Шумораи 80 - дар марги парвин",
+      "FullUrl": "/bahar/ghetebk/sh80"
+    },
+    {
+      "Id": 51470,
+      "Title": " Шумораи 81 - латифа",
+      "FullUrl": "/bahar/ghetebk/sh81"
+    },
+    {
+      "Id": 51471,
+      "Title": " Шумораи 82 - ҷаҳду кӯшиш",
+      "FullUrl": "/bahar/ghetebk/sh82"
+    },
+    {
+      "Id": 51472,
+      "Title": " Шумораи 83 - панди падар",
+      "FullUrl": "/bahar/ghetebk/sh83"
+    },
+    {
+      "Id": 51473,
+      "Title": " Шумораи 84 - сунбулҳои ҳоландӣ",
+      "FullUrl": "/bahar/ghetebk/sh84"
+    },
+    {
+      "Id": 51474,
+      "Title": " Шумораи 85 - файзи шимол",
+      "FullUrl": "/bahar/ghetebk/sh85"
+    },
+    {
+      "Id": 51475,
+      "Title": " Шумораи 86 - дар зми яке зи уммоли остони қудси разавӣ ки баҳорро дар Машҳад такфир карда буд",
+      "FullUrl": "/bahar/ghetebk/sh86"
+    },
+    {
+      "Id": 51476,
+      "Title": " Шумораи 87 - ҷавоби табрики шӯрида ба фармонфармо",
+      "FullUrl": "/bahar/ghetebk/sh87"
+    },
+    {
+      "Id": 51477,
+      "Title": " Шумораи 88 - турбати Сайидошуҳадо ( ъ )",
+      "FullUrl": "/bahar/ghetebk/sh88"
+    },
+    {
+      "Id": 51478,
+      "Title": " Шумораи 89 - таслият",
+      "FullUrl": "/bahar/ghetebk/sh89"
+    },
+    {
+      "Id": 51479,
+      "Title": " Шумораи 90 - забони модар",
+      "FullUrl": "/bahar/ghetebk/sh90"
+    },
+    {
+      "Id": 51480,
+      "Title": " Шумораи 91 - модаи таърихи баннои ҳунаристони духтарони зардуштён",
+      "FullUrl": "/bahar/ghetebk/sh91"
+    },
+    {
+      "Id": 51481,
+      "Title": " Шумораи 92 - беҳтарин дӯст китобаст",
+      "FullUrl": "/bahar/ghetebk/sh92"
+    },
+    {
+      "Id": 51482,
+      "Title": " Шумораи 93",
+      "FullUrl": "/bahar/ghetebk/sh93"
+    },
+    {
+      "Id": 51483,
+      "Title": " Шумораи 94 - дар ҳаҷв « бҳоء » номӣ гуфта шуда",
+      "FullUrl": "/bahar/ghetebk/sh94"
+    },
+    {
+      "Id": 51484,
+      "Title": " Шумораи 95 - мушти пас аз ҷанг",
+      "FullUrl": "/bahar/ghetebk/sh95"
+    },
+    {
+      "Id": 51485,
+      "Title": " Шумораи 96 - эй духтар",
+      "FullUrl": "/bahar/ghetebk/sh96"
+    },
+    {
+      "Id": 51486,
+      "Title": " Шумораи 97 - шӯхи форсӣ",
+      "FullUrl": "/bahar/ghetebk/sh97"
+    },
+    {
+      "Id": 51487,
+      "Title": " Шумораи 98",
+      "FullUrl": "/bahar/ghetebk/sh98"
+    },
+    {
+      "Id": 51488,
+      "Title": " Шумораи 99 - дар хоб гуфта аст",
+      "FullUrl": "/bahar/ghetebk/sh99"
+    },
+    {
+      "Id": 51489,
+      "Title": " Шумораи 100 - сирват - зан - кирдор",
+      "FullUrl": "/bahar/ghetebk/sh100"
+    },
+    {
+      "Id": 51490,
+      "Title": " Шумораи 101 - дар васфи бениши номӣ ки мижгонии сифеду чашмоне кам дид дошт",
+      "FullUrl": "/bahar/ghetebk/sh101"
+    },
+    {
+      "Id": 51491,
+      "Title": " Шумораи 102",
+      "FullUrl": "/bahar/ghetebk/sh102"
+    },
+    {
+      "Id": 51492,
+      "Title": " Шумораи 103 - аҷаби Гана - зли ниёз",
+      "FullUrl": "/bahar/ghetebk/sh103"
+    },
+    {
+      "Id": 51493,
+      "Title": " Шумораи 104 - ҳикмат",
+      "FullUrl": "/bahar/ghetebk/sh104"
+    },
+    {
+      "Id": 51494,
+      "Title": " Шумораи 105 - дили худкома",
+      "FullUrl": "/bahar/ghetebk/sh105"
+    },
+    {
+      "Id": 51495,
+      "Title": " Шумораи 106 - сару таҳи як карбос",
+      "FullUrl": "/bahar/ghetebk/sh106"
+    },
+    {
+      "Id": 51496,
+      "Title": " Шумораи 107 - дар вақъаи муҳоҷирати озодии хўоҳон ба Қум ва шикастани дасти баҳор",
+      "FullUrl": "/bahar/ghetebk/sh107"
+    },
+    {
+      "Id": 51497,
+      "Title": " Шумораи 108 - мардумони лӣим",
+      "FullUrl": "/bahar/ghetebk/sh108"
+    },
+    {
+      "Id": 51498,
+      "Title": " Шумораи 109 - матлаъи азл",
+      "FullUrl": "/bahar/ghetebk/sh109"
+    },
+    {
+      "Id": 51499,
+      "Title": " Шумораи 110 - миннат аз мардумони пасти макаш",
+      "FullUrl": "/bahar/ghetebk/sh110"
+    },
+    {
+      "Id": 51500,
+      "Title": " Шумораи 111 - як ташбеҳи ҷолиб",
+      "FullUrl": "/bahar/ghetebk/sh111"
+    },
+    {
+      "Id": 51501,
+      "Title": " Шумораи 112 - дар зми ҳоҷии арзани фуруш",
+      "FullUrl": "/bahar/ghetebk/sh112"
+    },
+    {
+      "Id": 51502,
+      "Title": " Шумораи 113 - ҳолати мардуми дунё",
+      "FullUrl": "/bahar/ghetebk/sh113"
+    },
+    {
+      "Id": 51503,
+      "Title": " Шумораи 114 - духтари фақир",
+      "FullUrl": "/bahar/ghetebk/sh114"
+    },
+    {
+      "Id": 51504,
+      "Title": " Шумораи 115 - залоли мубин",
+      "FullUrl": "/bahar/ghetebk/sh115"
+    },
+    {
+      "Id": 51505,
+      "Title": " Шумораи 116 - мирзои тоҳири туникобунӣ",
+      "FullUrl": "/bahar/ghetebk/sh116"
+    },
+    {
+      "Id": 51506,
+      "Title": " Шумораи 117 - баъд аз ҳиҷрати қавоми аи лслтнаҳ дар",
+      "FullUrl": "/bahar/ghetebk/sh117"
+    },
+    {
+      "Id": 51507,
+      "Title": " Шумораи 118 - қитъа дар васфи вусуқи аддавла",
+      "FullUrl": "/bahar/ghetebk/sh118"
+    },
+    {
+      "Id": 51508,
+      "Title": " Шумораи 119 - ба қавли хеш амал кун",
+      "FullUrl": "/bahar/ghetebk/sh119"
+    },
+    {
+      "Id": 51509,
+      "Title": " Шумораи 120 - хизмати устод",
+      "FullUrl": "/bahar/ghetebk/sh120"
+    },
+    {
+      "Id": 51510,
+      "Title": " Шумораи 121 - дар ҳаҷви паниру зайтӯн",
+      "FullUrl": "/bahar/ghetebk/sh121"
+    },
+    {
+      "Id": 51511,
+      "Title": " Шумораи 122 - қитъаи дигар ба ҳамон муносибат ( хитоб ба устоди ҷалоли ҳумое )",
+      "FullUrl": "/bahar/ghetebk/sh122"
+    },
+    {
+      "Id": 51512,
+      "Title": " Шумораи 123 - қитъа ( хитоб ба устоди ҷалоли ҳумое )",
+      "FullUrl": "/bahar/ghetebk/sh123"
+    },
+    {
+      "Id": 51513,
+      "Title": " Шумораи 124 - гила аз қавоми ассалтана",
+      "FullUrl": "/bahar/ghetebk/sh124"
+    },
+    {
+      "Id": 51514,
+      "Title": " Шумораи 125 - вазир бе пӯл",
+      "FullUrl": "/bahar/ghetebk/sh125"
+    },
+    {
+      "Id": 51515,
+      "Title": " Шумораи 126 - насаби номаи баҳор",
+      "FullUrl": "/bahar/ghetebk/sh126"
+    },
+    {
+      "Id": 51516,
+      "Title": " Шумораи 127 - заррини ҷавшанам",
+      "FullUrl": "/bahar/ghetebk/sh127"
+    },
+    {
+      "Id": 51517,
+      "Title": " Шумораи 128",
+      "FullUrl": "/bahar/ghetebk/sh128"
+    },
+    {
+      "Id": 51518,
+      "Title": " Шумораи 129 - тарҷумаи яке аз қатаъоти жани жаки русу",
+      "FullUrl": "/bahar/ghetebk/sh129"
+    },
+    {
+      "Id": 51519,
+      "Title": " Шумораи 130 - оши кашк",
+      "FullUrl": "/bahar/ghetebk/sh130"
+    },
+    {
+      "Id": 51520,
+      "Title": " Шумораи 131 - дар пешгоҳи остони қудси разавӣ",
+      "FullUrl": "/bahar/ghetebk/sh131"
+    },
+    {
+      "Id": 51521,
+      "Title": " Шумораи 132 - биҳишт беаҳбоб - дар сўиси ҳангом муолиҷа гуфта аст",
+      "FullUrl": "/bahar/ghetebk/sh132"
+    },
+    {
+      "Id": 51522,
+      "Title": " Шумораи 133",
+      "FullUrl": "/bahar/ghetebk/sh133"
+    },
+    {
+      "Id": 51523,
+      "Title": " Шумораи 134 - ъзи ман қнъ",
+      "FullUrl": "/bahar/ghetebk/sh134"
+    },
+    {
+      "Id": 51524,
+      "Title": " Шумораи 135 - таслият ба сардори муаззази ҳукмрони буҷнӯрди ҳангомӣ ки модар ӯу мҳролслтнаҳи ҳамсараш дар як замони бадрӯд ҳаёт гуфтанд",
+      "FullUrl": "/bahar/ghetebk/sh135"
+    },
+    {
+      "Id": 51525,
+      "Title": " Шумораи 136 - Геви тоҷир",
+      "FullUrl": "/bahar/ghetebk/sh136"
+    },
+    {
+      "Id": 51526,
+      "Title": " Шумораи 137 - қитъаи илҳоқӣ дар посухи фонии саманоне",
+      "FullUrl": "/bahar/ghetebk/sh137"
+    },
+    {
+      "Id": 51527,
+      "Title": " Шумораи 138 - дар сӯги падар",
+      "FullUrl": "/bahar/ghetebk/sh138"
+    },
+    {
+      "Id": 51528,
+      "Title": " Шумораи 139 - нолаи миллат",
+      "FullUrl": "/bahar/ghetebk/sh139"
+    },
+    {
+      "Id": 51529,
+      "Title": " Шумораи 140 - сиёсат",
+      "FullUrl": "/bahar/ghetebk/sh140"
+    },
+    {
+      "Id": 51530,
+      "Title": " Шумораи 141 - таърихи музей",
+      "FullUrl": "/bahar/ghetebk/sh141"
+    },
+    {
+      "Id": 51532,
+      "Title": " Шумораи 142 - абру шафақ",
+      "FullUrl": "/bahar/ghetebk/sh143"
+    },
+    {
+      "Id": 51533,
+      "Title": " Шумораи 143 - дар таҳаммул накардани зӯр",
+      "FullUrl": "/bahar/ghetebk/sh144"
+    },
+    {
+      "Id": 51534,
+      "Title": " Шумораи 144 - ваъдаи модар",
+      "FullUrl": "/bahar/ghetebk/sh145"
+    },
+    {
+      "Id": 51535,
+      "Title": " Шумораи 145 - дайну ватан",
+      "FullUrl": "/bahar/ghetebk/sh146"
+    },
+    {
+      "Id": 51536,
+      "Title": " Шумораи 146 - ду номаи мнзўи м ( хитоб ба ҳоҷии ҳусайни оқои малик ки аз баҳор китобӣ харида буду адои қимати он ба дирозо кашида буд )",
+      "FullUrl": "/bahar/ghetebk/sh147"
+    },
+    {
+      "Id": 51537,
+      "Title": " Шумораи 147 - қитъаи дувум ( хитоб ба ҳоҷии ҳусайни оқои малик ки аз баҳор китобӣ харида буду адои қимати он ба дирозо кашида буд )",
+      "FullUrl": "/bahar/ghetebk/sh148"
+    },
+    {
+      "Id": 51538,
+      "Title": " Шумораи 148 - ва низ дар ҳаҷви баҳои номӣ",
+      "FullUrl": "/bahar/ghetebk/sh149"
+    },
+    {
+      "Id": 51539,
+      "Title": " Шумораи 149 - мӯниси падар",
+      "FullUrl": "/bahar/ghetebk/sh150"
+    },
+    {
+      "Id": 51540,
+      "Title": " Шумораи 150 - шикоят аз бача ҳо",
+      "FullUrl": "/bahar/ghetebk/sh151"
+    },
+    {
+      "Id": 51541,
+      "Title": " Шумораи 151 - дареғу оҳи амин",
+      "FullUrl": "/bahar/ghetebk/sh152"
+    },
+    {
+      "Id": 51542,
+      "Title": " Шумораи 152 - таърихи тунели роҳи Луристон",
+      "FullUrl": "/bahar/ghetebk/sh153"
+    },
+    {
+      "Id": 51543,
+      "Title": " Шумораи 153 - дар марсияу таърихи фӯти малики ушшуарои сабурӣ",
+      "FullUrl": "/bahar/ghetebk/sh154"
+    },
+    {
+      "Id": 51544,
+      "Title": " Шумораи 154 - неу балут",
+      "FullUrl": "/bahar/ghetebk/sh155"
+    },
+    {
+      "Id": 51545,
+      "Title": " Шумораи 155 - дар сафари астълоҷӣ сўиис гуфта аст",
+      "FullUrl": "/bahar/ghetebk/sh156"
+    },
+    {
+      "Id": 51546,
+      "Title": " Шумораи 156 - дар азли Носириддини мирзоу насби Комрони мирзо ба иёлати хуросон",
+      "FullUrl": "/bahar/ghetebk/sh157"
+    },
+    {
+      "Id": 51547,
+      "Title": " Шумораи 157 - хитоб ба Маҳмадалии шоҳ ки қушӯни рӯсро ба дохилаи кишвар даъват карда буд",
+      "FullUrl": "/bahar/ghetebk/sh158"
+    },
+    {
+      "Id": 51548,
+      "Title": " Шумораи 158 - баҳор дар хуросон",
+      "FullUrl": "/bahar/ghetebk/sh159"
+    },
+    {
+      "Id": 51549,
+      "Title": " Шумораи 159 - дар таҳдиду тақозо",
+      "FullUrl": "/bahar/ghetebk/sh160"
+    },
+    {
+      "Id": 51550,
+      "Title": " Шумораи 160 - дар ваҳдати вуҷӯд",
+      "FullUrl": "/bahar/ghetebk/sh161"
+    },
+    {
+      "Id": 51551,
+      "Title": " Шумораи 161 - ҳаракати ҷавҳарӣ",
+      "FullUrl": "/bahar/ghetebk/sh162"
+    },
+    {
+      "Id": 51552,
+      "Title": " Шумораи 162 - инсон созӣ",
+      "FullUrl": "/bahar/ghetebk/sh163"
+    },
+    {
+      "Id": 51553,
+      "Title": " Шумораи 163 - қитъаи кобўсиаҳ",
+      "FullUrl": "/bahar/ghetebk/sh164"
+    },
+    {
+      "Id": 51554,
+      "Title": " Шумораи 164 - ҷавоби рӯзномаи англисии шарқи наздик",
+      "FullUrl": "/bahar/ghetebk/sh165"
+    },
+    {
+      "Id": 51555,
+      "Title": " Шумораи 165 - осмони паймо",
+      "FullUrl": "/bahar/ghetebk/sh166"
+    },
+    {
+      "Id": 51556,
+      "Title": " Шумораи 166 - ҷавоб ба афсар",
+      "FullUrl": "/bahar/ghetebk/sh167"
+    },
+    {
+      "Id": 51557,
+      "Title": " Шумораи 167 - шухӣ дар порлумон",
+      "FullUrl": "/bahar/ghetebk/sh168"
+    },
+    {
+      "Id": 51558,
+      "Title": " Шумораи 168 - тозӣ - тарк - Касравӣ",
+      "FullUrl": "/bahar/ghetebk/sh169"
+    },
+    {
+      "Id": 51559,
+      "Title": " Шумораи 169 - тарҷумаи қитъаи а ӣ аз Муҳамади ҷрири табарӣ",
+      "FullUrl": "/bahar/ghetebk/sh170"
+    },
+    {
+      "Id": 51560,
+      "Title": " Шумораи 170 - орзӯии маҳол",
+      "FullUrl": "/bahar/ghetebk/sh171"
+    },
+    {
+      "Id": 51561,
+      "Title": " Шумораи 171 - кори хираду бузург",
+      "FullUrl": "/bahar/ghetebk/sh172"
+    },
+    {
+      "Id": 51562,
+      "Title": " Шумораи 172 - ба яке аз руқабои сиёсӣ",
+      "FullUrl": "/bahar/ghetebk/sh173"
+    },
+    {
+      "Id": 51563,
+      "Title": " Шумораи 173 - санҷару амири мъзӣ",
+      "FullUrl": "/bahar/ghetebk/sh174"
+    },
+    {
+      "Id": 51564,
+      "Title": " Шумораи 174 - таърихи лағви имтиёзи дорсӣ",
+      "FullUrl": "/bahar/ghetebk/sh175"
+    },
+    {
+      "Id": 51565,
+      "Title": " Шумораи 175 - таърихи дабиристони Фирдавсии Машҳад",
+      "FullUrl": "/bahar/ghetebk/sh176"
+    },
+    {
+      "Id": 51566,
+      "Title": " Шумораи 176",
+      "FullUrl": "/bahar/ghetebk/sh177"
+    },
+    {
+      "Id": 51567,
+      "Title": " Шумораи 177 - дар сипосгузорӣ",
+      "FullUrl": "/bahar/ghetebk/sh178"
+    },
+    {
+      "Id": 51568,
+      "Title": " Шумораи 178 - дар тақозои ду асб ба орӣа",
+      "FullUrl": "/bahar/ghetebk/sh179"
+    },
+    {
+      "Id": 51569,
+      "Title": " Шумораи 179 - дар ҳаҷв касе ки баҳорро ҳабс кард",
+      "FullUrl": "/bahar/ghetebk/sh180"
+    },
+    {
+      "Id": 51570,
+      "Title": " Шумораи 180 - шер бош на каждум",
+      "FullUrl": "/bahar/ghetebk/sh181"
+    },
+    {
+      "Id": 51571,
+      "Title": " Шумораи 181 - дар васфи маҳбас",
+      "FullUrl": "/bahar/ghetebk/sh182"
+    },
+    {
+      "Id": 51572,
+      "Title": " Шумораи 182 - тарбияи табиӣ",
+      "FullUrl": "/bahar/ghetebk/sh183"
+    },
+    {
+      "Id": 51573,
+      "Title": " Шумораи 183 - ҷавобӣ ба қитъаи Маҳмӯди фаррух",
+      "FullUrl": "/bahar/ghetebk/sh184"
+    },
+    {
+      "Id": 51574,
+      "Title": " Шумораи 184",
+      "FullUrl": "/bahar/ghetebk/sh185"
+    },
+    {
+      "Id": 51575,
+      "Title": " Шумораи 185 - баҳори Ширвонӣ",
+      "FullUrl": "/bahar/ghetebk/sh186"
+    },
+    {
+      "Id": 51576,
+      "Title": " Шумораи 186 - дар ҷустуҷӯии ҷавонӣ",
+      "FullUrl": "/bahar/ghetebk/sh187"
+    },
+    {
+      "Id": 51577,
+      "Title": " Шумораи 187 - бадбӣнӣ",
+      "FullUrl": "/bahar/ghetebk/sh188"
+    },
+    {
+      "Id": 51578,
+      "Title": " Шумораи 188 - лғз",
+      "FullUrl": "/bahar/ghetebk/sh189"
+    },
+    {
+      "Id": 51919,
+      "Title": " Шумораи 189 - зинати мард",
+      "FullUrl": "/bahar/ghetebk/sh190"
+    },
+    {
+      "Id": 51920,
+      "Title": " Шумораи 190 - никномӣ",
+      "FullUrl": "/bahar/ghetebk/sh191"
+    }
+  ]
+}

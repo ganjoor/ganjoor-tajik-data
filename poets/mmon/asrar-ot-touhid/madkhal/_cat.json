@@ -1,0 +1,20 @@
+{
+  "Id": 2314,
+  "PoetId": 96,
+  "ParentId": 2313,
+  "TajikTitle": " Мадхали китоб",
+  "FullUrl": "/mmon/asrar-ot-touhid/madkhal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 88716,
+      "Title": " Бахши 1",
+      "FullUrl": "/mmon/asrar-ot-touhid/madkhal/sh1"
+    },
+    {
+      "Id": 88717,
+      "Title": " Бахши 2",
+      "FullUrl": "/mmon/asrar-ot-touhid/madkhal/sh2"
+    }
+  ]
+}

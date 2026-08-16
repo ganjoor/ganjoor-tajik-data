@@ -1,0 +1,45 @@
+{
+  "Id": 2662,
+  "PoetId": 140,
+  "ParentId": 2661,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/beylaghani/divan",
+  "ChildCats": [
+    {
+      "Id": 2663,
+      "Title": " қасоид",
+      "FullUrl": "/beylaghani/divan/ghaside"
+    },
+    {
+      "Id": 2664,
+      "Title": " ғазалиёт",
+      "FullUrl": "/beylaghani/divan/ghazal"
+    },
+    {
+      "Id": 2665,
+      "Title": " шаквоиия",
+      "FullUrl": "/beylaghani/divan/shakva"
+    },
+    {
+      "Id": 2666,
+      "Title": " қатаъот",
+      "FullUrl": "/beylaghani/divan/ghete"
+    },
+    {
+      "Id": 2667,
+      "Title": " муламмаъот",
+      "FullUrl": "/beylaghani/divan/molamma"
+    },
+    {
+      "Id": 2668,
+      "Title": " таркибот",
+      "FullUrl": "/beylaghani/divan/tarkib"
+    },
+    {
+      "Id": 2669,
+      "Title": " рубоиёт",
+      "FullUrl": "/beylaghani/divan/robaee"
+    }
+  ],
+  "Poems": []
+}

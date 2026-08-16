@@ -1,0 +1,40 @@
+{
+  "Id": 3043,
+  "PoetId": 172,
+  "ParentId": 2990,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/fayyaz/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 133319,
+      "Title": " Шумораи 1 - таркиби банд дар манқибати мавлонои амӣралмуъминӣни алии алайҳи ассалому видоъ бо хоки Наҷаф",
+      "FullUrl": "/fayyaz/divan/tarkib/sh1"
+    },
+    {
+      "Id": 133320,
+      "Title": " Шумораи 2 - таркиби банд дар манқибати амири муъминони алӣ ( ъ )",
+      "FullUrl": "/fayyaz/divan/tarkib/sh2"
+    },
+    {
+      "Id": 133321,
+      "Title": " Шумораи 3 - таркиби банд дар рсои ҳазрати Сайидошуҳадо ( ъ )",
+      "FullUrl": "/fayyaz/divan/tarkib/sh3"
+    },
+    {
+      "Id": 133322,
+      "Title": " Шумораи 4 - таркиби банд дар рсои Маҳмадалии ном аз шогирдони файёз",
+      "FullUrl": "/fayyaz/divan/tarkib/sh4"
+    },
+    {
+      "Id": 133323,
+      "Title": " Шумораи 5 - таркиби банд дар ишқи ирфонӣ",
+      "FullUrl": "/fayyaz/divan/tarkib/sh5"
+    },
+    {
+      "Id": 133324,
+      "Title": " Шумораи 6 - қасидаи тарҷеъ дар ишқ",
+      "FullUrl": "/fayyaz/divan/tarkib/sh6"
+    }
+  ]
+}

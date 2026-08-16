@@ -1,0 +1,20 @@
+{
+  "Id": 2333,
+  "PoetId": 23,
+  "ParentId": 2332,
+  "TajikTitle": " дебоча",
+  "FullUrl": "/shabestari/saadatname/dibache",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89520,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/shabestari/saadatname/dibache/sh1"
+    },
+    {
+      "Id": 89521,
+      "Title": " Бахши 2 - фии тартиби алкитобу сабаби назма",
+      "FullUrl": "/shabestari/saadatname/dibache/sh2"
+    }
+  ]
+}

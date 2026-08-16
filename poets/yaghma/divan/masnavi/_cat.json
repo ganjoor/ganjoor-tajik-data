@@ -1,0 +1,25 @@
+{
+  "Id": 2882,
+  "PoetId": 163,
+  "ParentId": 2879,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/yaghma/divan/masnavi",
+  "ChildCats": [
+    {
+      "Id": 2883,
+      "Title": " Хулосаи алоФтзоҳ",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah"
+    },
+    {
+      "Id": 2884,
+      "Title": " Скўки алдлил",
+      "FullUrl": "/yaghma/divan/masnavi/sokook"
+    },
+    {
+      "Id": 2885,
+      "Title": " мутафарриқот",
+      "FullUrl": "/yaghma/divan/masnavi/sayer"
+    }
+  ],
+  "Poems": []
+}

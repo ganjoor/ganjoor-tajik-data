@@ -1,0 +1,55 @@
+{
+  "Id": 1839,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " мустазодҳо",
+  "FullUrl": "/bahar/mostazadbk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51706,
+      "Title": " Аҳлоу сҳло",
+      "FullUrl": "/bahar/mostazadbk/sh1"
+    },
+    {
+      "Id": 51707,
+      "Title": " Кори Эрон бо худост",
+      "FullUrl": "/bahar/mostazadbk/sh2"
+    },
+    {
+      "Id": 51708,
+      "Title": " Шоми Эрони рӯзи бод",
+      "FullUrl": "/bahar/mostazadbk/sh3"
+    },
+    {
+      "Id": 51709,
+      "Title": " Дод аз дасти авом",
+      "FullUrl": "/bahar/mostazadbk/sh4"
+    },
+    {
+      "Id": 51710,
+      "Title": " Дод аз дасти хавос",
+      "FullUrl": "/bahar/mostazadbk/sh5"
+    },
+    {
+      "Id": 51711,
+      "Title": " Аз мост ки бар мост",
+      "FullUrl": "/bahar/mostazadbk/sh6"
+    },
+    {
+      "Id": 51712,
+      "Title": " эй мардуми Эрон !",
+      "FullUrl": "/bahar/mostazadbk/sh7"
+    },
+    {
+      "Id": 51713,
+      "Title": " Мунозираи адабӣ ( дар ҷавоби содиқи сармад аз удабои замон )",
+      "FullUrl": "/bahar/mostazadbk/sh8"
+    },
+    {
+      "Id": 51714,
+      "Title": " Рубои мустазод",
+      "FullUrl": "/bahar/mostazadbk/sh9"
+    }
+  ]
+}

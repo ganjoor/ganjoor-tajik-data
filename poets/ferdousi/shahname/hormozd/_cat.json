@@ -1,0 +1,60 @@
+{
+  "Id": 87,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии ҳурмузади дувоздаҳ сол буд",
+  "FullUrl": "/ferdousi/shahname/hormozd",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1834,
+      "Title": " Бахши 1 - подшоҳии ҳурмузади дувоздаҳ сол буд",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh1"
+    },
+    {
+      "Id": 1835,
+      "Title": " Бахши 2 - оғози достон",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh2"
+    },
+    {
+      "Id": 52170,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh3"
+    },
+    {
+      "Id": 52171,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh4"
+    },
+    {
+      "Id": 52172,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh5"
+    },
+    {
+      "Id": 52173,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh6"
+    },
+    {
+      "Id": 52174,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh7"
+    },
+    {
+      "Id": 52175,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh8"
+    },
+    {
+      "Id": 52176,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh9"
+    },
+    {
+      "Id": 52177,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/hormozd/sh10"
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "Id": 3188,
+  "PoetId": 72,
+  "ParentId": 2088,
+  "TajikTitle": " Суханони пери тариқат",
+  "FullUrl": "/abdullah/sokhanan",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 142086,
+      "Title": " Бахши 1",
+      "FullUrl": "/abdullah/sokhanan/sh1"
+    },
+    {
+      "Id": 142087,
+      "Title": " Бахши 2",
+      "FullUrl": "/abdullah/sokhanan/sh2"
+    },
+    {
+      "Id": 142088,
+      "Title": " Бахши 3",
+      "FullUrl": "/abdullah/sokhanan/sh3"
+    },
+    {
+      "Id": 142089,
+      "Title": " Бахши 4",
+      "FullUrl": "/abdullah/sokhanan/sh4"
+    },
+    {
+      "Id": 142090,
+      "Title": " Бахши 5",
+      "FullUrl": "/abdullah/sokhanan/sh5"
+    },
+    {
+      "Id": 142091,
+      "Title": " Бахши 6",
+      "FullUrl": "/abdullah/sokhanan/sh6"
+    },
+    {
+      "Id": 142092,
+      "Title": " Бахши 7",
+      "FullUrl": "/abdullah/sokhanan/sh7"
+    },
+    {
+      "Id": 142093,
+      "Title": " Бахши 8",
+      "FullUrl": "/abdullah/sokhanan/sh8"
+    },
+    {
+      "Id": 142094,
+      "Title": " Бахши 9",
+      "FullUrl": "/abdullah/sokhanan/sh9"
+    },
+    {
+      "Id": 142095,
+      "Title": " Бахши 10",
+      "FullUrl": "/abdullah/sokhanan/sh10"
+    },
+    {
+      "Id": 142096,
+      "Title": " Бахши 11",
+      "FullUrl": "/abdullah/sokhanan/sh11"
+    },
+    {
+      "Id": 142097,
+      "Title": " Бахши 12",
+      "FullUrl": "/abdullah/sokhanan/sh12"
+    },
+    {
+      "Id": 142098,
+      "Title": " Бахши 13",
+      "FullUrl": "/abdullah/sokhanan/sh13"
+    },
+    {
+      "Id": 142099,
+      "Title": " Бахши 14",
+      "FullUrl": "/abdullah/sokhanan/sh14"
+    },
+    {
+      "Id": 142100,
+      "Title": " Бахши 15",
+      "FullUrl": "/abdullah/sokhanan/sh15"
+    },
+    {
+      "Id": 142101,
+      "Title": " Бахши 16",
+      "FullUrl": "/abdullah/sokhanan/sh16"
+    },
+    {
+      "Id": 142102,
+      "Title": " Бахши 17",
+      "FullUrl": "/abdullah/sokhanan/sh17"
+    },
+    {
+      "Id": 142103,
+      "Title": " Бахши 18",
+      "FullUrl": "/abdullah/sokhanan/sh18"
+    },
+    {
+      "Id": 142104,
+      "Title": " Бахши 19",
+      "FullUrl": "/abdullah/sokhanan/sh19"
+    },
+    {
+      "Id": 142105,
+      "Title": " Бахши 20",
+      "FullUrl": "/abdullah/sokhanan/sh20"
+    },
+    {
+      "Id": 142106,
+      "Title": " Бахши 21",
+      "FullUrl": "/abdullah/sokhanan/sh21"
+    },
+    {
+      "Id": 142107,
+      "Title": " Бахши 22",
+      "FullUrl": "/abdullah/sokhanan/sh22"
+    },
+    {
+      "Id": 142108,
+      "Title": " Бахши 23",
+      "FullUrl": "/abdullah/sokhanan/sh23"
+    },
+    {
+      "Id": 142109,
+      "Title": " Бахши 24",
+      "FullUrl": "/abdullah/sokhanan/sh24"
+    },
+    {
+      "Id": 142110,
+      "Title": " Бахши 25",
+      "FullUrl": "/abdullah/sokhanan/sh25"
+    },
+    {
+      "Id": 142111,
+      "Title": " Бахши 26",
+      "FullUrl": "/abdullah/sokhanan/sh26"
+    },
+    {
+      "Id": 142112,
+      "Title": " Бахши 27",
+      "FullUrl": "/abdullah/sokhanan/sh27"
+    },
+    {
+      "Id": 142113,
+      "Title": " Бахши 28",
+      "FullUrl": "/abdullah/sokhanan/sh28"
+    },
+    {
+      "Id": 142114,
+      "Title": " Бахши 29",
+      "FullUrl": "/abdullah/sokhanan/sh29"
+    },
+    {
+      "Id": 142115,
+      "Title": " Бахши 30",
+      "FullUrl": "/abdullah/sokhanan/sh30"
+    },
+    {
+      "Id": 142116,
+      "Title": " Бахши 31",
+      "FullUrl": "/abdullah/sokhanan/sh31"
+    },
+    {
+      "Id": 142117,
+      "Title": " Бахши 32",
+      "FullUrl": "/abdullah/sokhanan/sh32"
+    },
+    {
+      "Id": 142118,
+      "Title": " Бахши 33",
+      "FullUrl": "/abdullah/sokhanan/sh33"
+    },
+    {
+      "Id": 142119,
+      "Title": " Бахши 34",
+      "FullUrl": "/abdullah/sokhanan/sh34"
+    },
+    {
+      "Id": 142120,
+      "Title": " Бахши 35",
+      "FullUrl": "/abdullah/sokhanan/sh35"
+    },
+    {
+      "Id": 142121,
+      "Title": " Бахши 36",
+      "FullUrl": "/abdullah/sokhanan/sh36"
+    },
+    {
+      "Id": 142122,
+      "Title": " Бахши 37",
+      "FullUrl": "/abdullah/sokhanan/sh37"
+    },
+    {
+      "Id": 142123,
+      "Title": " Бахши 38",
+      "FullUrl": "/abdullah/sokhanan/sh38"
+    },
+    {
+      "Id": 142124,
+      "Title": " Бахши 39",
+      "FullUrl": "/abdullah/sokhanan/sh39"
+    },
+    {
+      "Id": 142125,
+      "Title": " Бахши 40",
+      "FullUrl": "/abdullah/sokhanan/sh40"
+    },
+    {
+      "Id": 142126,
+      "Title": " Бахши 41",
+      "FullUrl": "/abdullah/sokhanan/sh41"
+    },
+    {
+      "Id": 142127,
+      "Title": " Бахши 42",
+      "FullUrl": "/abdullah/sokhanan/sh42"
+    },
+    {
+      "Id": 142128,
+      "Title": " Бахши 43",
+      "FullUrl": "/abdullah/sokhanan/sh43"
+    },
+    {
+      "Id": 142129,
+      "Title": " Бахши 44",
+      "FullUrl": "/abdullah/sokhanan/sh44"
+    },
+    {
+      "Id": 142130,
+      "Title": " Бахши 45",
+      "FullUrl": "/abdullah/sokhanan/sh45"
+    },
+    {
+      "Id": 142131,
+      "Title": " Бахши 46",
+      "FullUrl": "/abdullah/sokhanan/sh46"
+    },
+    {
+      "Id": 142132,
+      "Title": " Бахши 47",
+      "FullUrl": "/abdullah/sokhanan/sh47"
+    },
+    {
+      "Id": 142133,
+      "Title": " Бахши 48",
+      "FullUrl": "/abdullah/sokhanan/sh48"
+    },
+    {
+      "Id": 142134,
+      "Title": " Бахши 49",
+      "FullUrl": "/abdullah/sokhanan/sh49"
+    },
+    {
+      "Id": 142135,
+      "Title": " Бахши 50",
+      "FullUrl": "/abdullah/sokhanan/sh50"
+    },
+    {
+      "Id": 142136,
+      "Title": " Бахши 51",
+      "FullUrl": "/abdullah/sokhanan/sh51"
+    },
+    {
+      "Id": 142137,
+      "Title": " Бахши 52",
+      "FullUrl": "/abdullah/sokhanan/sh52"
+    },
+    {
+      "Id": 142138,
+      "Title": " Бахши 53",
+      "FullUrl": "/abdullah/sokhanan/sh53"
+    },
+    {
+      "Id": 142139,
+      "Title": " Бахши 54",
+      "FullUrl": "/abdullah/sokhanan/sh54"
+    },
+    {
+      "Id": 142140,
+      "Title": " Бахши 55",
+      "FullUrl": "/abdullah/sokhanan/sh55"
+    },
+    {
+      "Id": 142141,
+      "Title": " Бахши 56",
+      "FullUrl": "/abdullah/sokhanan/sh56"
+    },
+    {
+      "Id": 142142,
+      "Title": " Бахши 57",
+      "FullUrl": "/abdullah/sokhanan/sh57"
+    },
+    {
+      "Id": 142143,
+      "Title": " Бахши 58",
+      "FullUrl": "/abdullah/sokhanan/sh58"
+    },
+    {
+      "Id": 142144,
+      "Title": " Бахши 59",
+      "FullUrl": "/abdullah/sokhanan/sh59"
+    },
+    {
+      "Id": 142145,
+      "Title": " Бахши 60",
+      "FullUrl": "/abdullah/sokhanan/sh60"
+    },
+    {
+      "Id": 142146,
+      "Title": " Бахши 61",
+      "FullUrl": "/abdullah/sokhanan/sh61"
+    },
+    {
+      "Id": 142147,
+      "Title": " Бахши 62",
+      "FullUrl": "/abdullah/sokhanan/sh62"
+    },
+    {
+      "Id": 142148,
+      "Title": " Бахши 63",
+      "FullUrl": "/abdullah/sokhanan/sh63"
+    },
+    {
+      "Id": 142149,
+      "Title": " Бахши 64",
+      "FullUrl": "/abdullah/sokhanan/sh64"
+    },
+    {
+      "Id": 142150,
+      "Title": " Бахши 65",
+      "FullUrl": "/abdullah/sokhanan/sh65"
+    },
+    {
+      "Id": 142151,
+      "Title": " Бахши 66",
+      "FullUrl": "/abdullah/sokhanan/sh66"
+    },
+    {
+      "Id": 142152,
+      "Title": " Бахши 67",
+      "FullUrl": "/abdullah/sokhanan/sh67"
+    },
+    {
+      "Id": 142153,
+      "Title": " Бахши 68",
+      "FullUrl": "/abdullah/sokhanan/sh68"
+    },
+    {
+      "Id": 142154,
+      "Title": " Бахши 69",
+      "FullUrl": "/abdullah/sokhanan/sh69"
+    },
+    {
+      "Id": 142155,
+      "Title": " Бахши 70",
+      "FullUrl": "/abdullah/sokhanan/sh70"
+    },
+    {
+      "Id": 142156,
+      "Title": " Бахши 71",
+      "FullUrl": "/abdullah/sokhanan/sh71"
+    },
+    {
+      "Id": 142157,
+      "Title": " Бахши 72",
+      "FullUrl": "/abdullah/sokhanan/sh72"
+    },
+    {
+      "Id": 142158,
+      "Title": " Бахши 73",
+      "FullUrl": "/abdullah/sokhanan/sh73"
+    },
+    {
+      "Id": 142159,
+      "Title": " Бахши 74",
+      "FullUrl": "/abdullah/sokhanan/sh74"
+    },
+    {
+      "Id": 142160,
+      "Title": " Бахши 75",
+      "FullUrl": "/abdullah/sokhanan/sh75"
+    },
+    {
+      "Id": 142161,
+      "Title": " Бахши 76",
+      "FullUrl": "/abdullah/sokhanan/sh76"
+    },
+    {
+      "Id": 142162,
+      "Title": " Бахши 77",
+      "FullUrl": "/abdullah/sokhanan/sh77"
+    },
+    {
+      "Id": 142163,
+      "Title": " Бахши 78",
+      "FullUrl": "/abdullah/sokhanan/sh78"
+    },
+    {
+      "Id": 142164,
+      "Title": " Бахши 79",
+      "FullUrl": "/abdullah/sokhanan/sh79"
+    },
+    {
+      "Id": 142165,
+      "Title": " Бахши 80",
+      "FullUrl": "/abdullah/sokhanan/sh80"
+    },
+    {
+      "Id": 142166,
+      "Title": " Бахши 81",
+      "FullUrl": "/abdullah/sokhanan/sh81"
+    },
+    {
+      "Id": 142167,
+      "Title": " Бахши 82",
+      "FullUrl": "/abdullah/sokhanan/sh82"
+    },
+    {
+      "Id": 142168,
+      "Title": " Бахши 83",
+      "FullUrl": "/abdullah/sokhanan/sh83"
+    },
+    {
+      "Id": 142169,
+      "Title": " Бахши 84",
+      "FullUrl": "/abdullah/sokhanan/sh84"
+    },
+    {
+      "Id": 142170,
+      "Title": " Бахши 85",
+      "FullUrl": "/abdullah/sokhanan/sh85"
+    },
+    {
+      "Id": 142171,
+      "Title": " Бахши 86",
+      "FullUrl": "/abdullah/sokhanan/sh86"
+    },
+    {
+      "Id": 142172,
+      "Title": " Бахши 87",
+      "FullUrl": "/abdullah/sokhanan/sh87"
+    },
+    {
+      "Id": 142173,
+      "Title": " Бахши 88",
+      "FullUrl": "/abdullah/sokhanan/sh88"
+    },
+    {
+      "Id": 142174,
+      "Title": " Бахши 89",
+      "FullUrl": "/abdullah/sokhanan/sh89"
+    },
+    {
+      "Id": 142175,
+      "Title": " Бахши 90",
+      "FullUrl": "/abdullah/sokhanan/sh90"
+    },
+    {
+      "Id": 142176,
+      "Title": " Бахши 91",
+      "FullUrl": "/abdullah/sokhanan/sh91"
+    },
+    {
+      "Id": 142177,
+      "Title": " Бахши 92",
+      "FullUrl": "/abdullah/sokhanan/sh92"
+    },
+    {
+      "Id": 142178,
+      "Title": " Бахши 93",
+      "FullUrl": "/abdullah/sokhanan/sh93"
+    },
+    {
+      "Id": 142179,
+      "Title": " Бахши 94",
+      "FullUrl": "/abdullah/sokhanan/sh94"
+    },
+    {
+      "Id": 142180,
+      "Title": " Бахши 95",
+      "FullUrl": "/abdullah/sokhanan/sh95"
+    },
+    {
+      "Id": 142181,
+      "Title": " Бахши 96",
+      "FullUrl": "/abdullah/sokhanan/sh96"
+    },
+    {
+      "Id": 142182,
+      "Title": " Бахши 97",
+      "FullUrl": "/abdullah/sokhanan/sh97"
+    },
+    {
+      "Id": 142183,
+      "Title": " Бахши 98",
+      "FullUrl": "/abdullah/sokhanan/sh98"
+    },
+    {
+      "Id": 142184,
+      "Title": " Бахши 99",
+      "FullUrl": "/abdullah/sokhanan/sh99"
+    },
+    {
+      "Id": 142185,
+      "Title": " Бахши 100",
+      "FullUrl": "/abdullah/sokhanan/sh100"
+    },
+    {
+      "Id": 142186,
+      "Title": " Бахши 101",
+      "FullUrl": "/abdullah/sokhanan/sh101"
+    },
+    {
+      "Id": 142187,
+      "Title": " Бахши 102",
+      "FullUrl": "/abdullah/sokhanan/sh102"
+    },
+    {
+      "Id": 142188,
+      "Title": " Бахши 103",
+      "FullUrl": "/abdullah/sokhanan/sh103"
+    },
+    {
+      "Id": 142189,
+      "Title": " Бахши 104",
+      "FullUrl": "/abdullah/sokhanan/sh104"
+    },
+    {
+      "Id": 142190,
+      "Title": " Бахши 105",
+      "FullUrl": "/abdullah/sokhanan/sh105"
+    },
+    {
+      "Id": 142191,
+      "Title": " Бахши 106",
+      "FullUrl": "/abdullah/sokhanan/sh106"
+    },
+    {
+      "Id": 142192,
+      "Title": " Бахши 107",
+      "FullUrl": "/abdullah/sokhanan/sh107"
+    },
+    {
+      "Id": 142193,
+      "Title": " Бахши 108",
+      "FullUrl": "/abdullah/sokhanan/sh108"
+    },
+    {
+      "Id": 142194,
+      "Title": " Бахши 109",
+      "FullUrl": "/abdullah/sokhanan/sh109"
+    },
+    {
+      "Id": 142195,
+      "Title": " Бахши 110",
+      "FullUrl": "/abdullah/sokhanan/sh110"
+    },
+    {
+      "Id": 142196,
+      "Title": " Бахши 111",
+      "FullUrl": "/abdullah/sokhanan/sh111"
+    },
+    {
+      "Id": 142197,
+      "Title": " Бахши 112",
+      "FullUrl": "/abdullah/sokhanan/sh112"
+    },
+    {
+      "Id": 142198,
+      "Title": " Бахши 113",
+      "FullUrl": "/abdullah/sokhanan/sh113"
+    },
+    {
+      "Id": 142199,
+      "Title": " Бахши 114",
+      "FullUrl": "/abdullah/sokhanan/sh114"
+    },
+    {
+      "Id": 142200,
+      "Title": " Бахши 115",
+      "FullUrl": "/abdullah/sokhanan/sh115"
+    },
+    {
+      "Id": 142201,
+      "Title": " Бахши 116",
+      "FullUrl": "/abdullah/sokhanan/sh116"
+    },
+    {
+      "Id": 142202,
+      "Title": " Бахши 117",
+      "FullUrl": "/abdullah/sokhanan/sh117"
+    },
+    {
+      "Id": 142203,
+      "Title": " Бахши 118",
+      "FullUrl": "/abdullah/sokhanan/sh118"
+    },
+    {
+      "Id": 142204,
+      "Title": " Бахши 119",
+      "FullUrl": "/abdullah/sokhanan/sh119"
+    },
+    {
+      "Id": 142205,
+      "Title": " Бахши 120",
+      "FullUrl": "/abdullah/sokhanan/sh120"
+    }
+  ]
+}

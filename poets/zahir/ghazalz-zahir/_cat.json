@@ -1,0 +1,60 @@
+{
+  "Id": 2075,
+  "PoetId": 69,
+  "ParentId": 2070,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/zahir/ghazalz-zahir",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 73581,
+      "Title": " Шумораи 1",
+      "FullUrl": "/zahir/ghazalz-zahir/sh1"
+    },
+    {
+      "Id": 73582,
+      "Title": " Шумораи 2",
+      "FullUrl": "/zahir/ghazalz-zahir/sh2"
+    },
+    {
+      "Id": 73583,
+      "Title": " Шумораи 3",
+      "FullUrl": "/zahir/ghazalz-zahir/sh3"
+    },
+    {
+      "Id": 73584,
+      "Title": " Шумораи 4",
+      "FullUrl": "/zahir/ghazalz-zahir/sh4"
+    },
+    {
+      "Id": 73585,
+      "Title": " Шумораи 5",
+      "FullUrl": "/zahir/ghazalz-zahir/sh5"
+    },
+    {
+      "Id": 73586,
+      "Title": " Шумораи 6",
+      "FullUrl": "/zahir/ghazalz-zahir/sh6"
+    },
+    {
+      "Id": 73587,
+      "Title": " Шумораи 7",
+      "FullUrl": "/zahir/ghazalz-zahir/sh7"
+    },
+    {
+      "Id": 73588,
+      "Title": " Шумораи 8",
+      "FullUrl": "/zahir/ghazalz-zahir/sh8"
+    },
+    {
+      "Id": 73589,
+      "Title": " Шумораи 9",
+      "FullUrl": "/zahir/ghazalz-zahir/sh9"
+    },
+    {
+      "Id": 73590,
+      "Title": " Шумораи 10",
+      "FullUrl": "/zahir/ghazalz-zahir/sh10"
+    }
+  ]
+}

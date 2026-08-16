@@ -1,0 +1,55 @@
+{
+  "Id": 1838,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/bahar/tarjeebk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51697,
+      "Title": " Сад шукр ва сад ҳайф",
+      "FullUrl": "/bahar/tarjeebk/sh1"
+    },
+    {
+      "Id": 51698,
+      "Title": " алҳмдллаҳ",
+      "FullUrl": "/bahar/tarjeebk/sh2"
+    },
+    {
+      "Id": 51699,
+      "Title": " Иттиҳоди ислом",
+      "FullUrl": "/bahar/tarjeebk/sh3"
+    },
+    {
+      "Id": 51700,
+      "Title": " Дар рсоءи сидолшҳдоء ( ъ )",
+      "FullUrl": "/bahar/tarjeebk/sh4"
+    },
+    {
+      "Id": 51701,
+      "Title": " Вақт ко раст",
+      "FullUrl": "/bahar/tarjeebk/sh5"
+    },
+    {
+      "Id": 51702,
+      "Title": " Аз забони Маҳмадалии шоҳи махлуъ",
+      "FullUrl": "/bahar/tarjeebk/sh6"
+    },
+    {
+      "Id": 51703,
+      "Title": " Дузу калаки интихобот",
+      "FullUrl": "/bahar/tarjeebk/sh7"
+    },
+    {
+      "Id": 51704,
+      "Title": " Хӯни хиёбонӣ",
+      "FullUrl": "/bahar/tarjeebk/sh8"
+    },
+    {
+      "Id": 51705,
+      "Title": " Вориси тҳмўрсу ҷам",
+      "FullUrl": "/bahar/tarjeebk/sh9"
+    }
+  ]
+}

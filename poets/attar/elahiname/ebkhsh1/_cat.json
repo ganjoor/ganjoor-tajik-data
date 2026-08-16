@@ -1,0 +1,25 @@
+{
+  "Id": 750,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши аввал",
+  "FullUrl": "/attar/elahiname/ebkhsh1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33236,
+      "Title": " Алмқолаҳи алаввалӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh1/sh1"
+    },
+    {
+      "Id": 33237,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh1/sh2"
+    },
+    {
+      "Id": 33238,
+      "Title": " ( 1 ) ҳикояти зани солеҳа ки шавҳараш ба сафари рафта буд",
+      "FullUrl": "/attar/elahiname/ebkhsh1/sh3"
+    }
+  ]
+}

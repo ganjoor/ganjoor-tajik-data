@@ -1,0 +1,76 @@
+{
+  "Id": 2049,
+  "PoetId": 66,
+  "ParentId": 2048,
+  "TajikTitle": " Марзбони нома",
+  "FullUrl": "/varavini/marzbanname",
+  "ChildCats": [
+    {
+      "Id": 2050,
+      "Title": " Боби аввал",
+      "FullUrl": "/varavini/marzbanname/mrbab1"
+    },
+    {
+      "Id": 2051,
+      "Title": " Боби дувум",
+      "FullUrl": "/varavini/marzbanname/mrbab2"
+    },
+    {
+      "Id": 2052,
+      "Title": " Боби сиўм",
+      "FullUrl": "/varavini/marzbanname/mrbab3"
+    },
+    {
+      "Id": 2053,
+      "Title": " Боби чаҳорум",
+      "FullUrl": "/varavini/marzbanname/mrbab4"
+    },
+    {
+      "Id": 2054,
+      "Title": " Боби панҷум",
+      "FullUrl": "/varavini/marzbanname/mrbab5"
+    },
+    {
+      "Id": 2055,
+      "Title": " Боби шашум",
+      "FullUrl": "/varavini/marzbanname/mrbab6"
+    },
+    {
+      "Id": 2056,
+      "Title": " Боби ҳафтум",
+      "FullUrl": "/varavini/marzbanname/mrbab7"
+    },
+    {
+      "Id": 2057,
+      "Title": " Боби ҳаштум",
+      "FullUrl": "/varavini/marzbanname/mrbab8"
+    },
+    {
+      "Id": 2058,
+      "Title": " Боби нуҳум",
+      "FullUrl": "/varavini/marzbanname/mrbab9"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 71238,
+      "Title": " муқаддама",
+      "FullUrl": "/varavini/marzbanname/moghaddame"
+    },
+    {
+      "Id": 71239,
+      "Title": " Феҳристи алобўоб",
+      "FullUrl": "/varavini/marzbanname/fehrest-abvab"
+    },
+    {
+      "Id": 71328,
+      "Title": " Зайли алкитоб",
+      "FullUrl": "/varavini/marzbanname/zeyl-ol-ketab"
+    },
+    {
+      "Id": 71329,
+      "Title": " Ин қитъаро мунсиф дар вақти таслим китоб гуяд",
+      "FullUrl": "/varavini/marzbanname/ghete-taslim"
+    }
+  ]
+}

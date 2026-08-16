@@ -1,0 +1,35 @@
+{
+  "Id": 2943,
+  "PoetId": 166,
+  "ParentId": 2942,
+  "TajikTitle": " Гузидаи ашъор",
+  "FullUrl": "/ghomri/gozide",
+  "ChildCats": [
+    {
+      "Id": 2944,
+      "Title": " қасоид",
+      "FullUrl": "/ghomri/gozide/ghaside"
+    },
+    {
+      "Id": 2945,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ghomri/gozide/ghazal"
+    },
+    {
+      "Id": 2946,
+      "Title": " Аз таркибот",
+      "FullUrl": "/ghomri/gozide/tarkib"
+    },
+    {
+      "Id": 2947,
+      "Title": " қатаъот",
+      "FullUrl": "/ghomri/gozide/ghete"
+    },
+    {
+      "Id": 2948,
+      "Title": " рубоиёт",
+      "FullUrl": "/ghomri/gozide/robaee"
+    }
+  ],
+  "Poems": []
+}

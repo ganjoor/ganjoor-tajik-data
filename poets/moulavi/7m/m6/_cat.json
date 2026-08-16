@@ -1,0 +1,20 @@
+{
+  "Id": 1880,
+  "PoetId": 5,
+  "ParentId": 1874,
+  "TajikTitle": " Алмҷлси алсодс",
+  "FullUrl": "/moulavi/7m/m6",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 65079,
+      "Title": " Ман баъзи муъорифаи аФози аллоҳи ълинои анвори лтоӣФаҳ",
+      "FullUrl": "/moulavi/7m/m6/sh1"
+    },
+    {
+      "Id": 65080,
+      "Title": " муноҷот",
+      "FullUrl": "/moulavi/7m/m6/sh2"
+    }
+  ]
+}

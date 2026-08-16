@@ -1,0 +1,695 @@
+{
+  "Id": 3142,
+  "PoetId": 189,
+  "ParentId": 3141,
+  "TajikTitle": " Фасли аввал - латифаи нигорӣ ҳо",
+  "FullUrl": "/torki/divan/f1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 139633,
+      "Title": " Шумораи 1 - ҳуби Аҳмаду ол",
+      "FullUrl": "/torki/divan/f1/sh1"
+    },
+    {
+      "Id": 139634,
+      "Title": " Шумораи 2 - офтоби равшан",
+      "FullUrl": "/torki/divan/f1/sh2"
+    },
+    {
+      "Id": 139635,
+      "Title": " Шумораи 3 - ханҷари мижгон",
+      "FullUrl": "/torki/divan/f1/sh3"
+    },
+    {
+      "Id": 139636,
+      "Title": " Шумораи 4 - сайди саҳро",
+      "FullUrl": "/torki/divan/f1/sh4"
+    },
+    {
+      "Id": 139637,
+      "Title": " Шумораи 5 - оби бақо",
+      "FullUrl": "/torki/divan/f1/sh5"
+    },
+    {
+      "Id": 139638,
+      "Title": " Шумораи 6 - зулфи парешон",
+      "FullUrl": "/torki/divan/f1/sh6"
+    },
+    {
+      "Id": 139639,
+      "Title": " Шумораи 7 - хами зулф",
+      "FullUrl": "/torki/divan/f1/sh7"
+    },
+    {
+      "Id": 139640,
+      "Title": " Шумораи 8 - қомати раъно",
+      "FullUrl": "/torki/divan/f1/sh8"
+    },
+    {
+      "Id": 139641,
+      "Title": " Шумораи 9 - замони висол",
+      "FullUrl": "/torki/divan/f1/sh9"
+    },
+    {
+      "Id": 139642,
+      "Title": " Шумораи 10 - мансаби шоҳона",
+      "FullUrl": "/torki/divan/f1/sh10"
+    },
+    {
+      "Id": 139643,
+      "Title": " Шумораи 11 - оҳистаи рӯ",
+      "FullUrl": "/torki/divan/f1/sh11"
+    },
+    {
+      "Id": 139644,
+      "Title": " Шумораи 12 - ашки басар",
+      "FullUrl": "/torki/divan/f1/sh12"
+    },
+    {
+      "Id": 139645,
+      "Title": " Шумораи 13 - қурси хуршед",
+      "FullUrl": "/torki/divan/f1/sh13"
+    },
+    {
+      "Id": 139646,
+      "Title": " Шумораи 14 - тарки ъшқбозӣ",
+      "FullUrl": "/torki/divan/f1/sh14"
+    },
+    {
+      "Id": 139647,
+      "Title": " Шумораи 15 - оҳӯони саҳро",
+      "FullUrl": "/torki/divan/f1/sh15"
+    },
+    {
+      "Id": 139648,
+      "Title": " Шумораи 16 - дарди ошиқ",
+      "FullUrl": "/torki/divan/f1/sh16"
+    },
+    {
+      "Id": 139649,
+      "Title": " Шумораи 17 - кӯии ҳабиб",
+      "FullUrl": "/torki/divan/f1/sh17"
+    },
+    {
+      "Id": 139650,
+      "Title": " Шумораи 18 - фурқати дилдор",
+      "FullUrl": "/torki/divan/f1/sh18"
+    },
+    {
+      "Id": 139651,
+      "Title": " Шумораи 19 - ду зулфи пари хам",
+      "FullUrl": "/torki/divan/f1/sh19"
+    },
+    {
+      "Id": 139652,
+      "Title": " Шумораи 20 - висоли дӯст",
+      "FullUrl": "/torki/divan/f1/sh20"
+    },
+    {
+      "Id": 139653,
+      "Title": " Шумораи 21 - толеъи фирӯз",
+      "FullUrl": "/torki/divan/f1/sh21"
+    },
+    {
+      "Id": 139654,
+      "Title": " Шумораи 22 - лаъли дирафшон",
+      "FullUrl": "/torki/divan/f1/sh22"
+    },
+    {
+      "Id": 139655,
+      "Title": " Шумораи 23 - қиблаи абрӯ",
+      "FullUrl": "/torki/divan/f1/sh23"
+    },
+    {
+      "Id": 139656,
+      "Title": " Шумораи 24 - захми ишқ",
+      "FullUrl": "/torki/divan/f1/sh24"
+    },
+    {
+      "Id": 139657,
+      "Title": " Шумораи 25 - дидаи дарёӣ",
+      "FullUrl": "/torki/divan/f1/sh25"
+    },
+    {
+      "Id": 139658,
+      "Title": " Шумораи 26 - дароӣ корвон",
+      "FullUrl": "/torki/divan/f1/sh26"
+    },
+    {
+      "Id": 139659,
+      "Title": " Шумораи 27 - ҳалқаи чашм",
+      "FullUrl": "/torki/divan/f1/sh27"
+    },
+    {
+      "Id": 139660,
+      "Title": " Шумораи 28 - хуршеди мунир",
+      "FullUrl": "/torki/divan/f1/sh28"
+    },
+    {
+      "Id": 139661,
+      "Title": " Шумораи 29 - ҳалқаи рикоб",
+      "FullUrl": "/torki/divan/f1/sh29"
+    },
+    {
+      "Id": 139662,
+      "Title": " Шумораи 30 - оҳи оташбор",
+      "FullUrl": "/torki/divan/f1/sh30"
+    },
+    {
+      "Id": 139663,
+      "Title": " Шумораи 31 - сарви санавбар",
+      "FullUrl": "/torki/divan/f1/sh31"
+    },
+    {
+      "Id": 139664,
+      "Title": " Шумораи 32 - сад ҳазор даст",
+      "FullUrl": "/torki/divan/f1/sh32"
+    },
+    {
+      "Id": 139665,
+      "Title": " Шумораи 33 - ҳазор ангушт",
+      "FullUrl": "/torki/divan/f1/sh33"
+    },
+    {
+      "Id": 139666,
+      "Title": " Шумораи 34 - оҳи саҳаргоҳ",
+      "FullUrl": "/torki/divan/f1/sh34"
+    },
+    {
+      "Id": 139667,
+      "Title": " Шумораи 35 - дил май тпд",
+      "FullUrl": "/torki/divan/f1/sh35"
+    },
+    {
+      "Id": 139668,
+      "Title": " Шумораи 36 - новаки ғамза",
+      "FullUrl": "/torki/divan/f1/sh36"
+    },
+    {
+      "Id": 139669,
+      "Title": " Шумораи 37 - гули бихор",
+      "FullUrl": "/torki/divan/f1/sh37"
+    },
+    {
+      "Id": 139670,
+      "Title": " Шумораи 38 - машки хутан",
+      "FullUrl": "/torki/divan/f1/sh38"
+    },
+    {
+      "Id": 139671,
+      "Title": " Шумораи 39 - зулфи гиреҳи гир",
+      "FullUrl": "/torki/divan/f1/sh39"
+    },
+    {
+      "Id": 139672,
+      "Title": " Шумораи 40 - гулшани васл",
+      "FullUrl": "/torki/divan/f1/sh40"
+    },
+    {
+      "Id": 139673,
+      "Title": " Шумораи 41 - шарти дӯстӣ",
+      "FullUrl": "/torki/divan/f1/sh41"
+    },
+    {
+      "Id": 139674,
+      "Title": " Шумораи 42 - талъати офтоб",
+      "FullUrl": "/torki/divan/f1/sh42"
+    },
+    {
+      "Id": 139675,
+      "Title": " Шумораи 43 - сафои субҳ",
+      "FullUrl": "/torki/divan/f1/sh43"
+    },
+    {
+      "Id": 139676,
+      "Title": " Шумораи 44 - шаб то ба субҳ",
+      "FullUrl": "/torki/divan/f1/sh44"
+    },
+    {
+      "Id": 139677,
+      "Title": " Шумораи 45 - гули сурх",
+      "FullUrl": "/torki/divan/f1/sh45"
+    },
+    {
+      "Id": 139678,
+      "Title": " Шумораи 46 - қомати дилҷӯ",
+      "FullUrl": "/torki/divan/f1/sh46"
+    },
+    {
+      "Id": 139679,
+      "Title": " Шумораи 47 - ҷои дилбар",
+      "FullUrl": "/torki/divan/f1/sh47"
+    },
+    {
+      "Id": 139680,
+      "Title": " Шумораи 48 - нахли некӣ",
+      "FullUrl": "/torki/divan/f1/sh48"
+    },
+    {
+      "Id": 139681,
+      "Title": " Шумораи 49 - ёқӯти лаб",
+      "FullUrl": "/torki/divan/f1/sh49"
+    },
+    {
+      "Id": 139682,
+      "Title": " Шумораи 50 - лаъли гуҳарбор",
+      "FullUrl": "/torki/divan/f1/sh50"
+    },
+    {
+      "Id": 139683,
+      "Title": " Шумораи 51 - зулфи хами андари хам",
+      "FullUrl": "/torki/divan/f1/sh51"
+    },
+    {
+      "Id": 139684,
+      "Title": " Шумораи 52 - ёри длнўоз",
+      "FullUrl": "/torki/divan/f1/sh52"
+    },
+    {
+      "Id": 139685,
+      "Title": " Шумораи 53 - роҳати ҷон",
+      "FullUrl": "/torki/divan/f1/sh53"
+    },
+    {
+      "Id": 139686,
+      "Title": " Шумораи 54 - як ишора",
+      "FullUrl": "/torki/divan/f1/sh54"
+    },
+    {
+      "Id": 139687,
+      "Title": " Шумораи 55 - шӯри ишқ",
+      "FullUrl": "/torki/divan/f1/sh55"
+    },
+    {
+      "Id": 139688,
+      "Title": " Шумораи 56 - гавҳари ашк",
+      "FullUrl": "/torki/divan/f1/sh56"
+    },
+    {
+      "Id": 139689,
+      "Title": " Шумораи 57 - нишони ошиқӣ",
+      "FullUrl": "/torki/divan/f1/sh57"
+    },
+    {
+      "Id": 139690,
+      "Title": " Шумораи 58 - насими биҳишт",
+      "FullUrl": "/torki/divan/f1/sh58"
+    },
+    {
+      "Id": 139691,
+      "Title": " Шумораи 59 - боди сабо",
+      "FullUrl": "/torki/divan/f1/sh59"
+    },
+    {
+      "Id": 139692,
+      "Title": " Шумораи 60 - гавҳари шҳўор",
+      "FullUrl": "/torki/divan/f1/sh60"
+    },
+    {
+      "Id": 139693,
+      "Title": " Шумораи 61 - лавҳи дил",
+      "FullUrl": "/torki/divan/f1/sh61"
+    },
+    {
+      "Id": 139694,
+      "Title": " Шумораи 62 - муждаи васл",
+      "FullUrl": "/torki/divan/f1/sh62"
+    },
+    {
+      "Id": 139695,
+      "Title": " Шумораи 63 - қурси қамар",
+      "FullUrl": "/torki/divan/f1/sh63"
+    },
+    {
+      "Id": 139696,
+      "Title": " Шумораи 64 - оби ҷинат",
+      "FullUrl": "/torki/divan/f1/sh64"
+    },
+    {
+      "Id": 139697,
+      "Title": " Шумораи 65 - Тифли ашк",
+      "FullUrl": "/torki/divan/f1/sh65"
+    },
+    {
+      "Id": 139698,
+      "Title": " Шумораи 66 - мурғи мўсиқор",
+      "FullUrl": "/torki/divan/f1/sh66"
+    },
+    {
+      "Id": 139699,
+      "Title": " Шумораи 67 - минои ишқ",
+      "FullUrl": "/torki/divan/f1/sh67"
+    },
+    {
+      "Id": 139700,
+      "Title": " Шумораи 68 - роҳи наҷот",
+      "FullUrl": "/torki/divan/f1/sh68"
+    },
+    {
+      "Id": 139701,
+      "Title": " Шумораи 69 - панди ҳакӣмона",
+      "FullUrl": "/torki/divan/f1/sh69"
+    },
+    {
+      "Id": 139702,
+      "Title": " Шумораи 70 - роиҳаи машк",
+      "FullUrl": "/torki/divan/f1/sh70"
+    },
+    {
+      "Id": 139703,
+      "Title": " Шумораи 71 - муҳаррами роз",
+      "FullUrl": "/torki/divan/f1/sh71"
+    },
+    {
+      "Id": 139704,
+      "Title": " Шумораи 72 - қиблаи намо",
+      "FullUrl": "/torki/divan/f1/sh72"
+    },
+    {
+      "Id": 139705,
+      "Title": " Шумораи 73 - шаби ҳиҷрон",
+      "FullUrl": "/torki/divan/f1/sh73"
+    },
+    {
+      "Id": 139706,
+      "Title": " Шумораи 74 - пери Муғон",
+      "FullUrl": "/torki/divan/f1/sh74"
+    },
+    {
+      "Id": 139707,
+      "Title": " Шумораи 75 - гӯии саодат",
+      "FullUrl": "/torki/divan/f1/sh75"
+    },
+    {
+      "Id": 139708,
+      "Title": " Шумораи 76 - рухсати ҷулус",
+      "FullUrl": "/torki/divan/f1/sh76"
+    },
+    {
+      "Id": 139709,
+      "Title": " Шумораи 77 - саманди ноз",
+      "FullUrl": "/torki/divan/f1/sh77"
+    },
+    {
+      "Id": 139710,
+      "Title": " Шумораи 78 - ташхис",
+      "FullUrl": "/torki/divan/f1/sh78"
+    },
+    {
+      "Id": 139711,
+      "Title": " Шумораи 79 - роҳи ошиқӣ",
+      "FullUrl": "/torki/divan/f1/sh79"
+    },
+    {
+      "Id": 139712,
+      "Title": " Шумораи 80 - қиблаи абрӯ",
+      "FullUrl": "/torki/divan/f1/sh80"
+    },
+    {
+      "Id": 139713,
+      "Title": " Шумораи 81 - обшори боғ",
+      "FullUrl": "/torki/divan/f1/sh81"
+    },
+    {
+      "Id": 139714,
+      "Title": " Шумораи 82 - барқи оҳ",
+      "FullUrl": "/torki/divan/f1/sh82"
+    },
+    {
+      "Id": 139715,
+      "Title": " Шумораи 83 - рашки биҳишт",
+      "FullUrl": "/torki/divan/f1/sh83"
+    },
+    {
+      "Id": 139716,
+      "Title": " Шумораи 84 - шоми фироқ",
+      "FullUrl": "/torki/divan/f1/sh84"
+    },
+    {
+      "Id": 139717,
+      "Title": " Шумораи 85 - савдои ишқ",
+      "FullUrl": "/torki/divan/f1/sh85"
+    },
+    {
+      "Id": 139718,
+      "Title": " Шумораи 86 - бандаи ишқ",
+      "FullUrl": "/torki/divan/f1/sh86"
+    },
+    {
+      "Id": 139719,
+      "Title": " Шумораи 87 - ситораи афлок",
+      "FullUrl": "/torki/divan/f1/sh87"
+    },
+    {
+      "Id": 139720,
+      "Title": " Шумораи 88 - сафи мижгон",
+      "FullUrl": "/torki/divan/f1/sh88"
+    },
+    {
+      "Id": 139721,
+      "Title": " Шумораи 89 - бодаи гулранг",
+      "FullUrl": "/torki/divan/f1/sh89"
+    },
+    {
+      "Id": 139722,
+      "Title": " Шумораи 90 - субҳи висол",
+      "FullUrl": "/torki/divan/f1/sh90"
+    },
+    {
+      "Id": 139723,
+      "Title": " Шумораи 91 - киштии умед",
+      "FullUrl": "/torki/divan/f1/sh91"
+    },
+    {
+      "Id": 139724,
+      "Title": " Шумораи 92 - дарси ишқ",
+      "FullUrl": "/torki/divan/f1/sh92"
+    },
+    {
+      "Id": 139725,
+      "Title": " Шумораи 93 - ангушти намо",
+      "FullUrl": "/torki/divan/f1/sh93"
+    },
+    {
+      "Id": 139726,
+      "Title": " Шумораи 94 - дили танг",
+      "FullUrl": "/torki/divan/f1/sh94"
+    },
+    {
+      "Id": 139727,
+      "Title": " Шумораи 95 - иштиёқи рухи дӯст",
+      "FullUrl": "/torki/divan/f1/sh95"
+    },
+    {
+      "Id": 139728,
+      "Title": " Шумораи 96 -нигор сими андом",
+      "FullUrl": "/torki/divan/f1/sh96"
+    },
+    {
+      "Id": 139729,
+      "Title": " Шумораи 97 - файзи рӯҳи алқудс",
+      "FullUrl": "/torki/divan/f1/sh97"
+    },
+    {
+      "Id": 139730,
+      "Title": " Шумораи 98 - сад ҳазор чашм",
+      "FullUrl": "/torki/divan/f1/sh98"
+    },
+    {
+      "Id": 139731,
+      "Title": " Шумораи 99 - сӯзи таби ишқ",
+      "FullUrl": "/torki/divan/f1/sh99"
+    },
+    {
+      "Id": 139732,
+      "Title": " Шумораи 100 - ишқу ошиқӣ",
+      "FullUrl": "/torki/divan/f1/sh100"
+    },
+    {
+      "Id": 139733,
+      "Title": " Шумораи 101 - ниҳоли бахт",
+      "FullUrl": "/torki/divan/f1/sh101"
+    },
+    {
+      "Id": 139734,
+      "Title": " Шумораи 102 - рухи хубон",
+      "FullUrl": "/torki/divan/f1/sh102"
+    },
+    {
+      "Id": 139735,
+      "Title": " Шумораи 103 - чашмаи ҳайвон",
+      "FullUrl": "/torki/divan/f1/sh103"
+    },
+    {
+      "Id": 139736,
+      "Title": " Шумораи 104 - меҳри алӣ",
+      "FullUrl": "/torki/divan/f1/sh104"
+    },
+    {
+      "Id": 139737,
+      "Title": " Шумораи 105 - пайравии нафас",
+      "FullUrl": "/torki/divan/f1/sh105"
+    },
+    {
+      "Id": 139738,
+      "Title": " Шумораи 106 - ҳиммати Хизр",
+      "FullUrl": "/torki/divan/f1/sh106"
+    },
+    {
+      "Id": 139739,
+      "Title": " Шумораи 107 - куфрони неъмат",
+      "FullUrl": "/torki/divan/f1/sh107"
+    },
+    {
+      "Id": 139740,
+      "Title": " Шумораи 108 - зулфи анбарин",
+      "FullUrl": "/torki/divan/f1/sh108"
+    },
+    {
+      "Id": 139741,
+      "Title": " Шумораи 109 - мурғи саҳархез",
+      "FullUrl": "/torki/divan/f1/sh109"
+    },
+    {
+      "Id": 139742,
+      "Title": " Шумораи 110 - нофаи оҳӯ",
+      "FullUrl": "/torki/divan/f1/sh110"
+    },
+    {
+      "Id": 139743,
+      "Title": " Шумораи 111 - мақоми ошиқӣ",
+      "FullUrl": "/torki/divan/f1/sh111"
+    },
+    {
+      "Id": 139744,
+      "Title": " Шумораи 112 - ранги шақоӣқ",
+      "FullUrl": "/torki/divan/f1/sh112"
+    },
+    {
+      "Id": 139745,
+      "Title": " Шумораи 113 - фахри коинот",
+      "FullUrl": "/torki/divan/f1/sh113"
+    },
+    {
+      "Id": 139746,
+      "Title": " Шумораи 114 - барги гул",
+      "FullUrl": "/torki/divan/f1/sh114"
+    },
+    {
+      "Id": 139747,
+      "Title": " Шумораи 115 - сайди гирифтор",
+      "FullUrl": "/torki/divan/f1/sh115"
+    },
+    {
+      "Id": 139748,
+      "Title": " Шумораи 116 - ганҷи шоён",
+      "FullUrl": "/torki/divan/f1/sh116"
+    },
+    {
+      "Id": 139749,
+      "Title": " Шумораи 117 - сӯхтан дар ишқ",
+      "FullUrl": "/torki/divan/f1/sh117"
+    },
+    {
+      "Id": 139750,
+      "Title": " Шумораи 118 - гулбарг тар",
+      "FullUrl": "/torki/divan/f1/sh118"
+    },
+    {
+      "Id": 139751,
+      "Title": " Шумораи 119 - ошиқу мафтӯн",
+      "FullUrl": "/torki/divan/f1/sh119"
+    },
+    {
+      "Id": 139752,
+      "Title": " Шумораи 120 - рухи афрӯхта",
+      "FullUrl": "/torki/divan/f1/sh120"
+    },
+    {
+      "Id": 139753,
+      "Title": " Шумораи 121 - дару марҷон",
+      "FullUrl": "/torki/divan/f1/sh121"
+    },
+    {
+      "Id": 139754,
+      "Title": " Шумораи 122 - миси вуҷӯд",
+      "FullUrl": "/torki/divan/f1/sh122"
+    },
+    {
+      "Id": 139755,
+      "Title": " Шумораи 123 - ойӣнаи дил",
+      "FullUrl": "/torki/divan/f1/sh123"
+    },
+    {
+      "Id": 139756,
+      "Title": " Шумораи 124 - баҳоии бӯса",
+      "FullUrl": "/torki/divan/f1/sh124"
+    },
+    {
+      "Id": 139757,
+      "Title": " Шумораи 125 - шаби миъроҷ",
+      "FullUrl": "/torki/divan/f1/sh125"
+    },
+    {
+      "Id": 139758,
+      "Title": " Шумораи 126 - буии перҳан",
+      "FullUrl": "/torki/divan/f1/sh126"
+    },
+    {
+      "Id": 139759,
+      "Title": " Шумораи 127 - накҳати анбар",
+      "FullUrl": "/torki/divan/f1/sh127"
+    },
+    {
+      "Id": 139760,
+      "Title": " Шумораи 128 - қурси офтоб",
+      "FullUrl": "/torki/divan/f1/sh128"
+    },
+    {
+      "Id": 139761,
+      "Title": " Шумораи 129 - бодаи ишқ",
+      "FullUrl": "/torki/divan/f1/sh129"
+    },
+    {
+      "Id": 139762,
+      "Title": " Шумораи 130 - манзили ишқ",
+      "FullUrl": "/torki/divan/f1/sh130"
+    },
+    {
+      "Id": 139763,
+      "Title": " Шумораи 131 - биҳишти ҷаҳон",
+      "FullUrl": "/torki/divan/f1/sh131"
+    },
+    {
+      "Id": 139764,
+      "Title": " Шумораи 132 - буии машк",
+      "FullUrl": "/torki/divan/f1/sh132"
+    },
+    {
+      "Id": 139765,
+      "Title": " Шумораи 133 - оҳӯии дашти хутан",
+      "FullUrl": "/torki/divan/f1/sh133"
+    },
+    {
+      "Id": 139766,
+      "Title": " Шумораи 134 - дилбари париваш",
+      "FullUrl": "/torki/divan/f1/sh134"
+    },
+    {
+      "Id": 139767,
+      "Title": " Шумораи 135 - гулбуни раъное",
+      "FullUrl": "/torki/divan/f1/sh135"
+    },
+    {
+      "Id": 139768,
+      "Title": " Шумораи 136 - ахтари рухшанда",
+      "FullUrl": "/torki/divan/f1/sh136"
+    },
+    {
+      "Id": 139769,
+      "Title": " Шумораи 137 - хатои пӯш",
+      "FullUrl": "/torki/divan/f1/sh137"
+    }
+  ]
+}

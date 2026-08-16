@@ -1,0 +1,120 @@
+{
+  "Id": 727,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " асрорномаҳ",
+  "FullUrl": "/attar/asrarname",
+  "ChildCats": [
+    {
+      "Id": 774,
+      "Title": " Бахши аввал",
+      "FullUrl": "/attar/asrarname/abkhsh1"
+    },
+    {
+      "Id": 775,
+      "Title": " Бахши дувум",
+      "FullUrl": "/attar/asrarname/abkhsh2"
+    },
+    {
+      "Id": 776,
+      "Title": " Бахши сеюм",
+      "FullUrl": "/attar/asrarname/abkhsh3"
+    },
+    {
+      "Id": 777,
+      "Title": " Бахши чаҳорум",
+      "FullUrl": "/attar/asrarname/abkhsh4"
+    },
+    {
+      "Id": 778,
+      "Title": " Бахши панҷум",
+      "FullUrl": "/attar/asrarname/abkhsh5"
+    },
+    {
+      "Id": 779,
+      "Title": " Бахши шашум",
+      "FullUrl": "/attar/asrarname/abkhsh6"
+    },
+    {
+      "Id": 780,
+      "Title": " Бахши ҳафтум",
+      "FullUrl": "/attar/asrarname/abkhsh7"
+    },
+    {
+      "Id": 781,
+      "Title": " Бахши ҳаштум",
+      "FullUrl": "/attar/asrarname/abkhsh8"
+    },
+    {
+      "Id": 782,
+      "Title": " Бахши нуҳум",
+      "FullUrl": "/attar/asrarname/abkhsh9"
+    },
+    {
+      "Id": 783,
+      "Title": " Бахши даҳум",
+      "FullUrl": "/attar/asrarname/abkhsh10"
+    },
+    {
+      "Id": 784,
+      "Title": " Бахши ёздаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh11"
+    },
+    {
+      "Id": 785,
+      "Title": " Бахши давоздаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh12"
+    },
+    {
+      "Id": 786,
+      "Title": " Бахши сездаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh13"
+    },
+    {
+      "Id": 787,
+      "Title": " Бахши чаҳордаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh14"
+    },
+    {
+      "Id": 788,
+      "Title": " Бахши понздаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh15"
+    },
+    {
+      "Id": 789,
+      "Title": " Бахши шонздаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh16"
+    },
+    {
+      "Id": 790,
+      "Title": " Бахши ҳафдаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh17"
+    },
+    {
+      "Id": 791,
+      "Title": " Бахши ҳаждаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh18"
+    },
+    {
+      "Id": 792,
+      "Title": " Бахши нӯздаҳум",
+      "FullUrl": "/attar/asrarname/abkhsh19"
+    },
+    {
+      "Id": 793,
+      "Title": " Бахши бистум",
+      "FullUrl": "/attar/asrarname/abkhsh20"
+    },
+    {
+      "Id": 794,
+      "Title": " Бахши бист ва якум",
+      "FullUrl": "/attar/asrarname/abkhsh21"
+    },
+    {
+      "Id": 795,
+      "Title": " Бахши бисту дувум",
+      "FullUrl": "/attar/asrarname/abkhsh22"
+    }
+  ],
+  "Poems": []
+}

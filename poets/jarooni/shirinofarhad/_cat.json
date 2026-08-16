@@ -1,0 +1,495 @@
+{
+  "Id": 2627,
+  "PoetId": 133,
+  "ParentId": 2626,
+  "TajikTitle": " Ширину Фарҳод",
+  "FullUrl": "/jarooni/shirinofarhad",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 111258,
+      "Title": " Бахши 1 - ба номи худо",
+      "FullUrl": "/jarooni/shirinofarhad/sh1"
+    },
+    {
+      "Id": 111259,
+      "Title": " Бахши 2 - гуфтор дар тавҳид",
+      "FullUrl": "/jarooni/shirinofarhad/sh2"
+    },
+    {
+      "Id": 111260,
+      "Title": " Бахши 3 - гуфтор дар муноҷот",
+      "FullUrl": "/jarooni/shirinofarhad/sh3"
+    },
+    {
+      "Id": 111261,
+      "Title": " Бахши 4 - гуфтор дар наъти Сайиди алмрслини слии аллоҳи алайҳу силам",
+      "FullUrl": "/jarooni/shirinofarhad/sh4"
+    },
+    {
+      "Id": 111262,
+      "Title": " Бахши 5 - дар мадҳи султони албҳру албри слғршоаҳи доми малака",
+      "FullUrl": "/jarooni/shirinofarhad/sh5"
+    },
+    {
+      "Id": 111263,
+      "Title": " Бахши 6 - гуфтор дар сабаби назми китоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh6"
+    },
+    {
+      "Id": 111264,
+      "Title": " Бахши 7 - оғози достон",
+      "FullUrl": "/jarooni/shirinofarhad/sh7"
+    },
+    {
+      "Id": 111265,
+      "Title": " Бахши 8 - ҳикоят кардани шопӯр дар пеши хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh8"
+    },
+    {
+      "Id": 111266,
+      "Title": " Бахши 9 - рафтани шопӯр ба армн ба талаби ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh9"
+    },
+    {
+      "Id": 111267,
+      "Title": " Бахши 10 - расӣдани шопӯр ба дайру аҳволи ширин пурсидан",
+      "FullUrl": "/jarooni/shirinofarhad/sh10"
+    },
+    {
+      "Id": 111268,
+      "Title": " Бахши 11 - намӯдани шопӯри сӯрати хусрав ба ширини бори дувум",
+      "FullUrl": "/jarooni/shirinofarhad/sh11"
+    },
+    {
+      "Id": 111269,
+      "Title": " Бахши 12 - намӯдани шопӯри сӯрати хусрав ба ширини бори сеюм",
+      "FullUrl": "/jarooni/shirinofarhad/sh12"
+    },
+    {
+      "Id": 111270,
+      "Title": " Бахши 13 - намӯдани шопӯри худро ба ширину равонаи сохтан ӯро ба тарафи мдоин",
+      "FullUrl": "/jarooni/shirinofarhad/sh13"
+    },
+    {
+      "Id": 111271,
+      "Title": " Бахши 14 - рафтани ширини пеши маин бонӯу иҷозат хостан ба нахҷӣр ва рафтан ба мдоин",
+      "FullUrl": "/jarooni/shirinofarhad/sh14"
+    },
+    {
+      "Id": 111272,
+      "Title": " Бахши 15 - расӣдани хусрав ба чашмаи моҳ ва дидани ширинро дар чашма",
+      "FullUrl": "/jarooni/shirinofarhad/sh15"
+    },
+    {
+      "Id": 111273,
+      "Title": " Бахши 16 - расӣдани хусрав ба армн",
+      "FullUrl": "/jarooni/shirinofarhad/sh16"
+    },
+    {
+      "Id": 111274,
+      "Title": " Бахши 17 - қасри сохтани маи рӯйони хусрав барои ширину нишастани ширин дар қаср",
+      "FullUrl": "/jarooni/shirinofarhad/sh17"
+    },
+    {
+      "Id": 111275,
+      "Title": " Бахши 18 - сифати маҷлиси хусрав ва омадани шопӯр",
+      "FullUrl": "/jarooni/shirinofarhad/sh18"
+    },
+    {
+      "Id": 111276,
+      "Title": " Бахши 19 - сифати маҷлиси хусраву огоҳ шудан маин бонӯ аз ҳоли ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh19"
+    },
+    {
+      "Id": 111277,
+      "Title": " Бахши 20 - омадани шопӯр ба қасри ширину аҳволи хусрав бо ширини гуфтан",
+      "FullUrl": "/jarooni/shirinofarhad/sh20"
+    },
+    {
+      "Id": 111278,
+      "Title": " Бахши 21 - расӣдани хабари фӯти ҳурмуз ба хусрав ва рафтан ба мдоин",
+      "FullUrl": "/jarooni/shirinofarhad/sh21"
+    },
+    {
+      "Id": 111279,
+      "Title": " Бахши 22 - рафтани хусрав ба мдоину нишастан ба подшоҳӣ",
+      "FullUrl": "/jarooni/shirinofarhad/sh22"
+    },
+    {
+      "Id": 111280,
+      "Title": " Бахши 23 - бозоўрдни шопӯри ширинро ба армни пеши маин бонӯ",
+      "FullUrl": "/jarooni/shirinofarhad/sh23"
+    },
+    {
+      "Id": 111281,
+      "Title": " Бахши 24 - огоҳӣ ёфтан баҳроми чубина аз вафоти ҳурмузу берун омадан ӯ ба хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh24"
+    },
+    {
+      "Id": 111282,
+      "Title": " Бахши 25 - насиҳат кардан маин бонӯи ширинроу савганд додан ба хўиштндорӣ",
+      "FullUrl": "/jarooni/shirinofarhad/sh25"
+    },
+    {
+      "Id": 111283,
+      "Title": " Бахши 26 - гӯй бохтани хусраву ширин бо якдигар",
+      "FullUrl": "/jarooni/shirinofarhad/sh26"
+    },
+    {
+      "Id": 111284,
+      "Title": " Бахши 27 - гӯй бохтани хусраву ширини бори дувуму маҷлиси доштан",
+      "FullUrl": "/jarooni/shirinofarhad/sh27"
+    },
+    {
+      "Id": 111285,
+      "Title": " Бахши 28 - гуфтор дар хилвати нишастани хусрав бо ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh28"
+    },
+    {
+      "Id": 111286,
+      "Title": " Бахши 29 - ҷавоби гуфтани ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh29"
+    },
+    {
+      "Id": 111287,
+      "Title": " Бахши 30 - рафтани хусрав ба хашм аз пеши ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh30"
+    },
+    {
+      "Id": 111288,
+      "Title": " Бахши 31 - шабихуни бурдани хусрав бар баҳроми чубин ва зафар ёфтан хусрав бар ӯ",
+      "FullUrl": "/jarooni/shirinofarhad/sh31"
+    },
+    {
+      "Id": 111289,
+      "Title": " Бахши 32 - нишастани хусрав ба подшоҳии бори дувум",
+      "FullUrl": "/jarooni/shirinofarhad/sh32"
+    },
+    {
+      "Id": 111290,
+      "Title": " Бахши 33 - зорӣ кардани ширин дар ишқи хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh33"
+    },
+    {
+      "Id": 111291,
+      "Title": " Бахши 34 - насиҳат кардан маин бонӯи ширин ро",
+      "FullUrl": "/jarooni/shirinofarhad/sh34"
+    },
+    {
+      "Id": 111292,
+      "Title": " Бахши 35 - нишастани ширин ба подшоҳӣ ба ҷои маин бонӯ",
+      "FullUrl": "/jarooni/shirinofarhad/sh35"
+    },
+    {
+      "Id": 111293,
+      "Title": " Бахши 36 - хабари подшоҳии хусраву нишастан бар тахт ва расӣдани хабари марги баҳром",
+      "FullUrl": "/jarooni/shirinofarhad/sh36"
+    },
+    {
+      "Id": 111294,
+      "Title": " Бахши 37 - сифати борбад дар базми хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh37"
+    },
+    {
+      "Id": 111295,
+      "Title": " Бахши 38 - ҳикоят кардани хусрав бо Марям аз дарди ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh38"
+    },
+    {
+      "Id": 111296,
+      "Title": " Бахши 39 - рафтани шопӯри пеши ширину итоб кардани ширин ба ӯ",
+      "FullUrl": "/jarooni/shirinofarhad/sh39"
+    },
+    {
+      "Id": 111297,
+      "Title": " Бахши 40 - қиссаи Фарҳод",
+      "FullUrl": "/jarooni/shirinofarhad/sh40"
+    },
+    {
+      "Id": 111298,
+      "Title": " Бахши 41 - зорӣ кардани Фарҳод аз ишқи ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh41"
+    },
+    {
+      "Id": 111299,
+      "Title": " Бахши 42 - огоҳ шудани хусрав аз аҳволи Фарҳод",
+      "FullUrl": "/jarooni/shirinofarhad/sh42"
+    },
+    {
+      "Id": 111300,
+      "Title": " Бахши 43 - мунозира кардани хусрав бо Фарҳод",
+      "FullUrl": "/jarooni/shirinofarhad/sh43"
+    },
+    {
+      "Id": 111301,
+      "Title": " Бахши 44 - рафтани ширин ба кӯҳи бесутун ба дидани Фарҳоду сиқт шудани боргиш",
+      "FullUrl": "/jarooni/shirinofarhad/sh44"
+    },
+    {
+      "Id": 111302,
+      "Title": " Бахши 45 - гуфтор дар сабаби марги Фарҳод",
+      "FullUrl": "/jarooni/shirinofarhad/sh45"
+    },
+    {
+      "Id": 111303,
+      "Title": " Бахши 46 - номаи навиштани хусрав ба ширин ба таъзияти Фарҳод",
+      "FullUrl": "/jarooni/shirinofarhad/sh46"
+    },
+    {
+      "Id": 111304,
+      "Title": " Бахши 47 - номаи навиштани ширин ба хусрав ба таъзияти Марям",
+      "FullUrl": "/jarooni/shirinofarhad/sh47"
+    },
+    {
+      "Id": 111305,
+      "Title": " Бахши 48 - қиссаи шукри исфаҳонӣ",
+      "FullUrl": "/jarooni/shirinofarhad/sh48"
+    },
+    {
+      "Id": 111306,
+      "Title": " Бахши 49 - талаб кардани хусрави шопӯрро ва танҳо мондани ширину зории намӯдани рӯзу шаб",
+      "FullUrl": "/jarooni/shirinofarhad/sh49"
+    },
+    {
+      "Id": 111307,
+      "Title": " Бахши 50 - зорӣ кардани ширин дар субҳдаму иҷобати дуо",
+      "FullUrl": "/jarooni/shirinofarhad/sh50"
+    },
+    {
+      "Id": 111308,
+      "Title": " Бахши 51 - рафтани хусрав ба шикор ва рафтан аз шикор ба сӯии қасри ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh51"
+    },
+    {
+      "Id": 111309,
+      "Title": " Бахши 52 - рафтани хусрав ба пои қасри ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh52"
+    },
+    {
+      "Id": 111310,
+      "Title": " Бахши 53 - посух додани ширин , хусрав ро",
+      "FullUrl": "/jarooni/shirinofarhad/sh53"
+    },
+    {
+      "Id": 111311,
+      "Title": " Бахши 54 - посух додани хусрави ширин ро",
+      "FullUrl": "/jarooni/shirinofarhad/sh54"
+    },
+    {
+      "Id": 111312,
+      "Title": " Бахши 55 - посух додани ширини хусрав ро",
+      "FullUrl": "/jarooni/shirinofarhad/sh55"
+    },
+    {
+      "Id": 111313,
+      "Title": " Бахши 56 - посух додани хусрав , ширин ро",
+      "FullUrl": "/jarooni/shirinofarhad/sh56"
+    },
+    {
+      "Id": 111314,
+      "Title": " Бахши 57 - посух додани ширин , хусрав ро",
+      "FullUrl": "/jarooni/shirinofarhad/sh57"
+    },
+    {
+      "Id": 111315,
+      "Title": " Бахши 58 - ба хашм рафтани хусрав аз пеши ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh58"
+    },
+    {
+      "Id": 111316,
+      "Title": " Бахши 59 - пушаймон шудани ширин ва рафтани ақаби хусраву маҷлис ниҳодан",
+      "FullUrl": "/jarooni/shirinofarhad/sh59"
+    },
+    {
+      "Id": 111317,
+      "Title": " Бахши 60 - сифати маҷлиси хусраву гуфтани шопӯри аҳволи ширин дар парда",
+      "FullUrl": "/jarooni/shirinofarhad/sh60"
+    },
+    {
+      "Id": 111318,
+      "Title": " Бахши 61 - ғазали гуфтани бори бад аз забони хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh61"
+    },
+    {
+      "Id": 111319,
+      "Title": " Бахши 62 - ғазали гуфтани нкисо аз забони ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh62"
+    },
+    {
+      "Id": 111320,
+      "Title": " Бахши 63 - ғазали гуфтани борбад аз забони хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh63"
+    },
+    {
+      "Id": 111321,
+      "Title": " Бахши 64 - ғазали гуфтани нкисо аз забони ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh64"
+    },
+    {
+      "Id": 111322,
+      "Title": " Бахши 65 - ғазали гуфтани борбад аз забони хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh65"
+    },
+    {
+      "Id": 111323,
+      "Title": " Бахши 66 - ғазали гуфтани нкисо аз забони ширин",
+      "FullUrl": "/jarooni/shirinofarhad/sh66"
+    },
+    {
+      "Id": 111324,
+      "Title": " Бахши 67 - ғазали гуфтани борбад аз забони хусрав",
+      "FullUrl": "/jarooni/shirinofarhad/sh67"
+    },
+    {
+      "Id": 111325,
+      "Title": " Бахши 68 - савол",
+      "FullUrl": "/jarooni/shirinofarhad/sh68"
+    },
+    {
+      "Id": 111326,
+      "Title": " Бахши 69 - ҷавоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh69"
+    },
+    {
+      "Id": 111327,
+      "Title": " Бахши 70 - савол",
+      "FullUrl": "/jarooni/shirinofarhad/sh70"
+    },
+    {
+      "Id": 111328,
+      "Title": " Бахши 71 - ҷавоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh71"
+    },
+    {
+      "Id": 111329,
+      "Title": " Бахши 72 - савол",
+      "FullUrl": "/jarooni/shirinofarhad/sh72"
+    },
+    {
+      "Id": 111330,
+      "Title": " Бахши 73 - ҷавоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh73"
+    },
+    {
+      "Id": 111331,
+      "Title": " Бахши 74 - савол",
+      "FullUrl": "/jarooni/shirinofarhad/sh74"
+    },
+    {
+      "Id": 111332,
+      "Title": " Бахши 75 - ҷавоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh75"
+    },
+    {
+      "Id": 111333,
+      "Title": " Бахши 76 - савол",
+      "FullUrl": "/jarooni/shirinofarhad/sh76"
+    },
+    {
+      "Id": 111334,
+      "Title": " Бахши 77 - ҷавоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh77"
+    },
+    {
+      "Id": 111335,
+      "Title": " Бахши 78 - савол",
+      "FullUrl": "/jarooni/shirinofarhad/sh78"
+    },
+    {
+      "Id": 111336,
+      "Title": " Бахши 79 - ҷавоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh79"
+    },
+    {
+      "Id": 111337,
+      "Title": " Бахши 80 - савол",
+      "FullUrl": "/jarooni/shirinofarhad/sh80"
+    },
+    {
+      "Id": 111338,
+      "Title": " Бахши 81 - ҷавоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh81"
+    },
+    {
+      "Id": 111339,
+      "Title": " Бахши 82 - панд додани бузурги умеди ширин ро",
+      "FullUrl": "/jarooni/shirinofarhad/sh82"
+    },
+    {
+      "Id": 111340,
+      "Title": " Бахши 83 - панди аввал",
+      "FullUrl": "/jarooni/shirinofarhad/sh83"
+    },
+    {
+      "Id": 111341,
+      "Title": " Бахши 84 - ҳикоят",
+      "FullUrl": "/jarooni/shirinofarhad/sh84"
+    },
+    {
+      "Id": 111342,
+      "Title": " Бахши 85 - панди дувум",
+      "FullUrl": "/jarooni/shirinofarhad/sh85"
+    },
+    {
+      "Id": 111343,
+      "Title": " Бахши 86 - панди сеюм",
+      "FullUrl": "/jarooni/shirinofarhad/sh86"
+    },
+    {
+      "Id": 111344,
+      "Title": " Бахши 87 - панди чаҳорум",
+      "FullUrl": "/jarooni/shirinofarhad/sh87"
+    },
+    {
+      "Id": 111345,
+      "Title": " Бахши 88 - панди панҷум",
+      "FullUrl": "/jarooni/shirinofarhad/sh88"
+    },
+    {
+      "Id": 111346,
+      "Title": " Бахши 89 - панди шашум",
+      "FullUrl": "/jarooni/shirinofarhad/sh89"
+    },
+    {
+      "Id": 111347,
+      "Title": " Бахши 90 - панди ҳафтум",
+      "FullUrl": "/jarooni/shirinofarhad/sh90"
+    },
+    {
+      "Id": 111348,
+      "Title": " Бахши 91 - панди ҳаштум",
+      "FullUrl": "/jarooni/shirinofarhad/sh91"
+    },
+    {
+      "Id": 111349,
+      "Title": " Бахши 92 - панди нуҳум",
+      "FullUrl": "/jarooni/shirinofarhad/sh92"
+    },
+    {
+      "Id": 111350,
+      "Title": " Бахши 93 - панди даҳум",
+      "FullUrl": "/jarooni/shirinofarhad/sh93"
+    },
+    {
+      "Id": 111351,
+      "Title": " Бахши 94 - танбеҳ",
+      "FullUrl": "/jarooni/shirinofarhad/sh94"
+    },
+    {
+      "Id": 111352,
+      "Title": " Бахши 95 - номаи навиштани пайғамбари слии аллоҳи алайҳу силам ба парвиз",
+      "FullUrl": "/jarooni/shirinofarhad/sh95"
+    },
+    {
+      "Id": 111353,
+      "Title": " Бахши 96 - дар насиҳати фарзанди худ шамси аддӣни Муҳамади тол умра гуфта шуда",
+      "FullUrl": "/jarooni/shirinofarhad/sh96"
+    },
+    {
+      "Id": 111354,
+      "Title": " Бахши 97 - гуфтор дар хотамати китоб",
+      "FullUrl": "/jarooni/shirinofarhad/sh97"
+    }
+  ]
+}

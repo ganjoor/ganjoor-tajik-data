@@ -1,0 +1,150 @@
+{
+  "Id": 2393,
+  "PoetId": 101,
+  "ParentId": 2389,
+  "TajikTitle": " Боби сеюм",
+  "FullUrl": "/osmani/qushayriyya/bab3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91754,
+      "Title": " Бахши 1 - боби сеюм дар тафсири алфозӣ кӣ миёни ин тайифа раваду ончӣ аз он мушкил буд",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh1"
+    },
+    {
+      "Id": 91755,
+      "Title": " Бахши 2 - вақт",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh2"
+    },
+    {
+      "Id": 91756,
+      "Title": " Бахши 3 - мақом",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh3"
+    },
+    {
+      "Id": 91757,
+      "Title": " Бахши 4 - ҳол",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh4"
+    },
+    {
+      "Id": 91758,
+      "Title": " Бахши 5 - қабзу баст",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh5"
+    },
+    {
+      "Id": 91759,
+      "Title": " Бахши 6 - ҳайбату инс",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh6"
+    },
+    {
+      "Id": 91760,
+      "Title": " Бахши 7 - тўоҷду ваҷду вуҷӯд",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh7"
+    },
+    {
+      "Id": 91761,
+      "Title": " Бахши 8 - ҷамъу тафриқа",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh8"
+    },
+    {
+      "Id": 91762,
+      "Title": " Бахши 9 - фаноу бақо",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh9"
+    },
+    {
+      "Id": 91763,
+      "Title": " Бахши 10 - ғайбату ҳузур",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh10"
+    },
+    {
+      "Id": 91764,
+      "Title": " Бахши 11 - сҳўу скр",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh11"
+    },
+    {
+      "Id": 91765,
+      "Title": " Бахши 12 - завқу шурб",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh12"
+    },
+    {
+      "Id": 91766,
+      "Title": " Бахши 13 - маҳву исбот",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh13"
+    },
+    {
+      "Id": 91767,
+      "Title": " Бахши 14 - стару таҷаллӣ",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh14"
+    },
+    {
+      "Id": 91768,
+      "Title": " Бахши 15 - мҳозраҳу мукошифау мушоҳида",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh15"
+    },
+    {
+      "Id": 91769,
+      "Title": " Бахши 16 - лўоӣҳу тўолъу лўомъ",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh16"
+    },
+    {
+      "Id": 91770,
+      "Title": " Бахши 17 - бўодаҳу ҳуҷум",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh17"
+    },
+    {
+      "Id": 91771,
+      "Title": " Бахши 18 - тлўину тамкин",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh18"
+    },
+    {
+      "Id": 91772,
+      "Title": " Бахши 19 - қурбу баъд",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh19"
+    },
+    {
+      "Id": 91773,
+      "Title": " Бахши 20 - шариъату ҳақиқат",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh20"
+    },
+    {
+      "Id": 91774,
+      "Title": " Бахши 21 - нафас",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh21"
+    },
+    {
+      "Id": 91775,
+      "Title": " Бахши 22 - хавотир",
+      "FullUrl": "/osmani/qushayriyya/bab3/sh22"
+    },
+    {
+      "Id": 91776,
+      "Title": " Бахши 23 - илми алиқину айни алиқину ҳақи алиқин",
+      "FullUrl": "/osmani/qushayriyya/bab-svm/sh23"
+    },
+    {
+      "Id": 91777,
+      "Title": " Бахши 24 - воридот",
+      "FullUrl": "/osmani/qushayriyya/bab-svm/sh24"
+    },
+    {
+      "Id": 91778,
+      "Title": " Бахши 25 - шоҳид",
+      "FullUrl": "/osmani/qushayriyya/bab-svm/sh25"
+    },
+    {
+      "Id": 91779,
+      "Title": " Бахши 26 - нафас",
+      "FullUrl": "/osmani/qushayriyya/bab-svm/sh26"
+    },
+    {
+      "Id": 91780,
+      "Title": " Бахши 27 - рӯҳ",
+      "FullUrl": "/osmani/qushayriyya/bab-svm/sh27"
+    },
+    {
+      "Id": 91781,
+      "Title": " Бахши 28 - сар",
+      "FullUrl": "/osmani/qushayriyya/bab-svm/sh28"
+    }
+  ]
+}

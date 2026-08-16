@@ -1,0 +1,24 @@
+{
+  "Id": 2396,
+  "PoetId": 102,
+  "TajikTitle": " Наҷми аддӣни розӣ",
+  "FullUrl": "/daye",
+  "ChildCats": [
+    {
+      "Id": 2397,
+      "Title": " Мирсоди алъбоди ман алмбдأи илои алмъод",
+      "FullUrl": "/daye/mersadolebad"
+    },
+    {
+      "Id": 2404,
+      "Title": " Рисолаи ишқу ақл ( меъёри алсдқи фии мисдоқи алъшқ )",
+      "FullUrl": "/daye/eshgh-o-aghl"
+    },
+    {
+      "Id": 2584,
+      "Title": " Маҷмӯъаи ашъор",
+      "FullUrl": "/daye/divan"
+    }
+  ],
+  "Poems": []
+}

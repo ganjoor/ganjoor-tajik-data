@@ -1,0 +1,14 @@
+{
+  "Id": 2048,
+  "PoetId": 66,
+  "TajikTitle": " Съдолдини вроўинӣ",
+  "FullUrl": "/varavini",
+  "ChildCats": [
+    {
+      "Id": 2049,
+      "Title": " Марзбони нома",
+      "FullUrl": "/varavini/marzbanname"
+    }
+  ],
+  "Poems": []
+}

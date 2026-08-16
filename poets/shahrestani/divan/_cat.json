@@ -1,0 +1,20 @@
+{
+  "Id": 2610,
+  "PoetId": 130,
+  "ParentId": 2609,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/shahrestani/divan",
+  "ChildCats": [
+    {
+      "Id": 2611,
+      "Title": " ғазалиёт",
+      "FullUrl": "/shahrestani/divan/ghazal"
+    },
+    {
+      "Id": 2612,
+      "Title": " Ғазалиёти нотамом",
+      "FullUrl": "/shahrestani/divan/natamam"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 299,
+  "PoetId": 25,
+  "ParentId": 295,
+  "TajikTitle": " мтоибот",
+  "FullUrl": "/hatef/divan-hatef/motayebat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 20383,
+      "Title": " Шумораи 1",
+      "FullUrl": "/hatef/divan-hatef/motayebat/sh1"
+    },
+    {
+      "Id": 20384,
+      "Title": " Шумораи 2",
+      "FullUrl": "/hatef/divan-hatef/motayebat/sh2"
+    }
+  ]
+}

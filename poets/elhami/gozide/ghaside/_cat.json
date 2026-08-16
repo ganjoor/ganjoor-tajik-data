@@ -1,0 +1,80 @@
+{
+  "Id": 2813,
+  "PoetId": 155,
+  "ParentId": 2811,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/elhami/gozide/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 122465,
+      "Title": " Шумораи 1",
+      "FullUrl": "/elhami/gozide/ghaside/sh1"
+    },
+    {
+      "Id": 122466,
+      "Title": " Шумораи 2",
+      "FullUrl": "/elhami/gozide/ghaside/sh2"
+    },
+    {
+      "Id": 122467,
+      "Title": " Шумораи 3",
+      "FullUrl": "/elhami/gozide/ghaside/sh3"
+    },
+    {
+      "Id": 122468,
+      "Title": " Шумораи 4 - дар мадҳи мирзои ҳасан хон гуяд",
+      "FullUrl": "/elhami/gozide/ghaside/sh4"
+    },
+    {
+      "Id": 122469,
+      "Title": " Шумораи 5 - дар таҳнияти ид ғадир гуяд",
+      "FullUrl": "/elhami/gozide/ghaside/sh5"
+    },
+    {
+      "Id": 122470,
+      "Title": " Шумораи 6 - дар мадҳи ҷаноби эмоми ҳасани алайҳ ассалом гуяд",
+      "FullUrl": "/elhami/gozide/ghaside/sh6"
+    },
+    {
+      "Id": 122471,
+      "Title": " Шумораи 7 - дар мавлуди ҳазрати ҳуҷҷату таҳнияти халъати ҳисом ассалтана гуяд",
+      "FullUrl": "/elhami/gozide/ghaside/sh7"
+    },
+    {
+      "Id": 122472,
+      "Title": " Шумораи 8 - дар ситоиши шоҳзодаи ҳисом ассалтана гуяд",
+      "FullUrl": "/elhami/gozide/ghaside/sh8"
+    },
+    {
+      "Id": 122473,
+      "Title": " Шумораи 9",
+      "FullUrl": "/elhami/gozide/ghaside/sh9"
+    },
+    {
+      "Id": 122474,
+      "Title": " Шумораи 10 - дар мадҳи ҳазрати эмом сомин гуяд",
+      "FullUrl": "/elhami/gozide/ghaside/sh10"
+    },
+    {
+      "Id": 122475,
+      "Title": " Шумораи 11 - вела фии алмдҳ",
+      "FullUrl": "/elhami/gozide/ghaside/sh11"
+    },
+    {
+      "Id": 122476,
+      "Title": " Шумораи 12 - фии тҳниаҳи мавлуди алслтони хулди аллоҳи малака",
+      "FullUrl": "/elhami/gozide/ghaside/sh12"
+    },
+    {
+      "Id": 122477,
+      "Title": " Шумораи 13 - дар мадҳи мирзои ҳасани хони нойиб алҳкўмаҳ гуяд",
+      "FullUrl": "/elhami/gozide/ghaside/sh13"
+    },
+    {
+      "Id": 122478,
+      "Title": " Шумораи 14 - вела дар мадҳи эмоми асри аҷҷали аллоҳи фараҷа",
+      "FullUrl": "/elhami/gozide/ghaside/sh14"
+    }
+  ]
+}

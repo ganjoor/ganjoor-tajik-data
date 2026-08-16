@@ -1,0 +1,55 @@
+{
+  "Id": 2425,
+  "PoetId": 106,
+  "ParentId": 2424,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/ebneyamin/divan",
+  "ChildCats": [
+    {
+      "Id": 2426,
+      "Title": " қасоид",
+      "FullUrl": "/ebneyamin/divan/ghaside"
+    },
+    {
+      "Id": 2427,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ebneyamin/divan/ghazal"
+    },
+    {
+      "Id": 2428,
+      "Title": " қатаъот",
+      "FullUrl": "/ebneyamin/divan/ghete"
+    },
+    {
+      "Id": 2429,
+      "Title": " таркибот",
+      "FullUrl": "/ebneyamin/divan/tarkib"
+    },
+    {
+      "Id": 2430,
+      "Title": " маснавӣот",
+      "FullUrl": "/ebneyamin/divan/masnavi"
+    },
+    {
+      "Id": 2431,
+      "Title": " рубоиёт",
+      "FullUrl": "/ebneyamin/divan/robaee"
+    },
+    {
+      "Id": 2432,
+      "Title": " Модаи таърих ҳо",
+      "FullUrl": "/ebneyamin/divan/tarikh"
+    },
+    {
+      "Id": 2433,
+      "Title": " мъмёт",
+      "FullUrl": "/ebneyamin/divan/moammiyat"
+    },
+    {
+      "Id": 2434,
+      "Title": " Ашъори арабӣ",
+      "FullUrl": "/ebneyamin/divan/arabi"
+    }
+  ],
+  "Poems": []
+}

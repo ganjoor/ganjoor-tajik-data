@@ -1,0 +1,70 @@
+{
+  "Id": 47,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Разми Ковӯс бо шоҳи ҳомоўрон",
+  "FullUrl": "/ferdousi/shahname/hamavaran",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1447,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh1"
+    },
+    {
+      "Id": 1448,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh2"
+    },
+    {
+      "Id": 1449,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh3"
+    },
+    {
+      "Id": 1450,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh4"
+    },
+    {
+      "Id": 1451,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh5"
+    },
+    {
+      "Id": 1452,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh6"
+    },
+    {
+      "Id": 1453,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh7"
+    },
+    {
+      "Id": 1454,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh8"
+    },
+    {
+      "Id": 1455,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh9"
+    },
+    {
+      "Id": 1456,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh10"
+    },
+    {
+      "Id": 1457,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh11"
+    },
+    {
+      "Id": 1458,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/hamavaran/sh12"
+    }
+  ]
+}

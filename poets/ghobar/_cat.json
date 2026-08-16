@@ -1,0 +1,24 @@
+{
+  "Id": 2193,
+  "PoetId": 77,
+  "TajikTitle": " Ғубори ҳамадонӣ",
+  "FullUrl": "/ghobar",
+  "ChildCats": [
+    {
+      "Id": 2194,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ghobar/ghazal-gh"
+    },
+    {
+      "Id": 2195,
+      "Title": " Дубайтӣ ҳо",
+      "FullUrl": "/ghobar/2beyti-gh"
+    },
+    {
+      "Id": 2196,
+      "Title": " муфрадот",
+      "FullUrl": "/ghobar/mof-gh"
+    }
+  ],
+  "Poems": []
+}

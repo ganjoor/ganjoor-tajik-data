@@ -1,0 +1,35 @@
+{
+  "Id": 3141,
+  "PoetId": 189,
+  "ParentId": 3140,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/torki/divan",
+  "ChildCats": [
+    {
+      "Id": 3142,
+      "Title": " Фасли аввал - латифаи нигорӣ ҳо",
+      "FullUrl": "/torki/divan/f1"
+    },
+    {
+      "Id": 3143,
+      "Title": " Фасли дувум - мадеҳаи сарое ҳо",
+      "FullUrl": "/torki/divan/f2"
+    },
+    {
+      "Id": 3144,
+      "Title": " Фасли сеюм - сӯгворӣ ҳо",
+      "FullUrl": "/torki/divan/f3"
+    },
+    {
+      "Id": 3145,
+      "Title": " Фасли чаҳорум - таркиби бандҳо",
+      "FullUrl": "/torki/divan/f4"
+    },
+    {
+      "Id": 3146,
+      "Title": " Фасли панҷум - қитъаҳо ва так байтӣ ҳо",
+      "FullUrl": "/torki/divan/f5"
+    }
+  ],
+  "Poems": []
+}

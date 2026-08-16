@@ -1,0 +1,19 @@
+{
+  "Id": 3151,
+  "PoetId": 191,
+  "TajikTitle": " нўрълишоаҳ",
+  "FullUrl": "/noorali",
+  "ChildCats": [
+    {
+      "Id": 3152,
+      "Title": " Девони ашъор",
+      "FullUrl": "/noorali/divan"
+    },
+    {
+      "Id": 3157,
+      "Title": " Ҷомеъи алосрор",
+      "FullUrl": "/noorali/jame"
+    }
+  ],
+  "Poems": []
+}

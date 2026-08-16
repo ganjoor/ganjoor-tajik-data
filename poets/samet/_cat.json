@@ -1,0 +1,74 @@
+{
+  "Id": 2098,
+  "PoetId": 74,
+  "TajikTitle": " Сомити бурӯҷирдӣ",
+  "FullUrl": "/samet",
+  "ChildCats": [
+    {
+      "Id": 2099,
+      "Title": " Ифтитоҳи риёзи алшҳодаҳ ( девони сомит )",
+      "FullUrl": "/samet/eftetah"
+    },
+    {
+      "Id": 2100,
+      "Title": " қасоид",
+      "FullUrl": "/samet/ghasayedsmt"
+    },
+    {
+      "Id": 2101,
+      "Title": " ғазалиёт",
+      "FullUrl": "/samet/ghazalsmt"
+    },
+    {
+      "Id": 2102,
+      "Title": " Китоби алрўоёту алмсоӣб",
+      "FullUrl": "/samet/revayat-val-masaeb"
+    },
+    {
+      "Id": 2103,
+      "Title": " Китоби алмросӣу алмсоӣб",
+      "FullUrl": "/samet/marasi-val-masaeb"
+    },
+    {
+      "Id": 2104,
+      "Title": " Ашъори мусӣбат",
+      "FullUrl": "/samet/ashaar-e-mosibat"
+    },
+    {
+      "Id": 2105,
+      "Title": " Китоби алтзмину алмсоӣб",
+      "FullUrl": "/samet/tazmin-val-masaeb"
+    },
+    {
+      "Id": 2106,
+      "Title": " Китоби алнсоиҳу алтнбиаҳ",
+      "FullUrl": "/samet/nasaye-vat-tanbih"
+    },
+    {
+      "Id": 2107,
+      "Title": " Китоби алқтъоту алнсоиҳ",
+      "FullUrl": "/samet/ghataat-va-nasayeh"
+    },
+    {
+      "Id": 2108,
+      "Title": " Китоби алмноҷот бо қозии алҳоҷот",
+      "FullUrl": "/samet/monajat-ba-ghaziyolhajat"
+    },
+    {
+      "Id": 2109,
+      "Title": " Китоби алмўоду алторих",
+      "FullUrl": "/samet/mavad-vat-tarikh"
+    },
+    {
+      "Id": 2110,
+      "Title": " Китоби навҳаҳои синаи занӣ ( ба ақсоми мухталифа ва лаҳнҳои мутанаввиъу махсӯса )",
+      "FullUrl": "/samet/nowhe"
+    },
+    {
+      "Id": 2111,
+      "Title": " Мухтасарӣ аз ашъори аФсҳи алшъроء ( мирзои ҳоҷиби бурӯҷирдӣ )",
+      "FullUrl": "/samet/hajeb-boroojerdi"
+    }
+  ],
+  "Poems": []
+}

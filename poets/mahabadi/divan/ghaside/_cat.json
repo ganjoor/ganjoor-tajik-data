@@ -1,0 +1,40 @@
+{
+  "Id": 3014,
+  "PoetId": 175,
+  "ParentId": 3012,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/mahabadi/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131854,
+      "Title": " Шумораи 1",
+      "FullUrl": "/mahabadi/divan/ghaside/sh1"
+    },
+    {
+      "Id": 131855,
+      "Title": " Шумораи 2",
+      "FullUrl": "/mahabadi/divan/ghaside/sh2"
+    },
+    {
+      "Id": 131856,
+      "Title": " Шумораи 3",
+      "FullUrl": "/mahabadi/divan/ghaside/sh3"
+    },
+    {
+      "Id": 131857,
+      "Title": " Шумораи 4",
+      "FullUrl": "/mahabadi/divan/ghaside/sh4"
+    },
+    {
+      "Id": 131858,
+      "Title": " Шумораи 5",
+      "FullUrl": "/mahabadi/divan/ghaside/sh5"
+    },
+    {
+      "Id": 131859,
+      "Title": " Шумораи 6",
+      "FullUrl": "/mahabadi/divan/ghaside/sh6"
+    }
+  ]
+}

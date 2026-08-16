@@ -1,0 +1,20 @@
+{
+  "Id": 1709,
+  "PoetId": 49,
+  "ParentId": 1690,
+  "TajikTitle": " Хотимаи мутарҷим",
+  "FullUrl": "/monshi/kelile-demni/khtmonshi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45265,
+      "Title": " Бахши 1",
+      "FullUrl": "/monshi/kelile-demni/khtmonshi/sh1"
+    },
+    {
+      "Id": 45266,
+      "Title": " Бахши 2",
+      "FullUrl": "/monshi/kelile-demni/khtmonshi/sh2"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Id": 1885,
+  "PoetId": 58,
+  "ParentId": 1882,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/vatvat/tarkv",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 65314,
+      "Title": " Шумораи 1 - дар мадҳи малики атсз",
+      "FullUrl": "/vatvat/tarkv/sh1"
+    },
+    {
+      "Id": 65315,
+      "Title": " Шумораи 2 - низ дар мадҳи малик атсз гуяд",
+      "FullUrl": "/vatvat/tarkv/sh2"
+    },
+    {
+      "Id": 65316,
+      "Title": " Шумораи 3 - ҳам дар мадҳ атсз гуяд",
+      "FullUrl": "/vatvat/tarkv/sh3"
+    },
+    {
+      "Id": 65317,
+      "Title": " Шумораи 4 - ҳам дар мадҳи атсз",
+      "FullUrl": "/vatvat/tarkv/sh4"
+    },
+    {
+      "Id": 65318,
+      "Title": " Шумораи 5 - низ дар ситоиши атсзи хоразми шоҳ",
+      "FullUrl": "/vatvat/tarkv/sh5"
+    }
+  ]
+}

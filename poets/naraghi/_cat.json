@@ -1,0 +1,24 @@
+{
+  "Id": 2617,
+  "PoetId": 132,
+  "TajikTitle": " Муллои Аҳмади нароқӣ",
+  "FullUrl": "/naraghi",
+  "ChildCats": [
+    {
+      "Id": 2618,
+      "Title": " Маснавии тоқдис",
+      "FullUrl": "/naraghi/taghdis"
+    },
+    {
+      "Id": 2619,
+      "Title": " Девони ашъор",
+      "FullUrl": "/naraghi/divan"
+    },
+    {
+      "Id": 2621,
+      "Title": " Миъроҷи алсъодаҳ",
+      "FullUrl": "/naraghi/meraj"
+    }
+  ],
+  "Poems": []
+}

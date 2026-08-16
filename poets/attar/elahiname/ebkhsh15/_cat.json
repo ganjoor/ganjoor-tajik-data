@@ -1,0 +1,80 @@
+{
+  "Id": 764,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши понздаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh15",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33434,
+      "Title": " Алмқолаҳи алхомси ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh1"
+    },
+    {
+      "Id": 33435,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh2"
+    },
+    {
+      "Id": 33436,
+      "Title": " ( 1 ) ҳикояти султони Маҳмӯд дар шикор кардан",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh3"
+    },
+    {
+      "Id": 33437,
+      "Title": " ( 2 ) ҳикояти шайху мурғ ҳамЭй",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh4"
+    },
+    {
+      "Id": 33438,
+      "Title": " ( 3 ) ҳикояти Муҳамади Ғаззолӣ бо султони санҷар",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh5"
+    },
+    {
+      "Id": 33439,
+      "Title": " ( 4 ) ҳикояти султони Маҳмӯд бо он мард ки ҳамном ӯ буд",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh6"
+    },
+    {
+      "Id": 33440,
+      "Title": " ( 5 ) ҳикояти султони Маҳмӯду гозр",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh7"
+    },
+    {
+      "Id": 33441,
+      "Title": " ( 6 ) ҳикояти ҳаким бо зулқарнайн",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh8"
+    },
+    {
+      "Id": 33442,
+      "Title": " ( 7 ) ҳикояти подшоҳу ангуштарӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh9"
+    },
+    {
+      "Id": 33443,
+      "Title": " ( 8 ) ҳикояти иброҳӣми адҳам бо Хизри алайҳи ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh10"
+    },
+    {
+      "Id": 33444,
+      "Title": " ( 9 ) ҳикояти Маҳмӯд бо дарвеш бар сари роҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh11"
+    },
+    {
+      "Id": 33445,
+      "Title": " ( 10 ) ҳикояти санҷар ки пеши рукни аддӣн акоФ рафт",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh12"
+    },
+    {
+      "Id": 33446,
+      "Title": " ( 11 ) ҳикояти он мард ки сраҳ дар миён дрмнаҳ ёфт",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh13"
+    },
+    {
+      "Id": 33447,
+      "Title": " ( 12 ) ҳикояти султони Маҳмӯд бо перзан",
+      "FullUrl": "/attar/elahiname/ebkhsh15/sh14"
+    }
+  ]
+}

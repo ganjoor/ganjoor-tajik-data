@@ -1,0 +1,180 @@
+{
+  "Id": 2086,
+  "PoetId": 71,
+  "ParentId": 2082,
+  "TajikTitle": " Маснавӣ ҳо",
+  "FullUrl": "/ghodsi/masnavigm",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 75193,
+      "Title": " Шумораи 1 - дебочаи ҷлолои таботабойӣ бар мснўётӣ ки кулему қудсӣ дар таърифи Кашмӣр сурӯда анд",
+      "FullUrl": "/ghodsi/masnavigm/sh1"
+    },
+    {
+      "Id": 75194,
+      "Title": " Шумораи 2 - ҳамду наът",
+      "FullUrl": "/ghodsi/masnavigm/sh2"
+    },
+    {
+      "Id": 75195,
+      "Title": " Шумораи 3 - таърифи малики Кашмӣру обу ҳавои он",
+      "FullUrl": "/ghodsi/masnavigm/sh3"
+    },
+    {
+      "Id": 75196,
+      "Title": " Шумораи 4 - таърифи боғу баҳору сарсабзии Кашмӣр",
+      "FullUrl": "/ghodsi/masnavigm/sh4"
+    },
+    {
+      "Id": 75197,
+      "Title": " Шумораи 5 - мушкилоти роҳи Кашмӣру кӯҳи пирпнҷол",
+      "FullUrl": "/ghodsi/masnavigm/sh5"
+    },
+    {
+      "Id": 75198,
+      "Title": " Шумораи 6 - бозомадан ба таърифи Кашмӣр",
+      "FullUrl": "/ghodsi/masnavigm/sh6"
+    },
+    {
+      "Id": 75199,
+      "Title": " Шумораи 7 - авсофи дилрабоеи боғи фараҳи бахш",
+      "FullUrl": "/ghodsi/masnavigm/sh7"
+    },
+    {
+      "Id": 75200,
+      "Title": " Шумораи 8 - таърифи боғи файзи бахш",
+      "FullUrl": "/ghodsi/masnavigm/sh8"
+    },
+    {
+      "Id": 75201,
+      "Title": " Шумораи 9 - авсофи боғи шоҳзода",
+      "FullUrl": "/ghodsi/masnavigm/sh9"
+    },
+    {
+      "Id": 75202,
+      "Title": " Шумораи 10 - авсофи боғи нишот",
+      "FullUrl": "/ghodsi/masnavigm/sh10"
+    },
+    {
+      "Id": 75203,
+      "Title": " Шумораи 11 - таърифи боғи ҷаҳони оро",
+      "FullUrl": "/ghodsi/masnavigm/sh11"
+    },
+    {
+      "Id": 75204,
+      "Title": " Шумораи 12 - таърифи боғи содиқи обод",
+      "FullUrl": "/ghodsi/masnavigm/sh12"
+    },
+    {
+      "Id": 75205,
+      "Title": " Шумораи 13 - дар тавсифи боғи илоҳӣ",
+      "FullUrl": "/ghodsi/masnavigm/sh13"
+    },
+    {
+      "Id": 75206,
+      "Title": " Шумораи 14 - таърифи нўрбоғ",
+      "FullUrl": "/ghodsi/masnavigm/sh14"
+    },
+    {
+      "Id": 75207,
+      "Title": " Шумораи 15 - дар таърифи боғи бҳроро бар лаби дарё",
+      "FullUrl": "/ghodsi/masnavigm/sh15"
+    },
+    {
+      "Id": 75208,
+      "Title": " Шумораи 16 - търбФи толоби сФопўр",
+      "FullUrl": "/ghodsi/masnavigm/sh16"
+    },
+    {
+      "Id": 75209,
+      "Title": " Шумораи 17 - таърифи вуруди шоҳҷҳон ба Кашмӣр",
+      "FullUrl": "/ghodsi/masnavigm/sh17"
+    },
+    {
+      "Id": 75210,
+      "Title": " Шумораи 18 - таърифи чашмаи ачўл",
+      "FullUrl": "/ghodsi/masnavigm/sh18"
+    },
+    {
+      "Id": 75211,
+      "Title": " Шумораи 19 - таърифи боғи бегами обод",
+      "FullUrl": "/ghodsi/masnavigm/sh19"
+    },
+    {
+      "Id": 75212,
+      "Title": " Шумораи 20 - таърифи боғи осифи обод",
+      "FullUrl": "/ghodsi/masnavigm/sh20"
+    },
+    {
+      "Id": 75213,
+      "Title": " Шумораи 21 - таърифи чашмаи врнок",
+      "FullUrl": "/ghodsi/masnavigm/sh21"
+    },
+    {
+      "Id": 75214,
+      "Title": " Шумораи 22 - садои сурӯш барои сногстрии чамани Кашмӣр",
+      "FullUrl": "/ghodsi/masnavigm/sh22"
+    },
+    {
+      "Id": 75215,
+      "Title": " Шумораи 23 - дар таърифи пирпнҷол",
+      "FullUrl": "/ghodsi/masnavigm/sh23"
+    },
+    {
+      "Id": 75216,
+      "Title": " Шумораи 24 - мадҳи шоҳҷҳону поёни калом",
+      "FullUrl": "/ghodsi/masnavigm/sh24"
+    },
+    {
+      "Id": 75217,
+      "Title": " Шумораи 25 - дар тавсифи боғи ҷаҳони орои акбробод",
+      "FullUrl": "/ghodsi/masnavigm/sh25"
+    },
+    {
+      "Id": 75218,
+      "Title": " Шумораи 26 - дар тавсифи шикоргоҳи шоҳи ҷаҳон дар полм",
+      "FullUrl": "/ghodsi/masnavigm/sh26"
+    },
+    {
+      "Id": 75219,
+      "Title": " Шумораи 27 - дар тавсифи ҷилди китобии салтанатӣ",
+      "FullUrl": "/ghodsi/masnavigm/sh27"
+    },
+    {
+      "Id": 75220,
+      "Title": " Шумораи 28 - таърифи тахти салтанатӣу таърихи сохт он",
+      "FullUrl": "/ghodsi/masnavigm/sh28"
+    },
+    {
+      "Id": 75221,
+      "Title": " Шумораи 29 - васфи хобгоҳи шоҳӣ",
+      "FullUrl": "/ghodsi/masnavigm/sh29"
+    },
+    {
+      "Id": 75222,
+      "Title": " Шумораи 30 - дар васфи нотавонӣу беморӣ",
+      "FullUrl": "/ghodsi/masnavigm/sh30"
+    },
+    {
+      "Id": 75223,
+      "Title": " Шумораи 31 - таърифи таваккулу қиссаи раҳзани фақир шудау ҳоли бути парасти тораки дунё",
+      "FullUrl": "/ghodsi/masnavigm/sh31"
+    },
+    {
+      "Id": 75224,
+      "Title": " Шумораи 32 - мазаммати мадҳи хасону фавойиди ҳаҷви эшону мазаммати шуъарои томъу козиб",
+      "FullUrl": "/ghodsi/masnavigm/sh32"
+    },
+    {
+      "Id": 75225,
+      "Title": " Шумораи 33 - дар шикоят аз аҳволи худу ситоиши ишқ",
+      "FullUrl": "/ghodsi/masnavigm/sh33"
+    },
+    {
+      "Id": 75226,
+      "Title": " Шумораи 34 - дар мазаммати сухани ношиносон",
+      "FullUrl": "/ghodsi/masnavigm/sh34"
+    }
+  ]
+}

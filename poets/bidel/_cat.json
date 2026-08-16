@@ -1,0 +1,14 @@
+{
+  "Id": 1400,
+  "PoetId": 43,
+  "TajikTitle": " Бедили Деҳлавӣ",
+  "FullUrl": "/bidel",
+  "ChildCats": [
+    {
+      "Id": 1401,
+      "Title": " ғазалиёт",
+      "FullUrl": "/bidel/ghazalbi"
+    }
+  ],
+  "Poems": []
+}

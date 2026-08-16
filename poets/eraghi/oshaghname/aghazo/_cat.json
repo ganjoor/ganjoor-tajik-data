@@ -1,0 +1,65 @@
+{
+  "Id": 268,
+  "PoetId": 21,
+  "ParentId": 267,
+  "TajikTitle": " Оғози китоб",
+  "FullUrl": "/eraghi/oshaghname/aghazo",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 19726,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh1"
+    },
+    {
+      "Id": 19727,
+      "Title": " Бахши 2 - андари ҷавҳари инсон",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh2"
+    },
+    {
+      "Id": 19728,
+      "Title": " Бахши 3 - дар тасфия ниҳод гуяд",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh3"
+    },
+    {
+      "Id": 19729,
+      "Title": " Бахши 4 - дрнъти Муҳамади Мустафои слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh4"
+    },
+    {
+      "Id": 19730,
+      "Title": " Бахши 5 - дар наъти хулафои рошидин",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh5"
+    },
+    {
+      "Id": 19731,
+      "Title": " Бахши 6 - дар насиҳат",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh6"
+    },
+    {
+      "Id": 19732,
+      "Title": " Бахши 7 - сабаби назми китоб",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh7"
+    },
+    {
+      "Id": 19733,
+      "Title": " Бахши 8 - дар мадҳи соҳиби девон",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh8"
+    },
+    {
+      "Id": 19734,
+      "Title": " Бахши 9 - дар насиҳати мулӯк",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh9"
+    },
+    {
+      "Id": 19735,
+      "Title": " Бахши 10 - ҳикоят",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh10"
+    },
+    {
+      "Id": 19736,
+      "Title": " Бахши 11 - андари ибтидои китоб",
+      "FullUrl": "/eraghi/oshaghname/aghazo/sh11"
+    }
+  ]
+}

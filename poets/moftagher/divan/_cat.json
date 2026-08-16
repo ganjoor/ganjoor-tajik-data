@@ -1,0 +1,31 @@
+{
+  "Id": 2246,
+  "PoetId": 87,
+  "ParentId": 2245,
+  "TajikTitle": " Девони компанӣ",
+  "FullUrl": "/moftagher/divan",
+  "ChildCats": [
+    {
+      "Id": 2247,
+      "Title": " Мадоеҳу мросӣ",
+      "FullUrl": "/moftagher/divan/madayeh"
+    },
+    {
+      "Id": 2270,
+      "Title": " ғазалиёт",
+      "FullUrl": "/moftagher/divan/ghazaliyat"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 86332,
+      "Title": " Мусаммати мураббаъ",
+      "FullUrl": "/moftagher/divan/mm"
+    },
+    {
+      "Id": 86333,
+      "Title": " маснавӣ",
+      "FullUrl": "/moftagher/divan/masnavi"
+    }
+  ]
+}

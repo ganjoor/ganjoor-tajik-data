@@ -1,0 +1,50 @@
+{
+  "Id": 181,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Баёни водии истиғно",
+  "FullUrl": "/attar/manteghotteyr/vadi-esteghna",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12024,
+      "Title": " Баёни водии истиғно",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh1"
+    },
+    {
+      "Id": 12025,
+      "Title": " Ҳикояти мардӣ ки писари ҷӯонаш ба чоҳ афтод",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh2"
+    },
+    {
+      "Id": 12026,
+      "Title": " Гуфтори Юсуфи Ҳамадон дарбора олами вуҷӯд",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh3"
+    },
+    {
+      "Id": 12027,
+      "Title": " Ҳикояти мардӣ ки сӯрати афлок бар таҳта хок мекашид",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh4"
+    },
+    {
+      "Id": 12028,
+      "Title": " Гуфтори перии мустағнӣ",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh5"
+    },
+    {
+      "Id": 12029,
+      "Title": " Ҳикояти магасӣ ки ба кандӯ рафту дасту поиш дар асал монад",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh6"
+    },
+    {
+      "Id": 12030,
+      "Title": " Ҳикояти шайхии хирқаи пӯш ки ошиқи духтар сгбон шуд",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh7"
+    },
+    {
+      "Id": 12031,
+      "Title": " Ҳикояти мурӣдӣ ки аз шайхи хост то нукта Эй бигӯед",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna/sh8"
+    }
+  ]
+}

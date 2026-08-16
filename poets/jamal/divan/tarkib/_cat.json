@@ -1,0 +1,90 @@
+{
+  "Id": 2438,
+  "PoetId": 107,
+  "ParentId": 2436,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/jamal/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 94657,
+      "Title": " Шумораи 1 - дар наъти расӯли акрам ( с )",
+      "FullUrl": "/jamal/divan/tarkib/sh1"
+    },
+    {
+      "Id": 94658,
+      "Title": " Шумораи 2 - чистон дар мадҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/tarkib/sh2"
+    },
+    {
+      "Id": 94659,
+      "Title": " Шумораи 3 - дар мадҳи ълоءолдўлаҳ",
+      "FullUrl": "/jamal/divan/tarkib/sh3"
+    },
+    {
+      "Id": 94660,
+      "Title": " Шумораи 4 - дар мадҳи султони маликшоҳ",
+      "FullUrl": "/jamal/divan/tarkib/sh4"
+    },
+    {
+      "Id": 94661,
+      "Title": " Шумораи 5 - дар мадҳи зҳиролдину шикоят аз рӯзгор",
+      "FullUrl": "/jamal/divan/tarkib/sh5"
+    },
+    {
+      "Id": 94662,
+      "Title": " Шумораи 6 - дар мадҳи садри волоқдр",
+      "FullUrl": "/jamal/divan/tarkib/sh6"
+    },
+    {
+      "Id": 94663,
+      "Title": " Шумораи 7 - дар шикоят аз рӯзгор",
+      "FullUrl": "/jamal/divan/tarkib/sh7"
+    },
+    {
+      "Id": 94664,
+      "Title": " Шумораи 8 - дар мадҳи рукни аддӣни масъӯд",
+      "FullUrl": "/jamal/divan/tarkib/sh8"
+    },
+    {
+      "Id": 94665,
+      "Title": " Шумораи 9 - дар мадҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/tarkib/sh9"
+    },
+    {
+      "Id": 94666,
+      "Title": " Шумораи 10 - дар мадҳи султони маликшоҳи салҷӯқӣ",
+      "FullUrl": "/jamal/divan/tarkib/sh10"
+    },
+    {
+      "Id": 94667,
+      "Title": " Шумораи 11 - дар мадҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/tarkib/sh11"
+    },
+    {
+      "Id": 94668,
+      "Title": " Шумораи 12 - дар мдиҳ",
+      "FullUrl": "/jamal/divan/tarkib/sh12"
+    },
+    {
+      "Id": 94669,
+      "Title": " Шумораи 13 - дар мдиҳ",
+      "FullUrl": "/jamal/divan/tarkib/sh13"
+    },
+    {
+      "Id": 94670,
+      "Title": " Шумораи 14 - дар мадҳи қавоми аддӣн",
+      "FullUrl": "/jamal/divan/tarkib/sh14"
+    },
+    {
+      "Id": 94671,
+      "Title": " Шумораи 15 - дар мадҳи ақзии алқзоаҳи рукни аддӣни соид",
+      "FullUrl": "/jamal/divan/tarkib/sh15"
+    },
+    {
+      "Id": 94672,
+      "Title": " Шумораи 16 - дар мадҳи шаҳоби аддӣни холис",
+      "FullUrl": "/jamal/divan/tarkib/sh16"
+    }
+  ]
+}

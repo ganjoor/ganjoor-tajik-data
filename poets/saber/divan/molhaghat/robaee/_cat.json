@@ -1,0 +1,35 @@
+{
+  "Id": 2826,
+  "PoetId": 156,
+  "ParentId": 2823,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/saber/divan/molhaghat/robaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 122920,
+      "Title": " Шумораи 1",
+      "FullUrl": "/saber/divan/molhaghat/robaee/sh1"
+    },
+    {
+      "Id": 122921,
+      "Title": " Шумораи 2",
+      "FullUrl": "/saber/divan/molhaghat/robaee/sh2"
+    },
+    {
+      "Id": 122922,
+      "Title": " Шумораи 3",
+      "FullUrl": "/saber/divan/molhaghat/robaee/sh3"
+    },
+    {
+      "Id": 122923,
+      "Title": " Шумораи 4",
+      "FullUrl": "/saber/divan/molhaghat/robaee/sh4"
+    },
+    {
+      "Id": 122924,
+      "Title": " Шумораи 5",
+      "FullUrl": "/saber/divan/molhaghat/robaee/sh5"
+    }
+  ]
+}

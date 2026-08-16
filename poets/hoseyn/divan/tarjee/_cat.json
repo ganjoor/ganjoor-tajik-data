@@ -1,0 +1,40 @@
+{
+  "Id": 2286,
+  "PoetId": 89,
+  "ParentId": 2284,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/hoseyn/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86877,
+      "Title": " Шумораи 1 - фии алтрҷиъот",
+      "FullUrl": "/hoseyn/divan/tarjee/sh1"
+    },
+    {
+      "Id": 86878,
+      "Title": " Шумораи 2 - тарҷеъи банди дувум",
+      "FullUrl": "/hoseyn/divan/tarjee/sh2"
+    },
+    {
+      "Id": 86879,
+      "Title": " Шумораи 3 - тарҷеъи банди сеюм",
+      "FullUrl": "/hoseyn/divan/tarjee/sh3"
+    },
+    {
+      "Id": 86880,
+      "Title": " Шумораи 4 - тарҷеъи банди чаҳорум",
+      "FullUrl": "/hoseyn/divan/tarjee/sh4"
+    },
+    {
+      "Id": 86881,
+      "Title": " Шумораи 5 - тарҷеъи банди панҷум",
+      "FullUrl": "/hoseyn/divan/tarjee/sh5"
+    },
+    {
+      "Id": 86882,
+      "Title": " Шумораи 6 - тарҷеъи банди шашум",
+      "FullUrl": "/hoseyn/divan/tarjee/sh6"
+    }
+  ]
+}

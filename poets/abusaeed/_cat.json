@@ -1,0 +1,19 @@
+{
+  "Id": 304,
+  "PoetId": 26,
+  "TajikTitle": " Абӯсаиди абўолхир",
+  "FullUrl": "/abusaeed",
+  "ChildCats": [
+    {
+      "Id": 305,
+      "Title": " Рубоиёти нақл шуда аз Абӯсаид аз дигари шоирон",
+      "FullUrl": "/abusaeed/robaee-aa"
+    },
+    {
+      "Id": 306,
+      "Title": " Абёти парокандаи нақл шуда аз Абӯсаид аз дигари шоирон",
+      "FullUrl": "/abusaeed/abyat-aa"
+    }
+  ],
+  "Poems": []
+}

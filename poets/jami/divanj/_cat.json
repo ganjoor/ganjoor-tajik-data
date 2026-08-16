@@ -1,0 +1,25 @@
+{
+  "Id": 2124,
+  "PoetId": 24,
+  "ParentId": 285,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/jami/divanj",
+  "ChildCats": [
+    {
+      "Id": 2125,
+      "Title": " Фотиҳаи алшбоб",
+      "FullUrl": "/jami/divanj/fateha-shabab"
+    },
+    {
+      "Id": 2134,
+      "Title": " Воситаи алъқд",
+      "FullUrl": "/jami/divanj/vaseta-eghd"
+    },
+    {
+      "Id": 2138,
+      "Title": " Хотимаи алҳаёт",
+      "FullUrl": "/jami/divanj/khatema-hayat"
+    }
+  ],
+  "Poems": []
+}

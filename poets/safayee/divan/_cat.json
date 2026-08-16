@@ -1,0 +1,56 @@
+{
+  "Id": 2956,
+  "PoetId": 168,
+  "ParentId": 2955,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/safayee/divan",
+  "ChildCats": [
+    {
+      "Id": 2957,
+      "Title": " ғазалиёт",
+      "FullUrl": "/safayee/divan/ghazal"
+    },
+    {
+      "Id": 2958,
+      "Title": " Инобати нома",
+      "FullUrl": "/safayee/divan/enabatname"
+    },
+    {
+      "Id": 2959,
+      "Title": " Рубоиёти анобиаҳ",
+      "FullUrl": "/safayee/divan/enabiye"
+    },
+    {
+      "Id": 2960,
+      "Title": " рубоиёт",
+      "FullUrl": "/safayee/divan/robaee"
+    },
+    {
+      "Id": 2961,
+      "Title": " Таркиби ۱۱۴бндии ошӯроӣ",
+      "FullUrl": "/safayee/divan/tarkib114"
+    },
+    {
+      "Id": 2962,
+      "Title": " Руқияи нома",
+      "FullUrl": "/safayee/divan/roghaye"
+    },
+    {
+      "Id": 2963,
+      "Title": " Навҳа ҳо",
+      "FullUrl": "/safayee/divan/nouhe"
+    },
+    {
+      "Id": 2964,
+      "Title": " Қатаъоту модаи таърих ҳо",
+      "FullUrl": "/safayee/divan/ghete"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 129807,
+      "Title": " Тарҷеъи банд",
+      "FullUrl": "/safayee/divan/tarjee"
+    }
+  ]
+}

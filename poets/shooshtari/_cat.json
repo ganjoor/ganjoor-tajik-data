@@ -1,0 +1,14 @@
+{
+  "Id": 3017,
+  "PoetId": 176,
+  "TajikTitle": " Вафоеи шӯштарӣ",
+  "FullUrl": "/shooshtari",
+  "ChildCats": [
+    {
+      "Id": 3018,
+      "Title": " Девони ашъор",
+      "FullUrl": "/shooshtari/divan"
+    }
+  ],
+  "Poems": []
+}

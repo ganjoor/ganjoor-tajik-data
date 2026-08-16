@@ -1,0 +1,15 @@
+{
+  "Id": 2619,
+  "PoetId": 132,
+  "ParentId": 2617,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/naraghi/divan",
+  "ChildCats": [
+    {
+      "Id": 2620,
+      "Title": " Мунтахаби ғазалиёту қатаъот",
+      "FullUrl": "/naraghi/divan/montakhab"
+    }
+  ],
+  "Poems": []
+}

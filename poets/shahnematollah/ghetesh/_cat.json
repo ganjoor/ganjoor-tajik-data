@@ -1,0 +1,680 @@
+{
+  "Id": 1726,
+  "PoetId": 51,
+  "ParentId": 1722,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/shahnematollah/ghetesh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 47552,
+      "Title": " Қитъаи шумораи 1",
+      "FullUrl": "/shahnematollah/ghetesh/sh1"
+    },
+    {
+      "Id": 47553,
+      "Title": " Қитъаи шумораи 2",
+      "FullUrl": "/shahnematollah/ghetesh/sh2"
+    },
+    {
+      "Id": 47554,
+      "Title": " Қитъаи шумораи 3",
+      "FullUrl": "/shahnematollah/ghetesh/sh3"
+    },
+    {
+      "Id": 47555,
+      "Title": " Қитъаи шумораи 4",
+      "FullUrl": "/shahnematollah/ghetesh/sh4"
+    },
+    {
+      "Id": 47556,
+      "Title": " Қитъаи шумораи 5",
+      "FullUrl": "/shahnematollah/ghetesh/sh5"
+    },
+    {
+      "Id": 47557,
+      "Title": " Қитъаи шумораи 6",
+      "FullUrl": "/shahnematollah/ghetesh/sh6"
+    },
+    {
+      "Id": 47558,
+      "Title": " Қитъаи шумораи 7",
+      "FullUrl": "/shahnematollah/ghetesh/sh7"
+    },
+    {
+      "Id": 47559,
+      "Title": " Қитъаи шумораи 8",
+      "FullUrl": "/shahnematollah/ghetesh/sh8"
+    },
+    {
+      "Id": 47560,
+      "Title": " Қитъаи шумораи 9",
+      "FullUrl": "/shahnematollah/ghetesh/sh9"
+    },
+    {
+      "Id": 47561,
+      "Title": " Қитъаи шумораи 10",
+      "FullUrl": "/shahnematollah/ghetesh/sh10"
+    },
+    {
+      "Id": 47562,
+      "Title": " Қитъаи шумораи 11",
+      "FullUrl": "/shahnematollah/ghetesh/sh11"
+    },
+    {
+      "Id": 47563,
+      "Title": " Қитъаи шумораи 12",
+      "FullUrl": "/shahnematollah/ghetesh/sh12"
+    },
+    {
+      "Id": 47564,
+      "Title": " Қитъаи шумораи 13",
+      "FullUrl": "/shahnematollah/ghetesh/sh13"
+    },
+    {
+      "Id": 47565,
+      "Title": " Қитъаи шумораи 14",
+      "FullUrl": "/shahnematollah/ghetesh/sh14"
+    },
+    {
+      "Id": 47566,
+      "Title": " Қитъаи шумораи 15",
+      "FullUrl": "/shahnematollah/ghetesh/sh15"
+    },
+    {
+      "Id": 47567,
+      "Title": " Қитъаи шумораи 16",
+      "FullUrl": "/shahnematollah/ghetesh/sh16"
+    },
+    {
+      "Id": 47568,
+      "Title": " Қитъаи шумораи 17",
+      "FullUrl": "/shahnematollah/ghetesh/sh17"
+    },
+    {
+      "Id": 47569,
+      "Title": " Қитъаи шумораи 18",
+      "FullUrl": "/shahnematollah/ghetesh/sh18"
+    },
+    {
+      "Id": 47570,
+      "Title": " Қитъаи шумораи 19",
+      "FullUrl": "/shahnematollah/ghetesh/sh19"
+    },
+    {
+      "Id": 47571,
+      "Title": " Қитъаи шумораи 20",
+      "FullUrl": "/shahnematollah/ghetesh/sh20"
+    },
+    {
+      "Id": 47572,
+      "Title": " Қитъаи шумораи 21",
+      "FullUrl": "/shahnematollah/ghetesh/sh21"
+    },
+    {
+      "Id": 47573,
+      "Title": " Қитъаи шумораи 22",
+      "FullUrl": "/shahnematollah/ghetesh/sh22"
+    },
+    {
+      "Id": 47574,
+      "Title": " Қитъаи шумораи 23",
+      "FullUrl": "/shahnematollah/ghetesh/sh23"
+    },
+    {
+      "Id": 47575,
+      "Title": " Қитъаи шумораи 24",
+      "FullUrl": "/shahnematollah/ghetesh/sh24"
+    },
+    {
+      "Id": 47576,
+      "Title": " Қитъаи шумораи 25",
+      "FullUrl": "/shahnematollah/ghetesh/sh25"
+    },
+    {
+      "Id": 47577,
+      "Title": " Қитъаи шумораи 26",
+      "FullUrl": "/shahnematollah/ghetesh/sh26"
+    },
+    {
+      "Id": 47578,
+      "Title": " Қитъаи шумораи 27",
+      "FullUrl": "/shahnematollah/ghetesh/sh27"
+    },
+    {
+      "Id": 47579,
+      "Title": " Қитъаи шумораи 28",
+      "FullUrl": "/shahnematollah/ghetesh/sh28"
+    },
+    {
+      "Id": 47580,
+      "Title": " Қитъаи шумораи 29",
+      "FullUrl": "/shahnematollah/ghetesh/sh29"
+    },
+    {
+      "Id": 47581,
+      "Title": " Қитъаи шумораи 30",
+      "FullUrl": "/shahnematollah/ghetesh/sh30"
+    },
+    {
+      "Id": 47582,
+      "Title": " Қитъаи шумораи 31",
+      "FullUrl": "/shahnematollah/ghetesh/sh31"
+    },
+    {
+      "Id": 47583,
+      "Title": " Қитъаи шумораи 32",
+      "FullUrl": "/shahnematollah/ghetesh/sh32"
+    },
+    {
+      "Id": 47584,
+      "Title": " Қитъаи шумораи 33",
+      "FullUrl": "/shahnematollah/ghetesh/sh33"
+    },
+    {
+      "Id": 47585,
+      "Title": " Қитъаи шумораи 34",
+      "FullUrl": "/shahnematollah/ghetesh/sh34"
+    },
+    {
+      "Id": 47586,
+      "Title": " Қитъаи шумораи 35",
+      "FullUrl": "/shahnematollah/ghetesh/sh35"
+    },
+    {
+      "Id": 47587,
+      "Title": " Қитъаи шумораи 36",
+      "FullUrl": "/shahnematollah/ghetesh/sh36"
+    },
+    {
+      "Id": 47588,
+      "Title": " Қитъаи шумораи 37",
+      "FullUrl": "/shahnematollah/ghetesh/sh37"
+    },
+    {
+      "Id": 47589,
+      "Title": " Қитъаи шумораи 38",
+      "FullUrl": "/shahnematollah/ghetesh/sh38"
+    },
+    {
+      "Id": 47590,
+      "Title": " Қитъаи шумораи 39",
+      "FullUrl": "/shahnematollah/ghetesh/sh39"
+    },
+    {
+      "Id": 47591,
+      "Title": " Қитъаи шумораи 40",
+      "FullUrl": "/shahnematollah/ghetesh/sh40"
+    },
+    {
+      "Id": 47592,
+      "Title": " Қитъаи шумораи 41",
+      "FullUrl": "/shahnematollah/ghetesh/sh41"
+    },
+    {
+      "Id": 47593,
+      "Title": " Қитъаи шумораи 42",
+      "FullUrl": "/shahnematollah/ghetesh/sh42"
+    },
+    {
+      "Id": 47594,
+      "Title": " Қитъаи шумораи 43",
+      "FullUrl": "/shahnematollah/ghetesh/sh43"
+    },
+    {
+      "Id": 47595,
+      "Title": " Қитъаи шумораи 44",
+      "FullUrl": "/shahnematollah/ghetesh/sh44"
+    },
+    {
+      "Id": 47596,
+      "Title": " Қитъаи шумораи 45",
+      "FullUrl": "/shahnematollah/ghetesh/sh45"
+    },
+    {
+      "Id": 47597,
+      "Title": " Қитъаи шумораи 46",
+      "FullUrl": "/shahnematollah/ghetesh/sh46"
+    },
+    {
+      "Id": 47598,
+      "Title": " Қитъаи шумораи 47",
+      "FullUrl": "/shahnematollah/ghetesh/sh47"
+    },
+    {
+      "Id": 47599,
+      "Title": " Қитъаи шумораи 48",
+      "FullUrl": "/shahnematollah/ghetesh/sh48"
+    },
+    {
+      "Id": 47600,
+      "Title": " Қитъаи шумораи 49",
+      "FullUrl": "/shahnematollah/ghetesh/sh49"
+    },
+    {
+      "Id": 47601,
+      "Title": " Қитъаи шумораи 50",
+      "FullUrl": "/shahnematollah/ghetesh/sh50"
+    },
+    {
+      "Id": 47602,
+      "Title": " Қитъаи шумораи 51",
+      "FullUrl": "/shahnematollah/ghetesh/sh51"
+    },
+    {
+      "Id": 47603,
+      "Title": " Қитъаи шумораи 52",
+      "FullUrl": "/shahnematollah/ghetesh/sh52"
+    },
+    {
+      "Id": 47604,
+      "Title": " Қитъаи шумораи 53",
+      "FullUrl": "/shahnematollah/ghetesh/sh53"
+    },
+    {
+      "Id": 47605,
+      "Title": " Қитъаи шумораи 54",
+      "FullUrl": "/shahnematollah/ghetesh/sh54"
+    },
+    {
+      "Id": 47606,
+      "Title": " Қитъаи шумораи 55",
+      "FullUrl": "/shahnematollah/ghetesh/sh55"
+    },
+    {
+      "Id": 47607,
+      "Title": " Қитъаи шумораи 56",
+      "FullUrl": "/shahnematollah/ghetesh/sh56"
+    },
+    {
+      "Id": 47608,
+      "Title": " Қитъаи шумораи 57",
+      "FullUrl": "/shahnematollah/ghetesh/sh57"
+    },
+    {
+      "Id": 47609,
+      "Title": " Қитъаи шумораи 58",
+      "FullUrl": "/shahnematollah/ghetesh/sh58"
+    },
+    {
+      "Id": 47610,
+      "Title": " Қитъаи шумораи 59",
+      "FullUrl": "/shahnematollah/ghetesh/sh59"
+    },
+    {
+      "Id": 47611,
+      "Title": " Қитъаи шумораи 60",
+      "FullUrl": "/shahnematollah/ghetesh/sh60"
+    },
+    {
+      "Id": 47612,
+      "Title": " Қитъаи шумораи 61",
+      "FullUrl": "/shahnematollah/ghetesh/sh61"
+    },
+    {
+      "Id": 47613,
+      "Title": " Қитъаи шумораи 62",
+      "FullUrl": "/shahnematollah/ghetesh/sh62"
+    },
+    {
+      "Id": 47614,
+      "Title": " Қитъаи шумораи 63",
+      "FullUrl": "/shahnematollah/ghetesh/sh63"
+    },
+    {
+      "Id": 47615,
+      "Title": " Қитъаи шумораи 64",
+      "FullUrl": "/shahnematollah/ghetesh/sh64"
+    },
+    {
+      "Id": 47616,
+      "Title": " Қитъаи шумораи 65",
+      "FullUrl": "/shahnematollah/ghetesh/sh65"
+    },
+    {
+      "Id": 47617,
+      "Title": " Қитъаи шумораи 66",
+      "FullUrl": "/shahnematollah/ghetesh/sh66"
+    },
+    {
+      "Id": 47618,
+      "Title": " Қитъаи шумораи 67",
+      "FullUrl": "/shahnematollah/ghetesh/sh67"
+    },
+    {
+      "Id": 47619,
+      "Title": " Қитъаи шумораи 68",
+      "FullUrl": "/shahnematollah/ghetesh/sh68"
+    },
+    {
+      "Id": 47620,
+      "Title": " Қитъаи шумораи 69",
+      "FullUrl": "/shahnematollah/ghetesh/sh69"
+    },
+    {
+      "Id": 47621,
+      "Title": " Қитъаи шумораи 70",
+      "FullUrl": "/shahnematollah/ghetesh/sh70"
+    },
+    {
+      "Id": 47622,
+      "Title": " Қитъаи шумораи 71",
+      "FullUrl": "/shahnematollah/ghetesh/sh71"
+    },
+    {
+      "Id": 47623,
+      "Title": " Қитъаи шумораи 72",
+      "FullUrl": "/shahnematollah/ghetesh/sh72"
+    },
+    {
+      "Id": 47624,
+      "Title": " Қитъаи шумораи 73",
+      "FullUrl": "/shahnematollah/ghetesh/sh73"
+    },
+    {
+      "Id": 47625,
+      "Title": " Қитъаи шумораи 74",
+      "FullUrl": "/shahnematollah/ghetesh/sh74"
+    },
+    {
+      "Id": 47626,
+      "Title": " Қитъаи шумораи 75",
+      "FullUrl": "/shahnematollah/ghetesh/sh75"
+    },
+    {
+      "Id": 47627,
+      "Title": " Қитъаи шумораи 76",
+      "FullUrl": "/shahnematollah/ghetesh/sh76"
+    },
+    {
+      "Id": 47628,
+      "Title": " Қитъаи шумораи 77",
+      "FullUrl": "/shahnematollah/ghetesh/sh77"
+    },
+    {
+      "Id": 47629,
+      "Title": " Қитъаи шумораи 78",
+      "FullUrl": "/shahnematollah/ghetesh/sh78"
+    },
+    {
+      "Id": 47630,
+      "Title": " Қитъаи шумораи 79",
+      "FullUrl": "/shahnematollah/ghetesh/sh79"
+    },
+    {
+      "Id": 47631,
+      "Title": " Қитъаи шумораи 80",
+      "FullUrl": "/shahnematollah/ghetesh/sh80"
+    },
+    {
+      "Id": 47632,
+      "Title": " Қитъаи шумораи 81",
+      "FullUrl": "/shahnematollah/ghetesh/sh81"
+    },
+    {
+      "Id": 47633,
+      "Title": " Қитъаи шумораи 82",
+      "FullUrl": "/shahnematollah/ghetesh/sh82"
+    },
+    {
+      "Id": 47634,
+      "Title": " Қитъаи шумораи 83",
+      "FullUrl": "/shahnematollah/ghetesh/sh83"
+    },
+    {
+      "Id": 47635,
+      "Title": " Қитъаи шумораи 84",
+      "FullUrl": "/shahnematollah/ghetesh/sh84"
+    },
+    {
+      "Id": 47636,
+      "Title": " Қитъаи шумораи 85",
+      "FullUrl": "/shahnematollah/ghetesh/sh85"
+    },
+    {
+      "Id": 47637,
+      "Title": " Қитъаи шумораи 86",
+      "FullUrl": "/shahnematollah/ghetesh/sh86"
+    },
+    {
+      "Id": 47638,
+      "Title": " Қитъаи шумораи 87",
+      "FullUrl": "/shahnematollah/ghetesh/sh87"
+    },
+    {
+      "Id": 47639,
+      "Title": " Қитъаи шумораи 88",
+      "FullUrl": "/shahnematollah/ghetesh/sh88"
+    },
+    {
+      "Id": 47640,
+      "Title": " Қитъаи шумораи 89",
+      "FullUrl": "/shahnematollah/ghetesh/sh89"
+    },
+    {
+      "Id": 47641,
+      "Title": " Қитъаи шумораи 90",
+      "FullUrl": "/shahnematollah/ghetesh/sh90"
+    },
+    {
+      "Id": 47642,
+      "Title": " Қитъаи шумораи 91",
+      "FullUrl": "/shahnematollah/ghetesh/sh91"
+    },
+    {
+      "Id": 47643,
+      "Title": " Қитъаи шумораи 92",
+      "FullUrl": "/shahnematollah/ghetesh/sh92"
+    },
+    {
+      "Id": 47644,
+      "Title": " Қитъаи шумораи 93",
+      "FullUrl": "/shahnematollah/ghetesh/sh93"
+    },
+    {
+      "Id": 47645,
+      "Title": " Қитъаи шумораи 94",
+      "FullUrl": "/shahnematollah/ghetesh/sh94"
+    },
+    {
+      "Id": 47646,
+      "Title": " Қитъаи шумораи 95",
+      "FullUrl": "/shahnematollah/ghetesh/sh95"
+    },
+    {
+      "Id": 47647,
+      "Title": " Қитъаи шумораи 96",
+      "FullUrl": "/shahnematollah/ghetesh/sh96"
+    },
+    {
+      "Id": 47648,
+      "Title": " Қитъаи шумораи 97",
+      "FullUrl": "/shahnematollah/ghetesh/sh97"
+    },
+    {
+      "Id": 47649,
+      "Title": " Қитъаи шумораи 98",
+      "FullUrl": "/shahnematollah/ghetesh/sh98"
+    },
+    {
+      "Id": 47650,
+      "Title": " Қитъаи шумораи 99",
+      "FullUrl": "/shahnematollah/ghetesh/sh99"
+    },
+    {
+      "Id": 47651,
+      "Title": " Қитъаи шумораи 100",
+      "FullUrl": "/shahnematollah/ghetesh/sh100"
+    },
+    {
+      "Id": 47652,
+      "Title": " Қитъаи шумораи 101",
+      "FullUrl": "/shahnematollah/ghetesh/sh101"
+    },
+    {
+      "Id": 47653,
+      "Title": " Қитъаи шумораи 102",
+      "FullUrl": "/shahnematollah/ghetesh/sh102"
+    },
+    {
+      "Id": 47654,
+      "Title": " Қитъаи шумораи 103",
+      "FullUrl": "/shahnematollah/ghetesh/sh103"
+    },
+    {
+      "Id": 47655,
+      "Title": " Қитъаи шумораи 104",
+      "FullUrl": "/shahnematollah/ghetesh/sh104"
+    },
+    {
+      "Id": 47656,
+      "Title": " Қитъаи шумораи 105",
+      "FullUrl": "/shahnematollah/ghetesh/sh105"
+    },
+    {
+      "Id": 47657,
+      "Title": " Қитъаи шумораи 106",
+      "FullUrl": "/shahnematollah/ghetesh/sh106"
+    },
+    {
+      "Id": 47658,
+      "Title": " Қитъаи шумораи 107",
+      "FullUrl": "/shahnematollah/ghetesh/sh107"
+    },
+    {
+      "Id": 47659,
+      "Title": " Қитъаи шумораи 108",
+      "FullUrl": "/shahnematollah/ghetesh/sh108"
+    },
+    {
+      "Id": 47660,
+      "Title": " Қитъаи шумораи 109",
+      "FullUrl": "/shahnematollah/ghetesh/sh109"
+    },
+    {
+      "Id": 47661,
+      "Title": " Қитъаи шумораи 110",
+      "FullUrl": "/shahnematollah/ghetesh/sh110"
+    },
+    {
+      "Id": 47662,
+      "Title": " Қитъаи шумораи 111",
+      "FullUrl": "/shahnematollah/ghetesh/sh111"
+    },
+    {
+      "Id": 47663,
+      "Title": " Қитъаи шумораи 112",
+      "FullUrl": "/shahnematollah/ghetesh/sh112"
+    },
+    {
+      "Id": 47664,
+      "Title": " Қитъаи шумораи 113",
+      "FullUrl": "/shahnematollah/ghetesh/sh113"
+    },
+    {
+      "Id": 47665,
+      "Title": " Қитъаи шумораи 114",
+      "FullUrl": "/shahnematollah/ghetesh/sh114"
+    },
+    {
+      "Id": 47666,
+      "Title": " Қитъаи шумораи 115",
+      "FullUrl": "/shahnematollah/ghetesh/sh115"
+    },
+    {
+      "Id": 47667,
+      "Title": " Қитъаи шумораи 116",
+      "FullUrl": "/shahnematollah/ghetesh/sh116"
+    },
+    {
+      "Id": 47668,
+      "Title": " Қитъаи шумораи 117",
+      "FullUrl": "/shahnematollah/ghetesh/sh117"
+    },
+    {
+      "Id": 47669,
+      "Title": " Қитъаи шумораи 118",
+      "FullUrl": "/shahnematollah/ghetesh/sh118"
+    },
+    {
+      "Id": 47670,
+      "Title": " Қитъаи шумораи 119",
+      "FullUrl": "/shahnematollah/ghetesh/sh119"
+    },
+    {
+      "Id": 47671,
+      "Title": " Қитъаи шумораи 120",
+      "FullUrl": "/shahnematollah/ghetesh/sh120"
+    },
+    {
+      "Id": 47672,
+      "Title": " Қитъаи шумораи 121",
+      "FullUrl": "/shahnematollah/ghetesh/sh121"
+    },
+    {
+      "Id": 47673,
+      "Title": " Қитъаи шумораи 122",
+      "FullUrl": "/shahnematollah/ghetesh/sh122"
+    },
+    {
+      "Id": 47674,
+      "Title": " Қитъаи шумораи 123",
+      "FullUrl": "/shahnematollah/ghetesh/sh123"
+    },
+    {
+      "Id": 47675,
+      "Title": " Қитъаи шумораи 124",
+      "FullUrl": "/shahnematollah/ghetesh/sh124"
+    },
+    {
+      "Id": 47676,
+      "Title": " Қитъаи шумораи 125",
+      "FullUrl": "/shahnematollah/ghetesh/sh125"
+    },
+    {
+      "Id": 47677,
+      "Title": " Қитъаи шумораи 126",
+      "FullUrl": "/shahnematollah/ghetesh/sh126"
+    },
+    {
+      "Id": 47678,
+      "Title": " Қитъаи шумораи 127",
+      "FullUrl": "/shahnematollah/ghetesh/sh127"
+    },
+    {
+      "Id": 47679,
+      "Title": " Қитъаи шумораи 128",
+      "FullUrl": "/shahnematollah/ghetesh/sh128"
+    },
+    {
+      "Id": 47680,
+      "Title": " Қитъаи шумораи 129",
+      "FullUrl": "/shahnematollah/ghetesh/sh129"
+    },
+    {
+      "Id": 47681,
+      "Title": " Қитъаи шумораи 130",
+      "FullUrl": "/shahnematollah/ghetesh/sh130"
+    },
+    {
+      "Id": 47682,
+      "Title": " Қитъаи шумораи 131",
+      "FullUrl": "/shahnematollah/ghetesh/sh131"
+    },
+    {
+      "Id": 47683,
+      "Title": " Қитъаи шумораи 132",
+      "FullUrl": "/shahnematollah/ghetesh/sh132"
+    },
+    {
+      "Id": 47684,
+      "Title": " Қитъаи шумораи 133",
+      "FullUrl": "/shahnematollah/ghetesh/sh133"
+    },
+    {
+      "Id": 47685,
+      "Title": " Қитъаи шумораи 134",
+      "FullUrl": "/shahnematollah/ghetesh/sh134"
+    }
+  ]
+}

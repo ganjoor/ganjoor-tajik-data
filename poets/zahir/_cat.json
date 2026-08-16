@@ -1,0 +1,44 @@
+{
+  "Id": 2070,
+  "PoetId": 69,
+  "TajikTitle": " Заҳири фориёбӣ",
+  "FullUrl": "/zahir",
+  "ChildCats": [
+    {
+      "Id": 2071,
+      "Title": " қасоид",
+      "FullUrl": "/zahir/ghasidez"
+    },
+    {
+      "Id": 2072,
+      "Title": " қатаъот",
+      "FullUrl": "/zahir/ghetez"
+    },
+    {
+      "Id": 2073,
+      "Title": " таркибот",
+      "FullUrl": "/zahir/tarkibz"
+    },
+    {
+      "Id": 2074,
+      "Title": " муламмаъот",
+      "FullUrl": "/zahir/molammaz"
+    },
+    {
+      "Id": 2075,
+      "Title": " ғазалиёт",
+      "FullUrl": "/zahir/ghazalz-zahir"
+    },
+    {
+      "Id": 2076,
+      "Title": " маснавӣот",
+      "FullUrl": "/zahir/masnaviz"
+    },
+    {
+      "Id": 2077,
+      "Title": " рубоиёт",
+      "FullUrl": "/zahir/robaeez-zahir"
+    }
+  ],
+  "Poems": []
+}

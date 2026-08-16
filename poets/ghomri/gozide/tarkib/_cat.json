@@ -1,0 +1,35 @@
+{
+  "Id": 2946,
+  "PoetId": 166,
+  "ParentId": 2943,
+  "TajikTitle": " Аз таркибот",
+  "FullUrl": "/ghomri/gozide/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 128646,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghomri/gozide/tarkib/sh1"
+    },
+    {
+      "Id": 128647,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghomri/gozide/tarkib/sh2"
+    },
+    {
+      "Id": 128648,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ghomri/gozide/tarkib/sh3"
+    },
+    {
+      "Id": 128649,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghomri/gozide/tarkib/sh4"
+    },
+    {
+      "Id": 128650,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghomri/gozide/tarkib/sh5"
+    }
+  ]
+}

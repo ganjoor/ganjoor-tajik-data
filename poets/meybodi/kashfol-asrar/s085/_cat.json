@@ -1,0 +1,25 @@
+{
+  "Id": 1990,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 85 - сӯраи албрўҷ - алмкиаҳ",
+  "FullUrl": "/meybodi/kashfol-asrar/s085",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67811,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s085/sh1"
+    },
+    {
+      "Id": 67812,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s085/sh2"
+    },
+    {
+      "Id": 67813,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s085/sh3"
+    }
+  ]
+}

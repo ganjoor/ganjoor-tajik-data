@@ -1,0 +1,45 @@
+{
+  "Id": 220,
+  "PoetId": 14,
+  "ParentId": 217,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/manoochehri/divanm/robaeem",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 14270,
+      "Title": " Рубои шумораи 1",
+      "FullUrl": "/manoochehri/divanm/robaeem/sh1"
+    },
+    {
+      "Id": 14271,
+      "Title": " Рубои шумораи 2",
+      "FullUrl": "/manoochehri/divanm/robaeem/sh2"
+    },
+    {
+      "Id": 14272,
+      "Title": " Рубои шумораи 3",
+      "FullUrl": "/manoochehri/divanm/robaeem/sh3"
+    },
+    {
+      "Id": 14273,
+      "Title": " Рубои шумораи 4",
+      "FullUrl": "/manoochehri/divanm/robaeem/sh4"
+    },
+    {
+      "Id": 14274,
+      "Title": " Рубои шумораи 5",
+      "FullUrl": "/manoochehri/divanm/robaeem/sh5"
+    },
+    {
+      "Id": 14275,
+      "Title": " Рубои шумораи 6",
+      "FullUrl": "/manoochehri/divanm/robaeem/sh6"
+    },
+    {
+      "Id": 14276,
+      "Title": " Қитъаи дубайтӣ",
+      "FullUrl": "/manoochehri/divanm/robaeem/sh7"
+    }
+  ]
+}

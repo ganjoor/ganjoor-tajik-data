@@ -1,0 +1,25 @@
+{
+  "Id": 2733,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " Манзӯма ҳо",
+  "FullUrl": "/adib/divan/manzoome",
+  "ChildCats": [
+    {
+      "Id": 2734,
+      "Title": " шўршномаҳ",
+      "FullUrl": "/adib/divan/manzoome/shooreshname"
+    },
+    {
+      "Id": 2735,
+      "Title": " Рустами нома",
+      "FullUrl": "/adib/divan/manzoome/rostamname"
+    },
+    {
+      "Id": 2736,
+      "Title": " Дар тақризи шоҳномау маснавӣоту қатаъоти дигар",
+      "FullUrl": "/adib/divan/manzoome/taghriz"
+    }
+  ],
+  "Poems": []
+}

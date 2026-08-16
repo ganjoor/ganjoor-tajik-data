@@ -1,0 +1,20 @@
+{
+  "Id": 2279,
+  "PoetId": 88,
+  "ParentId": 2271,
+  "TajikTitle": " Мураббаъи таркиб",
+  "FullUrl": "/iraj/morabba",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86572,
+      "Title": " Шумораи 1 - дар интиқод аз авзоъи кишвар",
+      "FullUrl": "/iraj/morabba/sh1"
+    },
+    {
+      "Id": 86573,
+      "Title": " Шумораи 2",
+      "FullUrl": "/iraj/morabba/sh2"
+    }
+  ]
+}

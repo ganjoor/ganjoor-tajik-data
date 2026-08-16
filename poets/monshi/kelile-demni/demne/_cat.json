@@ -1,0 +1,85 @@
+{
+  "Id": 1696,
+  "PoetId": 49,
+  "ParentId": 1690,
+  "TajikTitle": " Боби алФҳси ани амри Димна",
+  "FullUrl": "/monshi/kelile-demni/demne",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45137,
+      "Title": " Бахши 1 - бозҷсти кори Димна",
+      "FullUrl": "/monshi/kelile-demni/demne/sh1"
+    },
+    {
+      "Id": 45138,
+      "Title": " Бахши 2",
+      "FullUrl": "/monshi/kelile-demni/demne/sh2"
+    },
+    {
+      "Id": 45139,
+      "Title": " Бахши 3",
+      "FullUrl": "/monshi/kelile-demni/demne/sh3"
+    },
+    {
+      "Id": 45140,
+      "Title": " Бахши 4",
+      "FullUrl": "/monshi/kelile-demni/demne/sh4"
+    },
+    {
+      "Id": 45141,
+      "Title": " Бахши 5",
+      "FullUrl": "/monshi/kelile-demni/demne/sh5"
+    },
+    {
+      "Id": 45142,
+      "Title": " Бахши 6 - ҳикояти зани бозаргони Кашмӣрӣ",
+      "FullUrl": "/monshi/kelile-demni/demne/sh6"
+    },
+    {
+      "Id": 45143,
+      "Title": " Бахши 7",
+      "FullUrl": "/monshi/kelile-demni/demne/sh7"
+    },
+    {
+      "Id": 45144,
+      "Title": " Бахши 8",
+      "FullUrl": "/monshi/kelile-demni/demne/sh8"
+    },
+    {
+      "Id": 45145,
+      "Title": " Бахши 9",
+      "FullUrl": "/monshi/kelile-demni/demne/sh9"
+    },
+    {
+      "Id": 45146,
+      "Title": " Бахши 10 - ҳикояти табиби ҳозиқӣ ки чашмаши заъиф шуда буд",
+      "FullUrl": "/monshi/kelile-demni/demne/sh10"
+    },
+    {
+      "Id": 45147,
+      "Title": " Бахши 11",
+      "FullUrl": "/monshi/kelile-demni/demne/sh11"
+    },
+    {
+      "Id": 45148,
+      "Title": " Бахши 12",
+      "FullUrl": "/monshi/kelile-demni/demne/sh12"
+    },
+    {
+      "Id": 45149,
+      "Title": " Бахши 13",
+      "FullUrl": "/monshi/kelile-demni/demne/sh13"
+    },
+    {
+      "Id": 45150,
+      "Title": " Бахши 14 - ҳикояти зани марзбону ғулом",
+      "FullUrl": "/monshi/kelile-demni/demne/sh14"
+    },
+    {
+      "Id": 45151,
+      "Title": " Бахши 15 - оқибати макр",
+      "FullUrl": "/monshi/kelile-demni/demne/sh15"
+    }
+  ]
+}

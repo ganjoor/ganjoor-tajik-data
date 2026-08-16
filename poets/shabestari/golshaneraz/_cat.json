@@ -1,0 +1,330 @@
+{
+  "Id": 284,
+  "PoetId": 23,
+  "ParentId": 283,
+  "TajikTitle": " Гулшани роз",
+  "FullUrl": "/shabestari/golshaneraz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 20012,
+      "Title": " Бахши 1 - дебоча",
+      "FullUrl": "/shabestari/golshaneraz/sh1"
+    },
+    {
+      "Id": 20013,
+      "Title": " Бахши 2 - сабаби назми китоб",
+      "FullUrl": "/shabestari/golshaneraz/sh2"
+    },
+    {
+      "Id": 20014,
+      "Title": " Бахши 3 - савол дар моҳияти фикрат",
+      "FullUrl": "/shabestari/golshaneraz/sh3"
+    },
+    {
+      "Id": 20015,
+      "Title": " Бахши 4 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh4"
+    },
+    {
+      "Id": 20016,
+      "Title": " Бахши 5 - тамсил дар баёни сари пинҳонии ҳақ дар айни пайдое",
+      "FullUrl": "/shabestari/golshaneraz/sh5"
+    },
+    {
+      "Id": 20017,
+      "Title": " Бахши 6 - савол дар мавзӯи фикрат",
+      "FullUrl": "/shabestari/golshaneraz/sh6"
+    },
+    {
+      "Id": 20018,
+      "Title": " Бахши 7 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh7"
+    },
+    {
+      "Id": 20019,
+      "Title": " Бахши 8 - тамсил дар баёни зуҳӯри хуршеди ҳақиқат дар ойӣнаи коинот",
+      "FullUrl": "/shabestari/golshaneraz/sh8"
+    },
+    {
+      "Id": 20020,
+      "Title": " Бахши 9 - қоида дар шинохти аволими пинҳону шароит урӯҷ бидон аволим",
+      "FullUrl": "/shabestari/golshaneraz/sh9"
+    },
+    {
+      "Id": 20021,
+      "Title": " Бахши 10 - қоида дар ташбеҳи китоби офариниш ба китоби ваҳй",
+      "FullUrl": "/shabestari/golshaneraz/sh10"
+    },
+    {
+      "Id": 20022,
+      "Title": " Бахши 11 - қоидаи тафаккур дар офоқ",
+      "FullUrl": "/shabestari/golshaneraz/sh11"
+    },
+    {
+      "Id": 20023,
+      "Title": " Бахши 12 - тамсил дар баёни ваҳдати корхонаи олам",
+      "FullUrl": "/shabestari/golshaneraz/sh12"
+    },
+    {
+      "Id": 20024,
+      "Title": " Бахши 13 - қоида дар тафаккур дар анфус",
+      "FullUrl": "/shabestari/golshaneraz/sh13"
+    },
+    {
+      "Id": 20025,
+      "Title": " Бахши 14 - суол аз моҳияти ман",
+      "FullUrl": "/shabestari/golshaneraz/sh14"
+    },
+    {
+      "Id": 20026,
+      "Title": " Бахши 15 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh15"
+    },
+    {
+      "Id": 20027,
+      "Title": " Бахши 16 - суол аз аҳволи солик ва нишонҳои марди комил",
+      "FullUrl": "/shabestari/golshaneraz/sh16"
+    },
+    {
+      "Id": 20028,
+      "Title": " Бахши 17 - ҷавоб ба суоли аввал",
+      "FullUrl": "/shabestari/golshaneraz/sh17"
+    },
+    {
+      "Id": 20029,
+      "Title": " Бахши 18 - қоида дар баёни сайри нузулу маротиби суъӯди одамӣ",
+      "FullUrl": "/shabestari/golshaneraz/sh18"
+    },
+    {
+      "Id": 20030,
+      "Title": " Бахши 19 - тамсил дар баёни мақоми набуввату вилоят",
+      "FullUrl": "/shabestari/golshaneraz/sh19"
+    },
+    {
+      "Id": 20031,
+      "Title": " Бахши 20 - ҷавоб ба суоли дувум",
+      "FullUrl": "/shabestari/golshaneraz/sh20"
+    },
+    {
+      "Id": 20032,
+      "Title": " Бахши 21 - тамсил дар баёни робитаи шариъату тариқату ҳақиқат",
+      "FullUrl": "/shabestari/golshaneraz/sh21"
+    },
+    {
+      "Id": 20033,
+      "Title": " Бахши 22 - қоида дар ҳикмати вуҷӯди авлиё",
+      "FullUrl": "/shabestari/golshaneraz/sh22"
+    },
+    {
+      "Id": 20034,
+      "Title": " Бахши 23 - тамсил дар баёни сайри маротиби набуввату вилоят",
+      "FullUrl": "/shabestari/golshaneraz/sh23"
+    },
+    {
+      "Id": 20035,
+      "Title": " Бахши 24 - суол аз шароити шинохти ваҳдату мавзӯи шинохти ирфонӣ",
+      "FullUrl": "/shabestari/golshaneraz/sh24"
+    },
+    {
+      "Id": 20036,
+      "Title": " Бахши 25 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh25"
+    },
+    {
+      "Id": 20037,
+      "Title": " Бахши 26 - суол аз кайфияти ҷамъи байни ваҳдату касрат",
+      "FullUrl": "/shabestari/golshaneraz/sh26"
+    },
+    {
+      "Id": 20038,
+      "Title": " Бахши 27 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh27"
+    },
+    {
+      "Id": 20039,
+      "Title": " Бахши 28 - тамсил дар баёни нисбати ақл бо шуҳуд",
+      "FullUrl": "/shabestari/golshaneraz/sh28"
+    },
+    {
+      "Id": 20040,
+      "Title": " Бахши 29 - суол аз маънии ано алҳақ",
+      "FullUrl": "/shabestari/golshaneraz/sh29"
+    },
+    {
+      "Id": 20041,
+      "Title": " Бахши 30 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh30"
+    },
+    {
+      "Id": 20042,
+      "Title": " Бахши 31 - қоида дар бутлони ҳулӯлу иттиҳод",
+      "FullUrl": "/shabestari/golshaneraz/sh31"
+    },
+    {
+      "Id": 20043,
+      "Title": " Бахши 32 - тамсил дар намӯдҳои бе буд",
+      "FullUrl": "/shabestari/golshaneraz/sh32"
+    },
+    {
+      "Id": 20044,
+      "Title": " Бахши 33 - суол аз маънии висол",
+      "FullUrl": "/shabestari/golshaneraz/sh33"
+    },
+    {
+      "Id": 20045,
+      "Title": " Бахши 34 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh34"
+    },
+    {
+      "Id": 20046,
+      "Title": " Бахши 35 - тамсил дар атвори вуҷӯд",
+      "FullUrl": "/shabestari/golshaneraz/sh35"
+    },
+    {
+      "Id": 20047,
+      "Title": " Бахши 36 - суол аз моҳияти қурбу баъду имкони висол бо ҳақ",
+      "FullUrl": "/shabestari/golshaneraz/sh36"
+    },
+    {
+      "Id": 20048,
+      "Title": " Бахши 37 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh37"
+    },
+    {
+      "Id": 20049,
+      "Title": " Бахши 38 - суол аз моҳияти нутқу баён",
+      "FullUrl": "/shabestari/golshaneraz/sh38"
+    },
+    {
+      "Id": 20050,
+      "Title": " Бахши 39 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh39"
+    },
+    {
+      "Id": 20051,
+      "Title": " Бахши 40 - тамсил дар баёни моҳияти сӯрату маънӣ",
+      "FullUrl": "/shabestari/golshaneraz/sh40"
+    },
+    {
+      "Id": 20052,
+      "Title": " Бахши 41 - қоида дар баёни ақсоми фазилат",
+      "FullUrl": "/shabestari/golshaneraz/sh41"
+    },
+    {
+      "Id": 20053,
+      "Title": " Бахши 42 - тамсил дар баёни никоҳи маънавии ҷисм бо ҷон ё сӯрат бо маънӣ",
+      "FullUrl": "/shabestari/golshaneraz/sh42"
+    },
+    {
+      "Id": 20054,
+      "Title": " Бахши 43 - суол дар шинохти ҷузви ҳақиқӣу кули маҷозӣу кайфияти бузургтар бӯдан ин ҷузв аз кули худ",
+      "FullUrl": "/shabestari/golshaneraz/sh43"
+    },
+    {
+      "Id": 20055,
+      "Title": " Бахши 44 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh44"
+    },
+    {
+      "Id": 20056,
+      "Title": " Бахши 45 - тамсил дар баёни ақсоми маргу зуҳӯри атвори қиёмат дар лаҳзаи марг",
+      "FullUrl": "/shabestari/golshaneraz/sh45"
+    },
+    {
+      "Id": 20057,
+      "Title": " Бахши 46 - қоида дар баёни маънии ҳашар",
+      "FullUrl": "/shabestari/golshaneraz/sh46"
+    },
+    {
+      "Id": 20058,
+      "Title": " Бахши 47 - суол аз кайфияти ҷудои миёни қадиму муҳаддис",
+      "FullUrl": "/shabestari/golshaneraz/sh47"
+    },
+    {
+      "Id": 20059,
+      "Title": " Бахши 48 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh48"
+    },
+    {
+      "Id": 20060,
+      "Title": " Бахши 49 - суол аз маъонии истилоҳоти шоиронаи орифон",
+      "FullUrl": "/shabestari/golshaneraz/sh49"
+    },
+    {
+      "Id": 20061,
+      "Title": " Бахши 50 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh50"
+    },
+    {
+      "Id": 20062,
+      "Title": " Бахши 51 - ишорат ба чашму лаб",
+      "FullUrl": "/shabestari/golshaneraz/sh51"
+    },
+    {
+      "Id": 20063,
+      "Title": " Бахши 52 - ишорат ба зулф",
+      "FullUrl": "/shabestari/golshaneraz/sh52"
+    },
+    {
+      "Id": 20064,
+      "Title": " Бахши 53 - ишорат ба руху хат",
+      "FullUrl": "/shabestari/golshaneraz/sh53"
+    },
+    {
+      "Id": 20065,
+      "Title": " Бахши 54 - ишорат ба хол",
+      "FullUrl": "/shabestari/golshaneraz/sh54"
+    },
+    {
+      "Id": 20066,
+      "Title": " Бахши 55 - суол аз маънии ҳақиқии шаробу шоҳиду хароботу амсоли он",
+      "FullUrl": "/shabestari/golshaneraz/sh55"
+    },
+    {
+      "Id": 20067,
+      "Title": " Бахши 56 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh56"
+    },
+    {
+      "Id": 20068,
+      "Title": " Бахши 57 - ишорат ба харобот",
+      "FullUrl": "/shabestari/golshaneraz/sh57"
+    },
+    {
+      "Id": 20069,
+      "Title": " Бахши 58 - сол аз маънии буту зуннору тарсое",
+      "FullUrl": "/shabestari/golshaneraz/sh58"
+    },
+    {
+      "Id": 20070,
+      "Title": " Бахши 59 - ҷавоб",
+      "FullUrl": "/shabestari/golshaneraz/sh59"
+    },
+    {
+      "Id": 20071,
+      "Title": " Бахши 60 - ишорат ба зуннор",
+      "FullUrl": "/shabestari/golshaneraz/sh60"
+    },
+    {
+      "Id": 20072,
+      "Title": " Бахши 61 - ишорат ба тарсоеу дайр",
+      "FullUrl": "/shabestari/golshaneraz/sh61"
+    },
+    {
+      "Id": 20073,
+      "Title": " Бахши 62 - тамсил дар атвори сайру сулӯк",
+      "FullUrl": "/shabestari/golshaneraz/sh62"
+    },
+    {
+      "Id": 20074,
+      "Title": " Бахши 63 - ишорат ба бут",
+      "FullUrl": "/shabestari/golshaneraz/sh63"
+    },
+    {
+      "Id": 20075,
+      "Title": " Бахши 64 - хотима",
+      "FullUrl": "/shabestari/golshaneraz/sh64"
+    }
+  ]
+}

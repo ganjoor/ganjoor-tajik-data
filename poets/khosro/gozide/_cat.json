@@ -1,0 +1,55 @@
+{
+  "Id": 355,
+  "PoetId": 34,
+  "ParentId": 354,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/khosro/gozide",
+  "ChildCats": [
+    {
+      "Id": 357,
+      "Title": " қасоид",
+      "FullUrl": "/khosro/gozide/ghaside-khosro"
+    },
+    {
+      "Id": 358,
+      "Title": " маснавӣот",
+      "FullUrl": "/khosro/gozide/masnaviatkh"
+    },
+    {
+      "Id": 359,
+      "Title": " Матлаъи алонвор",
+      "FullUrl": "/khosro/gozide/matlaolanvar"
+    },
+    {
+      "Id": 360,
+      "Title": " Хусраву ширин",
+      "FullUrl": "/khosro/gozide/khosro-shirin2"
+    },
+    {
+      "Id": 361,
+      "Title": " Маҷнӯну Лайлӣ",
+      "FullUrl": "/khosro/gozide/majnoon-leyli"
+    },
+    {
+      "Id": 362,
+      "Title": " Ойӣнаи Сикандарӣ",
+      "FullUrl": "/khosro/gozide/ayeene-sekandari"
+    },
+    {
+      "Id": 363,
+      "Title": " Ҳашт биҳишт",
+      "FullUrl": "/khosro/gozide/8behesht"
+    },
+    {
+      "Id": 1858,
+      "Title": " ғазалиёт",
+      "FullUrl": "/khosro/gozide/ghazalamkh"
+    },
+    {
+      "Id": 2877,
+      "Title": " Чанд рубоӣ",
+      "FullUrl": "/khosro/gozide/rogozide"
+    }
+  ],
+  "Poems": []
+}

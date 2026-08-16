@@ -1,0 +1,265 @@
+{
+  "Id": 2731,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " Фарҳанги порсӣ",
+  "FullUrl": "/adib/divan/farhang",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118431,
+      "Title": " Шумораи 1 - гуфтори мирзои содиқи хони амӣрӣ - адиби алмамолики Фароҳонӣ",
+      "FullUrl": "/adib/divan/farhang/sh1"
+    },
+    {
+      "Id": 118432,
+      "Title": " Шумораи 2 - банди дувум",
+      "FullUrl": "/adib/divan/farhang/sh2"
+    },
+    {
+      "Id": 118433,
+      "Title": " Шумораи 3 - банди сеюм",
+      "FullUrl": "/adib/divan/farhang/sh3"
+    },
+    {
+      "Id": 118434,
+      "Title": " Шумораи 4 - банди чаҳорум",
+      "FullUrl": "/adib/divan/farhang/sh4"
+    },
+    {
+      "Id": 118435,
+      "Title": " Шумораи 5 - банди панҷум",
+      "FullUrl": "/adib/divan/farhang/sh5"
+    },
+    {
+      "Id": 118436,
+      "Title": " Шумораи 6 - банди шашум",
+      "FullUrl": "/adib/divan/farhang/sh6"
+    },
+    {
+      "Id": 118437,
+      "Title": " Шумораи 7 - банди ҳафтум",
+      "FullUrl": "/adib/divan/farhang/sh7"
+    },
+    {
+      "Id": 118438,
+      "Title": " Шумораи 8 - банди ҳаштум",
+      "FullUrl": "/adib/divan/farhang/sh8"
+    },
+    {
+      "Id": 118439,
+      "Title": " Шумораи 9 - банди нуҳум",
+      "FullUrl": "/adib/divan/farhang/sh9"
+    },
+    {
+      "Id": 118440,
+      "Title": " Шумораи 10 - банди даҳум",
+      "FullUrl": "/adib/divan/farhang/sh10"
+    },
+    {
+      "Id": 118441,
+      "Title": " Шумораи 11 - банди ёздаҳум - ҳафт хати ҷоми ҷамшедӣу ҷузи он",
+      "FullUrl": "/adib/divan/farhang/sh11"
+    },
+    {
+      "Id": 118442,
+      "Title": " Шумораи 12 - дар баёни маротиби тараққӣу таназзули рӯҳ ба ақидаи баъзе ҳкмоء ба истилоҳи арабу аҷам",
+      "FullUrl": "/adib/divan/farhang/sh12"
+    },
+    {
+      "Id": 118443,
+      "Title": " Шумораи 13 - тақсими табақоти раият ба фармӯдаи маи обод",
+      "FullUrl": "/adib/divan/farhang/sh13"
+    },
+    {
+      "Id": 118444,
+      "Title": " Шумораи 14 - тақсими табақоти раият ба фармӯдаи ҷмшидшоаҳ",
+      "FullUrl": "/adib/divan/farhang/sh14"
+    },
+    {
+      "Id": 118445,
+      "Title": " Шумораи 15 - дар шумораи номҳои ҳафт кишвар",
+      "FullUrl": "/adib/divan/farhang/sh15"
+    },
+    {
+      "Id": 118446,
+      "Title": " Шумораи 16 - рӯзҳои моҳҳои порсиён",
+      "FullUrl": "/adib/divan/farhang/sh16"
+    },
+    {
+      "Id": 118447,
+      "Title": " Шумораи 17 - номҳои рӯзи моҳҳои ҷалолӣ",
+      "FullUrl": "/adib/divan/farhang/sh17"
+    },
+    {
+      "Id": 118448,
+      "Title": " Шумораи 18 - дар асомии хумсаи мстрқаҳи бпорсӣ",
+      "FullUrl": "/adib/divan/farhang/sh18"
+    },
+    {
+      "Id": 118449,
+      "Title": " Шумораи 19 - номҳои панҷ дуздида дар Авесто",
+      "FullUrl": "/adib/divan/farhang/sh19"
+    },
+    {
+      "Id": 118450,
+      "Title": " Шумораи 20 - номи ангуштон ба забони форсӣу тозӣу фаронса",
+      "FullUrl": "/adib/divan/farhang/sh20"
+    },
+    {
+      "Id": 118451,
+      "Title": " Шумораи 21 - номҳои буруҷ ба порсӣ",
+      "FullUrl": "/adib/divan/farhang/sh21"
+    },
+    {
+      "Id": 118452,
+      "Title": " Шумораи 22 - номҳои буруҷ дар дисотир",
+      "FullUrl": "/adib/divan/farhang/sh22"
+    },
+    {
+      "Id": 118453,
+      "Title": " Шумораи 23 - номҳои дздмаҳ дар дисотир",
+      "FullUrl": "/adib/divan/farhang/sh23"
+    },
+    {
+      "Id": 118454,
+      "Title": " Шумораи 24 - дар шносоӣии чаҳор сӯии замин",
+      "FullUrl": "/adib/divan/farhang/sh24"
+    },
+    {
+      "Id": 118455,
+      "Title": " Шумораи 25 - низ номи ангуштон ба порсӣ",
+      "FullUrl": "/adib/divan/farhang/sh25"
+    },
+    {
+      "Id": 118456,
+      "Title": " Шумораи 26 - дар татбиқи моҳҳои порсӣ бо қибтӣ",
+      "FullUrl": "/adib/divan/farhang/sh26"
+    },
+    {
+      "Id": 118457,
+      "Title": " Шумораи 27 - ҳафт қалами ороиши занон",
+      "FullUrl": "/adib/divan/farhang/sh27"
+    },
+    {
+      "Id": 118458,
+      "Title": " Шумораи 28 - ҳафт андоми мардуми намозӣ",
+      "FullUrl": "/adib/divan/farhang/sh28"
+    },
+    {
+      "Id": 118459,
+      "Title": " Шумораи 29 - номи ҳафт оташкадаи порсиён",
+      "FullUrl": "/adib/divan/farhang/sh29"
+    },
+    {
+      "Id": 118460,
+      "Title": " Шумораи 30 - Фрҷўдҳои панҷгонаи ашўзртшт",
+      "FullUrl": "/adib/divan/farhang/sh30"
+    },
+    {
+      "Id": 118461,
+      "Title": " Шумораи 31 - яштҳои Авесто",
+      "FullUrl": "/adib/divan/farhang/sh31"
+    },
+    {
+      "Id": 118462,
+      "Title": " Шумораи 32 - эзадони фурӯғҳои осмон",
+      "FullUrl": "/adib/divan/farhang/sh32"
+    },
+    {
+      "Id": 118463,
+      "Title": " Шумораи 33 - пояи ойини моздисӣ бар се чиз аст",
+      "FullUrl": "/adib/divan/farhang/sh33"
+    },
+    {
+      "Id": 118464,
+      "Title": " Шумораи 34 - номҳои амшоспандон ки эзадӣ фурӯғанд",
+      "FullUrl": "/adib/divan/farhang/sh34"
+    },
+    {
+      "Id": 118465,
+      "Title": " Шумораи 35 - дар ақсоми қанди мукаррар",
+      "FullUrl": "/adib/divan/farhang/sh35"
+    },
+    {
+      "Id": 118466,
+      "Title": " Шумораи 36 - дар асомии қабоили араб",
+      "FullUrl": "/adib/divan/farhang/sh36"
+    },
+    {
+      "Id": 118467,
+      "Title": " Шумораи 37 - дар номҳои кӯраҳои Форс",
+      "FullUrl": "/adib/divan/farhang/sh37"
+    },
+    {
+      "Id": 118468,
+      "Title": " Шумораи 38 - дар дониши замин ва бахшҳои ӯ аз гуфта пешинён",
+      "FullUrl": "/adib/divan/farhang/sh38"
+    },
+    {
+      "Id": 118469,
+      "Title": " Шумораи 39 - сабъаи манҳуса",
+      "FullUrl": "/adib/divan/farhang/sh39"
+    },
+    {
+      "Id": 118470,
+      "Title": " Шумораи 40",
+      "FullUrl": "/adib/divan/farhang/sh40"
+    },
+    {
+      "Id": 118471,
+      "Title": " Шумораи 41",
+      "FullUrl": "/adib/divan/farhang/sh41"
+    },
+    {
+      "Id": 118472,
+      "Title": " Шумораи 42",
+      "FullUrl": "/adib/divan/farhang/sh42"
+    },
+    {
+      "Id": 118473,
+      "Title": " Шумораи 43",
+      "FullUrl": "/adib/divan/farhang/sh43"
+    },
+    {
+      "Id": 118474,
+      "Title": " Шумораи 44 - ва ба нстъину нстмд",
+      "FullUrl": "/adib/divan/farhang/sh44"
+    },
+    {
+      "Id": 118475,
+      "Title": " Шумораи 45 - дар шумори аъдод аз як то котрлиўн",
+      "FullUrl": "/adib/divan/farhang/sh45"
+    },
+    {
+      "Id": 118476,
+      "Title": " Шумораи 46 - дар шумори айёми ҳафта аз якшанбе то шанбе",
+      "FullUrl": "/adib/divan/farhang/sh46"
+    },
+    {
+      "Id": 118477,
+      "Title": " Шумораи 47 - дар шумори шҳўри шамсияи мутобиқи буруҷи минтақа",
+      "FullUrl": "/adib/divan/farhang/sh47"
+    },
+    {
+      "Id": 118478,
+      "Title": " Шумораи 48 - қитъа ба баҳри музореъи муҳтавӣ бар ҳашт байт",
+      "FullUrl": "/adib/divan/farhang/sh48"
+    },
+    {
+      "Id": 118479,
+      "Title": " Шумораи 49 - қитъа ба баҳри рамл дар асомии ангуштон ба арабӣу форсӣу фаронса ба замимаи баъзе луғоти дигар аз фаронсаи муҳтавӣ бар шаш байт",
+      "FullUrl": "/adib/divan/farhang/sh49"
+    },
+    {
+      "Id": 118480,
+      "Title": " Шумораи 50",
+      "FullUrl": "/adib/divan/farhang/sh50"
+    },
+    {
+      "Id": 118481,
+      "Title": " Шумораи 51 - дар теъдоди пойтахти дували олам",
+      "FullUrl": "/adib/divan/farhang/sh51"
+    }
+  ]
+}

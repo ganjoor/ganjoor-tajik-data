@@ -1,0 +1,25 @@
+{
+  "Id": 278,
+  "PoetId": 21,
+  "ParentId": 267,
+  "TajikTitle": " Хотимаи алкитоб",
+  "FullUrl": "/eraghi/oshaghname/khatematolketab",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 19791,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/eraghi/oshaghname/khatematolketab/sh1"
+    },
+    {
+      "Id": 19792,
+      "Title": " Бахши 2 - ғазал",
+      "FullUrl": "/eraghi/oshaghname/khatematolketab/sh2"
+    },
+    {
+      "Id": 19793,
+      "Title": " Бахши 3 - маснавӣ",
+      "FullUrl": "/eraghi/oshaghname/khatematolketab/sh3"
+    }
+  ]
+}

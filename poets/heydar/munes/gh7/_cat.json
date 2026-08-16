@@ -1,0 +1,55 @@
+{
+  "Id": 2615,
+  "PoetId": 131,
+  "ParentId": 2614,
+  "TajikTitle": " Қасоиди алсбъаҳ",
+  "FullUrl": "/heydar/munes/gh7",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 110123,
+      "Title": " Сабаби назми китоб",
+      "FullUrl": "/heydar/munes/gh7/sh1"
+    },
+    {
+      "Id": 110124,
+      "Title": " Фии наът алнабӣ слии аллоҳи алайҳу силам",
+      "FullUrl": "/heydar/munes/gh7/sh2"
+    },
+    {
+      "Id": 110125,
+      "Title": " Фии тавҳиди алмалики алъломи ҷли ҷалола",
+      "FullUrl": "/heydar/munes/gh7/sh3"
+    },
+    {
+      "Id": 110126,
+      "Title": " Фии тҳмиди алҳмиди алмҷиди ъзи шона",
+      "FullUrl": "/heydar/munes/gh7/sh4"
+    },
+    {
+      "Id": 110127,
+      "Title": " Фии ҳамди бории таъолии ҷли ҷалола ва ъам нўолаҳ",
+      "FullUrl": "/heydar/munes/gh7/sh5"
+    },
+    {
+      "Id": 110128,
+      "Title": " Фии қадараи аллоҳи таъолӣу сифота",
+      "FullUrl": "/heydar/munes/gh7/sh6"
+    },
+    {
+      "Id": 110129,
+      "Title": " Фии ҳақ алҳақ ва мо фии шонаи исдқ",
+      "FullUrl": "/heydar/munes/gh7/sh7"
+    },
+    {
+      "Id": 110130,
+      "Title": " Фии авсофи аллоҳу камоли рубубията",
+      "FullUrl": "/heydar/munes/gh7/sh8"
+    },
+    {
+      "Id": 110131,
+      "Title": " Фии азмаи аллоҳу султона",
+      "FullUrl": "/heydar/munes/gh7/sh9"
+    }
+  ]
+}

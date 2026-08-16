@@ -1,0 +1,56 @@
+{
+  "Id": 135,
+  "PoetId": 7,
+  "ParentId": 118,
+  "TajikTitle": " мавоъиз",
+  "FullUrl": "/saadi/mavaez",
+  "ChildCats": [
+    {
+      "Id": 136,
+      "Title": " ғазалиёт",
+      "FullUrl": "/saadi/mavaez/ghazal2"
+    },
+    {
+      "Id": 137,
+      "Title": " қасоид",
+      "FullUrl": "/saadi/mavaez/ghasides"
+    },
+    {
+      "Id": 138,
+      "Title": " мросӣ",
+      "FullUrl": "/saadi/mavaez/marasi"
+    },
+    {
+      "Id": 139,
+      "Title": " қатаъот",
+      "FullUrl": "/saadi/mavaez/ghete2"
+    },
+    {
+      "Id": 140,
+      "Title": " маснавӣот",
+      "FullUrl": "/saadi/mavaez/masnaviat"
+    },
+    {
+      "Id": 141,
+      "Title": " рубоиёт",
+      "FullUrl": "/saadi/mavaez/robaees2"
+    },
+    {
+      "Id": 143,
+      "Title": " Қасоиду қатаъоти арабӣ",
+      "FullUrl": "/saadi/mavaez/arabi"
+    },
+    {
+      "Id": 375,
+      "Title": " муфрадот",
+      "FullUrl": "/saadi/mavaez/mofradat"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 31626,
+      "Title": " мусалласот",
+      "FullUrl": "/saadi/mavaez/mo3at"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "Id": 60,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Достони ҳФтхўони Исфандиёр",
+  "FullUrl": "/ferdousi/shahname/7esfandyar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1560,
+      "Title": " Бахши 1 - достони ҳФтхўони Исфандиёр",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh1"
+    },
+    {
+      "Id": 1561,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh2"
+    },
+    {
+      "Id": 1562,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh3"
+    },
+    {
+      "Id": 1563,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh4"
+    },
+    {
+      "Id": 1564,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh5"
+    },
+    {
+      "Id": 1565,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh6"
+    },
+    {
+      "Id": 1566,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh7"
+    },
+    {
+      "Id": 1567,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh8"
+    },
+    {
+      "Id": 1568,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh9"
+    },
+    {
+      "Id": 1569,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh10"
+    },
+    {
+      "Id": 1570,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh11"
+    },
+    {
+      "Id": 1571,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh12"
+    },
+    {
+      "Id": 1572,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh13"
+    },
+    {
+      "Id": 1573,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh14"
+    },
+    {
+      "Id": 1574,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/7esfandyar/sh15"
+    }
+  ]
+}

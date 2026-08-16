@@ -1,0 +1,25 @@
+{
+  "Id": 3007,
+  "PoetId": 174,
+  "ParentId": 3006,
+  "TajikTitle": " Гузидаи ашъор",
+  "FullUrl": "/hamedani/gozide",
+  "ChildCats": [
+    {
+      "Id": 3008,
+      "Title": " ғазалиёт",
+      "FullUrl": "/hamedani/gozide/ghazal"
+    },
+    {
+      "Id": 3009,
+      "Title": " қатаъот",
+      "FullUrl": "/hamedani/gozide/ghete"
+    },
+    {
+      "Id": 3010,
+      "Title": " рубоиёт",
+      "FullUrl": "/hamedani/gozide/robaee"
+    }
+  ],
+  "Poems": []
+}

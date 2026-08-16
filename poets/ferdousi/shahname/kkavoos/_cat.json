@@ -1,0 +1,95 @@
+{
+  "Id": 46,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳӣ кӣ Ковӯс ва рафтан ӯ ба Мозандарон",
+  "FullUrl": "/ferdousi/shahname/kkavoos",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1430,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh1"
+    },
+    {
+      "Id": 1431,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh2"
+    },
+    {
+      "Id": 1432,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh3"
+    },
+    {
+      "Id": 1433,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh4"
+    },
+    {
+      "Id": 1434,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh5"
+    },
+    {
+      "Id": 1435,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh6"
+    },
+    {
+      "Id": 1436,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh7"
+    },
+    {
+      "Id": 1437,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh8"
+    },
+    {
+      "Id": 1438,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh9"
+    },
+    {
+      "Id": 1439,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh10"
+    },
+    {
+      "Id": 1440,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh11"
+    },
+    {
+      "Id": 1441,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh12"
+    },
+    {
+      "Id": 1442,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh13"
+    },
+    {
+      "Id": 1443,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh14"
+    },
+    {
+      "Id": 1444,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh15"
+    },
+    {
+      "Id": 1445,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh16"
+    },
+    {
+      "Id": 1446,
+      "Title": " Бахши 17",
+      "FullUrl": "/ferdousi/shahname/kkavoos/sh17"
+    }
+  ]
+}

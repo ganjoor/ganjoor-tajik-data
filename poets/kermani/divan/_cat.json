@@ -1,0 +1,30 @@
+{
+  "Id": 2913,
+  "PoetId": 164,
+  "ParentId": 2912,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/kermani/divan",
+  "ChildCats": [
+    {
+      "Id": 2914,
+      "Title": " қасоид",
+      "FullUrl": "/kermani/divan/ghaside"
+    },
+    {
+      "Id": 2915,
+      "Title": " ғазалиёт",
+      "FullUrl": "/kermani/divan/ghazal"
+    },
+    {
+      "Id": 2916,
+      "Title": " қатаъот",
+      "FullUrl": "/kermani/divan/ghete"
+    },
+    {
+      "Id": 2917,
+      "Title": " рубоиёт",
+      "FullUrl": "/kermani/divan/robaee"
+    }
+  ],
+  "Poems": []
+}

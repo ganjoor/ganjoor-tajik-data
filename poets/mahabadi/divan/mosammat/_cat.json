@@ -1,0 +1,30 @@
+{
+  "Id": 3015,
+  "PoetId": 175,
+  "ParentId": 3012,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/mahabadi/divan/mosammat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131861,
+      "Title": " Шумораи 1 - тхмисӣ аз ғазали ҳофизи широзӣ",
+      "FullUrl": "/mahabadi/divan/mosammat/sh1"
+    },
+    {
+      "Id": 131862,
+      "Title": " Шумораи 2",
+      "FullUrl": "/mahabadi/divan/mosammat/sh2"
+    },
+    {
+      "Id": 131863,
+      "Title": " Шумораи 3",
+      "FullUrl": "/mahabadi/divan/mosammat/sh3"
+    },
+    {
+      "Id": 131864,
+      "Title": " Шумораи 4",
+      "FullUrl": "/mahabadi/divan/mosammat/sh4"
+    }
+  ]
+}

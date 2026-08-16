@@ -1,0 +1,55 @@
+{
+  "Id": 3123,
+  "PoetId": 186,
+  "ParentId": 3117,
+  "TajikTitle": " Ашъори арабӣ",
+  "FullUrl": "/mir/divan/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 138352,
+      "Title": " Шумораи 1 - дар наъти хотами алнабӣин ( с )",
+      "FullUrl": "/mir/divan/arabi/sh1"
+    },
+    {
+      "Id": 138353,
+      "Title": " Шумораи 2 - : биллоҳ ё скории ҳии алҳбиби қўлў",
+      "FullUrl": "/mir/divan/arabi/sh2"
+    },
+    {
+      "Id": 138354,
+      "Title": " Шумораи 3 - вела аизо",
+      "FullUrl": "/mir/divan/arabi/sh3"
+    },
+    {
+      "Id": 138355,
+      "Title": " Шумораи 4 - : ё азалии алдўом ё абадии албқоء",
+      "FullUrl": "/mir/divan/arabi/sh4"
+    },
+    {
+      "Id": 138356,
+      "Title": " Шумораи 5 - дар манқибати алӣ ( ъ )",
+      "FullUrl": "/mir/divan/arabi/sh5"
+    },
+    {
+      "Id": 138357,
+      "Title": " Шумораи 6 - : қади итмнии алўшқи Флўлои ҷасадӣ",
+      "FullUrl": "/mir/divan/arabi/sh6"
+    },
+    {
+      "Id": 138358,
+      "Title": " Шумораи 7 - тавваҷуҳ ба Машҳади муқаддас",
+      "FullUrl": "/mir/divan/arabi/sh7"
+    },
+    {
+      "Id": 138359,
+      "Title": " Шумораи 8 - : ё қавми ҳўокми бсдрии нзло",
+      "FullUrl": "/mir/divan/arabi/sh8"
+    },
+    {
+      "Id": 138360,
+      "Title": " Шумораи 9 - : илоҳӣ ва кам кант фӣ наамма лак",
+      "FullUrl": "/mir/divan/arabi/sh9"
+    }
+  ]
+}

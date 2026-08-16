@@ -1,0 +1,35 @@
+{
+  "Id": 2113,
+  "PoetId": 7,
+  "ParentId": 118,
+  "TajikTitle": " Маҷолиси панҷгона",
+  "FullUrl": "/saadi/majales5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 77007,
+      "Title": " Шумораи 1 - маҷлиси аввал",
+      "FullUrl": "/saadi/majales5/sh1"
+    },
+    {
+      "Id": 77008,
+      "Title": " Шумораи 2 - маҷлиси дувум",
+      "FullUrl": "/saadi/majales5/sh2"
+    },
+    {
+      "Id": 77009,
+      "Title": " Шумораи 3 - маҷлиси сеюм",
+      "FullUrl": "/saadi/majales5/sh3"
+    },
+    {
+      "Id": 77010,
+      "Title": " Шумораи 4 - маҷлиси чаҳорум",
+      "FullUrl": "/saadi/majales5/sh4"
+    },
+    {
+      "Id": 77011,
+      "Title": " Шумораи 5 - маҷлиси панҷум",
+      "FullUrl": "/saadi/majales5/sh5"
+    }
+  ]
+}

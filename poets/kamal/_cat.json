@@ -1,0 +1,44 @@
+{
+  "Id": 2059,
+  "PoetId": 67,
+  "TajikTitle": " Камоли аддӣни Исмоил",
+  "FullUrl": "/kamal",
+  "ChildCats": [
+    {
+      "Id": 2060,
+      "Title": " ғазалиёт",
+      "FullUrl": "/kamal/ghazalk"
+    },
+    {
+      "Id": 2061,
+      "Title": " рубоиёт",
+      "FullUrl": "/kamal/robaeek-kamal"
+    },
+    {
+      "Id": 2062,
+      "Title": " қасоид",
+      "FullUrl": "/kamal/ghasidek"
+    },
+    {
+      "Id": 2063,
+      "Title": " қатаъот",
+      "FullUrl": "/kamal/ghetek"
+    },
+    {
+      "Id": 2064,
+      "Title": " таркибот",
+      "FullUrl": "/kamal/tarkibatk"
+    },
+    {
+      "Id": 2065,
+      "Title": " мулҳақот",
+      "FullUrl": "/kamal/molhaghatk"
+    },
+    {
+      "Id": 2066,
+      "Title": " маснавӣот",
+      "FullUrl": "/kamal/masnavik"
+    }
+  ],
+  "Poems": []
+}

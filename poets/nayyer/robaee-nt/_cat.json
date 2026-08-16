@@ -1,0 +1,60 @@
+{
+  "Id": 2207,
+  "PoetId": 79,
+  "ParentId": 2203,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/nayyer/robaee-nt",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84521,
+      "Title": " Шумораи 1",
+      "FullUrl": "/nayyer/robaee-nt/sh1"
+    },
+    {
+      "Id": 84522,
+      "Title": " Шумораи 2",
+      "FullUrl": "/nayyer/robaee-nt/sh2"
+    },
+    {
+      "Id": 84523,
+      "Title": " Шумораи 3",
+      "FullUrl": "/nayyer/robaee-nt/sh3"
+    },
+    {
+      "Id": 84524,
+      "Title": " Шумораи 4",
+      "FullUrl": "/nayyer/robaee-nt/sh4"
+    },
+    {
+      "Id": 84525,
+      "Title": " Шумораи 5",
+      "FullUrl": "/nayyer/robaee-nt/sh5"
+    },
+    {
+      "Id": 84526,
+      "Title": " Шумораи 6",
+      "FullUrl": "/nayyer/robaee-nt/sh6"
+    },
+    {
+      "Id": 84527,
+      "Title": " Шумораи 7",
+      "FullUrl": "/nayyer/robaee-nt/sh7"
+    },
+    {
+      "Id": 84528,
+      "Title": " Шумораи 8",
+      "FullUrl": "/nayyer/robaee-nt/sh8"
+    },
+    {
+      "Id": 84529,
+      "Title": " Шумораи 9",
+      "FullUrl": "/nayyer/robaee-nt/sh9"
+    },
+    {
+      "Id": 84530,
+      "Title": " Шумораи 10",
+      "FullUrl": "/nayyer/robaee-nt/sh10"
+    }
+  ]
+}

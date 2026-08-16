@@ -1,0 +1,25 @@
+{
+  "Id": 1906,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 1 - сӯраи алФотҳаҳ",
+  "FullUrl": "/meybodi/kashfol-asrar/s001",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 66563,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s001/sh1"
+    },
+    {
+      "Id": 66564,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s001/sh2"
+    },
+    {
+      "Id": 66565,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s001/sh3"
+    }
+  ]
+}

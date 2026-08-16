@@ -1,0 +1,24 @@
+{
+  "Id": 3133,
+  "PoetId": 188,
+  "TajikTitle": " Сӯфии Муҳамади ҳрўӣ",
+  "FullUrl": "/soofi",
+  "ChildCats": [
+    {
+      "Id": 3134,
+      "Title": " Девони ашъор",
+      "FullUrl": "/soofi/divan"
+    },
+    {
+      "Id": 3138,
+      "Title": " Девони атъима",
+      "FullUrl": "/soofi/atame"
+    },
+    {
+      "Id": 3139,
+      "Title": " Даҳ нома",
+      "FullUrl": "/soofi/10name"
+    }
+  ],
+  "Poems": []
+}

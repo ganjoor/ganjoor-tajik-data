@@ -1,0 +1,235 @@
+{
+  "Id": 2220,
+  "PoetId": 82,
+  "ParentId": 2219,
+  "TajikTitle": " Қобӯси нома",
+  "FullUrl": "/keikavus/ghaboosname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84979,
+      "Title": " Бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/keikavus/ghaboosname/sh1"
+    },
+    {
+      "Id": 84980,
+      "Title": " Боби аввал : андари шинохти роҳи ҳақи таъолӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh2"
+    },
+    {
+      "Id": 84981,
+      "Title": " Боби дувум : дар офариниши пайғомбарон",
+      "FullUrl": "/keikavus/ghaboosname/sh3"
+    },
+    {
+      "Id": 84982,
+      "Title": " Боби сиўм : андари сипоси доштан аз худованди неъмат",
+      "FullUrl": "/keikavus/ghaboosname/sh4"
+    },
+    {
+      "Id": 84983,
+      "Title": " Боби чаҳорум : андари фузӯнии тоъат аз роҳ тавонистан",
+      "FullUrl": "/keikavus/ghaboosname/sh5"
+    },
+    {
+      "Id": 84984,
+      "Title": " Боби панҷум : андар шинохтани ҳақи падару модар",
+      "FullUrl": "/keikavus/ghaboosname/sh6"
+    },
+    {
+      "Id": 84985,
+      "Title": " Боби шашум : андари фурӯтанӣу афзӯнии ҳунар",
+      "FullUrl": "/keikavus/ghaboosname/sh7"
+    },
+    {
+      "Id": 84986,
+      "Title": " Боби ҳафтум : андари пешӣ ҷустан дар сухани доне",
+      "FullUrl": "/keikavus/ghaboosname/sh8"
+    },
+    {
+      "Id": 84987,
+      "Title": " Боби ҳаштум : андари ёд кардани пандҳои нўшрўони одил",
+      "FullUrl": "/keikavus/ghaboosname/sh9"
+    },
+    {
+      "Id": 84988,
+      "Title": " Боби нуҳум : андари тартиби перӣу ҷавонӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh10"
+    },
+    {
+      "Id": 84989,
+      "Title": " Боби даҳум : андари хештани дорӣу тартиб хӯрдану одоби он",
+      "FullUrl": "/keikavus/ghaboosname/sh11"
+    },
+    {
+      "Id": 84990,
+      "Title": " Боби ёздаҳум : андари тартиби шароб хӯрдану шароити он",
+      "FullUrl": "/keikavus/ghaboosname/sh12"
+    },
+    {
+      "Id": 84991,
+      "Title": " Боби давоздаҳум : андари меҳмонӣ кардану меҳмон шудану шароити он",
+      "FullUrl": "/keikavus/ghaboosname/sh13"
+    },
+    {
+      "Id": 84992,
+      "Title": " Боби сездаҳум : андари мазоҳ ва нараду шатранҷу шароити он",
+      "FullUrl": "/keikavus/ghaboosname/sh14"
+    },
+    {
+      "Id": 84993,
+      "Title": " Боби чаҳордаҳум : андари ишқ варзидану расми он",
+      "FullUrl": "/keikavus/ghaboosname/sh15"
+    },
+    {
+      "Id": 84994,
+      "Title": " Боби понздаҳум : андари таматтуъ кардан",
+      "FullUrl": "/keikavus/ghaboosname/sh16"
+    },
+    {
+      "Id": 84995,
+      "Title": " Боби шонздаҳум : андари ойини гармоба рафтан",
+      "FullUrl": "/keikavus/ghaboosname/sh17"
+    },
+    {
+      "Id": 84996,
+      "Title": " Боби ҳафдаҳум : андар хуфтану осўдн",
+      "FullUrl": "/keikavus/ghaboosname/sh18"
+    },
+    {
+      "Id": 84997,
+      "Title": " Боби ҳаждаҳум : андари шикор кардан",
+      "FullUrl": "/keikavus/ghaboosname/sh19"
+    },
+    {
+      "Id": 84998,
+      "Title": " Боби нӯздаҳум : андари чавгон задан",
+      "FullUrl": "/keikavus/ghaboosname/sh20"
+    },
+    {
+      "Id": 84999,
+      "Title": " Боби бистум : андари корзор кардан",
+      "FullUrl": "/keikavus/ghaboosname/sh21"
+    },
+    {
+      "Id": 85000,
+      "Title": " Боби бист ва якум : андари ойини ҷамъ кардани мол",
+      "FullUrl": "/keikavus/ghaboosname/sh22"
+    },
+    {
+      "Id": 85001,
+      "Title": " Боби бисту дувум : андари амонати нигоҳи доштан",
+      "FullUrl": "/keikavus/ghaboosname/sh23"
+    },
+    {
+      "Id": 85002,
+      "Title": " Боби бисту сиўм : андари барда харидану шароити он",
+      "FullUrl": "/keikavus/ghaboosname/sh24"
+    },
+    {
+      "Id": 85003,
+      "Title": " Боби бисту чаҳорум : андари хонау ъқор харидан",
+      "FullUrl": "/keikavus/ghaboosname/sh25"
+    },
+    {
+      "Id": 85004,
+      "Title": " Боби бисту панҷум : андар харидани асб",
+      "FullUrl": "/keikavus/ghaboosname/sh26"
+    },
+    {
+      "Id": 85005,
+      "Title": " Боби бисту шашум : андари зан хостан",
+      "FullUrl": "/keikavus/ghaboosname/sh27"
+    },
+    {
+      "Id": 85006,
+      "Title": " Боби бисту ҳафтум : андари фарзанд парвардану ойини он",
+      "FullUrl": "/keikavus/ghaboosname/sh28"
+    },
+    {
+      "Id": 85007,
+      "Title": " Боби бисту ҳаштум : андари дӯст гузидану расми он",
+      "FullUrl": "/keikavus/ghaboosname/sh29"
+    },
+    {
+      "Id": 85008,
+      "Title": " Боби бисту нуҳум : андари андеша кардан аз душман",
+      "FullUrl": "/keikavus/ghaboosname/sh30"
+    },
+    {
+      "Id": 85009,
+      "Title": " Боб сӣам : андари ойини уқубат кардану афв кардан",
+      "FullUrl": "/keikavus/ghaboosname/sh31"
+    },
+    {
+      "Id": 85010,
+      "Title": " Боби сӣ ва якум : андари толиби илмӣу фақиҳӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh32"
+    },
+    {
+      "Id": 85011,
+      "Title": " Боби сӣу дувум : андари тиҷорат кардан",
+      "FullUrl": "/keikavus/ghaboosname/sh33"
+    },
+    {
+      "Id": 85012,
+      "Title": " Боби сӣу сиўм : андари тартиби илми тиб",
+      "FullUrl": "/keikavus/ghaboosname/sh34"
+    },
+    {
+      "Id": 85013,
+      "Title": " Боби сӣу чаҳорум : андари илми нуҷуму ҳандаса",
+      "FullUrl": "/keikavus/ghaboosname/sh35"
+    },
+    {
+      "Id": 85014,
+      "Title": " Боби сӣу панҷум : дар расми шоирӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh36"
+    },
+    {
+      "Id": 85015,
+      "Title": " Боби сӣу шашум : андари одоби хунёгарӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh37"
+    },
+    {
+      "Id": 85016,
+      "Title": " Боби сӣу ҳафтум : андари хизмат кардани подшоҳ",
+      "FullUrl": "/keikavus/ghaboosname/sh38"
+    },
+    {
+      "Id": 85017,
+      "Title": " Боби сӣу ҳаштум : андари одоби надимӣ кардан",
+      "FullUrl": "/keikavus/ghaboosname/sh39"
+    },
+    {
+      "Id": 85018,
+      "Title": " Боби сӣу нуҳум : дар ойини котибу шарти котибӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh40"
+    },
+    {
+      "Id": 85019,
+      "Title": " Боби чиҳилум : дар шароити вазирии подшоҳ",
+      "FullUrl": "/keikavus/ghaboosname/sh41"
+    },
+    {
+      "Id": 85020,
+      "Title": " Боби чиҳил ва якум : дар ойину расми асФҳсолорӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh42"
+    },
+    {
+      "Id": 85021,
+      "Title": " Боби чиҳилу дувум : андари ойину шарти подшоҳӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh43"
+    },
+    {
+      "Id": 85022,
+      "Title": " Боби чиҳилу сиўм : дар ойину расми деҳқонӣ ва ҳар пеша ки доне",
+      "FullUrl": "/keikavus/ghaboosname/sh44"
+    },
+    {
+      "Id": 85023,
+      "Title": " Боби чиҳилу чаҳорум : дар ойини ҷавонмардӣ",
+      "FullUrl": "/keikavus/ghaboosname/sh45"
+    }
+  ]
+}

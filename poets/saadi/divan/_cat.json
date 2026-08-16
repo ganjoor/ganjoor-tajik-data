@@ -1,0 +1,36 @@
+{
+  "Id": 119,
+  "PoetId": 7,
+  "ParentId": 118,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/saadi/divan",
+  "ChildCats": [
+    {
+      "Id": 120,
+      "Title": " ғазалиёт",
+      "FullUrl": "/saadi/divan/ghazals"
+    },
+    {
+      "Id": 122,
+      "Title": " рубоиёт",
+      "FullUrl": "/saadi/divan/robaees"
+    },
+    {
+      "Id": 144,
+      "Title": " қатаъот",
+      "FullUrl": "/saadi/divan/ghetes"
+    },
+    {
+      "Id": 145,
+      "Title": " Мулҳақоту муфрадот",
+      "FullUrl": "/saadi/divan/molhaghat"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 10711,
+      "Title": " Тарҷеъи банд",
+      "FullUrl": "/saadi/divan/tarjee-band"
+    }
+  ]
+}

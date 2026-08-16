@@ -1,0 +1,45 @@
+{
+  "Id": 2589,
+  "PoetId": 128,
+  "ParentId": 2588,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/saeeda/divan",
+  "ChildCats": [
+    {
+      "Id": 2590,
+      "Title": " ғазалиёт",
+      "FullUrl": "/saeeda/divan/ghazal"
+    },
+    {
+      "Id": 2591,
+      "Title": " Ғазалиёти хос",
+      "FullUrl": "/saeeda/divan/khas"
+    },
+    {
+      "Id": 2592,
+      "Title": " қасоид",
+      "FullUrl": "/saeeda/divan/ghaside"
+    },
+    {
+      "Id": 2593,
+      "Title": " маснавӣот",
+      "FullUrl": "/saeeda/divan/masnavi"
+    },
+    {
+      "Id": 2594,
+      "Title": " қатаъот",
+      "FullUrl": "/saeeda/divan/ghete"
+    },
+    {
+      "Id": 2595,
+      "Title": " рубоиёт",
+      "FullUrl": "/saeeda/divan/robaee"
+    },
+    {
+      "Id": 2596,
+      "Title": " муфрадот",
+      "FullUrl": "/saeeda/divan/mofradat"
+    }
+  ],
+  "Poems": []
+}

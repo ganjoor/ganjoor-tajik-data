@@ -1,0 +1,20 @@
+{
+  "Id": 2902,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби чаҳорум - дар ростӣу амонати дорӣ",
+  "FullUrl": "/nezari/adabname/bab4",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126506,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab4/sh1"
+    },
+    {
+      "Id": 126507,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab4/sh2"
+    }
+  ]
+}

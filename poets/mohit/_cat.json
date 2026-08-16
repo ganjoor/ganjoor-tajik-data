@@ -1,0 +1,19 @@
+{
+  "Id": 2469,
+  "PoetId": 113,
+  "TajikTitle": " Муҳӣти қумӣ",
+  "FullUrl": "/mohit",
+  "ChildCats": [
+    {
+      "Id": 2470,
+      "Title": " Ҳафт шаҳри ишқ",
+      "FullUrl": "/mohit/7shahr"
+    },
+    {
+      "Id": 2471,
+      "Title": " рубоиёт",
+      "FullUrl": "/mohit/robaee"
+    }
+  ],
+  "Poems": []
+}

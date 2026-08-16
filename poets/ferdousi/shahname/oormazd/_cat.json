@@ -1,0 +1,20 @@
+{
+  "Id": 71,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии аўрмзд",
+  "FullUrl": "/ferdousi/shahname/oormazd",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1725,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/oormazd/sh1"
+    },
+    {
+      "Id": 1726,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/oormazd/sh2"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "Id": 2404,
+  "PoetId": 102,
+  "ParentId": 2396,
+  "TajikTitle": " Рисолаи ишқу ақл ( меъёри алсдқи фии мисдоқи алъшқ )",
+  "FullUrl": "/daye/eshgh-o-aghl",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91911,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/daye/eshgh-o-aghl/sh1"
+    },
+    {
+      "Id": 91912,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/daye/eshgh-o-aghl/sh2"
+    },
+    {
+      "Id": 91913,
+      "Title": " Бахши 3 - фасл",
+      "FullUrl": "/daye/eshgh-o-aghl/sh3"
+    },
+    {
+      "Id": 91914,
+      "Title": " Бахши 4 - фасл",
+      "FullUrl": "/daye/eshgh-o-aghl/sh4"
+    },
+    {
+      "Id": 91915,
+      "Title": " Бахши 5 - фасл",
+      "FullUrl": "/daye/eshgh-o-aghl/sh5"
+    },
+    {
+      "Id": 91916,
+      "Title": " Бахши 6 - фасл",
+      "FullUrl": "/daye/eshgh-o-aghl/sh6"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Id": 2723,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/adib/divan/mosammat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118021,
+      "Title": " Шумораи 1",
+      "FullUrl": "/adib/divan/mosammat/sh1"
+    },
+    {
+      "Id": 118022,
+      "Title": " Шумораи 2",
+      "FullUrl": "/adib/divan/mosammat/sh2"
+    },
+    {
+      "Id": 118023,
+      "Title": " Шумораи 3",
+      "FullUrl": "/adib/divan/mosammat/sh3"
+    },
+    {
+      "Id": 118024,
+      "Title": " Шумораи 4 - тазмини ғазали замони оқои сФиролъорФин дар мадҳи ҷалоли аддӣни Муҳамади мҷдолошроФ",
+      "FullUrl": "/adib/divan/mosammat/sh4"
+    },
+    {
+      "Id": 118025,
+      "Title": " Шумораи 5 - тарҷумаи ашъори эли бегии марҳӯми ҷонишини Темур",
+      "FullUrl": "/adib/divan/mosammat/sh5"
+    }
+  ]
+}

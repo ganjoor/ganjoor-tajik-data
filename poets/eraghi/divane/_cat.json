@@ -1,0 +1,40 @@
+{
+  "Id": 260,
+  "PoetId": 21,
+  "ParentId": 259,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/eraghi/divane",
+  "ChildCats": [
+    {
+      "Id": 261,
+      "Title": " ғазалиёт",
+      "FullUrl": "/eraghi/divane/ghazale"
+    },
+    {
+      "Id": 262,
+      "Title": " қасоид",
+      "FullUrl": "/eraghi/divane/ghasidee"
+    },
+    {
+      "Id": 263,
+      "Title": " рубоиёт",
+      "FullUrl": "/eraghi/divane/robaeee"
+    },
+    {
+      "Id": 264,
+      "Title": " мақтаот",
+      "FullUrl": "/eraghi/divane/ghetee"
+    },
+    {
+      "Id": 265,
+      "Title": " тарҷеъот",
+      "FullUrl": "/eraghi/divane/tarjeeate"
+    },
+    {
+      "Id": 266,
+      "Title": " таркибот",
+      "FullUrl": "/eraghi/divane/tarkibate"
+    }
+  ],
+  "Poems": []
+}

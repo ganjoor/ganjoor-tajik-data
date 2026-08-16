@@ -1,0 +1,56 @@
+{
+  "Id": 2561,
+  "PoetId": 122,
+  "ParentId": 2543,
+  "TajikTitle": " Рубоиёти гнҷФаҳ",
+  "FullUrl": "/ahli/ganjefe",
+  "ChildCats": [
+    {
+      "Id": 2562,
+      "Title": " Синфи аввал ки тоҷасту пеш бар аст",
+      "FullUrl": "/ahli/ganjefe/senf1"
+    },
+    {
+      "Id": 2563,
+      "Title": " Синфи дувум ки зар сифедаст ва беш бар аст",
+      "FullUrl": "/ahli/ganjefe/senf2"
+    },
+    {
+      "Id": 2564,
+      "Title": " Синфи сим шамшераст ки беш бараст",
+      "FullUrl": "/ahli/ganjefe/senf3"
+    },
+    {
+      "Id": 2565,
+      "Title": " Синфи чаҳорум ки ғулом ва пеш бараст",
+      "FullUrl": "/ahli/ganjefe/senf4"
+    },
+    {
+      "Id": 2566,
+      "Title": " Синфи панҷум ки чангаст ва кам бар аст",
+      "FullUrl": "/ahli/ganjefe/senf5"
+    },
+    {
+      "Id": 2567,
+      "Title": " Синфи шашум ки зари сурх ва кам бар аст",
+      "FullUrl": "/ahli/ganjefe/senf6"
+    },
+    {
+      "Id": 2568,
+      "Title": " Синфи ҳафтум ки баротаст ва кам барост",
+      "FullUrl": "/ahli/ganjefe/senf7"
+    },
+    {
+      "Id": 2569,
+      "Title": " Синфи ҳаштум ки қумошаст ва кам барост",
+      "FullUrl": "/ahli/ganjefe/senf8"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 105828,
+      "Title": " дебоча",
+      "FullUrl": "/ahli/ganjefe/dibache"
+    }
+  ]
+}

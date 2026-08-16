@@ -1,0 +1,40 @@
+{
+  "Id": 2249,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " Мадоеҳу мросии амӣралмуъминӣни алии алайҳи ассалом",
+  "FullUrl": "/moftagher/divan/madayeh/b2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86091,
+      "Title": " Шумораи 1 - фии мелоди амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b2/sh1"
+    },
+    {
+      "Id": 86092,
+      "Title": " Шумораи 2 - фии влодаҳи мавлонои амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b2/sh2"
+    },
+    {
+      "Id": 86093,
+      "Title": " Шумораи 3 - фии мадеҳаи амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b2/sh3"
+    },
+    {
+      "Id": 86094,
+      "Title": " Шумораи 4 - мадеҳаи аломири алайҳи ассаломи фии явми алғадир",
+      "FullUrl": "/moftagher/divan/madayeh/b2/sh4"
+    },
+    {
+      "Id": 86095,
+      "Title": " Шумораи 5 - фии мадҳи мавлонои амӣралмуъминӣни саломи аллоҳи алайҳ",
+      "FullUrl": "/moftagher/divan/madayeh/b2/sh5"
+    },
+    {
+      "Id": 86096,
+      "Title": " Шумораи 6 - фии рсоءи амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b2/sh6"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "Id": 2544,
+  "PoetId": 122,
+  "ParentId": 2543,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/ahli/divan",
+  "ChildCats": [
+    {
+      "Id": 2545,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ahli/divan/ghazal"
+    },
+    {
+      "Id": 2546,
+      "Title": " қасоид",
+      "FullUrl": "/ahli/divan/ghaside"
+    },
+    {
+      "Id": 2547,
+      "Title": " Ашъори таркибӣ",
+      "FullUrl": "/ahli/divan/tarkib"
+    },
+    {
+      "Id": 2548,
+      "Title": " қатаъот",
+      "FullUrl": "/ahli/divan/ghete"
+    },
+    {
+      "Id": 2549,
+      "Title": " таворих",
+      "FullUrl": "/ahli/divan/tarikh"
+    },
+    {
+      "Id": 2550,
+      "Title": " рубоиёт",
+      "FullUrl": "/ahli/divan/robaee"
+    },
+    {
+      "Id": 2551,
+      "Title": " мъмёт",
+      "FullUrl": "/ahli/divan/moammiyat"
+    },
+    {
+      "Id": 2552,
+      "Title": " лғзҳо",
+      "FullUrl": "/ahli/divan/loghaz"
+    },
+    {
+      "Id": 2553,
+      "Title": " Маснавӣоти мутафарриқа",
+      "FullUrl": "/ahli/divan/masnavi"
+    },
+    {
+      "Id": 2554,
+      "Title": " Қасоиди маснӯъ",
+      "FullUrl": "/ahli/divan/masnoo"
+    }
+  ],
+  "Poems": []
+}

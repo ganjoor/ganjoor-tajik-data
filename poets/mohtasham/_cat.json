@@ -1,0 +1,14 @@
+{
+  "Id": 317,
+  "PoetId": 29,
+  "TajikTitle": " Муҳташами кошонӣ",
+  "FullUrl": "/mohtasham",
+  "ChildCats": [
+    {
+      "Id": 318,
+      "Title": " Девони ашъор",
+      "FullUrl": "/mohtasham/divan-moh"
+    }
+  ],
+  "Poems": []
+}

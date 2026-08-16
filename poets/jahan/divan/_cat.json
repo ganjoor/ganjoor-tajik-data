@@ -1,0 +1,46 @@
+{
+  "Id": 2645,
+  "PoetId": 137,
+  "ParentId": 2644,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/jahan/divan",
+  "ChildCats": [
+    {
+      "Id": 2646,
+      "Title": " қасоид",
+      "FullUrl": "/jahan/divan/ghaside"
+    },
+    {
+      "Id": 2647,
+      "Title": " ғазалиёт",
+      "FullUrl": "/jahan/divan/ghazal"
+    },
+    {
+      "Id": 2648,
+      "Title": " мақтаот",
+      "FullUrl": "/jahan/divan/ghete"
+    },
+    {
+      "Id": 2649,
+      "Title": " рубоиёт",
+      "FullUrl": "/jahan/divan/robaee"
+    },
+    {
+      "Id": 2650,
+      "Title": " Дар марсияи фарзанди дилбанди султони бахти тоби сроҳо",
+      "FullUrl": "/jahan/divan/marsie"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 114254,
+      "Title": " Дебочаи девон",
+      "FullUrl": "/jahan/divan/dibache"
+    },
+    {
+      "Id": 114257,
+      "Title": " Тарҷеъи банд",
+      "FullUrl": "/jahan/divan/tarjee"
+    }
+  ]
+}

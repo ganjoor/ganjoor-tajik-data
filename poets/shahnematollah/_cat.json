@@ -1,0 +1,54 @@
+{
+  "Id": 1722,
+  "PoetId": 51,
+  "TajikTitle": " Шоҳи неъмати аллоҳ вале",
+  "FullUrl": "/shahnematollah",
+  "ChildCats": [
+    {
+      "Id": 1723,
+      "Title": " қасоид",
+      "FullUrl": "/shahnematollah/ghasidesh"
+    },
+    {
+      "Id": 1724,
+      "Title": " ғазалиёт",
+      "FullUrl": "/shahnematollah/ghazalshv"
+    },
+    {
+      "Id": 1725,
+      "Title": " тарҷеъот",
+      "FullUrl": "/shahnematollah/tarjeesh"
+    },
+    {
+      "Id": 1726,
+      "Title": " қатаъот",
+      "FullUrl": "/shahnematollah/ghetesh"
+    },
+    {
+      "Id": 1727,
+      "Title": " маснавӣот",
+      "FullUrl": "/shahnematollah/masnavish"
+    },
+    {
+      "Id": 1728,
+      "Title": " рубоиёт",
+      "FullUrl": "/shahnematollah/robaeeshv"
+    },
+    {
+      "Id": 1729,
+      "Title": " Дубайтӣ ҳо",
+      "FullUrl": "/shahnematollah/dobeytihash"
+    },
+    {
+      "Id": 1730,
+      "Title": " мутафарриқот",
+      "FullUrl": "/shahnematollah/motsh"
+    },
+    {
+      "Id": 1731,
+      "Title": " муфрадот",
+      "FullUrl": "/shahnematollah/mofradatsh"
+    }
+  ],
+  "Poems": []
+}

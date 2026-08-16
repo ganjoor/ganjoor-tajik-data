@@ -1,0 +1,755 @@
+{
+  "Id": 2029,
+  "PoetId": 62,
+  "ParentId": 2026,
+  "TajikTitle": " Қатаъоту абёти парокандаи қасоид",
+  "FullUrl": "/onsori/oghat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 68928,
+      "Title": " Шумораи 1",
+      "FullUrl": "/onsori/oghat/sh1"
+    },
+    {
+      "Id": 68929,
+      "Title": " Шумораи 2",
+      "FullUrl": "/onsori/oghat/sh2"
+    },
+    {
+      "Id": 68930,
+      "Title": " Шумораи 3",
+      "FullUrl": "/onsori/oghat/sh3"
+    },
+    {
+      "Id": 68931,
+      "Title": " Шумораи 4",
+      "FullUrl": "/onsori/oghat/sh4"
+    },
+    {
+      "Id": 68932,
+      "Title": " Шумораи 5",
+      "FullUrl": "/onsori/oghat/sh5"
+    },
+    {
+      "Id": 68933,
+      "Title": " Шумораи 6",
+      "FullUrl": "/onsori/oghat/sh6"
+    },
+    {
+      "Id": 68934,
+      "Title": " Шумораи 7",
+      "FullUrl": "/onsori/oghat/sh7"
+    },
+    {
+      "Id": 68935,
+      "Title": " Шумораи 8",
+      "FullUrl": "/onsori/oghat/sh8"
+    },
+    {
+      "Id": 68936,
+      "Title": " Шумораи 9",
+      "FullUrl": "/onsori/oghat/sh9"
+    },
+    {
+      "Id": 68937,
+      "Title": " Шумораи 10",
+      "FullUrl": "/onsori/oghat/sh10"
+    },
+    {
+      "Id": 68938,
+      "Title": " Шумораи 11",
+      "FullUrl": "/onsori/oghat/sh11"
+    },
+    {
+      "Id": 68939,
+      "Title": " Шумораи 12",
+      "FullUrl": "/onsori/oghat/sh12"
+    },
+    {
+      "Id": 68940,
+      "Title": " Шумораи 13",
+      "FullUrl": "/onsori/oghat/sh13"
+    },
+    {
+      "Id": 68941,
+      "Title": " Шумораи 14",
+      "FullUrl": "/onsori/oghat/sh14"
+    },
+    {
+      "Id": 68942,
+      "Title": " Шумораи 15",
+      "FullUrl": "/onsori/oghat/sh15"
+    },
+    {
+      "Id": 68943,
+      "Title": " Шумораи 16",
+      "FullUrl": "/onsori/oghat/sh16"
+    },
+    {
+      "Id": 68944,
+      "Title": " Шумораи 17",
+      "FullUrl": "/onsori/oghat/sh17"
+    },
+    {
+      "Id": 68945,
+      "Title": " Шумораи 18",
+      "FullUrl": "/onsori/oghat/sh18"
+    },
+    {
+      "Id": 68946,
+      "Title": " Шумораи 19",
+      "FullUrl": "/onsori/oghat/sh19"
+    },
+    {
+      "Id": 68947,
+      "Title": " Шумораи 20",
+      "FullUrl": "/onsori/oghat/sh20"
+    },
+    {
+      "Id": 68948,
+      "Title": " Шумораи 21",
+      "FullUrl": "/onsori/oghat/sh21"
+    },
+    {
+      "Id": 68949,
+      "Title": " Шумораи 22",
+      "FullUrl": "/onsori/oghat/sh22"
+    },
+    {
+      "Id": 68950,
+      "Title": " Шумораи 23",
+      "FullUrl": "/onsori/oghat/sh23"
+    },
+    {
+      "Id": 68951,
+      "Title": " Шумораи 24",
+      "FullUrl": "/onsori/oghat/sh24"
+    },
+    {
+      "Id": 68952,
+      "Title": " Шумораи 25",
+      "FullUrl": "/onsori/oghat/sh25"
+    },
+    {
+      "Id": 68953,
+      "Title": " Шумораи 26",
+      "FullUrl": "/onsori/oghat/sh26"
+    },
+    {
+      "Id": 68954,
+      "Title": " Шумораи 27",
+      "FullUrl": "/onsori/oghat/sh27"
+    },
+    {
+      "Id": 68955,
+      "Title": " Шумораи 28",
+      "FullUrl": "/onsori/oghat/sh28"
+    },
+    {
+      "Id": 68956,
+      "Title": " Шумораи 29",
+      "FullUrl": "/onsori/oghat/sh29"
+    },
+    {
+      "Id": 68957,
+      "Title": " Шумораи 30",
+      "FullUrl": "/onsori/oghat/sh30"
+    },
+    {
+      "Id": 68958,
+      "Title": " Шумораи 31",
+      "FullUrl": "/onsori/oghat/sh31"
+    },
+    {
+      "Id": 68959,
+      "Title": " Шумораи 32",
+      "FullUrl": "/onsori/oghat/sh32"
+    },
+    {
+      "Id": 68960,
+      "Title": " Шумораи 33",
+      "FullUrl": "/onsori/oghat/sh33"
+    },
+    {
+      "Id": 68961,
+      "Title": " Шумораи 34",
+      "FullUrl": "/onsori/oghat/sh34"
+    },
+    {
+      "Id": 68962,
+      "Title": " Шумораи 35",
+      "FullUrl": "/onsori/oghat/sh35"
+    },
+    {
+      "Id": 68963,
+      "Title": " Шумораи 36",
+      "FullUrl": "/onsori/oghat/sh36"
+    },
+    {
+      "Id": 68964,
+      "Title": " Шумораи 37",
+      "FullUrl": "/onsori/oghat/sh37"
+    },
+    {
+      "Id": 68965,
+      "Title": " Шумораи 38",
+      "FullUrl": "/onsori/oghat/sh38"
+    },
+    {
+      "Id": 68966,
+      "Title": " Шумораи 39",
+      "FullUrl": "/onsori/oghat/sh39"
+    },
+    {
+      "Id": 68967,
+      "Title": " Шумораи 40",
+      "FullUrl": "/onsori/oghat/sh40"
+    },
+    {
+      "Id": 68968,
+      "Title": " Шумораи 41",
+      "FullUrl": "/onsori/oghat/sh41"
+    },
+    {
+      "Id": 68969,
+      "Title": " Шумораи 42",
+      "FullUrl": "/onsori/oghat/sh42"
+    },
+    {
+      "Id": 68970,
+      "Title": " Шумораи 43",
+      "FullUrl": "/onsori/oghat/sh43"
+    },
+    {
+      "Id": 68971,
+      "Title": " Шумораи 44",
+      "FullUrl": "/onsori/oghat/sh44"
+    },
+    {
+      "Id": 68972,
+      "Title": " Шумораи 45",
+      "FullUrl": "/onsori/oghat/sh45"
+    },
+    {
+      "Id": 68973,
+      "Title": " Шумораи 46",
+      "FullUrl": "/onsori/oghat/sh46"
+    },
+    {
+      "Id": 68974,
+      "Title": " Шумораи 47",
+      "FullUrl": "/onsori/oghat/sh47"
+    },
+    {
+      "Id": 68975,
+      "Title": " Шумораи 48",
+      "FullUrl": "/onsori/oghat/sh48"
+    },
+    {
+      "Id": 68976,
+      "Title": " Шумораи 49",
+      "FullUrl": "/onsori/oghat/sh49"
+    },
+    {
+      "Id": 68977,
+      "Title": " Шумораи 50",
+      "FullUrl": "/onsori/oghat/sh50"
+    },
+    {
+      "Id": 68978,
+      "Title": " Шумораи 51",
+      "FullUrl": "/onsori/oghat/sh51"
+    },
+    {
+      "Id": 68979,
+      "Title": " Шумораи 52",
+      "FullUrl": "/onsori/oghat/sh52"
+    },
+    {
+      "Id": 68980,
+      "Title": " Шумораи 53",
+      "FullUrl": "/onsori/oghat/sh53"
+    },
+    {
+      "Id": 68981,
+      "Title": " Шумораи 54",
+      "FullUrl": "/onsori/oghat/sh54"
+    },
+    {
+      "Id": 68982,
+      "Title": " Шумораи 55",
+      "FullUrl": "/onsori/oghat/sh55"
+    },
+    {
+      "Id": 68983,
+      "Title": " Шумораи 56",
+      "FullUrl": "/onsori/oghat/sh56"
+    },
+    {
+      "Id": 68984,
+      "Title": " Шумораи 57",
+      "FullUrl": "/onsori/oghat/sh57"
+    },
+    {
+      "Id": 68985,
+      "Title": " Шумораи 58",
+      "FullUrl": "/onsori/oghat/sh58"
+    },
+    {
+      "Id": 68986,
+      "Title": " Шумораи 59",
+      "FullUrl": "/onsori/oghat/sh59"
+    },
+    {
+      "Id": 68987,
+      "Title": " Шумораи 60",
+      "FullUrl": "/onsori/oghat/sh60"
+    },
+    {
+      "Id": 68988,
+      "Title": " Шумораи 61",
+      "FullUrl": "/onsori/oghat/sh61"
+    },
+    {
+      "Id": 68989,
+      "Title": " Шумораи 62",
+      "FullUrl": "/onsori/oghat/sh62"
+    },
+    {
+      "Id": 68990,
+      "Title": " Шумораи 63",
+      "FullUrl": "/onsori/oghat/sh63"
+    },
+    {
+      "Id": 68991,
+      "Title": " Шумораи 64",
+      "FullUrl": "/onsori/oghat/sh64"
+    },
+    {
+      "Id": 68992,
+      "Title": " Шумораи 65",
+      "FullUrl": "/onsori/oghat/sh65"
+    },
+    {
+      "Id": 68993,
+      "Title": " Шумораи 66",
+      "FullUrl": "/onsori/oghat/sh66"
+    },
+    {
+      "Id": 68994,
+      "Title": " Шумораи 67",
+      "FullUrl": "/onsori/oghat/sh67"
+    },
+    {
+      "Id": 68995,
+      "Title": " Шумораи 68",
+      "FullUrl": "/onsori/oghat/sh68"
+    },
+    {
+      "Id": 68996,
+      "Title": " Шумораи 69",
+      "FullUrl": "/onsori/oghat/sh69"
+    },
+    {
+      "Id": 68997,
+      "Title": " Шумораи 70",
+      "FullUrl": "/onsori/oghat/sh70"
+    },
+    {
+      "Id": 68998,
+      "Title": " Шумораи 71",
+      "FullUrl": "/onsori/oghat/sh71"
+    },
+    {
+      "Id": 68999,
+      "Title": " Шумораи 72",
+      "FullUrl": "/onsori/oghat/sh72"
+    },
+    {
+      "Id": 69000,
+      "Title": " Шумораи 73",
+      "FullUrl": "/onsori/oghat/sh73"
+    },
+    {
+      "Id": 69001,
+      "Title": " Шумораи 74",
+      "FullUrl": "/onsori/oghat/sh74"
+    },
+    {
+      "Id": 69002,
+      "Title": " Шумораи 75",
+      "FullUrl": "/onsori/oghat/sh75"
+    },
+    {
+      "Id": 69003,
+      "Title": " Шумораи 76",
+      "FullUrl": "/onsori/oghat/sh76"
+    },
+    {
+      "Id": 69004,
+      "Title": " Шумораи 77",
+      "FullUrl": "/onsori/oghat/sh77"
+    },
+    {
+      "Id": 69005,
+      "Title": " Шумораи 78",
+      "FullUrl": "/onsori/oghat/sh78"
+    },
+    {
+      "Id": 69006,
+      "Title": " Шумораи 79",
+      "FullUrl": "/onsori/oghat/sh79"
+    },
+    {
+      "Id": 69007,
+      "Title": " Шумораи 80",
+      "FullUrl": "/onsori/oghat/sh80"
+    },
+    {
+      "Id": 69008,
+      "Title": " Шумораи 81",
+      "FullUrl": "/onsori/oghat/sh81"
+    },
+    {
+      "Id": 69009,
+      "Title": " Шумораи 82",
+      "FullUrl": "/onsori/oghat/sh82"
+    },
+    {
+      "Id": 69010,
+      "Title": " Шумораи 83",
+      "FullUrl": "/onsori/oghat/sh83"
+    },
+    {
+      "Id": 69011,
+      "Title": " Шумораи 84",
+      "FullUrl": "/onsori/oghat/sh84"
+    },
+    {
+      "Id": 69012,
+      "Title": " Шумораи 85",
+      "FullUrl": "/onsori/oghat/sh85"
+    },
+    {
+      "Id": 69013,
+      "Title": " Шумораи 86",
+      "FullUrl": "/onsori/oghat/sh86"
+    },
+    {
+      "Id": 69014,
+      "Title": " Шумораи 87",
+      "FullUrl": "/onsori/oghat/sh87"
+    },
+    {
+      "Id": 69015,
+      "Title": " Шумораи 88",
+      "FullUrl": "/onsori/oghat/sh88"
+    },
+    {
+      "Id": 69016,
+      "Title": " Шумораи 89",
+      "FullUrl": "/onsori/oghat/sh89"
+    },
+    {
+      "Id": 69017,
+      "Title": " Шумораи 90",
+      "FullUrl": "/onsori/oghat/sh90"
+    },
+    {
+      "Id": 69018,
+      "Title": " Шумораи 91",
+      "FullUrl": "/onsori/oghat/sh91"
+    },
+    {
+      "Id": 69019,
+      "Title": " Шумораи 92",
+      "FullUrl": "/onsori/oghat/sh92"
+    },
+    {
+      "Id": 69020,
+      "Title": " Шумораи 93",
+      "FullUrl": "/onsori/oghat/sh93"
+    },
+    {
+      "Id": 69021,
+      "Title": " Шумораи 94",
+      "FullUrl": "/onsori/oghat/sh94"
+    },
+    {
+      "Id": 69022,
+      "Title": " Шумораи 95",
+      "FullUrl": "/onsori/oghat/sh95"
+    },
+    {
+      "Id": 69023,
+      "Title": " Шумораи 96",
+      "FullUrl": "/onsori/oghat/sh96"
+    },
+    {
+      "Id": 69024,
+      "Title": " Шумораи 97",
+      "FullUrl": "/onsori/oghat/sh97"
+    },
+    {
+      "Id": 69025,
+      "Title": " Шумораи 98",
+      "FullUrl": "/onsori/oghat/sh98"
+    },
+    {
+      "Id": 69026,
+      "Title": " Шумораи 99",
+      "FullUrl": "/onsori/oghat/sh99"
+    },
+    {
+      "Id": 69027,
+      "Title": " Шумораи 100",
+      "FullUrl": "/onsori/oghat/sh100"
+    },
+    {
+      "Id": 69028,
+      "Title": " Шумораи 101",
+      "FullUrl": "/onsori/oghat/sh101"
+    },
+    {
+      "Id": 69029,
+      "Title": " Шумораи 102",
+      "FullUrl": "/onsori/oghat/sh102"
+    },
+    {
+      "Id": 69030,
+      "Title": " Шумораи 103",
+      "FullUrl": "/onsori/oghat/sh103"
+    },
+    {
+      "Id": 69031,
+      "Title": " Шумораи 104",
+      "FullUrl": "/onsori/oghat/sh104"
+    },
+    {
+      "Id": 69032,
+      "Title": " Шумораи 105",
+      "FullUrl": "/onsori/oghat/sh105"
+    },
+    {
+      "Id": 69033,
+      "Title": " Шумораи 106",
+      "FullUrl": "/onsori/oghat/sh106"
+    },
+    {
+      "Id": 69034,
+      "Title": " Шумораи 107",
+      "FullUrl": "/onsori/oghat/sh107"
+    },
+    {
+      "Id": 69035,
+      "Title": " Шумораи 108",
+      "FullUrl": "/onsori/oghat/sh108"
+    },
+    {
+      "Id": 69036,
+      "Title": " Шумораи 109",
+      "FullUrl": "/onsori/oghat/sh109"
+    },
+    {
+      "Id": 69037,
+      "Title": " Шумораи 110",
+      "FullUrl": "/onsori/oghat/sh110"
+    },
+    {
+      "Id": 69038,
+      "Title": " Шумораи 111",
+      "FullUrl": "/onsori/oghat/sh111"
+    },
+    {
+      "Id": 69039,
+      "Title": " Шумораи 112",
+      "FullUrl": "/onsori/oghat/sh112"
+    },
+    {
+      "Id": 69040,
+      "Title": " Шумораи 113",
+      "FullUrl": "/onsori/oghat/sh113"
+    },
+    {
+      "Id": 69041,
+      "Title": " Шумораи 114",
+      "FullUrl": "/onsori/oghat/sh114"
+    },
+    {
+      "Id": 69042,
+      "Title": " Шумораи 115",
+      "FullUrl": "/onsori/oghat/sh115"
+    },
+    {
+      "Id": 69043,
+      "Title": " Шумораи 116",
+      "FullUrl": "/onsori/oghat/sh116"
+    },
+    {
+      "Id": 69044,
+      "Title": " Шумораи 117",
+      "FullUrl": "/onsori/oghat/sh117"
+    },
+    {
+      "Id": 69045,
+      "Title": " Шумораи 118",
+      "FullUrl": "/onsori/oghat/sh118"
+    },
+    {
+      "Id": 69046,
+      "Title": " Шумораи 119",
+      "FullUrl": "/onsori/oghat/sh119"
+    },
+    {
+      "Id": 69047,
+      "Title": " Шумораи 120",
+      "FullUrl": "/onsori/oghat/sh120"
+    },
+    {
+      "Id": 69048,
+      "Title": " Шумораи 121",
+      "FullUrl": "/onsori/oghat/sh121"
+    },
+    {
+      "Id": 69049,
+      "Title": " Шумораи 122",
+      "FullUrl": "/onsori/oghat/sh122"
+    },
+    {
+      "Id": 69050,
+      "Title": " Шумораи 123",
+      "FullUrl": "/onsori/oghat/sh123"
+    },
+    {
+      "Id": 69051,
+      "Title": " Шумораи 124",
+      "FullUrl": "/onsori/oghat/sh124"
+    },
+    {
+      "Id": 69052,
+      "Title": " Шумораи 125",
+      "FullUrl": "/onsori/oghat/sh125"
+    },
+    {
+      "Id": 69053,
+      "Title": " Шумораи 126",
+      "FullUrl": "/onsori/oghat/sh126"
+    },
+    {
+      "Id": 69054,
+      "Title": " Шумораи 127",
+      "FullUrl": "/onsori/oghat/sh127"
+    },
+    {
+      "Id": 69055,
+      "Title": " Шумораи 128",
+      "FullUrl": "/onsori/oghat/sh128"
+    },
+    {
+      "Id": 69056,
+      "Title": " Шумораи 129",
+      "FullUrl": "/onsori/oghat/sh129"
+    },
+    {
+      "Id": 69057,
+      "Title": " Шумораи 130",
+      "FullUrl": "/onsori/oghat/sh130"
+    },
+    {
+      "Id": 69058,
+      "Title": " Шумораи 131",
+      "FullUrl": "/onsori/oghat/sh131"
+    },
+    {
+      "Id": 69059,
+      "Title": " Шумораи 132",
+      "FullUrl": "/onsori/oghat/sh132"
+    },
+    {
+      "Id": 69060,
+      "Title": " Шумораи 133",
+      "FullUrl": "/onsori/oghat/sh133"
+    },
+    {
+      "Id": 69061,
+      "Title": " Шумораи 134",
+      "FullUrl": "/onsori/oghat/sh134"
+    },
+    {
+      "Id": 69062,
+      "Title": " Шумораи 135",
+      "FullUrl": "/onsori/oghat/sh135"
+    },
+    {
+      "Id": 69063,
+      "Title": " Шумораи 136",
+      "FullUrl": "/onsori/oghat/sh136"
+    },
+    {
+      "Id": 69064,
+      "Title": " Шумораи 137",
+      "FullUrl": "/onsori/oghat/sh137"
+    },
+    {
+      "Id": 69065,
+      "Title": " Шумораи 138",
+      "FullUrl": "/onsori/oghat/sh138"
+    },
+    {
+      "Id": 69066,
+      "Title": " Шумораи 139",
+      "FullUrl": "/onsori/oghat/sh139"
+    },
+    {
+      "Id": 69067,
+      "Title": " Шумораи 140",
+      "FullUrl": "/onsori/oghat/sh140"
+    },
+    {
+      "Id": 69068,
+      "Title": " Шумораи 141",
+      "FullUrl": "/onsori/oghat/sh141"
+    },
+    {
+      "Id": 69069,
+      "Title": " Шумораи 142",
+      "FullUrl": "/onsori/oghat/sh142"
+    },
+    {
+      "Id": 69070,
+      "Title": " Шумораи 143",
+      "FullUrl": "/onsori/oghat/sh143"
+    },
+    {
+      "Id": 69071,
+      "Title": " Шумораи 144",
+      "FullUrl": "/onsori/oghat/sh144"
+    },
+    {
+      "Id": 69072,
+      "Title": " Шумораи 145",
+      "FullUrl": "/onsori/oghat/sh145"
+    },
+    {
+      "Id": 69073,
+      "Title": " Шумораи 146",
+      "FullUrl": "/onsori/oghat/sh146"
+    },
+    {
+      "Id": 69074,
+      "Title": " Шумораи 147",
+      "FullUrl": "/onsori/oghat/sh147"
+    },
+    {
+      "Id": 69075,
+      "Title": " Шумораи 148",
+      "FullUrl": "/onsori/oghat/sh148"
+    },
+    {
+      "Id": 140557,
+      "Title": " Шумораи 149",
+      "FullUrl": "/onsori/oghat/sh149"
+    }
+  ]
+}

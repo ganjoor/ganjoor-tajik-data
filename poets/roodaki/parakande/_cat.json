@@ -1,0 +1,895 @@
+{
+  "Id": 365,
+  "PoetId": 12,
+  "ParentId": 209,
+  "TajikTitle": " Абёти пароканда",
+  "FullUrl": "/roodaki/parakande",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 26684,
+      "Title": " Шумораи 1",
+      "FullUrl": "/roodaki/parakande/sh1"
+    },
+    {
+      "Id": 26685,
+      "Title": " Шумораи 2",
+      "FullUrl": "/roodaki/parakande/sh2"
+    },
+    {
+      "Id": 26686,
+      "Title": " Шумораи 3",
+      "FullUrl": "/roodaki/parakande/sh3"
+    },
+    {
+      "Id": 26687,
+      "Title": " Шумораи 4",
+      "FullUrl": "/roodaki/parakande/sh4"
+    },
+    {
+      "Id": 26688,
+      "Title": " Шумораи 5",
+      "FullUrl": "/roodaki/parakande/sh5"
+    },
+    {
+      "Id": 26689,
+      "Title": " Шумораи 6",
+      "FullUrl": "/roodaki/parakande/sh6"
+    },
+    {
+      "Id": 26690,
+      "Title": " Шумораи 7",
+      "FullUrl": "/roodaki/parakande/sh7"
+    },
+    {
+      "Id": 26691,
+      "Title": " Шумораи 8",
+      "FullUrl": "/roodaki/parakande/sh8"
+    },
+    {
+      "Id": 26692,
+      "Title": " Шумораи 9",
+      "FullUrl": "/roodaki/parakande/sh9"
+    },
+    {
+      "Id": 26693,
+      "Title": " Шумораи 10",
+      "FullUrl": "/roodaki/parakande/sh10"
+    },
+    {
+      "Id": 26694,
+      "Title": " Шумораи 11",
+      "FullUrl": "/roodaki/parakande/sh11"
+    },
+    {
+      "Id": 26695,
+      "Title": " Шумораи 12",
+      "FullUrl": "/roodaki/parakande/sh12"
+    },
+    {
+      "Id": 26696,
+      "Title": " Шумораи 13",
+      "FullUrl": "/roodaki/parakande/sh13"
+    },
+    {
+      "Id": 26697,
+      "Title": " Шумораи 14",
+      "FullUrl": "/roodaki/parakande/sh14"
+    },
+    {
+      "Id": 26698,
+      "Title": " Шумораи 15",
+      "FullUrl": "/roodaki/parakande/sh15"
+    },
+    {
+      "Id": 26699,
+      "Title": " Шумораи 16",
+      "FullUrl": "/roodaki/parakande/sh16"
+    },
+    {
+      "Id": 26700,
+      "Title": " Шумораи 17",
+      "FullUrl": "/roodaki/parakande/sh17"
+    },
+    {
+      "Id": 26701,
+      "Title": " Шумораи 18",
+      "FullUrl": "/roodaki/parakande/sh18"
+    },
+    {
+      "Id": 26702,
+      "Title": " Шумораи 19",
+      "FullUrl": "/roodaki/parakande/sh19"
+    },
+    {
+      "Id": 26703,
+      "Title": " Шумораи 20",
+      "FullUrl": "/roodaki/parakande/sh20"
+    },
+    {
+      "Id": 26704,
+      "Title": " Шумораи 21",
+      "FullUrl": "/roodaki/parakande/sh21"
+    },
+    {
+      "Id": 26705,
+      "Title": " Шумораи 22",
+      "FullUrl": "/roodaki/parakande/sh22"
+    },
+    {
+      "Id": 26706,
+      "Title": " Шумораи 23",
+      "FullUrl": "/roodaki/parakande/sh23"
+    },
+    {
+      "Id": 26707,
+      "Title": " Шумораи 24",
+      "FullUrl": "/roodaki/parakande/sh24"
+    },
+    {
+      "Id": 26708,
+      "Title": " Шумораи 25",
+      "FullUrl": "/roodaki/parakande/sh25"
+    },
+    {
+      "Id": 26709,
+      "Title": " Шумораи 26",
+      "FullUrl": "/roodaki/parakande/sh26"
+    },
+    {
+      "Id": 26710,
+      "Title": " Шумораи 27",
+      "FullUrl": "/roodaki/parakande/sh27"
+    },
+    {
+      "Id": 26711,
+      "Title": " Шумораи 28",
+      "FullUrl": "/roodaki/parakande/sh28"
+    },
+    {
+      "Id": 26712,
+      "Title": " Шумораи 29",
+      "FullUrl": "/roodaki/parakande/sh29"
+    },
+    {
+      "Id": 26713,
+      "Title": " Шумораи 30",
+      "FullUrl": "/roodaki/parakande/sh30"
+    },
+    {
+      "Id": 26714,
+      "Title": " Шумораи 31",
+      "FullUrl": "/roodaki/parakande/sh31"
+    },
+    {
+      "Id": 26715,
+      "Title": " Шумораи 32",
+      "FullUrl": "/roodaki/parakande/sh32"
+    },
+    {
+      "Id": 26716,
+      "Title": " Шумораи 33",
+      "FullUrl": "/roodaki/parakande/sh33"
+    },
+    {
+      "Id": 26717,
+      "Title": " Шумораи 34",
+      "FullUrl": "/roodaki/parakande/sh34"
+    },
+    {
+      "Id": 26718,
+      "Title": " Шумораи 35",
+      "FullUrl": "/roodaki/parakande/sh35"
+    },
+    {
+      "Id": 26719,
+      "Title": " Шумораи 36",
+      "FullUrl": "/roodaki/parakande/sh36"
+    },
+    {
+      "Id": 26720,
+      "Title": " Шумораи 37",
+      "FullUrl": "/roodaki/parakande/sh37"
+    },
+    {
+      "Id": 26721,
+      "Title": " Шумораи 38",
+      "FullUrl": "/roodaki/parakande/sh38"
+    },
+    {
+      "Id": 26722,
+      "Title": " Шумораи 39",
+      "FullUrl": "/roodaki/parakande/sh39"
+    },
+    {
+      "Id": 26723,
+      "Title": " Шумораи 40",
+      "FullUrl": "/roodaki/parakande/sh40"
+    },
+    {
+      "Id": 26724,
+      "Title": " Шумораи 41",
+      "FullUrl": "/roodaki/parakande/sh41"
+    },
+    {
+      "Id": 26725,
+      "Title": " Шумораи 42",
+      "FullUrl": "/roodaki/parakande/sh42"
+    },
+    {
+      "Id": 26726,
+      "Title": " Шумораи 43",
+      "FullUrl": "/roodaki/parakande/sh43"
+    },
+    {
+      "Id": 26727,
+      "Title": " Шумораи 44",
+      "FullUrl": "/roodaki/parakande/sh44"
+    },
+    {
+      "Id": 26728,
+      "Title": " Шумораи 45",
+      "FullUrl": "/roodaki/parakande/sh45"
+    },
+    {
+      "Id": 26729,
+      "Title": " Шумораи 46",
+      "FullUrl": "/roodaki/parakande/sh46"
+    },
+    {
+      "Id": 26730,
+      "Title": " Шумораи 47",
+      "FullUrl": "/roodaki/parakande/sh47"
+    },
+    {
+      "Id": 26731,
+      "Title": " Шумораи 48",
+      "FullUrl": "/roodaki/parakande/sh48"
+    },
+    {
+      "Id": 26732,
+      "Title": " Шумораи 49",
+      "FullUrl": "/roodaki/parakande/sh49"
+    },
+    {
+      "Id": 26733,
+      "Title": " Шумораи 50",
+      "FullUrl": "/roodaki/parakande/sh50"
+    },
+    {
+      "Id": 26734,
+      "Title": " Шумораи 51",
+      "FullUrl": "/roodaki/parakande/sh51"
+    },
+    {
+      "Id": 26735,
+      "Title": " Шумораи 52",
+      "FullUrl": "/roodaki/parakande/sh52"
+    },
+    {
+      "Id": 26736,
+      "Title": " Шумораи 53",
+      "FullUrl": "/roodaki/parakande/sh53"
+    },
+    {
+      "Id": 26737,
+      "Title": " Шумораи 54",
+      "FullUrl": "/roodaki/parakande/sh54"
+    },
+    {
+      "Id": 26738,
+      "Title": " Шумораи 55",
+      "FullUrl": "/roodaki/parakande/sh55"
+    },
+    {
+      "Id": 26739,
+      "Title": " Шумораи 56",
+      "FullUrl": "/roodaki/parakande/sh56"
+    },
+    {
+      "Id": 26740,
+      "Title": " Шумораи 57",
+      "FullUrl": "/roodaki/parakande/sh57"
+    },
+    {
+      "Id": 26741,
+      "Title": " Шумораи 58",
+      "FullUrl": "/roodaki/parakande/sh58"
+    },
+    {
+      "Id": 26742,
+      "Title": " Шумораи 59",
+      "FullUrl": "/roodaki/parakande/sh59"
+    },
+    {
+      "Id": 26743,
+      "Title": " Шумораи 60",
+      "FullUrl": "/roodaki/parakande/sh60"
+    },
+    {
+      "Id": 26744,
+      "Title": " Шумораи 61",
+      "FullUrl": "/roodaki/parakande/sh61"
+    },
+    {
+      "Id": 26745,
+      "Title": " Шумораи 62",
+      "FullUrl": "/roodaki/parakande/sh62"
+    },
+    {
+      "Id": 26746,
+      "Title": " Шумораи 63",
+      "FullUrl": "/roodaki/parakande/sh63"
+    },
+    {
+      "Id": 26747,
+      "Title": " Шумораи 64",
+      "FullUrl": "/roodaki/parakande/sh64"
+    },
+    {
+      "Id": 26748,
+      "Title": " Шумораи 65",
+      "FullUrl": "/roodaki/parakande/sh65"
+    },
+    {
+      "Id": 26749,
+      "Title": " Шумораи 66",
+      "FullUrl": "/roodaki/parakande/sh66"
+    },
+    {
+      "Id": 26750,
+      "Title": " Шумораи 67",
+      "FullUrl": "/roodaki/parakande/sh67"
+    },
+    {
+      "Id": 26751,
+      "Title": " Шумораи 68",
+      "FullUrl": "/roodaki/parakande/sh68"
+    },
+    {
+      "Id": 26752,
+      "Title": " Шумораи 69",
+      "FullUrl": "/roodaki/parakande/sh69"
+    },
+    {
+      "Id": 26753,
+      "Title": " Шумораи 70",
+      "FullUrl": "/roodaki/parakande/sh70"
+    },
+    {
+      "Id": 26754,
+      "Title": " Шумораи 71",
+      "FullUrl": "/roodaki/parakande/sh71"
+    },
+    {
+      "Id": 26755,
+      "Title": " Шумораи 72",
+      "FullUrl": "/roodaki/parakande/sh72"
+    },
+    {
+      "Id": 26756,
+      "Title": " Шумораи 73",
+      "FullUrl": "/roodaki/parakande/sh73"
+    },
+    {
+      "Id": 26757,
+      "Title": " Шумораи 74",
+      "FullUrl": "/roodaki/parakande/sh74"
+    },
+    {
+      "Id": 26758,
+      "Title": " Шумораи 75",
+      "FullUrl": "/roodaki/parakande/sh75"
+    },
+    {
+      "Id": 26759,
+      "Title": " Шумораи 76",
+      "FullUrl": "/roodaki/parakande/sh76"
+    },
+    {
+      "Id": 26760,
+      "Title": " Шумораи 77",
+      "FullUrl": "/roodaki/parakande/sh77"
+    },
+    {
+      "Id": 26761,
+      "Title": " Шумораи 78",
+      "FullUrl": "/roodaki/parakande/sh78"
+    },
+    {
+      "Id": 26762,
+      "Title": " Шумораи 79",
+      "FullUrl": "/roodaki/parakande/sh79"
+    },
+    {
+      "Id": 26763,
+      "Title": " Шумораи 80",
+      "FullUrl": "/roodaki/parakande/sh80"
+    },
+    {
+      "Id": 26764,
+      "Title": " Шумораи 81",
+      "FullUrl": "/roodaki/parakande/sh81"
+    },
+    {
+      "Id": 26765,
+      "Title": " Шумораи 82",
+      "FullUrl": "/roodaki/parakande/sh82"
+    },
+    {
+      "Id": 26766,
+      "Title": " Шумораи 83",
+      "FullUrl": "/roodaki/parakande/sh83"
+    },
+    {
+      "Id": 26767,
+      "Title": " Шумораи 84",
+      "FullUrl": "/roodaki/parakande/sh84"
+    },
+    {
+      "Id": 26768,
+      "Title": " Шумораи 85",
+      "FullUrl": "/roodaki/parakande/sh85"
+    },
+    {
+      "Id": 26769,
+      "Title": " Шумораи 86",
+      "FullUrl": "/roodaki/parakande/sh86"
+    },
+    {
+      "Id": 26770,
+      "Title": " Шумораи 87",
+      "FullUrl": "/roodaki/parakande/sh87"
+    },
+    {
+      "Id": 26771,
+      "Title": " Шумораи 88",
+      "FullUrl": "/roodaki/parakande/sh88"
+    },
+    {
+      "Id": 26772,
+      "Title": " Шумораи 89",
+      "FullUrl": "/roodaki/parakande/sh89"
+    },
+    {
+      "Id": 26773,
+      "Title": " Шумораи 90",
+      "FullUrl": "/roodaki/parakande/sh90"
+    },
+    {
+      "Id": 26774,
+      "Title": " Шумораи 91",
+      "FullUrl": "/roodaki/parakande/sh91"
+    },
+    {
+      "Id": 26775,
+      "Title": " Шумораи 92",
+      "FullUrl": "/roodaki/parakande/sh92"
+    },
+    {
+      "Id": 26776,
+      "Title": " Шумораи 93",
+      "FullUrl": "/roodaki/parakande/sh93"
+    },
+    {
+      "Id": 26777,
+      "Title": " Шумораи 94",
+      "FullUrl": "/roodaki/parakande/sh94"
+    },
+    {
+      "Id": 26778,
+      "Title": " Шумораи 95",
+      "FullUrl": "/roodaki/parakande/sh95"
+    },
+    {
+      "Id": 26779,
+      "Title": " Шумораи 96",
+      "FullUrl": "/roodaki/parakande/sh96"
+    },
+    {
+      "Id": 26780,
+      "Title": " Шумораи 97",
+      "FullUrl": "/roodaki/parakande/sh97"
+    },
+    {
+      "Id": 26781,
+      "Title": " Шумораи 98",
+      "FullUrl": "/roodaki/parakande/sh98"
+    },
+    {
+      "Id": 26782,
+      "Title": " Шумораи 99",
+      "FullUrl": "/roodaki/parakande/sh99"
+    },
+    {
+      "Id": 26783,
+      "Title": " Шумораи 100",
+      "FullUrl": "/roodaki/parakande/sh100"
+    },
+    {
+      "Id": 26784,
+      "Title": " Шумораи 101",
+      "FullUrl": "/roodaki/parakande/sh101"
+    },
+    {
+      "Id": 26785,
+      "Title": " Шумораи 102",
+      "FullUrl": "/roodaki/parakande/sh102"
+    },
+    {
+      "Id": 26786,
+      "Title": " Шумораи 103",
+      "FullUrl": "/roodaki/parakande/sh103"
+    },
+    {
+      "Id": 26787,
+      "Title": " Шумораи 104",
+      "FullUrl": "/roodaki/parakande/sh104"
+    },
+    {
+      "Id": 26788,
+      "Title": " Шумораи 105",
+      "FullUrl": "/roodaki/parakande/sh105"
+    },
+    {
+      "Id": 26789,
+      "Title": " Шумораи 106",
+      "FullUrl": "/roodaki/parakande/sh106"
+    },
+    {
+      "Id": 26790,
+      "Title": " Шумораи 107",
+      "FullUrl": "/roodaki/parakande/sh107"
+    },
+    {
+      "Id": 26791,
+      "Title": " Шумораи 108",
+      "FullUrl": "/roodaki/parakande/sh108"
+    },
+    {
+      "Id": 26792,
+      "Title": " Шумораи 109",
+      "FullUrl": "/roodaki/parakande/sh109"
+    },
+    {
+      "Id": 26793,
+      "Title": " Шумораи 110",
+      "FullUrl": "/roodaki/parakande/sh110"
+    },
+    {
+      "Id": 26794,
+      "Title": " Шумораи 111",
+      "FullUrl": "/roodaki/parakande/sh111"
+    },
+    {
+      "Id": 26795,
+      "Title": " Шумораи 112",
+      "FullUrl": "/roodaki/parakande/sh112"
+    },
+    {
+      "Id": 26796,
+      "Title": " Шумораи 113",
+      "FullUrl": "/roodaki/parakande/sh113"
+    },
+    {
+      "Id": 26797,
+      "Title": " Шумораи 114",
+      "FullUrl": "/roodaki/parakande/sh114"
+    },
+    {
+      "Id": 26798,
+      "Title": " Шумораи 115",
+      "FullUrl": "/roodaki/parakande/sh115"
+    },
+    {
+      "Id": 26799,
+      "Title": " Шумораи 116",
+      "FullUrl": "/roodaki/parakande/sh116"
+    },
+    {
+      "Id": 26800,
+      "Title": " Шумораи 117",
+      "FullUrl": "/roodaki/parakande/sh117"
+    },
+    {
+      "Id": 26801,
+      "Title": " Шумораи 118",
+      "FullUrl": "/roodaki/parakande/sh118"
+    },
+    {
+      "Id": 26802,
+      "Title": " Шумораи 119",
+      "FullUrl": "/roodaki/parakande/sh119"
+    },
+    {
+      "Id": 26803,
+      "Title": " Шумораи 120",
+      "FullUrl": "/roodaki/parakande/sh120"
+    },
+    {
+      "Id": 26804,
+      "Title": " Шумораи 121",
+      "FullUrl": "/roodaki/parakande/sh121"
+    },
+    {
+      "Id": 26805,
+      "Title": " Шумораи 122",
+      "FullUrl": "/roodaki/parakande/sh122"
+    },
+    {
+      "Id": 26806,
+      "Title": " Шумораи 123",
+      "FullUrl": "/roodaki/parakande/sh123"
+    },
+    {
+      "Id": 26807,
+      "Title": " Шумораи 124",
+      "FullUrl": "/roodaki/parakande/sh124"
+    },
+    {
+      "Id": 26808,
+      "Title": " Шумораи 125",
+      "FullUrl": "/roodaki/parakande/sh125"
+    },
+    {
+      "Id": 26809,
+      "Title": " Шумораи 126",
+      "FullUrl": "/roodaki/parakande/sh126"
+    },
+    {
+      "Id": 26810,
+      "Title": " Шумораи 127",
+      "FullUrl": "/roodaki/parakande/sh127"
+    },
+    {
+      "Id": 26811,
+      "Title": " Шумораи 128",
+      "FullUrl": "/roodaki/parakande/sh128"
+    },
+    {
+      "Id": 26812,
+      "Title": " Шумораи 129",
+      "FullUrl": "/roodaki/parakande/sh129"
+    },
+    {
+      "Id": 26813,
+      "Title": " Шумораи 130",
+      "FullUrl": "/roodaki/parakande/sh130"
+    },
+    {
+      "Id": 26814,
+      "Title": " Шумораи 131",
+      "FullUrl": "/roodaki/parakande/sh131"
+    },
+    {
+      "Id": 26815,
+      "Title": " Шумораи 132",
+      "FullUrl": "/roodaki/parakande/sh132"
+    },
+    {
+      "Id": 26816,
+      "Title": " Шумораи 133",
+      "FullUrl": "/roodaki/parakande/sh133"
+    },
+    {
+      "Id": 26817,
+      "Title": " Шумораи 134",
+      "FullUrl": "/roodaki/parakande/sh134"
+    },
+    {
+      "Id": 26818,
+      "Title": " Шумораи 135",
+      "FullUrl": "/roodaki/parakande/sh135"
+    },
+    {
+      "Id": 26819,
+      "Title": " Шумораи 136",
+      "FullUrl": "/roodaki/parakande/sh136"
+    },
+    {
+      "Id": 26820,
+      "Title": " Шумораи 137",
+      "FullUrl": "/roodaki/parakande/sh137"
+    },
+    {
+      "Id": 26821,
+      "Title": " Шумораи 138",
+      "FullUrl": "/roodaki/parakande/sh138"
+    },
+    {
+      "Id": 26822,
+      "Title": " Шумораи 139",
+      "FullUrl": "/roodaki/parakande/sh139"
+    },
+    {
+      "Id": 26823,
+      "Title": " Шумораи 140",
+      "FullUrl": "/roodaki/parakande/sh140"
+    },
+    {
+      "Id": 26824,
+      "Title": " Шумораи 141",
+      "FullUrl": "/roodaki/parakande/sh141"
+    },
+    {
+      "Id": 26825,
+      "Title": " Шумораи 142",
+      "FullUrl": "/roodaki/parakande/sh142"
+    },
+    {
+      "Id": 26826,
+      "Title": " Шумораи 143",
+      "FullUrl": "/roodaki/parakande/sh143"
+    },
+    {
+      "Id": 26827,
+      "Title": " Шумораи 144",
+      "FullUrl": "/roodaki/parakande/sh144"
+    },
+    {
+      "Id": 26828,
+      "Title": " Шумораи 145",
+      "FullUrl": "/roodaki/parakande/sh145"
+    },
+    {
+      "Id": 26829,
+      "Title": " Шумораи 146",
+      "FullUrl": "/roodaki/parakande/sh146"
+    },
+    {
+      "Id": 26830,
+      "Title": " Шумораи 147",
+      "FullUrl": "/roodaki/parakande/sh147"
+    },
+    {
+      "Id": 26831,
+      "Title": " Шумораи 148",
+      "FullUrl": "/roodaki/parakande/sh148"
+    },
+    {
+      "Id": 26832,
+      "Title": " Шумораи 149",
+      "FullUrl": "/roodaki/parakande/sh149"
+    },
+    {
+      "Id": 26833,
+      "Title": " Шумораи 150",
+      "FullUrl": "/roodaki/parakande/sh150"
+    },
+    {
+      "Id": 26834,
+      "Title": " Шумораи 151",
+      "FullUrl": "/roodaki/parakande/sh151"
+    },
+    {
+      "Id": 26835,
+      "Title": " Шумораи 152",
+      "FullUrl": "/roodaki/parakande/sh152"
+    },
+    {
+      "Id": 26836,
+      "Title": " Шумораи 153",
+      "FullUrl": "/roodaki/parakande/sh153"
+    },
+    {
+      "Id": 26837,
+      "Title": " Шумораи 154",
+      "FullUrl": "/roodaki/parakande/sh154"
+    },
+    {
+      "Id": 26838,
+      "Title": " Шумораи 155",
+      "FullUrl": "/roodaki/parakande/sh155"
+    },
+    {
+      "Id": 26839,
+      "Title": " Шумораи 156",
+      "FullUrl": "/roodaki/parakande/sh156"
+    },
+    {
+      "Id": 26840,
+      "Title": " Шумораи 157",
+      "FullUrl": "/roodaki/parakande/sh157"
+    },
+    {
+      "Id": 26841,
+      "Title": " Шумораи 158",
+      "FullUrl": "/roodaki/parakande/sh158"
+    },
+    {
+      "Id": 26842,
+      "Title": " Шумораи 159",
+      "FullUrl": "/roodaki/parakande/sh159"
+    },
+    {
+      "Id": 26843,
+      "Title": " Шумораи 160",
+      "FullUrl": "/roodaki/parakande/sh160"
+    },
+    {
+      "Id": 26844,
+      "Title": " Шумораи 161",
+      "FullUrl": "/roodaki/parakande/sh161"
+    },
+    {
+      "Id": 26845,
+      "Title": " Шумораи 162",
+      "FullUrl": "/roodaki/parakande/sh162"
+    },
+    {
+      "Id": 26846,
+      "Title": " Шумораи 163",
+      "FullUrl": "/roodaki/parakande/sh163"
+    },
+    {
+      "Id": 26847,
+      "Title": " Шумораи 164",
+      "FullUrl": "/roodaki/parakande/sh164"
+    },
+    {
+      "Id": 26848,
+      "Title": " Шумораи 165",
+      "FullUrl": "/roodaki/parakande/sh165"
+    },
+    {
+      "Id": 26849,
+      "Title": " Шумораи 166",
+      "FullUrl": "/roodaki/parakande/sh166"
+    },
+    {
+      "Id": 26850,
+      "Title": " Шумораи 167",
+      "FullUrl": "/roodaki/parakande/sh167"
+    },
+    {
+      "Id": 26851,
+      "Title": " Шумораи 168",
+      "FullUrl": "/roodaki/parakande/sh168"
+    },
+    {
+      "Id": 26852,
+      "Title": " Шумораи 169",
+      "FullUrl": "/roodaki/parakande/sh169"
+    },
+    {
+      "Id": 26853,
+      "Title": " Шумораи 170",
+      "FullUrl": "/roodaki/parakande/sh170"
+    },
+    {
+      "Id": 26854,
+      "Title": " Шумораи 171",
+      "FullUrl": "/roodaki/parakande/sh171"
+    },
+    {
+      "Id": 26855,
+      "Title": " Шумораи 172",
+      "FullUrl": "/roodaki/parakande/sh172"
+    },
+    {
+      "Id": 26856,
+      "Title": " Шумораи 173",
+      "FullUrl": "/roodaki/parakande/sh173"
+    },
+    {
+      "Id": 26857,
+      "Title": " Шумораи 174",
+      "FullUrl": "/roodaki/parakande/sh174"
+    },
+    {
+      "Id": 26858,
+      "Title": " Шумораи 175",
+      "FullUrl": "/roodaki/parakande/sh175"
+    },
+    {
+      "Id": 26859,
+      "Title": " Шумораи 176",
+      "FullUrl": "/roodaki/parakande/sh176"
+    },
+    {
+      "Id": 26860,
+      "Title": " Шумораи 177",
+      "FullUrl": "/roodaki/parakande/sh177"
+    }
+  ]
+}

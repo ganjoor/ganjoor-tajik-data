@@ -1,0 +1,25 @@
+{
+  "Id": 2040,
+  "PoetId": 64,
+  "ParentId": 2038,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/amir/taram",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 69942,
+      "Title": " Шумораи 1",
+      "FullUrl": "/amir/taram/sh1"
+    },
+    {
+      "Id": 69943,
+      "Title": " Шумораи 2",
+      "FullUrl": "/amir/taram/sh2"
+    },
+    {
+      "Id": 69944,
+      "Title": " Шумораи 3",
+      "FullUrl": "/amir/taram/sh3"
+    }
+  ]
+}

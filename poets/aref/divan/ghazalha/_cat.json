@@ -1,0 +1,455 @@
+{
+  "Id": 2288,
+  "PoetId": 68,
+  "ParentId": 2287,
+  "TajikTitle": " Ғазал ҳо",
+  "FullUrl": "/aref/divan/ghazalha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86887,
+      "Title": " Шумораи 1 - миси қалб дар хури эксир",
+      "FullUrl": "/aref/divan/ghazalha/sh1"
+    },
+    {
+      "Id": 86888,
+      "Title": " Шумораи 2 - бӯсау ҷон",
+      "FullUrl": "/aref/divan/ghazalha/sh2"
+    },
+    {
+      "Id": 86889,
+      "Title": " Шумораи 3 - қофилаи солори дил",
+      "FullUrl": "/aref/divan/ghazalha/sh3"
+    },
+    {
+      "Id": 86890,
+      "Title": " Шумораи 4 - балои ҳиҷр",
+      "FullUrl": "/aref/divan/ghazalha/sh4"
+    },
+    {
+      "Id": 86891,
+      "Title": " Шумораи 5 - рози дил",
+      "FullUrl": "/aref/divan/ghazalha/sh5"
+    },
+    {
+      "Id": 86892,
+      "Title": " Шумораи 6 - хами ду турра",
+      "FullUrl": "/aref/divan/ghazalha/sh6"
+    },
+    {
+      "Id": 86893,
+      "Title": " Шумораи 7 - дарди ишқ",
+      "FullUrl": "/aref/divan/ghazalha/sh7"
+    },
+    {
+      "Id": 86894,
+      "Title": " Шумораи 8 - андешаи васл",
+      "FullUrl": "/aref/divan/ghazalha/sh8"
+    },
+    {
+      "Id": 86895,
+      "Title": " Шумораи 9 - сафар бе хабар",
+      "FullUrl": "/aref/divan/ghazalha/sh9"
+    },
+    {
+      "Id": 86896,
+      "Title": " Шумораи 10 - ҳолаи зулф",
+      "FullUrl": "/aref/divan/ghazalha/sh10"
+    },
+    {
+      "Id": 86897,
+      "Title": " Шумораи 11 - гесуӣ нигор",
+      "FullUrl": "/aref/divan/ghazalha/sh11"
+    },
+    {
+      "Id": 86898,
+      "Title": " Шумораи 12 - шиканҷи турра",
+      "FullUrl": "/aref/divan/ghazalha/sh12"
+    },
+    {
+      "Id": 86899,
+      "Title": " Шумораи 13 - хушӣ ба гиря",
+      "FullUrl": "/aref/divan/ghazalha/sh13"
+    },
+    {
+      "Id": 86900,
+      "Title": " Шумораи 14 - шармсори дида",
+      "FullUrl": "/aref/divan/ghazalha/sh14"
+    },
+    {
+      "Id": 86901,
+      "Title": " Шумораи 15 - ивази ашк",
+      "FullUrl": "/aref/divan/ghazalha/sh15"
+    },
+    {
+      "Id": 86902,
+      "Title": " Шумораи 16 - маро ҳиҷрат кашад",
+      "FullUrl": "/aref/divan/ghazalha/sh16"
+    },
+    {
+      "Id": 86903,
+      "Title": " Шумораи 17 - муроди дил",
+      "FullUrl": "/aref/divan/ghazalha/sh17"
+    },
+    {
+      "Id": 86904,
+      "Title": " Шумораи 18 - ҳикояти ҳиҷрон",
+      "FullUrl": "/aref/divan/ghazalha/sh18"
+    },
+    {
+      "Id": 86905,
+      "Title": " Шумораи 19 - водии ишқ",
+      "FullUrl": "/aref/divan/ghazalha/sh19"
+    },
+    {
+      "Id": 86906,
+      "Title": " Шумораи 20 - марги дӯст",
+      "FullUrl": "/aref/divan/ghazalha/sh20"
+    },
+    {
+      "Id": 86907,
+      "Title": " Шумораи 21 - ғами чашм",
+      "FullUrl": "/aref/divan/ghazalha/sh21"
+    },
+    {
+      "Id": 86908,
+      "Title": " Шумораи 22 - ғами тан",
+      "FullUrl": "/aref/divan/ghazalha/sh22"
+    },
+    {
+      "Id": 86909,
+      "Title": " Шумораи 23 - аҳд бо ҷонон !",
+      "FullUrl": "/aref/divan/ghazalha/sh23"
+    },
+    {
+      "Id": 86910,
+      "Title": " Шумораи 24 - бимирам ё намирам",
+      "FullUrl": "/aref/divan/ghazalha/sh24"
+    },
+    {
+      "Id": 86911,
+      "Title": " Шумораи 25 - даст ба домон !",
+      "FullUrl": "/aref/divan/ghazalha/sh25"
+    },
+    {
+      "Id": 86912,
+      "Title": " Шумораи 26 - паёми озодӣ",
+      "FullUrl": "/aref/divan/ghazalha/sh26"
+    },
+    {
+      "Id": 86913,
+      "Title": " Шумораи 27 - нолаи мурғ",
+      "FullUrl": "/aref/divan/ghazalha/sh27"
+    },
+    {
+      "Id": 86914,
+      "Title": " Шумораи 28",
+      "FullUrl": "/aref/divan/ghazalha/sh28"
+    },
+    {
+      "Id": 86915,
+      "Title": " Шумораи 29 - либоси марг",
+      "FullUrl": "/aref/divan/ghazalha/sh29"
+    },
+    {
+      "Id": 86916,
+      "Title": " Шумораи 30 - ҷавр !",
+      "FullUrl": "/aref/divan/ghazalha/sh30"
+    },
+    {
+      "Id": 86917,
+      "Title": " Шумораи 31 - хаёли ишқ",
+      "FullUrl": "/aref/divan/ghazalha/sh31"
+    },
+    {
+      "Id": 86918,
+      "Title": " Шумораи 32 - дил хор кард",
+      "FullUrl": "/aref/divan/ghazalha/sh32"
+    },
+    {
+      "Id": 86919,
+      "Title": " Шумораи 33 - ҳоли дил",
+      "FullUrl": "/aref/divan/ghazalha/sh33"
+    },
+    {
+      "Id": 86920,
+      "Title": " Шумораи 34 - зоҳиду бода",
+      "FullUrl": "/aref/divan/ghazalha/sh34"
+    },
+    {
+      "Id": 86921,
+      "Title": " Шумораи 35 - гадои ишқ",
+      "FullUrl": "/aref/divan/ghazalha/sh35"
+    },
+    {
+      "Id": 86922,
+      "Title": " Шумораи 36 - ёди ватан",
+      "FullUrl": "/aref/divan/ghazalha/sh36"
+    },
+    {
+      "Id": 86923,
+      "Title": " Шумораи 37 - партии зулф !",
+      "FullUrl": "/aref/divan/ghazalha/sh37"
+    },
+    {
+      "Id": 86924,
+      "Title": " Шумораи 38 - хиёнати ватан",
+      "FullUrl": "/aref/divan/ghazalha/sh38"
+    },
+    {
+      "Id": 86925,
+      "Title": " Шумораи 39 - зоҳидии риёеи воъизони дурӯғӣ !",
+      "FullUrl": "/aref/divan/ghazalha/sh39"
+    },
+    {
+      "Id": 86926,
+      "Title": " Шумораи 40 - бедории душмани ғифлати дӯст",
+      "FullUrl": "/aref/divan/ghazalha/sh40"
+    },
+    {
+      "Id": 86927,
+      "Title": " Шумораи 41 - беҳунарӣу тани осое",
+      "FullUrl": "/aref/divan/ghazalha/sh41"
+    },
+    {
+      "Id": 86928,
+      "Title": " Шумораи 42 - зҳдФрўшон",
+      "FullUrl": "/aref/divan/ghazalha/sh42"
+    },
+    {
+      "Id": 86929,
+      "Title": " Шумораи 43 - орзӯ",
+      "FullUrl": "/aref/divan/ghazalha/sh43"
+    },
+    {
+      "Id": 86930,
+      "Title": " Шумораи 44 - кӯии майкада",
+      "FullUrl": "/aref/divan/ghazalha/sh44"
+    },
+    {
+      "Id": 86931,
+      "Title": " Шумораи 45 - фирқаи бозӣу ҷаҳолат !",
+      "FullUrl": "/aref/divan/ghazalha/sh45"
+    },
+    {
+      "Id": 86932,
+      "Title": " Шумораи 46 - Ҷумҳурии ишқи салтанати ҳасан",
+      "FullUrl": "/aref/divan/ghazalha/sh46"
+    },
+    {
+      "Id": 86933,
+      "Title": " Шумораи 47 - теғи забони пардаҳои риё !",
+      "FullUrl": "/aref/divan/ghazalha/sh47"
+    },
+    {
+      "Id": 86934,
+      "Title": " Шумораи 48 - тамаддун бе тарбияти нисвони сафари нимаи роҳ !",
+      "FullUrl": "/aref/divan/ghazalha/sh48"
+    },
+    {
+      "Id": 86935,
+      "Title": " Шумораи 49 - хуши он замон",
+      "FullUrl": "/aref/divan/ghazalha/sh49"
+    },
+    {
+      "Id": 86936,
+      "Title": " Шумораи 50 - ёдгори як сабоҳи хуморӣ !",
+      "FullUrl": "/aref/divan/ghazalha/sh50"
+    },
+    {
+      "Id": 86937,
+      "Title": " Шумораи 51 - гиря",
+      "FullUrl": "/aref/divan/ghazalha/sh51"
+    },
+    {
+      "Id": 86938,
+      "Title": " Шумораи 52 - дар истиқболи ғазали раиси алўзро",
+      "FullUrl": "/aref/divan/ghazalha/sh52"
+    },
+    {
+      "Id": 86939,
+      "Title": " Шумораи 53 - шикояти талх",
+      "FullUrl": "/aref/divan/ghazalha/sh53"
+    },
+    {
+      "Id": 86940,
+      "Title": " Шумораи 54 - адли Мaздaки пойдории ишқ !",
+      "FullUrl": "/aref/divan/ghazalha/sh54"
+    },
+    {
+      "Id": 86941,
+      "Title": " Шумораи 55 - дили коргари зулфи сармояи дор !",
+      "FullUrl": "/aref/divan/ghazalha/sh55"
+    },
+    {
+      "Id": 86942,
+      "Title": " Шумораи 56 - мусовоти ишқ",
+      "FullUrl": "/aref/divan/ghazalha/sh56"
+    },
+    {
+      "Id": 86943,
+      "Title": " Шумораи 57 - ҳиҷру сафари орифи дарба дар",
+      "FullUrl": "/aref/divan/ghazalha/sh57"
+    },
+    {
+      "Id": 86944,
+      "Title": " Шумораи 58 - хандаи пас аз гиря",
+      "FullUrl": "/aref/divan/ghazalha/sh58"
+    },
+    {
+      "Id": 86945,
+      "Title": " Шумораи 59 - хусравони бегонаи парасти вукалои хоин !",
+      "FullUrl": "/aref/divan/ghazalha/sh59"
+    },
+    {
+      "Id": 86946,
+      "Title": " Шумораи 60 - демократу эътидол",
+      "FullUrl": "/aref/divan/ghazalha/sh60"
+    },
+    {
+      "Id": 86947,
+      "Title": " Шумораи 61 - сипоҳи ишқ",
+      "FullUrl": "/aref/divan/ghazalha/sh61"
+    },
+    {
+      "Id": 86948,
+      "Title": " Шумораи 62 - саъии ҷуз дар паии такмили маориф ғалат аст",
+      "FullUrl": "/aref/divan/ghazalha/sh62"
+    },
+    {
+      "Id": 86949,
+      "Title": " Шумораи 63 - рؤёии роҳатӣ",
+      "FullUrl": "/aref/divan/ghazalha/sh63"
+    },
+    {
+      "Id": 86950,
+      "Title": " Шумораи 64 - ғазалии роҷеъ ба клнли Муҳамади тақии хон",
+      "FullUrl": "/aref/divan/ghazalha/sh64"
+    },
+    {
+      "Id": 86951,
+      "Title": " Шумораи 65 - гиря",
+      "FullUrl": "/aref/divan/ghazalha/sh65"
+    },
+    {
+      "Id": 86952,
+      "Title": " Шумораи 66 - шиква",
+      "FullUrl": "/aref/divan/ghazalha/sh66"
+    },
+    {
+      "Id": 86953,
+      "Title": " Шумораи 67 - ашъори ориф ба муносибати худкушии шоирии ҷавон",
+      "FullUrl": "/aref/divan/ghazalha/sh67"
+    },
+    {
+      "Id": 86954,
+      "Title": " Шумораи 68 - ғазали пӯшолӣ",
+      "FullUrl": "/aref/divan/ghazalha/sh68"
+    },
+    {
+      "Id": 86955,
+      "Title": " Шумораи 69",
+      "FullUrl": "/aref/divan/ghazalha/sh69"
+    },
+    {
+      "Id": 86956,
+      "Title": " Шумораи 70 - ба Эдварди Браун",
+      "FullUrl": "/aref/divan/ghazalha/sh70"
+    },
+    {
+      "Id": 86957,
+      "Title": " Шумораи 71 - садои нолаи мазлӯм",
+      "FullUrl": "/aref/divan/ghazalha/sh71"
+    },
+    {
+      "Id": 86958,
+      "Title": " Шумораи 72 - хона ба дӯш",
+      "FullUrl": "/aref/divan/ghazalha/sh72"
+    },
+    {
+      "Id": 86959,
+      "Title": " Шумораи 73 - мужда ва нештар ғазали завқӣ",
+      "FullUrl": "/aref/divan/ghazalha/sh73"
+    },
+    {
+      "Id": 86960,
+      "Title": " Шумораи 74 - бори фалак",
+      "FullUrl": "/aref/divan/ghazalha/sh74"
+    },
+    {
+      "Id": 86961,
+      "Title": " Шумораи 75",
+      "FullUrl": "/aref/divan/ghazalha/sh75"
+    },
+    {
+      "Id": 86962,
+      "Title": " Шумораи 76 - бози ёд аз клнли Муҳамади тақии хон",
+      "FullUrl": "/aref/divan/ghazalha/sh76"
+    },
+    {
+      "Id": 86963,
+      "Title": " Шумораи 77 - ғазали Ҷумҳурӣ : ғазали аввали моҳўр",
+      "FullUrl": "/aref/divan/ghazalha/sh77"
+    },
+    {
+      "Id": 86964,
+      "Title": " Шумораи 78 - ғазали Ҷумҳурӣ : ғазали дувуми баёти тарк",
+      "FullUrl": "/aref/divan/ghazalha/sh78"
+    },
+    {
+      "Id": 86965,
+      "Title": " Шумораи 79 - дўхои Муҳамаду ориф",
+      "FullUrl": "/aref/divan/ghazalha/sh79"
+    },
+    {
+      "Id": 86966,
+      "Title": " Шумораи 80 - намӯнае аз ғазалиёти орифи шодравон",
+      "FullUrl": "/aref/divan/ghazalha/sh80"
+    },
+    {
+      "Id": 86967,
+      "Title": " Шумораи 81",
+      "FullUrl": "/aref/divan/ghazalha/sh81"
+    },
+    {
+      "Id": 86968,
+      "Title": " Шумораи 82",
+      "FullUrl": "/aref/divan/ghazalha/sh82"
+    },
+    {
+      "Id": 86969,
+      "Title": " Шумораи 83",
+      "FullUrl": "/aref/divan/ghazalha/sh83"
+    },
+    {
+      "Id": 86970,
+      "Title": " Шумораи 84",
+      "FullUrl": "/aref/divan/ghazalha/sh84"
+    },
+    {
+      "Id": 86971,
+      "Title": " Шумораи 85 - ба он ки гашта ниҳон дар ҷувол натавон гуфт",
+      "FullUrl": "/aref/divan/ghazalha/sh85"
+    },
+    {
+      "Id": 86972,
+      "Title": " Шумораи 86",
+      "FullUrl": "/aref/divan/ghazalha/sh86"
+    },
+    {
+      "Id": 86973,
+      "Title": " Шумораи 87 - дар мавқеи тавқифи рӯзномаи ноҳид ки ба ҷои он ситораи субҳи мунташир шуда аст",
+      "FullUrl": "/aref/divan/ghazalha/sh87"
+    },
+    {
+      "Id": 86974,
+      "Title": " Шумораи 88 - дишаб ба ёд рӯй ту эй рашки офтоб",
+      "FullUrl": "/aref/divan/ghazalha/sh88"
+    },
+    {
+      "Id": 86975,
+      "Title": " Шумораи 89",
+      "FullUrl": "/aref/divan/ghazalha/sh89"
+    }
+  ]
+}

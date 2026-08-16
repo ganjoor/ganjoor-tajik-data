@@ -1,0 +1,25 @@
+{
+  "Id": 3009,
+  "PoetId": 174,
+  "ParentId": 3007,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/hamedani/gozide/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131760,
+      "Title": " Шумораи 1",
+      "FullUrl": "/hamedani/gozide/ghete/sh1"
+    },
+    {
+      "Id": 131761,
+      "Title": " Шумораи 2",
+      "FullUrl": "/hamedani/gozide/ghete/sh2"
+    },
+    {
+      "Id": 131762,
+      "Title": " Шумораи 3 - ду манзара",
+      "FullUrl": "/hamedani/gozide/ghete/sh3"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 2676,
+  "PoetId": 141,
+  "ParentId": 2671,
+  "TajikTitle": " Ашъори пароканда",
+  "FullUrl": "/falaki/divan/digar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115195,
+      "Title": " Шумораи 1 - так байт",
+      "FullUrl": "/falaki/divan/digar/sh1"
+    },
+    {
+      "Id": 115196,
+      "Title": " Шумораи 2",
+      "FullUrl": "/falaki/divan/digar/sh2"
+    },
+    {
+      "Id": 115197,
+      "Title": " Шумораи 3 - аз қасида дарбора масъӯди саъди салмон",
+      "FullUrl": "/falaki/divan/digar/sh3"
+    },
+    {
+      "Id": 115198,
+      "Title": " Шумораи 4 - аз як қасидаи ткрири нотамом",
+      "FullUrl": "/falaki/divan/digar/sh4"
+    }
+  ]
+}

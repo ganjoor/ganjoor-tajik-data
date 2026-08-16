@@ -1,0 +1,30 @@
+{
+  "Id": 265,
+  "PoetId": 21,
+  "ParentId": 260,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/eraghi/divane/tarjeeate",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 19719,
+      "Title": " Шумораи 1 ( ки ба ғайр аз ту дар ҷаҳон кас нест - ҷузи ту мавҷӯди ҷовдон кас нест )",
+      "FullUrl": "/eraghi/divane/tarjeeate/sh1"
+    },
+    {
+      "Id": 19720,
+      "Title": " Шумораи 2 ( ки ҳама ӯст ҳар чаҳ ҳаст яқин - ҷону ҷонону дилбару дилу дайн )",
+      "FullUrl": "/eraghi/divane/tarjeeate/sh2"
+    },
+    {
+      "Id": 19721,
+      "Title": " Шумораи 3 ( май байни рух ҷон физой соқӣ - дар ҷом ҷаҳон намой боқӣ )",
+      "FullUrl": "/eraghi/divane/tarjeeate/sh3"
+    },
+    {
+      "Id": 19722,
+      "Title": " Шумораи 4 ( дар майкада май кашами сабуе - бошад ки биёбам аз ту бӯе )",
+      "FullUrl": "/eraghi/divane/tarjeeate/sh4"
+    }
+  ]
+}

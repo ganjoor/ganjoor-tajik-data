@@ -1,0 +1,266 @@
+{
+  "Id": 748,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " мхторномаҳ",
+  "FullUrl": "/attar/mokhtarname",
+  "ChildCats": [
+    {
+      "Id": 796,
+      "Title": " Боби аввал : дар тавҳиди бории ъзи шаъна",
+      "FullUrl": "/attar/mokhtarname/bb1"
+    },
+    {
+      "Id": 797,
+      "Title": " Боби дувум : дар наъти сидолмрслини слии аллоҳи алайҳу силам",
+      "FullUrl": "/attar/mokhtarname/bb2"
+    },
+    {
+      "Id": 798,
+      "Title": " Боби сеюм : дар фазилати саҳобаи разии аллоҳи анҳуам аҷмъин",
+      "FullUrl": "/attar/mokhtarname/bb3"
+    },
+    {
+      "Id": 799,
+      "Title": " Боби чаҳорум : дар маъонӣ ки таъаллуқ ба тавҳид дорад",
+      "FullUrl": "/attar/mokhtarname/bb4"
+    },
+    {
+      "Id": 800,
+      "Title": " Боби панҷум : дар баёни тавҳид ба забони тФрид",
+      "FullUrl": "/attar/mokhtarname/bb5"
+    },
+    {
+      "Id": 801,
+      "Title": " Боби шашум : дар баёни маҳв шудаи тавҳиду фонӣ дар тФрид",
+      "FullUrl": "/attar/mokhtarname/bb6"
+    },
+    {
+      "Id": 802,
+      "Title": " Боби ҳафтум : дар баёни онкии ончӣ на қадамаст ҳамаи маҳв адам аст",
+      "FullUrl": "/attar/mokhtarname/bb7"
+    },
+    {
+      "Id": 803,
+      "Title": " Боби ҳаштум : дар тҳризи намӯдан ба фаноу гум бӯдан дар бақо",
+      "FullUrl": "/attar/mokhtarname/bb8"
+    },
+    {
+      "Id": 804,
+      "Title": " Боби нуҳум : дар мақоми ҳайрату саргаштагӣ",
+      "FullUrl": "/attar/mokhtarname/bb9"
+    },
+    {
+      "Id": 805,
+      "Title": " Боби даҳум : дар маъонии мухталиф ки таъаллуқ ба рӯҳ дорад",
+      "FullUrl": "/attar/mokhtarname/bb10"
+    },
+    {
+      "Id": 812,
+      "Title": " Боби ёздаҳум : дар онкии сари ғайбу рӯҳ на тавон гуфт ва на тавон",
+      "FullUrl": "/attar/mokhtarname/bb11"
+    },
+    {
+      "Id": 813,
+      "Title": " Боби давоздаҳум : дар шикоят аз нафаси худ",
+      "FullUrl": "/attar/mokhtarname/bb12"
+    },
+    {
+      "Id": 814,
+      "Title": " Боби сездаҳум : дар зми мардуми б‍иҳўслаҳу маъонӣ ки таъаллуқ ба",
+      "FullUrl": "/attar/mokhtarname/bb13"
+    },
+    {
+      "Id": 815,
+      "Title": " Боби чаҳордаҳум : дар зми дунёу шикоят аз рӯзгори ғаддор",
+      "FullUrl": "/attar/mokhtarname/bb14"
+    },
+    {
+      "Id": 816,
+      "Title": " Боби понҷдҳм : дар ниёзмандӣ ба мулоқоти ҳамдамии муҳаррам",
+      "FullUrl": "/attar/mokhtarname/bb15"
+    },
+    {
+      "Id": 817,
+      "Title": " Боби шонздаҳум : дар азлату андӯҳу дарди всбр гузидан",
+      "FullUrl": "/attar/mokhtarname/bb16"
+    },
+    {
+      "Id": 818,
+      "Title": " Боби ҳафдаҳум : дар баён хосият хамӯшӣ гузидан",
+      "FullUrl": "/attar/mokhtarname/bb17"
+    },
+    {
+      "Id": 819,
+      "Title": " Боби ҳшдҳм : дар ҳиммати баланди доштан ва дар кори тамом бӯдан",
+      "FullUrl": "/attar/mokhtarname/bb18"
+    },
+    {
+      "Id": 820,
+      "Title": " Боби нӯздаҳум : дар тарки тафриқаи гуфтану ҷамъият ҷустан",
+      "FullUrl": "/attar/mokhtarname/bb19"
+    },
+    {
+      "Id": 821,
+      "Title": " Боби бистум : дар зл ва бор кашӣдану икрнгӣ гузидан",
+      "FullUrl": "/attar/mokhtarname/bb20"
+    },
+    {
+      "Id": 822,
+      "Title": " Боби бист ва якум : дар кор бо ҳақи гузоштану ҳама аз ӯ дидан",
+      "FullUrl": "/attar/mokhtarname/bb21"
+    },
+    {
+      "Id": 823,
+      "Title": " Боби бисту дувум : дар рӯй ба охират овардану тарки дунё кардан",
+      "FullUrl": "/attar/mokhtarname/bb22"
+    },
+    {
+      "Id": 824,
+      "Title": " Боби бист ва сеюм : дар хавфи оқибату сирии намӯдан аз умр",
+      "FullUrl": "/attar/mokhtarname/bb23"
+    },
+    {
+      "Id": 825,
+      "Title": " Боби бисту чаҳорум : дронкаҳи марги лозими врўии замин хок рафтагонаст",
+      "FullUrl": "/attar/mokhtarname/bb24"
+    },
+    {
+      "Id": 826,
+      "Title": " Боби бисту панҷум : дар мросии рафтагон",
+      "FullUrl": "/attar/mokhtarname/bb25"
+    },
+    {
+      "Id": 827,
+      "Title": " Боби бисту шашум : дар сифат гиристан",
+      "FullUrl": "/attar/mokhtarname/bb26"
+    },
+    {
+      "Id": 828,
+      "Title": " Боби бисту ҳафтум : дар навмидӣ ва ба аҷзи мӯътариф шудан",
+      "FullUrl": "/attar/mokhtarname/bb27"
+    },
+    {
+      "Id": 829,
+      "Title": " Боби бисту ҳаштум : дар умедвории намӯдан",
+      "FullUrl": "/attar/mokhtarname/bb28"
+    },
+    {
+      "Id": 830,
+      "Title": " Боби бисту нуҳум : дар шавқи намӯдани маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb29"
+    },
+    {
+      "Id": 831,
+      "Title": " Боби сиёам : дар фароғати намӯдан аз маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb30"
+    },
+    {
+      "Id": 832,
+      "Title": " Боби сӣ ва якум : дар онкии васли маъшӯқ ба кас нарасад",
+      "FullUrl": "/attar/mokhtarname/bb31"
+    },
+    {
+      "Id": 833,
+      "Title": " Боби сӣу дувум : дар шикоят кардан аз маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb32"
+    },
+    {
+      "Id": 834,
+      "Title": " Боби сӣ ва сеюм : дар шукри намӯдан аз маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb33"
+    },
+    {
+      "Id": 835,
+      "Title": " Боби сӣу чаҳорум : дар сифат омадани маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb34"
+    },
+    {
+      "Id": 836,
+      "Title": " Боби сӣу панҷум : дар сифат рӯйу зулфи маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb35"
+    },
+    {
+      "Id": 837,
+      "Title": " Боби сӣу шашум : дар сифати чашму абрӯии маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb36"
+    },
+    {
+      "Id": 838,
+      "Title": " Боби сӣу ҳафтум : дар сифати хату холи маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb37"
+    },
+    {
+      "Id": 839,
+      "Title": " Боби сӣу ҳаштум : дар сифати лабу даҳони маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb38"
+    },
+    {
+      "Id": 840,
+      "Title": " Боби сӣу нуҳум : дар сифати миёну қади маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb39"
+    },
+    {
+      "Id": 841,
+      "Title": " Боби чиҳилум : дар нозу биўФоӣии маъшӯқ",
+      "FullUrl": "/attar/mokhtarname/bb40"
+    },
+    {
+      "Id": 842,
+      "Title": " Боби чиҳил ва якум : дар сифати бечорагии ошиқ",
+      "FullUrl": "/attar/mokhtarname/bb41"
+    },
+    {
+      "Id": 843,
+      "Title": " Боби чиҳилу дувум : дар сифати дардмандии ошиқ",
+      "FullUrl": "/attar/mokhtarname/bb42"
+    },
+    {
+      "Id": 844,
+      "Title": " Боби чиҳил ва сеюм : дар сифати дардмандии ошиқ",
+      "FullUrl": "/attar/mokhtarname/bb43"
+    },
+    {
+      "Id": 845,
+      "Title": " Боби чиҳилу чаҳорум : дар қлндрёту хмрёт",
+      "FullUrl": "/attar/mokhtarname/bb44"
+    },
+    {
+      "Id": 846,
+      "Title": " Боби чиҳилу панҷум : дар маъонӣӣ ки таъаллуқ ба гул дорад",
+      "FullUrl": "/attar/mokhtarname/bb45"
+    },
+    {
+      "Id": 847,
+      "Title": " Боби чиҳилу шашум : дар маъонӣӣ ки таъаллуқ ба субҳ дорад",
+      "FullUrl": "/attar/mokhtarname/bb46"
+    },
+    {
+      "Id": 848,
+      "Title": " Боби чиҳилу ҳафтум : дар маъонӣӣ ки таъаллуқ ба шамъ дорад",
+      "FullUrl": "/attar/mokhtarname/bb47"
+    },
+    {
+      "Id": 849,
+      "Title": " Боби чиҳилу ҳаштум : дар сухани гуфтан ба забони шамъ",
+      "FullUrl": "/attar/mokhtarname/bb48"
+    },
+    {
+      "Id": 850,
+      "Title": " Боби чиҳилу нуҳум : дар сухани гуфтан ба забони парвона",
+      "FullUrl": "/attar/mokhtarname/bb49"
+    },
+    {
+      "Id": 851,
+      "Title": " Боби панҷоҳум : дар хатми китоб",
+      "FullUrl": "/attar/mokhtarname/bb50"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 33946,
+      "Title": " муқаддама",
+      "FullUrl": "/attar/mokhtarname/mghdme"
+    }
+  ]
+}

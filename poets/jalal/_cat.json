@@ -1,0 +1,14 @@
+{
+  "Id": 2232,
+  "PoetId": 85,
+  "TajikTitle": " Ҷалоли ъзд",
+  "FullUrl": "/jalal",
+  "ChildCats": [
+    {
+      "Id": 2233,
+      "Title": " Девони ашъор",
+      "FullUrl": "/jalal/divanj"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 2214,
+  "PoetId": 80,
+  "ParentId": 2210,
+  "TajikTitle": " Саволу ҷавоб",
+  "FullUrl": "/asrar/divanhs/soal-o-javab",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84892,
+      "Title": " Шумораи 1 - саволи мирзои бобои гургоне дар ҳайни таваққуфи сабзивор аз ҳоҷи млоҳодии сабзиворӣ",
+      "FullUrl": "/asrar/divanhs/soal-o-javab/sh1"
+    },
+    {
+      "Id": 84893,
+      "Title": " Шумораи 2 - ҷавоби савол",
+      "FullUrl": "/asrar/divanhs/soal-o-javab/sh2"
+    }
+  ]
+}

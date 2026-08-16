@@ -1,0 +1,21 @@
+{
+  "Id": 2410,
+  "PoetId": 103,
+  "ParentId": 2406,
+  "TajikTitle": " мулҳақот",
+  "FullUrl": "/shahi/divan/molhaghat",
+  "ChildCats": [
+    {
+      "Id": 2411,
+      "Title": " муфрадот",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 92144,
+      "Title": " мусаммат",
+      "FullUrl": "/shahi/divan/molhaghat/sh1"
+    }
+  ]
+}

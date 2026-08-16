@@ -1,0 +1,100 @@
+{
+  "Id": 2641,
+  "PoetId": 136,
+  "ParentId": 2640,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/amagh/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 112374,
+      "Title": " Шумораи 1 - дар мадҳи шамси алмалики наср",
+      "FullUrl": "/amagh/divan/ghaside/sh1"
+    },
+    {
+      "Id": 112375,
+      "Title": " Шумораи 2 - қасида",
+      "FullUrl": "/amagh/divan/ghaside/sh2"
+    },
+    {
+      "Id": 112376,
+      "Title": " Шумораи 3 - дар мадҳи шамси алмалик",
+      "FullUrl": "/amagh/divan/ghaside/sh3"
+    },
+    {
+      "Id": 112377,
+      "Title": " Шумораи 4 - қасидаи нотамоми илтизоми мӯру мӯӣ",
+      "FullUrl": "/amagh/divan/ghaside/sh4"
+    },
+    {
+      "Id": 112378,
+      "Title": " Шумораи 5 - дар мадҳи нсиролдўлаҳи наср",
+      "FullUrl": "/amagh/divan/ghaside/sh5"
+    },
+    {
+      "Id": 112379,
+      "Title": " Шумораи 6 - дар мадҳи насри бен иброҳӣм",
+      "FullUrl": "/amagh/divan/ghaside/sh6"
+    },
+    {
+      "Id": 112380,
+      "Title": " Шумораи 7 - дар мадҳи хоқони малики Хизр",
+      "FullUrl": "/amagh/divan/ghaside/sh7"
+    },
+    {
+      "Id": 112381,
+      "Title": " Шумораи 8 - дар мадҳи насири аддавлаи Носириддини Абулҳасани наср",
+      "FullUrl": "/amagh/divan/ghaside/sh8"
+    },
+    {
+      "Id": 112382,
+      "Title": " Шумораи 9 - қасидаи нотамом дар мадҳи малики тоҷи алмулуки Маҳмӯд",
+      "FullUrl": "/amagh/divan/ghaside/sh9"
+    },
+    {
+      "Id": 112383,
+      "Title": " Шумораи 10 - дар накӯҳиши ағли ном",
+      "FullUrl": "/amagh/divan/ghaside/sh10"
+    },
+    {
+      "Id": 112384,
+      "Title": " Шумораи 11 - тағаззул",
+      "FullUrl": "/amagh/divan/ghaside/sh11"
+    },
+    {
+      "Id": 112385,
+      "Title": " Шумораи 12 - дар накӯҳиши ағли ном",
+      "FullUrl": "/amagh/divan/ghaside/sh12"
+    },
+    {
+      "Id": 112386,
+      "Title": " Шумораи 13 - дар мадҳи шамси алмалик",
+      "FullUrl": "/amagh/divan/ghaside/sh13"
+    },
+    {
+      "Id": 112387,
+      "Title": " Шумораи 14 - дар мадҳи абўолмзФри иброҳӣм",
+      "FullUrl": "/amagh/divan/ghaside/sh14"
+    },
+    {
+      "Id": 112388,
+      "Title": " Шумораи 15 - дар мадҳи наср",
+      "FullUrl": "/amagh/divan/ghaside/sh15"
+    },
+    {
+      "Id": 112389,
+      "Title": " Шумораи 16 - қасидаи нотамом дар мадҳи алби Арсалон",
+      "FullUrl": "/amagh/divan/ghaside/sh16"
+    },
+    {
+      "Id": 112390,
+      "Title": " Шумораи 17 - дар мадҳи камоли аддӣни Маҳмӯд",
+      "FullUrl": "/amagh/divan/ghaside/sh17"
+    },
+    {
+      "Id": 112391,
+      "Title": " Шумораи 18 - қасидаи нотамом дар мадҳи шамси алмки Носири аддӣни наср",
+      "FullUrl": "/amagh/divan/ghaside/sh18"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "Id": 751,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши дувум",
+  "FullUrl": "/attar/elahiname/ebkhsh2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33239,
+      "Title": " Алмқолаҳи ассонӣа",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh1"
+    },
+    {
+      "Id": 33240,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh2"
+    },
+    {
+      "Id": 33241,
+      "Title": " ( 1 ) ҳикояти он зан ки бар шҳзодаҳ ошиқ шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh3"
+    },
+    {
+      "Id": 33242,
+      "Title": " ( 2 ) ҳикояти алавии въолми вмхнс ки дар рӯм асир шуданд",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh4"
+    },
+    {
+      "Id": 33243,
+      "Title": " ( 3 ) ҳикояти сулаймони Довӯди ъалиҳумо ассалом бо мӯри ошиқ",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh5"
+    },
+    {
+      "Id": 33244,
+      "Title": " ( 4 ) ҳикояти амӣралмуъминӣни алии карами аллоҳи виҷҳаи бомӯр",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh6"
+    },
+    {
+      "Id": 33245,
+      "Title": " ( 5 ) ҳикояти нўшрўони одил бо пери бозёр",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh7"
+    },
+    {
+      "Id": 33246,
+      "Title": " ( 6 ) ҳикояти хоҷаи ҷндӣ бо саг",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh8"
+    },
+    {
+      "Id": 33247,
+      "Title": " ( 7 ) ҳикояти маъшӯқи тӯсӣ бо сагу марди савор",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh9"
+    },
+    {
+      "Id": 33248,
+      "Title": " ( 8 ) мунозираи шайхи Абӯсаид бо сӯфӣу саг",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh10"
+    },
+    {
+      "Id": 33249,
+      "Title": " ( 10 ) ҳикояти Абулфазли ҳасану калимот ӯ дар вақти назъ",
+      "FullUrl": "/attar/elahiname/ebkhsh2/sh11"
+    }
+  ]
+}

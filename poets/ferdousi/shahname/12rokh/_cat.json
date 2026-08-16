@@ -1,0 +1,200 @@
+{
+  "Id": 56,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Достони дувоздаҳ рух",
+  "FullUrl": "/ferdousi/shahname/12rokh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1508,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh1"
+    },
+    {
+      "Id": 88024,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh2"
+    },
+    {
+      "Id": 88025,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh3"
+    },
+    {
+      "Id": 88026,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh4"
+    },
+    {
+      "Id": 88027,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh5"
+    },
+    {
+      "Id": 88028,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh6"
+    },
+    {
+      "Id": 88029,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh7"
+    },
+    {
+      "Id": 88030,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh8"
+    },
+    {
+      "Id": 88031,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh9"
+    },
+    {
+      "Id": 88032,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh10"
+    },
+    {
+      "Id": 88033,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh11"
+    },
+    {
+      "Id": 88034,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh12"
+    },
+    {
+      "Id": 88035,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh13"
+    },
+    {
+      "Id": 88036,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh14"
+    },
+    {
+      "Id": 88037,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh15"
+    },
+    {
+      "Id": 88038,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh16"
+    },
+    {
+      "Id": 88039,
+      "Title": " Бахши 17",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh17"
+    },
+    {
+      "Id": 88040,
+      "Title": " Бахши 18",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh18"
+    },
+    {
+      "Id": 88041,
+      "Title": " Бахши 19",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh19"
+    },
+    {
+      "Id": 88042,
+      "Title": " Бахши 20",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh20"
+    },
+    {
+      "Id": 88043,
+      "Title": " Бахши 21",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh21"
+    },
+    {
+      "Id": 88044,
+      "Title": " Бахши 22",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh22"
+    },
+    {
+      "Id": 88045,
+      "Title": " Бахши 23",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh23"
+    },
+    {
+      "Id": 88046,
+      "Title": " Бахши 24",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh24"
+    },
+    {
+      "Id": 88047,
+      "Title": " Бахши 25",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh25"
+    },
+    {
+      "Id": 88048,
+      "Title": " Бахши 26",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh26"
+    },
+    {
+      "Id": 88049,
+      "Title": " Бахши 27",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh27"
+    },
+    {
+      "Id": 88050,
+      "Title": " Бахши 28",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh28"
+    },
+    {
+      "Id": 88051,
+      "Title": " Бахши 29",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh29"
+    },
+    {
+      "Id": 88052,
+      "Title": " Бахши 30",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh30"
+    },
+    {
+      "Id": 88053,
+      "Title": " Бахши 31",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh31"
+    },
+    {
+      "Id": 88054,
+      "Title": " Бахши 32",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh32"
+    },
+    {
+      "Id": 88055,
+      "Title": " Бахши 33",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh33"
+    },
+    {
+      "Id": 88056,
+      "Title": " Бахши 34",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh34"
+    },
+    {
+      "Id": 88057,
+      "Title": " Бахши 35",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh35"
+    },
+    {
+      "Id": 88058,
+      "Title": " Бахши 36",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh36"
+    },
+    {
+      "Id": 88059,
+      "Title": " Бахши 37",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh37"
+    },
+    {
+      "Id": 88060,
+      "Title": " Бахши 38",
+      "FullUrl": "/ferdousi/shahname/12rokh/sh38"
+    }
+  ]
+}

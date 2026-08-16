@@ -1,0 +1,19 @@
+{
+  "Id": 3066,
+  "PoetId": 181,
+  "TajikTitle": " Сидои Насафӣ",
+  "FullUrl": "/nasafi",
+  "ChildCats": [
+    {
+      "Id": 3067,
+      "Title": " Девони ашъор",
+      "FullUrl": "/nasafi/divan"
+    },
+    {
+      "Id": 3073,
+      "Title": " Шаҳри ошӯб",
+      "FullUrl": "/nasafi/shahrashoob"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 215,
+  "PoetId": 13,
+  "ParentId": 213,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/naserkhosro/divann/robaeen",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 14171,
+      "Title": " Рубои шумораи 1",
+      "FullUrl": "/naserkhosro/divann/robaeen/sh1"
+    },
+    {
+      "Id": 14172,
+      "Title": " Рубои шумораи 2",
+      "FullUrl": "/naserkhosro/divann/robaeen/sh2"
+    },
+    {
+      "Id": 14173,
+      "Title": " Рубои шумораи 3",
+      "FullUrl": "/naserkhosro/divann/robaeen/sh3"
+    },
+    {
+      "Id": 14174,
+      "Title": " Рубои шумораи 4",
+      "FullUrl": "/naserkhosro/divann/robaeen/sh4"
+    }
+  ]
+}

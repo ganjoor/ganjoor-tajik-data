@@ -1,0 +1,20 @@
+{
+  "Id": 2480,
+  "PoetId": 114,
+  "ParentId": 2473,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/abolhasan/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 96450,
+      "Title": " Шумораи 1",
+      "FullUrl": "/abolhasan/divan/masnavi/sh1"
+    },
+    {
+      "Id": 96451,
+      "Title": " Шумораи 2",
+      "FullUrl": "/abolhasan/divan/masnavi/sh2"
+    }
+  ]
+}

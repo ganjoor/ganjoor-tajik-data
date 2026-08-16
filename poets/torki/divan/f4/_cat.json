@@ -1,0 +1,35 @@
+{
+  "Id": 3145,
+  "PoetId": 189,
+  "ParentId": 3141,
+  "TajikTitle": " Фасли чаҳорум - таркиби бандҳо",
+  "FullUrl": "/torki/divan/f4",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 139909,
+      "Title": " Шумораи 1 - шонздаҳи банди ошӯроӣ",
+      "FullUrl": "/torki/divan/f4/sh1"
+    },
+    {
+      "Id": 139910,
+      "Title": " Шумораи 2 - дувоздаҳ банди велоӣу ошӯроӣ",
+      "FullUrl": "/torki/divan/f4/sh2"
+    },
+    {
+      "Id": 139911,
+      "Title": " Шумораи 3 - ҳафт банди нинавое",
+      "FullUrl": "/torki/divan/f4/sh3"
+    },
+    {
+      "Id": 139912,
+      "Title": " Шумораи 4 - ҳафт банди нинавое",
+      "FullUrl": "/torki/divan/f4/sh4"
+    },
+    {
+      "Id": 139913,
+      "Title": " Шумораи 5 - таркиби банди ошӯроӣ",
+      "FullUrl": "/torki/divan/f4/sh5"
+    }
+  ]
+}

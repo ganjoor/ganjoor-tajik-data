@@ -1,0 +1,35 @@
+{
+  "Id": 3192,
+  "PoetId": 78,
+  "ParentId": 2197,
+  "TajikTitle": " Ашъори пароканда",
+  "FullUrl": "/maghrebi/parakande",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 142522,
+      "Title": " Шумораи 1",
+      "FullUrl": "/maghrebi/parakande/sh1"
+    },
+    {
+      "Id": 142523,
+      "Title": " Шумораи 2",
+      "FullUrl": "/maghrebi/parakande/sh2"
+    },
+    {
+      "Id": 142524,
+      "Title": " Шумораи 3",
+      "FullUrl": "/maghrebi/parakande/sh3"
+    },
+    {
+      "Id": 142525,
+      "Title": " Шумораи 4",
+      "FullUrl": "/maghrebi/parakande/sh4"
+    },
+    {
+      "Id": 142526,
+      "Title": " Шумораи 5 - рубоӣ",
+      "FullUrl": "/maghrebi/parakande/sh5"
+    }
+  ]
+}

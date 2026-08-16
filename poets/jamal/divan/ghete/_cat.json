@@ -1,0 +1,770 @@
+{
+  "Id": 2439,
+  "PoetId": 107,
+  "ParentId": 2436,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/jamal/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 94674,
+      "Title": " Шумораи 1 - тақозои коҳ",
+      "FullUrl": "/jamal/divan/ghete/sh1"
+    },
+    {
+      "Id": 94675,
+      "Title": " Шумораи 2 - офтоб род нест",
+      "FullUrl": "/jamal/divan/ghete/sh2"
+    },
+    {
+      "Id": 94676,
+      "Title": " Шумораи 3 - лғзи шамшер",
+      "FullUrl": "/jamal/divan/ghete/sh3"
+    },
+    {
+      "Id": 94677,
+      "Title": " Шумораи 4 - шикоят аз даврӣ",
+      "FullUrl": "/jamal/divan/ghete/sh4"
+    },
+    {
+      "Id": 94678,
+      "Title": " Шумораи 5 - камоли аддӣни Маҳмӯд",
+      "FullUrl": "/jamal/divan/ghete/sh5"
+    },
+    {
+      "Id": 94679,
+      "Title": " Шумораи 6 - накӯҳиши фиристандаи шароби бад",
+      "FullUrl": "/jamal/divan/ghete/sh6"
+    },
+    {
+      "Id": 94680,
+      "Title": " Шумораи 7 - иштиёқи блқои дӯст",
+      "FullUrl": "/jamal/divan/ghete/sh7"
+    },
+    {
+      "Id": 94681,
+      "Title": " Шумораи 8 - низ ҳам",
+      "FullUrl": "/jamal/divan/ghete/sh8"
+    },
+    {
+      "Id": 94682,
+      "Title": " Шумораи 9 - мадҳат бе неъмат",
+      "FullUrl": "/jamal/divan/ghete/sh9"
+    },
+    {
+      "Id": 94683,
+      "Title": " Шумораи 10 - зми аҷабу кибр",
+      "FullUrl": "/jamal/divan/ghete/sh10"
+    },
+    {
+      "Id": 94684,
+      "Title": " Шумораи 11 - тавозуъ",
+      "FullUrl": "/jamal/divan/ghete/sh11"
+    },
+    {
+      "Id": 94685,
+      "Title": " Шумораи 12 - такзиби ҳосидон",
+      "FullUrl": "/jamal/divan/ghete/sh12"
+    },
+    {
+      "Id": 94686,
+      "Title": " Шумораи 13 - шавқи ҳузур",
+      "FullUrl": "/jamal/divan/ghete/sh13"
+    },
+    {
+      "Id": 94687,
+      "Title": " Шумораи 14 - шикоят аз ҳурмон",
+      "FullUrl": "/jamal/divan/ghete/sh14"
+    },
+    {
+      "Id": 94688,
+      "Title": " Шумораи 15 - шиква аз дарди чашм",
+      "FullUrl": "/jamal/divan/ghete/sh15"
+    },
+    {
+      "Id": 94689,
+      "Title": " Шумораи 16 - тақозои расм",
+      "FullUrl": "/jamal/divan/ghete/sh16"
+    },
+    {
+      "Id": 94690,
+      "Title": " Шумораи 17 - тақозо",
+      "FullUrl": "/jamal/divan/ghete/sh17"
+    },
+    {
+      "Id": 94691,
+      "Title": " Шумораи 18 - тақозо",
+      "FullUrl": "/jamal/divan/ghete/sh18"
+    },
+    {
+      "Id": 94692,
+      "Title": " Шумораи 19 - ҳунару ҳурмон",
+      "FullUrl": "/jamal/divan/ghete/sh19"
+    },
+    {
+      "Id": 94693,
+      "Title": " Шумораи 20 - фарқи миёни душману дӯст",
+      "FullUrl": "/jamal/divan/ghete/sh20"
+    },
+    {
+      "Id": 94694,
+      "Title": " Шумораи 21 - вуҷӯди ҳозиру ғоиб",
+      "FullUrl": "/jamal/divan/ghete/sh21"
+    },
+    {
+      "Id": 94695,
+      "Title": " Шумораи 22 - паём биор",
+      "FullUrl": "/jamal/divan/ghete/sh22"
+    },
+    {
+      "Id": 94696,
+      "Title": " Шумораи 23 - хуш бӯдан бо нохушӣ",
+      "FullUrl": "/jamal/divan/ghete/sh23"
+    },
+    {
+      "Id": 94697,
+      "Title": " Шумораи 24 - қаноат",
+      "FullUrl": "/jamal/divan/ghete/sh24"
+    },
+    {
+      "Id": 94698,
+      "Title": " Шумораи 25 - мард аз ақл муҳтарам аст",
+      "FullUrl": "/jamal/divan/ghete/sh25"
+    },
+    {
+      "Id": 94699,
+      "Title": " Шумораи 26 - перӣ",
+      "FullUrl": "/jamal/divan/ghete/sh26"
+    },
+    {
+      "Id": 94700,
+      "Title": " Шумораи 27 - мӯии сипед",
+      "FullUrl": "/jamal/divan/ghete/sh27"
+    },
+    {
+      "Id": 94701,
+      "Title": " Шумораи 28 - харобии бену халали сақф",
+      "FullUrl": "/jamal/divan/ghete/sh28"
+    },
+    {
+      "Id": 94702,
+      "Title": " Шумораи 29 - пӯзишу сипос",
+      "FullUrl": "/jamal/divan/ghete/sh29"
+    },
+    {
+      "Id": 94703,
+      "Title": " Шумораи 30 - шишаи об",
+      "FullUrl": "/jamal/divan/ghete/sh30"
+    },
+    {
+      "Id": 94704,
+      "Title": " Шумораи 31 - қорўраҳи бемор",
+      "FullUrl": "/jamal/divan/ghete/sh31"
+    },
+    {
+      "Id": 94705,
+      "Title": " Шумораи 32 - оби биҷой май",
+      "FullUrl": "/jamal/divan/ghete/sh32"
+    },
+    {
+      "Id": 94706,
+      "Title": " Шумораи 33 - иштиёқ",
+      "FullUrl": "/jamal/divan/ghete/sh33"
+    },
+    {
+      "Id": 94707,
+      "Title": " Шумораи 34 - зми зоди бум",
+      "FullUrl": "/jamal/divan/ghete/sh34"
+    },
+    {
+      "Id": 94708,
+      "Title": " Шумораи 35 - толеъ",
+      "FullUrl": "/jamal/divan/ghete/sh35"
+    },
+    {
+      "Id": 94709,
+      "Title": " Шумораи 36 - такяи бадунё",
+      "FullUrl": "/jamal/divan/ghete/sh36"
+    },
+    {
+      "Id": 94710,
+      "Title": " Шумораи 37 - одамӣу дунё",
+      "FullUrl": "/jamal/divan/ghete/sh37"
+    },
+    {
+      "Id": 94711,
+      "Title": " Шумораи 38 - таҳнияти ид",
+      "FullUrl": "/jamal/divan/ghete/sh38"
+    },
+    {
+      "Id": 94712,
+      "Title": " Шумораи 39 - зодаи сипоҳон",
+      "FullUrl": "/jamal/divan/ghete/sh39"
+    },
+    {
+      "Id": 94713,
+      "Title": " Шумораи 40 - ҷавоби мҷдолдин ҳамгар",
+      "FullUrl": "/jamal/divan/ghete/sh40"
+    },
+    {
+      "Id": 94714,
+      "Title": " Шумораи 41 - сипос",
+      "FullUrl": "/jamal/divan/ghete/sh41"
+    },
+    {
+      "Id": 94715,
+      "Title": " Шумораи 42 - узри тақсири хизмат",
+      "FullUrl": "/jamal/divan/ghete/sh42"
+    },
+    {
+      "Id": 94716,
+      "Title": " Шумораи 43 - ин қитъа аз дайгарӣаст дар мадҳи ҷамоли аддӣн",
+      "FullUrl": "/jamal/divan/ghete/sh43"
+    },
+    {
+      "Id": 94717,
+      "Title": " Шумораи 44 - ҷавоби мҷири билқонӣ",
+      "FullUrl": "/jamal/divan/ghete/sh44"
+    },
+    {
+      "Id": 94718,
+      "Title": " Шумораи 45 - оре шавад валек бхўн ҷигар шавад",
+      "FullUrl": "/jamal/divan/ghete/sh45"
+    },
+    {
+      "Id": 94719,
+      "Title": " Шумораи 46 - ғами хону мон",
+      "FullUrl": "/jamal/divan/ghete/sh46"
+    },
+    {
+      "Id": 94720,
+      "Title": " Шумораи 47 - хон аз хӯн",
+      "FullUrl": "/jamal/divan/ghete/sh47"
+    },
+    {
+      "Id": 94721,
+      "Title": " Шумораи 48 - кайфари мҷиролдини билқонӣ дар ҳиҷои Исфаҳон",
+      "FullUrl": "/jamal/divan/ghete/sh48"
+    },
+    {
+      "Id": 94722,
+      "Title": " Шумораи 49 - соӣми алдҳр",
+      "FullUrl": "/jamal/divan/ghete/sh49"
+    },
+    {
+      "Id": 94723,
+      "Title": " Шумораи 50 - хитоби бсдролдин",
+      "FullUrl": "/jamal/divan/ghete/sh50"
+    },
+    {
+      "Id": 94724,
+      "Title": " Шумораи 51 - мавлоно тарозуаст",
+      "FullUrl": "/jamal/divan/ghete/sh51"
+    },
+    {
+      "Id": 94725,
+      "Title": " Шумораи 52 - тараот",
+      "FullUrl": "/jamal/divan/ghete/sh52"
+    },
+    {
+      "Id": 94726,
+      "Title": " Шумораи 53 - ишвау тмўиаҳ",
+      "FullUrl": "/jamal/divan/ghete/sh53"
+    },
+    {
+      "Id": 94727,
+      "Title": " Шумораи 54 - фазли хоҷа",
+      "FullUrl": "/jamal/divan/ghete/sh54"
+    },
+    {
+      "Id": 94728,
+      "Title": " Шумораи 55 - оқил",
+      "FullUrl": "/jamal/divan/ghete/sh55"
+    },
+    {
+      "Id": 94729,
+      "Title": " Шумораи 56 - хомау хат",
+      "FullUrl": "/jamal/divan/ghete/sh56"
+    },
+    {
+      "Id": 94730,
+      "Title": " Шумораи 57 - хизмати рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghete/sh57"
+    },
+    {
+      "Id": 94731,
+      "Title": " Шумораи 58 - қисми бмъбўд",
+      "FullUrl": "/jamal/divan/ghete/sh58"
+    },
+    {
+      "Id": 94732,
+      "Title": " Шумораи 59 - ташриф",
+      "FullUrl": "/jamal/divan/ghete/sh59"
+    },
+    {
+      "Id": 94733,
+      "Title": " Шумораи 60 - баради ншобўрӣ",
+      "FullUrl": "/jamal/divan/ghete/sh60"
+    },
+    {
+      "Id": 94734,
+      "Title": " Шумораи 61 - ҷбаҳу дастор",
+      "FullUrl": "/jamal/divan/ghete/sh61"
+    },
+    {
+      "Id": 94735,
+      "Title": " Шумораи 62 - исроф макун",
+      "FullUrl": "/jamal/divan/ghete/sh62"
+    },
+    {
+      "Id": 94736,
+      "Title": " Шумораи 63 - зикри хайри баъд аз марг",
+      "FullUrl": "/jamal/divan/ghete/sh63"
+    },
+    {
+      "Id": 94737,
+      "Title": " Шумораи 64 - мҷдолдин",
+      "FullUrl": "/jamal/divan/ghete/sh64"
+    },
+    {
+      "Id": 94738,
+      "Title": " Шумораи 65 - даврӣ",
+      "FullUrl": "/jamal/divan/ghete/sh65"
+    },
+    {
+      "Id": 94739,
+      "Title": " Шумораи 66 - вазифа",
+      "FullUrl": "/jamal/divan/ghete/sh66"
+    },
+    {
+      "Id": 94740,
+      "Title": " Шумораи 67 - шайхи Абуомир",
+      "FullUrl": "/jamal/divan/ghete/sh67"
+    },
+    {
+      "Id": 94741,
+      "Title": " Шумораи 68 - дурӯғ",
+      "FullUrl": "/jamal/divan/ghete/sh68"
+    },
+    {
+      "Id": 94742,
+      "Title": " Шумораи 69 - сабр",
+      "FullUrl": "/jamal/divan/ghete/sh69"
+    },
+    {
+      "Id": 94743,
+      "Title": " Шумораи 70 - асбк",
+      "FullUrl": "/jamal/divan/ghete/sh70"
+    },
+    {
+      "Id": 94744,
+      "Title": " Шумораи 71 - шавқ",
+      "FullUrl": "/jamal/divan/ghete/sh71"
+    },
+    {
+      "Id": 94745,
+      "Title": " Шумораи 72 - муқтадоёни шаҳр",
+      "FullUrl": "/jamal/divan/ghete/sh72"
+    },
+    {
+      "Id": 94746,
+      "Title": " Шумораи 73 - саҳли мумтанеъ",
+      "FullUrl": "/jamal/divan/ghete/sh73"
+    },
+    {
+      "Id": 94747,
+      "Title": " Шумораи 74 - боди сабо",
+      "FullUrl": "/jamal/divan/ghete/sh74"
+    },
+    {
+      "Id": 94748,
+      "Title": " Шумораи 75 - шамсаи наргис",
+      "FullUrl": "/jamal/divan/ghete/sh75"
+    },
+    {
+      "Id": 94749,
+      "Title": " Шумораи 76 - хдоигони шариъат",
+      "FullUrl": "/jamal/divan/ghete/sh76"
+    },
+    {
+      "Id": 94750,
+      "Title": " Шумораи 77 - зми зоди бум",
+      "FullUrl": "/jamal/divan/ghete/sh77"
+    },
+    {
+      "Id": 94751,
+      "Title": " Шумораи 78 - мағзи маънӣ",
+      "FullUrl": "/jamal/divan/ghete/sh78"
+    },
+    {
+      "Id": 94752,
+      "Title": " Шумораи 79 - инқилоби Исфаҳон",
+      "FullUrl": "/jamal/divan/ghete/sh79"
+    },
+    {
+      "Id": 94753,
+      "Title": " Шумораи 80 - хон хоҷа",
+      "FullUrl": "/jamal/divan/ghete/sh80"
+    },
+    {
+      "Id": 94754,
+      "Title": " Шумораи 81 - нони тиҳӣу номи накӯ",
+      "FullUrl": "/jamal/divan/ghete/sh81"
+    },
+    {
+      "Id": 94755,
+      "Title": " Шумораи 82 - поси роз",
+      "FullUrl": "/jamal/divan/ghete/sh82"
+    },
+    {
+      "Id": 94756,
+      "Title": " Шумораи 83 - шаҳри пари ошӯб",
+      "FullUrl": "/jamal/divan/ghete/sh83"
+    },
+    {
+      "Id": 94757,
+      "Title": " Шумораи 84 - мҷиролдини билқонӣ дар мадҳи ҷамол аддӣн гуфта",
+      "FullUrl": "/jamal/divan/ghete/sh84"
+    },
+    {
+      "Id": 94758,
+      "Title": " Шумораи 85",
+      "FullUrl": "/jamal/divan/ghete/sh85"
+    },
+    {
+      "Id": 94759,
+      "Title": " Шумораи 86 - баҳси илмӣ",
+      "FullUrl": "/jamal/divan/ghete/sh86"
+    },
+    {
+      "Id": 94760,
+      "Title": " Шумораи 87 - шаҳри Исфаҳон",
+      "FullUrl": "/jamal/divan/ghete/sh87"
+    },
+    {
+      "Id": 94761,
+      "Title": " Шумораи 88 - шаҳри ганҷа",
+      "FullUrl": "/jamal/divan/ghete/sh88"
+    },
+    {
+      "Id": 94762,
+      "Title": " Шумораи 89 - бандаи навозӣ",
+      "FullUrl": "/jamal/divan/ghete/sh89"
+    },
+    {
+      "Id": 94763,
+      "Title": " Шумораи 90 - марг",
+      "FullUrl": "/jamal/divan/ghete/sh90"
+    },
+    {
+      "Id": 94764,
+      "Title": " Шумораи 91 - рости гўӣӣ",
+      "FullUrl": "/jamal/divan/ghete/sh91"
+    },
+    {
+      "Id": 94765,
+      "Title": " Шумораи 92 - ғифлат",
+      "FullUrl": "/jamal/divan/ghete/sh92"
+    },
+    {
+      "Id": 94766,
+      "Title": " Шумораи 93 - Фтлқи съддин",
+      "FullUrl": "/jamal/divan/ghete/sh93"
+    },
+    {
+      "Id": 94767,
+      "Title": " Шумораи 94 - тақозои коҳ",
+      "FullUrl": "/jamal/divan/ghete/sh94"
+    },
+    {
+      "Id": 94768,
+      "Title": " Шумораи 95 - даврӣ аз хизмат",
+      "FullUrl": "/jamal/divan/ghete/sh95"
+    },
+    {
+      "Id": 94769,
+      "Title": " Шумораи 96 - интизор",
+      "FullUrl": "/jamal/divan/ghete/sh96"
+    },
+    {
+      "Id": 94770,
+      "Title": " Шумораи 97 - қаҳрамони шариъат",
+      "FullUrl": "/jamal/divan/ghete/sh97"
+    },
+    {
+      "Id": 94771,
+      "Title": " Шумораи 98 - адл",
+      "FullUrl": "/jamal/divan/ghete/sh98"
+    },
+    {
+      "Id": 94772,
+      "Title": " Шумораи 99 - бузургӣ дар асл",
+      "FullUrl": "/jamal/divan/ghete/sh99"
+    },
+    {
+      "Id": 94773,
+      "Title": " Шумораи 100 - ду хоҷа тоаш",
+      "FullUrl": "/jamal/divan/ghete/sh100"
+    },
+    {
+      "Id": 94774,
+      "Title": " Шумораи 101 - яхи бандии табъ",
+      "FullUrl": "/jamal/divan/ghete/sh101"
+    },
+    {
+      "Id": 94775,
+      "Title": " Шумораи 102 - хоҷаи ғофил",
+      "FullUrl": "/jamal/divan/ghete/sh102"
+    },
+    {
+      "Id": 94776,
+      "Title": " Шумораи 103 - сӯзён",
+      "FullUrl": "/jamal/divan/ghete/sh103"
+    },
+    {
+      "Id": 94777,
+      "Title": " Шумораи 104 - даврӣ",
+      "FullUrl": "/jamal/divan/ghete/sh104"
+    },
+    {
+      "Id": 94778,
+      "Title": " Шумораи 105 - халъати хос",
+      "FullUrl": "/jamal/divan/ghete/sh105"
+    },
+    {
+      "Id": 94779,
+      "Title": " Шумораи 106 - нон ба зар",
+      "FullUrl": "/jamal/divan/ghete/sh106"
+    },
+    {
+      "Id": 94780,
+      "Title": " Шумораи 107 - якбора бикаш",
+      "FullUrl": "/jamal/divan/ghete/sh107"
+    },
+    {
+      "Id": 94781,
+      "Title": " Шумораи 108 - дар баста",
+      "FullUrl": "/jamal/divan/ghete/sh108"
+    },
+    {
+      "Id": 94782,
+      "Title": " Шумораи 109 - тарки ҳиҷо",
+      "FullUrl": "/jamal/divan/ghete/sh109"
+    },
+    {
+      "Id": 94783,
+      "Title": " Шумораи 110 - нифоқу бухл",
+      "FullUrl": "/jamal/divan/ghete/sh110"
+    },
+    {
+      "Id": 94784,
+      "Title": " Шумораи 111 - перӣ",
+      "FullUrl": "/jamal/divan/ghete/sh111"
+    },
+    {
+      "Id": 94785,
+      "Title": " Шумораи 112 - мардуми сипоҳон дар замони пеш",
+      "FullUrl": "/jamal/divan/ghete/sh112"
+    },
+    {
+      "Id": 94786,
+      "Title": " Шумораи 113 - ҳурмати падару модар",
+      "FullUrl": "/jamal/divan/ghete/sh113"
+    },
+    {
+      "Id": 94787,
+      "Title": " Шумораи 114 - дили барда",
+      "FullUrl": "/jamal/divan/ghete/sh114"
+    },
+    {
+      "Id": 94788,
+      "Title": " Шумораи 115 - қитъа",
+      "FullUrl": "/jamal/divan/ghete/sh115"
+    },
+    {
+      "Id": 94789,
+      "Title": " Шумораи 116 - рӯзгори карам",
+      "FullUrl": "/jamal/divan/ghete/sh116"
+    },
+    {
+      "Id": 94790,
+      "Title": " Шумораи 117 - ақли бедор",
+      "FullUrl": "/jamal/divan/ghete/sh117"
+    },
+    {
+      "Id": 94791,
+      "Title": " Шумораи 118 - қисм",
+      "FullUrl": "/jamal/divan/ghete/sh118"
+    },
+    {
+      "Id": 94792,
+      "Title": " Шумораи 119 - подшоҳи шариъат",
+      "FullUrl": "/jamal/divan/ghete/sh119"
+    },
+    {
+      "Id": 94793,
+      "Title": " Шумораи 120 - машварат",
+      "FullUrl": "/jamal/divan/ghete/sh120"
+    },
+    {
+      "Id": 94794,
+      "Title": " Шумораи 121 - тъзл",
+      "FullUrl": "/jamal/divan/ghete/sh121"
+    },
+    {
+      "Id": 94795,
+      "Title": " Шумораи 122 - шукри ташриф",
+      "FullUrl": "/jamal/divan/ghete/sh122"
+    },
+    {
+      "Id": 94796,
+      "Title": " Шумораи 123 - пӯстин",
+      "FullUrl": "/jamal/divan/ghete/sh123"
+    },
+    {
+      "Id": 94797,
+      "Title": " Шумораи 124 - коми дил",
+      "FullUrl": "/jamal/divan/ghete/sh124"
+    },
+    {
+      "Id": 94798,
+      "Title": " Шумораи 125 - тӯҳфа",
+      "FullUrl": "/jamal/divan/ghete/sh125"
+    },
+    {
+      "Id": 94799,
+      "Title": " Шумораи 126 - оли пайғамбар",
+      "FullUrl": "/jamal/divan/ghete/sh126"
+    },
+    {
+      "Id": 94800,
+      "Title": " Шумораи 127 - хоҳиши корд",
+      "FullUrl": "/jamal/divan/ghete/sh127"
+    },
+    {
+      "Id": 94801,
+      "Title": " Шумораи 128 - хотири вқод",
+      "FullUrl": "/jamal/divan/ghete/sh128"
+    },
+    {
+      "Id": 94802,
+      "Title": " Шумораи 129 - ғалла",
+      "FullUrl": "/jamal/divan/ghete/sh129"
+    },
+    {
+      "Id": 94803,
+      "Title": " Шумораи 130 - расм",
+      "FullUrl": "/jamal/divan/ghete/sh130"
+    },
+    {
+      "Id": 94804,
+      "Title": " Шумораи 131 - дуоу сано",
+      "FullUrl": "/jamal/divan/ghete/sh131"
+    },
+    {
+      "Id": 94805,
+      "Title": " Шумораи 132 - ҳаҷви гуфтан",
+      "FullUrl": "/jamal/divan/ghete/sh132"
+    },
+    {
+      "Id": 94806,
+      "Title": " Шумораи 133 - шиша май",
+      "FullUrl": "/jamal/divan/ghete/sh133"
+    },
+    {
+      "Id": 94807,
+      "Title": " Шумораи 134 - фироқ",
+      "FullUrl": "/jamal/divan/ghete/sh134"
+    },
+    {
+      "Id": 94808,
+      "Title": " Шумораи 135 - мӯии сипед",
+      "FullUrl": "/jamal/divan/ghete/sh135"
+    },
+    {
+      "Id": 94809,
+      "Title": " Шумораи 136 - ҳиҷои раво",
+      "FullUrl": "/jamal/divan/ghete/sh136"
+    },
+    {
+      "Id": 94810,
+      "Title": " Шумораи 137 - мдиҳ",
+      "FullUrl": "/jamal/divan/ghete/sh137"
+    },
+    {
+      "Id": 94811,
+      "Title": " Шумораи 138 - шодӣу ғам",
+      "FullUrl": "/jamal/divan/ghete/sh138"
+    },
+    {
+      "Id": 94812,
+      "Title": " Шумораи 139 - мзблаҳи дев",
+      "FullUrl": "/jamal/divan/ghete/sh139"
+    },
+    {
+      "Id": 94813,
+      "Title": " Шумораи 140 - кибру ғурур",
+      "FullUrl": "/jamal/divan/ghete/sh140"
+    },
+    {
+      "Id": 94814,
+      "Title": " Шумораи 141 - даврӣ",
+      "FullUrl": "/jamal/divan/ghete/sh141"
+    },
+    {
+      "Id": 94815,
+      "Title": " Шумораи 142 - пойдорӣ",
+      "FullUrl": "/jamal/divan/ghete/sh142"
+    },
+    {
+      "Id": 94816,
+      "Title": " Шумораи 143 - номи накӯ",
+      "FullUrl": "/jamal/divan/ghete/sh143"
+    },
+    {
+      "Id": 94817,
+      "Title": " Шумораи 144 - сеюм чаҳ Фрмоӣӣ",
+      "FullUrl": "/jamal/divan/ghete/sh144"
+    },
+    {
+      "Id": 94818,
+      "Title": " Шумораи 145 - накбати ҷаҳон",
+      "FullUrl": "/jamal/divan/ghete/sh145"
+    },
+    {
+      "Id": 94819,
+      "Title": " Шумораи 146 - вафо",
+      "FullUrl": "/jamal/divan/ghete/sh146"
+    },
+    {
+      "Id": 94820,
+      "Title": " Шумораи 147 - абри камонгир",
+      "FullUrl": "/jamal/divan/ghete/sh147"
+    },
+    {
+      "Id": 94821,
+      "Title": " Шумораи 148 - бечораи одамӣ",
+      "FullUrl": "/jamal/divan/ghete/sh148"
+    },
+    {
+      "Id": 94822,
+      "Title": " Шумораи 149 - маргу сӯг",
+      "FullUrl": "/jamal/divan/ghete/sh149"
+    },
+    {
+      "Id": 94823,
+      "Title": " Шумораи 150 - дар ҷавоби ршидолдини втўот",
+      "FullUrl": "/jamal/divan/ghete/sh150"
+    },
+    {
+      "Id": 94824,
+      "Title": " Шумораи 151 - як дил – бодўдл",
+      "FullUrl": "/jamal/divan/ghete/sh151"
+    },
+    {
+      "Id": 94825,
+      "Title": " Шумораи 152 - дили гшо",
+      "FullUrl": "/jamal/divan/ghete/sh152"
+    }
+  ]
+}

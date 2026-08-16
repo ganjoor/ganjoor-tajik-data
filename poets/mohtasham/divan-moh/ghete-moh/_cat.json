@@ -1,0 +1,610 @@
+{
+  "Id": 323,
+  "PoetId": 29,
+  "ParentId": 318,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/mohtasham/divan-moh/ghete-moh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 27544,
+      "Title": " Шумораи 1 - аизо дар марсия",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh1"
+    },
+    {
+      "Id": 27545,
+      "Title": " Шумораи 2",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh2"
+    },
+    {
+      "Id": 27546,
+      "Title": " Шумораи 3 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh3"
+    },
+    {
+      "Id": 27547,
+      "Title": " Шумораи 4 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh4"
+    },
+    {
+      "Id": 27548,
+      "Title": " Шумораи 5",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh5"
+    },
+    {
+      "Id": 27549,
+      "Title": " Шумораи 6 - дар мадҳи шоҳи Таҳмосб",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh6"
+    },
+    {
+      "Id": 27550,
+      "Title": " Шумораи 7",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh7"
+    },
+    {
+      "Id": 27551,
+      "Title": " Шумораи 8 - вела дар рсоء",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh8"
+    },
+    {
+      "Id": 27552,
+      "Title": " Шумораи 9 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh9"
+    },
+    {
+      "Id": 27553,
+      "Title": " Шумораи 10 - аизои модаи таърих",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh10"
+    },
+    {
+      "Id": 27554,
+      "Title": " Шумораи 11 - дар модаи таърих фӯт фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh11"
+    },
+    {
+      "Id": 27555,
+      "Title": " Шумораи 12",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh12"
+    },
+    {
+      "Id": 27556,
+      "Title": " Шумораи 13 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh13"
+    },
+    {
+      "Id": 27557,
+      "Title": " Шумораи 14 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh14"
+    },
+    {
+      "Id": 27558,
+      "Title": " Шумораи 15 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh15"
+    },
+    {
+      "Id": 27559,
+      "Title": " Шумораи 16 - марсия",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh16"
+    },
+    {
+      "Id": 27560,
+      "Title": " Шумораи 17 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh17"
+    },
+    {
+      "Id": 27561,
+      "Title": " Шумораи 18",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh18"
+    },
+    {
+      "Id": 27562,
+      "Title": " Шумораи 19",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh19"
+    },
+    {
+      "Id": 27563,
+      "Title": " Шумораи 20 - вела фии марсия",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh20"
+    },
+    {
+      "Id": 27564,
+      "Title": " Шумораи 21 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh21"
+    },
+    {
+      "Id": 27565,
+      "Title": " Шумораи 22 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh22"
+    },
+    {
+      "Id": 27566,
+      "Title": " Шумораи 23",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh23"
+    },
+    {
+      "Id": 27567,
+      "Title": " Шумораи 24 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh24"
+    },
+    {
+      "Id": 27568,
+      "Title": " Шумораи 25 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh25"
+    },
+    {
+      "Id": 27569,
+      "Title": " Шумораи 26",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh26"
+    },
+    {
+      "Id": 27570,
+      "Title": " Шумораи 27 - вела аизо дар фӯти мансӯрии шоир",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh27"
+    },
+    {
+      "Id": 27571,
+      "Title": " Шумораи 28 - дар мадҳи султон мродхон гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh28"
+    },
+    {
+      "Id": 27572,
+      "Title": " Шумораи 29 - аизо дар марсия",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh29"
+    },
+    {
+      "Id": 27573,
+      "Title": " Шумораи 30 - дар тақозоӣ сала фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh30"
+    },
+    {
+      "Id": 27574,
+      "Title": " Шумораи 31 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh31"
+    },
+    {
+      "Id": 27575,
+      "Title": " Шумораи 32 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh32"
+    },
+    {
+      "Id": 27576,
+      "Title": " Шумораи 33 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh33"
+    },
+    {
+      "Id": 27577,
+      "Title": " Шумораи 34 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh34"
+    },
+    {
+      "Id": 27578,
+      "Title": " Шумораи 35 - вела аизо дар рсоء",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh35"
+    },
+    {
+      "Id": 27579,
+      "Title": " Шумораи 36 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh36"
+    },
+    {
+      "Id": 27580,
+      "Title": " Шумораи 37 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh37"
+    },
+    {
+      "Id": 27581,
+      "Title": " Шумораи 38 - дар марсия фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh38"
+    },
+    {
+      "Id": 27582,
+      "Title": " Шумораи 39 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh39"
+    },
+    {
+      "Id": 27583,
+      "Title": " Шумораи 40 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh40"
+    },
+    {
+      "Id": 27584,
+      "Title": " Шумораи 41 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh41"
+    },
+    {
+      "Id": 27585,
+      "Title": " Шумораи 42 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh42"
+    },
+    {
+      "Id": 27586,
+      "Title": " Шумораи 43 - дар мадҳи мейри Муҳамад муъмин фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh43"
+    },
+    {
+      "Id": 27587,
+      "Title": " Шумораи 44 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh44"
+    },
+    {
+      "Id": 27588,
+      "Title": " Шумораи 45 - вела дар рсоء",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh45"
+    },
+    {
+      "Id": 27589,
+      "Title": " Шумораи 46 - вела аизо дар рсоء",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh46"
+    },
+    {
+      "Id": 27590,
+      "Title": " Шумораи 47 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh47"
+    },
+    {
+      "Id": 27591,
+      "Title": " Шумораи 48 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh48"
+    },
+    {
+      "Id": 27592,
+      "Title": " Шумораи 49 - дар шикоят фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh49"
+    },
+    {
+      "Id": 27593,
+      "Title": " Шумораи 50 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh50"
+    },
+    {
+      "Id": 27594,
+      "Title": " Шумораи 51 - дар мадҳ меромин аддӣн Муҳамад гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh51"
+    },
+    {
+      "Id": 27595,
+      "Title": " Шумораи 52",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh52"
+    },
+    {
+      "Id": 27596,
+      "Title": " Шумораи 53 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh53"
+    },
+    {
+      "Id": 27597,
+      "Title": " Шумораи 54 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh54"
+    },
+    {
+      "Id": 27598,
+      "Title": " Шумораи 55 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh55"
+    },
+    {
+      "Id": 27599,
+      "Title": " Шумораи 56 - дар марсияи мирзои ғиоси аддӣн",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh56"
+    },
+    {
+      "Id": 27600,
+      "Title": " Шумораи 57",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh57"
+    },
+    {
+      "Id": 27601,
+      "Title": " Шумораи 58 - дар мадҳи амин аддӣн фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh58"
+    },
+    {
+      "Id": 27602,
+      "Title": " Шумораи 59 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh59"
+    },
+    {
+      "Id": 27603,
+      "Title": " Шумораи 60 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh60"
+    },
+    {
+      "Id": 27604,
+      "Title": " Шумораи 61",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh61"
+    },
+    {
+      "Id": 27605,
+      "Title": " Шумораи 62 - аизо дар марсия",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh62"
+    },
+    {
+      "Id": 27606,
+      "Title": " Шумораи 63 - модаи таърих",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh63"
+    },
+    {
+      "Id": 27607,
+      "Title": " Шумораи 64 - дар рсоء",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh64"
+    },
+    {
+      "Id": 27608,
+      "Title": " Шумораи 65 - дар марсияи яке аз акобр фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh65"
+    },
+    {
+      "Id": 27609,
+      "Title": " Шумораи 66 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh66"
+    },
+    {
+      "Id": 27610,
+      "Title": " Шумораи 67 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh67"
+    },
+    {
+      "Id": 27611,
+      "Title": " Шумораи 68 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh68"
+    },
+    {
+      "Id": 27612,
+      "Title": " Шумораи 69 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh69"
+    },
+    {
+      "Id": 27613,
+      "Title": " Шумораи 70 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh70"
+    },
+    {
+      "Id": 27614,
+      "Title": " Шумораи 71",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh71"
+    },
+    {
+      "Id": 27615,
+      "Title": " Шумораи 72 - дар марсия гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh72"
+    },
+    {
+      "Id": 27616,
+      "Title": " Шумораи 73 - дар тақозо гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh73"
+    },
+    {
+      "Id": 27617,
+      "Title": " Шумораи 74 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh74"
+    },
+    {
+      "Id": 27618,
+      "Title": " Шумораи 75 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh75"
+    },
+    {
+      "Id": 27619,
+      "Title": " Шумораи 76 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh76"
+    },
+    {
+      "Id": 27620,
+      "Title": " Шумораи 77 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh77"
+    },
+    {
+      "Id": 27621,
+      "Title": " Шумораи 78 - рубоиёт",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh78"
+    },
+    {
+      "Id": 27622,
+      "Title": " Шумораи 79 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh79"
+    },
+    {
+      "Id": 27623,
+      "Title": " Шумораи 80 - дар марсияи шоҳи зодаи султони ҳусайн",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh80"
+    },
+    {
+      "Id": 27624,
+      "Title": " Шумораи 81 - марсия дар шаҳодати мейр маъсӯм гуяд раҳмаи аллоҳ",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh81"
+    },
+    {
+      "Id": 27625,
+      "Title": " Шумораи 82 - дар мода таърих гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh82"
+    },
+    {
+      "Id": 27626,
+      "Title": " Шумораи 83 - аизо дар марсия гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh83"
+    },
+    {
+      "Id": 27627,
+      "Title": " Шумораи 84 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh84"
+    },
+    {
+      "Id": 27628,
+      "Title": " Шумораи 85 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh85"
+    },
+    {
+      "Id": 27629,
+      "Title": " Шумораи 86 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh86"
+    },
+    {
+      "Id": 27630,
+      "Title": " Шумораи 87 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh87"
+    },
+    {
+      "Id": 27631,
+      "Title": " Шумораи 88 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh88"
+    },
+    {
+      "Id": 27632,
+      "Title": " Шумораи 89",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh89"
+    },
+    {
+      "Id": 27633,
+      "Title": " Шумораи 90 - аизо дар марсия гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh90"
+    },
+    {
+      "Id": 27634,
+      "Title": " Шумораи 91 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh91"
+    },
+    {
+      "Id": 27635,
+      "Title": " Шумораи 92 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh92"
+    },
+    {
+      "Id": 27636,
+      "Title": " Шумораи 93 - дар марсия фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh93"
+    },
+    {
+      "Id": 27637,
+      "Title": " Шумораи 94 - дар таърихи падар худ гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh94"
+    },
+    {
+      "Id": 27638,
+      "Title": " Шумораи 95 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh95"
+    },
+    {
+      "Id": 27639,
+      "Title": " Шумораи 96",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh96"
+    },
+    {
+      "Id": 27640,
+      "Title": " Шумораи 97 - дар шикоят фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh97"
+    },
+    {
+      "Id": 27641,
+      "Title": " Шумораи 98 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh98"
+    },
+    {
+      "Id": 27642,
+      "Title": " Шумораи 99 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh99"
+    },
+    {
+      "Id": 27643,
+      "Title": " Шумораи 100 - марсия",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh100"
+    },
+    {
+      "Id": 27644,
+      "Title": " Шумораи 101",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh101"
+    },
+    {
+      "Id": 27645,
+      "Title": " Шумораи 102 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh102"
+    },
+    {
+      "Id": 27646,
+      "Title": " Шумораи 103",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh103"
+    },
+    {
+      "Id": 27647,
+      "Title": " Шумораи 104 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh104"
+    },
+    {
+      "Id": 27648,
+      "Title": " Шумораи 105 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh105"
+    },
+    {
+      "Id": 27649,
+      "Title": " Шумораи 106",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh106"
+    },
+    {
+      "Id": 27650,
+      "Title": " Шумораи 107 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh107"
+    },
+    {
+      "Id": 27651,
+      "Title": " Шумораи 108 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh108"
+    },
+    {
+      "Id": 27652,
+      "Title": " Шумораи 109 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh109"
+    },
+    {
+      "Id": 27653,
+      "Title": " Шумораи 110 - қитъа",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh110"
+    },
+    {
+      "Id": 27654,
+      "Title": " Шумораи 111 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh111"
+    },
+    {
+      "Id": 27655,
+      "Title": " Шумораи 112 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh112"
+    },
+    {
+      "Id": 27656,
+      "Title": " Шумораи 113 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh113"
+    },
+    {
+      "Id": 27657,
+      "Title": " Шумораи 114 - дар азл гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh114"
+    },
+    {
+      "Id": 27658,
+      "Title": " Шумораи 115",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh115"
+    },
+    {
+      "Id": 27659,
+      "Title": " Шумораи 116 - дар мода таърих гуяд",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh116"
+    },
+    {
+      "Id": 27660,
+      "Title": " Шумораи 117 - дар марсияи яке аз хўотин фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh117"
+    },
+    {
+      "Id": 27661,
+      "Title": " Шумораи 118 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh118"
+    },
+    {
+      "Id": 27662,
+      "Title": " Шумораи 119 - модаи таърихи фӯт",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh119"
+    },
+    {
+      "Id": 27663,
+      "Title": " Шумораи 120 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh120"
+    }
+  ]
+}

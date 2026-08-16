@@ -1,0 +1,70 @@
+{
+  "Id": 752,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши сеюм",
+  "FullUrl": "/attar/elahiname/ebkhsh3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33250,
+      "Title": " Алмқолаҳи алсолсаҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh1"
+    },
+    {
+      "Id": 33251,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh2"
+    },
+    {
+      "Id": 33252,
+      "Title": " ( 1 ) саволи иброҳӣми адҳам аз марди дарвеш",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh3"
+    },
+    {
+      "Id": 33253,
+      "Title": " ( 2 ) ҳикояти шайхи гургоне бо гурба",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh4"
+    },
+    {
+      "Id": 33254,
+      "Title": " ( 3 ) ҳикояти тарсои бача",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh5"
+    },
+    {
+      "Id": 33255,
+      "Title": " ( 4 ) ҳикояти пер ки писари соҳиб ҷамол дошт",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh6"
+    },
+    {
+      "Id": 33256,
+      "Title": " ( 5 ) ҳикояти ёқӯбу Юсуфи ъалиҳумо ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh7"
+    },
+    {
+      "Id": 33257,
+      "Title": " ( 6 ) ҳикояти Юсуфу ибни ёмини ъалиҳумо ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh8"
+    },
+    {
+      "Id": 33258,
+      "Title": " ( 7 ) ҳикояти ҷавони гуноҳи кору млоикаҳи азоб ки бирав муваккиланд",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh9"
+    },
+    {
+      "Id": 33259,
+      "Title": " ( 8 ) ҳикояти ҷавони соҳиби маърифати вбҳшту лақои ҳақи таъолӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh10"
+    },
+    {
+      "Id": 33260,
+      "Title": " ( 9 ) савол кардан он дарвеш аз маҷнӯн ки соли умр ту чандаст",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh11"
+    },
+    {
+      "Id": 33261,
+      "Title": " ( 10 ) ҳикояти он маҷнӯн ки таб дошт",
+      "FullUrl": "/attar/elahiname/ebkhsh3/sh12"
+    }
+  ]
+}

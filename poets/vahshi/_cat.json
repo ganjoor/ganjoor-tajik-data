@@ -1,0 +1,29 @@
+{
+  "Id": 197,
+  "PoetId": 11,
+  "TajikTitle": " Ваҳшии бофқӣ",
+  "FullUrl": "/vahshi",
+  "ChildCats": [
+    {
+      "Id": 198,
+      "Title": " Девони ашъор",
+      "FullUrl": "/vahshi/divanv"
+    },
+    {
+      "Id": 206,
+      "Title": " Хулди барин",
+      "FullUrl": "/vahshi/khold-barin"
+    },
+    {
+      "Id": 207,
+      "Title": " Нозиру манзур",
+      "FullUrl": "/vahshi/nazer-manzoor"
+    },
+    {
+      "Id": 208,
+      "Title": " Фарҳоду ширин",
+      "FullUrl": "/vahshi/farhad-shirin"
+    }
+  ],
+  "Poems": []
+}

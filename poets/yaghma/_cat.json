@@ -1,0 +1,19 @@
+{
+  "Id": 2878,
+  "PoetId": 163,
+  "TajikTitle": " Яғмои ҷндқӣ",
+  "FullUrl": "/yaghma",
+  "ChildCats": [
+    {
+      "Id": 2879,
+      "Title": " Девони ашъор",
+      "FullUrl": "/yaghma/divan"
+    },
+    {
+      "Id": 2893,
+      "Title": " мншот",
+      "FullUrl": "/yaghma/monshaat"
+    }
+  ],
+  "Poems": []
+}

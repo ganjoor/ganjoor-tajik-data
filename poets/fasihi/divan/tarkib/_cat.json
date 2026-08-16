@@ -1,0 +1,45 @@
+{
+  "Id": 3111,
+  "PoetId": 185,
+  "ParentId": 3107,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/fasihi/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 137690,
+      "Title": " Шумораи 1 - дар манқибати алии бен Мӯсои алрзои алайҳи ассалом",
+      "FullUrl": "/fasihi/divan/tarkib/sh1"
+    },
+    {
+      "Id": 137691,
+      "Title": " Шумораи 2 - дар мнқти алии бен Мӯсои алрзои алайҳи ассалом",
+      "FullUrl": "/fasihi/divan/tarkib/sh2"
+    },
+    {
+      "Id": 137692,
+      "Title": " Шумораи 3 - дар таҳнияти наврӯзу мадҳи ҳусайни хони шамлӯ",
+      "FullUrl": "/fasihi/divan/tarkib/sh3"
+    },
+    {
+      "Id": 137693,
+      "Title": " Шумораи 4 - соқии номау мадҳи ҳусайни хони шамлӯ",
+      "FullUrl": "/fasihi/divan/tarkib/sh4"
+    },
+    {
+      "Id": 137694,
+      "Title": " Шумораи 5 - таҳнияти наврӯзу мадҳи ҳусайни хони шамлӯ",
+      "FullUrl": "/fasihi/divan/tarkib/sh5"
+    },
+    {
+      "Id": 137695,
+      "Title": " Шумораи 6 - бси алшкўӣу мадҳи бҳоءи аддӣн",
+      "FullUrl": "/fasihi/divan/tarkib/sh6"
+    },
+    {
+      "Id": 137696,
+      "Title": " Шумораи 7 - дар манқибати султони Абулҳасани алии бен Мӯсои алрзои алайҳи ассалом",
+      "FullUrl": "/fasihi/divan/tarkib/sh7"
+    }
+  ]
+}

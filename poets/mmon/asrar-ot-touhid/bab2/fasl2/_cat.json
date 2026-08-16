@@ -1,0 +1,575 @@
+{
+  "Id": 2318,
+  "PoetId": 96,
+  "ParentId": 2316,
+  "TajikTitle": " Фасли дувум - ҳикоётӣ ки бар забони шайхи рафта",
+  "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 88858,
+      "Title": " Ҳикояти шумораи 1",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh1"
+    },
+    {
+      "Id": 88859,
+      "Title": " Ҳикояти шумораи 2",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh2"
+    },
+    {
+      "Id": 88860,
+      "Title": " Ҳикояти шумораи 3",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh3"
+    },
+    {
+      "Id": 88861,
+      "Title": " Ҳикояти шумораи 4",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh4"
+    },
+    {
+      "Id": 88862,
+      "Title": " Ҳикояти шумораи 5",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh5"
+    },
+    {
+      "Id": 88863,
+      "Title": " Ҳикояти шумораи 6",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh6"
+    },
+    {
+      "Id": 88864,
+      "Title": " Ҳикояти шумораи 7",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh7"
+    },
+    {
+      "Id": 88865,
+      "Title": " Ҳикояти шумораи 8",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh8"
+    },
+    {
+      "Id": 88866,
+      "Title": " Ҳикояти шумораи 9",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh9"
+    },
+    {
+      "Id": 88867,
+      "Title": " Ҳикояти шумораи 10",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh10"
+    },
+    {
+      "Id": 88868,
+      "Title": " Ҳикояти шумораи 11",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh11"
+    },
+    {
+      "Id": 88869,
+      "Title": " Ҳикояти шумораи 12",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh12"
+    },
+    {
+      "Id": 88870,
+      "Title": " Ҳикояти шумораи 13",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh13"
+    },
+    {
+      "Id": 88871,
+      "Title": " Ҳикояти шумораи 14",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh14"
+    },
+    {
+      "Id": 88872,
+      "Title": " Ҳикояти шумораи 15",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh15"
+    },
+    {
+      "Id": 88873,
+      "Title": " Ҳикояти шумораи 16",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh16"
+    },
+    {
+      "Id": 88874,
+      "Title": " Ҳикояти шумораи 17",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh17"
+    },
+    {
+      "Id": 88875,
+      "Title": " Ҳикояти шумораи 18",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh18"
+    },
+    {
+      "Id": 88876,
+      "Title": " Ҳикояти шумораи 19",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh19"
+    },
+    {
+      "Id": 88877,
+      "Title": " Ҳикояти шумораи 20",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh20"
+    },
+    {
+      "Id": 88878,
+      "Title": " Ҳикояти шумораи 21",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh21"
+    },
+    {
+      "Id": 88879,
+      "Title": " Ҳикояти шумораи 22",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh22"
+    },
+    {
+      "Id": 88880,
+      "Title": " Ҳикояти шумораи 23",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh23"
+    },
+    {
+      "Id": 88881,
+      "Title": " Ҳикояти шумораи 24",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh24"
+    },
+    {
+      "Id": 88882,
+      "Title": " Ҳикояти шумораи 25",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh25"
+    },
+    {
+      "Id": 88883,
+      "Title": " Ҳикояти шумораи 26",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh26"
+    },
+    {
+      "Id": 88884,
+      "Title": " Ҳикояти шумораи 27",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh27"
+    },
+    {
+      "Id": 88885,
+      "Title": " Ҳикояти шумораи 28",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh28"
+    },
+    {
+      "Id": 88886,
+      "Title": " Ҳикояти шумораи 29",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh29"
+    },
+    {
+      "Id": 88887,
+      "Title": " Ҳикояти шумораи 30",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh30"
+    },
+    {
+      "Id": 88888,
+      "Title": " Ҳикояти шумораи 31",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh31"
+    },
+    {
+      "Id": 88889,
+      "Title": " Ҳикояти шумораи 32",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh32"
+    },
+    {
+      "Id": 88890,
+      "Title": " Ҳикояти шумораи 33",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh33"
+    },
+    {
+      "Id": 88891,
+      "Title": " Ҳикояти шумораи 34",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh34"
+    },
+    {
+      "Id": 88892,
+      "Title": " Ҳикояти шумораи 35",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh35"
+    },
+    {
+      "Id": 88893,
+      "Title": " Ҳикояти шумораи 36",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh36"
+    },
+    {
+      "Id": 88894,
+      "Title": " Ҳикояти шумораи 37",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh37"
+    },
+    {
+      "Id": 88895,
+      "Title": " Ҳикояти шумораи 38",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh38"
+    },
+    {
+      "Id": 88896,
+      "Title": " Ҳикояти шумораи 39",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh39"
+    },
+    {
+      "Id": 88897,
+      "Title": " Ҳикояти шумораи 40",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh40"
+    },
+    {
+      "Id": 88898,
+      "Title": " Ҳикояти шумораи 41",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh41"
+    },
+    {
+      "Id": 88899,
+      "Title": " Ҳикояти шумораи 42",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh42"
+    },
+    {
+      "Id": 88900,
+      "Title": " Ҳикояти шумораи 43",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh43"
+    },
+    {
+      "Id": 88901,
+      "Title": " Ҳикояти шумораи 44",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh44"
+    },
+    {
+      "Id": 88902,
+      "Title": " Ҳикояти шумораи 45",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh45"
+    },
+    {
+      "Id": 88903,
+      "Title": " Ҳикояти шумораи 46",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh46"
+    },
+    {
+      "Id": 88904,
+      "Title": " Ҳикояти шумораи 47",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh47"
+    },
+    {
+      "Id": 88905,
+      "Title": " Ҳикояти шумораи 48",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh48"
+    },
+    {
+      "Id": 88906,
+      "Title": " Ҳикояти шумораи 49",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh49"
+    },
+    {
+      "Id": 88907,
+      "Title": " Ҳикояти шумораи 50",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh50"
+    },
+    {
+      "Id": 88908,
+      "Title": " Ҳикояти шумораи 51",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh51"
+    },
+    {
+      "Id": 88909,
+      "Title": " Ҳикояти шумораи 52",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh52"
+    },
+    {
+      "Id": 88910,
+      "Title": " Ҳикояти шумораи 53",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh53"
+    },
+    {
+      "Id": 88911,
+      "Title": " Ҳикояти шумораи 54",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh54"
+    },
+    {
+      "Id": 88912,
+      "Title": " Ҳикояти шумораи 55",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh55"
+    },
+    {
+      "Id": 88913,
+      "Title": " Ҳикояти шумораи 56",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh56"
+    },
+    {
+      "Id": 88914,
+      "Title": " Ҳикояти шумораи 57",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh57"
+    },
+    {
+      "Id": 88915,
+      "Title": " Ҳикояти шумораи 58",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh58"
+    },
+    {
+      "Id": 88916,
+      "Title": " Ҳикояти шумораи 59",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh59"
+    },
+    {
+      "Id": 88917,
+      "Title": " Ҳикояти шумораи 60",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh60"
+    },
+    {
+      "Id": 88918,
+      "Title": " Ҳикояти шумораи 61",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh61"
+    },
+    {
+      "Id": 88919,
+      "Title": " Ҳикояти шумораи 62",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh62"
+    },
+    {
+      "Id": 88920,
+      "Title": " Ҳикояти шумораи 63",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh63"
+    },
+    {
+      "Id": 88921,
+      "Title": " Ҳикояти шумораи 64",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh64"
+    },
+    {
+      "Id": 88922,
+      "Title": " Ҳикояти шумораи 65",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh65"
+    },
+    {
+      "Id": 88923,
+      "Title": " Ҳикояти шумораи 66",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh66"
+    },
+    {
+      "Id": 88924,
+      "Title": " Ҳикояти шумораи 67",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh67"
+    },
+    {
+      "Id": 88925,
+      "Title": " Ҳикояти шумораи 68",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh68"
+    },
+    {
+      "Id": 88926,
+      "Title": " Ҳикояти шумораи 69",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh69"
+    },
+    {
+      "Id": 88927,
+      "Title": " Ҳикояти шумораи 70",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh70"
+    },
+    {
+      "Id": 88928,
+      "Title": " Ҳикояти шумораи 71",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh71"
+    },
+    {
+      "Id": 88929,
+      "Title": " Ҳикояти шумораи 72",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh72"
+    },
+    {
+      "Id": 88930,
+      "Title": " Ҳикояти шумораи 73",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh73"
+    },
+    {
+      "Id": 88931,
+      "Title": " Ҳикояти шумораи 74",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh74"
+    },
+    {
+      "Id": 88932,
+      "Title": " Ҳикояти шумораи 75",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh75"
+    },
+    {
+      "Id": 88933,
+      "Title": " Ҳикояти шумораи 76",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh76"
+    },
+    {
+      "Id": 88934,
+      "Title": " Ҳикояти шумораи 77",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh77"
+    },
+    {
+      "Id": 88935,
+      "Title": " Ҳикояти шумораи 78",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh78"
+    },
+    {
+      "Id": 88936,
+      "Title": " Ҳикояти шумораи 79",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh79"
+    },
+    {
+      "Id": 88937,
+      "Title": " Ҳикояти шумораи 80",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh80"
+    },
+    {
+      "Id": 88938,
+      "Title": " Ҳикояти шумораи 81",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh81"
+    },
+    {
+      "Id": 88939,
+      "Title": " Ҳикояти шумораи 82",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh82"
+    },
+    {
+      "Id": 88940,
+      "Title": " Ҳикояти шумораи 83",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh83"
+    },
+    {
+      "Id": 88941,
+      "Title": " Ҳикояти шумораи 84",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh84"
+    },
+    {
+      "Id": 88942,
+      "Title": " Ҳикояти шумораи 85",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh85"
+    },
+    {
+      "Id": 88943,
+      "Title": " Ҳикояти шумораи 86",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh86"
+    },
+    {
+      "Id": 88944,
+      "Title": " Ҳикояти шумораи 87",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh87"
+    },
+    {
+      "Id": 88945,
+      "Title": " Ҳикояти шумораи 88",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh88"
+    },
+    {
+      "Id": 88946,
+      "Title": " Ҳикояти шумораи 89",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh89"
+    },
+    {
+      "Id": 88947,
+      "Title": " Ҳикояти шумораи 90",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh90"
+    },
+    {
+      "Id": 88948,
+      "Title": " Ҳикояти шумораи 91",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh91"
+    },
+    {
+      "Id": 88949,
+      "Title": " Ҳикояти шумораи 92",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh92"
+    },
+    {
+      "Id": 88950,
+      "Title": " Ҳикояти шумораи 93",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh93"
+    },
+    {
+      "Id": 88951,
+      "Title": " Ҳикояти шумораи 94",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh94"
+    },
+    {
+      "Id": 88952,
+      "Title": " Ҳикояти шумораи 95",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh95"
+    },
+    {
+      "Id": 88953,
+      "Title": " Ҳикояти шумораи 96",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh96"
+    },
+    {
+      "Id": 88954,
+      "Title": " Ҳикояти шумораи 97",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh97"
+    },
+    {
+      "Id": 88955,
+      "Title": " Ҳикояти шумораи 98",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh98"
+    },
+    {
+      "Id": 88956,
+      "Title": " Ҳикояти шумораи 99",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh99"
+    },
+    {
+      "Id": 88957,
+      "Title": " Ҳикояти шумораи 100",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh100"
+    },
+    {
+      "Id": 88958,
+      "Title": " Ҳикояти шумораи 101",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh101"
+    },
+    {
+      "Id": 88959,
+      "Title": " Ҳикояти шумораи 102",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh102"
+    },
+    {
+      "Id": 88960,
+      "Title": " Ҳикояти шумораи 103",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh103"
+    },
+    {
+      "Id": 88961,
+      "Title": " Ҳикояти шумораи 104",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh104"
+    },
+    {
+      "Id": 88962,
+      "Title": " Ҳикояти шумораи 105",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh105"
+    },
+    {
+      "Id": 88963,
+      "Title": " Ҳикояти шумораи 106",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh106"
+    },
+    {
+      "Id": 88964,
+      "Title": " Ҳикояти шумораи 107",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh107"
+    },
+    {
+      "Id": 88965,
+      "Title": " Ҳикояти шумораи 108",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh108"
+    },
+    {
+      "Id": 88966,
+      "Title": " Ҳикояти шумораи 109",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh109"
+    },
+    {
+      "Id": 88967,
+      "Title": " Ҳикояти шумораи 110",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh110"
+    },
+    {
+      "Id": 88968,
+      "Title": " Ҳикояти шумораи 111",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh111"
+    },
+    {
+      "Id": 88969,
+      "Title": " Ҳикояти шумораи 112",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh112"
+    },
+    {
+      "Id": 88970,
+      "Title": " Ҳикояти шумораи 113",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2/sh113"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Id": 286,
+  "PoetId": 24,
+  "ParentId": 285,
+  "TajikTitle": " Ҳафт авранг",
+  "FullUrl": "/jami/7ourang",
+  "ChildCats": [
+    {
+      "Id": 287,
+      "Title": " слслҳолзҳб",
+      "FullUrl": "/jami/7ourang/7-1"
+    },
+    {
+      "Id": 288,
+      "Title": " Саломону абсол",
+      "FullUrl": "/jami/7ourang/7-2"
+    },
+    {
+      "Id": 289,
+      "Title": " Тӯҳфаи алоҳрор",
+      "FullUrl": "/jami/7ourang/7-3"
+    },
+    {
+      "Id": 290,
+      "Title": " Сбҳаҳи алоброр",
+      "FullUrl": "/jami/7ourang/7-4"
+    },
+    {
+      "Id": 291,
+      "Title": " Юсуфу Зулайхо",
+      "FullUrl": "/jami/7ourang/7-5-yusof-zoleykha"
+    },
+    {
+      "Id": 292,
+      "Title": " Лайлӣу маҷнӯн",
+      "FullUrl": "/jami/7ourang/7-6-leyli-majnoon"
+    },
+    {
+      "Id": 293,
+      "Title": " Хрдномаҳи Искандарӣ",
+      "FullUrl": "/jami/7ourang/7-7"
+    }
+  ],
+  "Poems": []
+}

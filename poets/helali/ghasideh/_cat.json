@@ -1,0 +1,30 @@
+{
+  "Id": 1712,
+  "PoetId": 50,
+  "ParentId": 1710,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/helali/ghasideh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45330,
+      "Title": " Қасидаи шумораи 1",
+      "FullUrl": "/helali/ghasideh/sh1"
+    },
+    {
+      "Id": 45331,
+      "Title": " Қасидаи шумораи 2",
+      "FullUrl": "/helali/ghasideh/sh2"
+    },
+    {
+      "Id": 45332,
+      "Title": " Қасидаи шумораи 3",
+      "FullUrl": "/helali/ghasideh/sh3"
+    },
+    {
+      "Id": 45333,
+      "Title": " Қасидаи шумораи 4",
+      "FullUrl": "/helali/ghasideh/sh4"
+    }
+  ]
+}

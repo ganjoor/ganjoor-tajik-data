@@ -1,0 +1,20 @@
+{
+  "Id": 2920,
+  "PoetId": 20,
+  "ParentId": 257,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/khajoo/divan",
+  "ChildCats": [
+    {
+      "Id": 2921,
+      "Title": " Саноеъи алкмол",
+      "FullUrl": "/khajoo/divan/sk"
+    },
+    {
+      "Id": 2937,
+      "Title": " Бадоеъи алҷмол",
+      "FullUrl": "/khajoo/divan/bj"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,18 @@
+{
+  "Id": 18100,
+  "CatId": 255,
+  "TajikTitle": " Бахши 30 - фард",
+  "FullTitle": " Авҳадӣ -  Мантиқи алъшоқ -  Бахши 30 - фард",
+  "FullUrl": "/ouhadi/mantegholoshagh/sh30",
+  "TajikPlainText": "Нахоҳам бо ту пайвастан ба ёрӣ\r\nТу хоҳӣ гиря мекун , хоҳи зорӣ\r\n",
+  "Verses": [
+    {
+      "VOrder": 1,
+      "TajikText": "Нахоҳам бо ту пайвастан ба ёрӣ"
+    },
+    {
+      "VOrder": 2,
+      "TajikText": "Ту хоҳӣ гиря мекун , хоҳи зорӣ"
+    }
+  ]
+}

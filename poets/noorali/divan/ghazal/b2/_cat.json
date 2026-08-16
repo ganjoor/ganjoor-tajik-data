@@ -1,0 +1,565 @@
+{
+  "Id": 3155,
+  "PoetId": 191,
+  "ParentId": 3153,
+  "TajikTitle": " Бахши дувум",
+  "FullUrl": "/noorali/divan/ghazal/b2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 140421,
+      "Title": " Шумораи 1",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh1"
+    },
+    {
+      "Id": 140422,
+      "Title": " Шумораи 2",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh2"
+    },
+    {
+      "Id": 140423,
+      "Title": " Шумораи 3",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh3"
+    },
+    {
+      "Id": 140424,
+      "Title": " Шумораи 4",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh4"
+    },
+    {
+      "Id": 140425,
+      "Title": " Шумораи 5",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh5"
+    },
+    {
+      "Id": 140426,
+      "Title": " Шумораи 6",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh6"
+    },
+    {
+      "Id": 140427,
+      "Title": " Шумораи 7",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh7"
+    },
+    {
+      "Id": 140428,
+      "Title": " Шумораи 8",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh8"
+    },
+    {
+      "Id": 140429,
+      "Title": " Шумораи 9",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh9"
+    },
+    {
+      "Id": 140430,
+      "Title": " Шумораи 10",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh10"
+    },
+    {
+      "Id": 140431,
+      "Title": " Шумораи 11",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh11"
+    },
+    {
+      "Id": 140432,
+      "Title": " Шумораи 12",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh12"
+    },
+    {
+      "Id": 140433,
+      "Title": " Шумораи 13",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh13"
+    },
+    {
+      "Id": 140434,
+      "Title": " Шумораи 14",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh14"
+    },
+    {
+      "Id": 140435,
+      "Title": " Шумораи 15",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh15"
+    },
+    {
+      "Id": 140436,
+      "Title": " Шумораи 16",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh16"
+    },
+    {
+      "Id": 140437,
+      "Title": " Шумораи 17",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh17"
+    },
+    {
+      "Id": 140438,
+      "Title": " Шумораи 18",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh18"
+    },
+    {
+      "Id": 140439,
+      "Title": " Шумораи 19",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh19"
+    },
+    {
+      "Id": 140440,
+      "Title": " Шумораи 20",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh20"
+    },
+    {
+      "Id": 140441,
+      "Title": " Шумораи 21",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh21"
+    },
+    {
+      "Id": 140442,
+      "Title": " Шумораи 22",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh22"
+    },
+    {
+      "Id": 140443,
+      "Title": " Шумораи 23",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh23"
+    },
+    {
+      "Id": 140444,
+      "Title": " Шумораи 24",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh24"
+    },
+    {
+      "Id": 140445,
+      "Title": " Шумораи 25",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh25"
+    },
+    {
+      "Id": 140446,
+      "Title": " Шумораи 26",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh26"
+    },
+    {
+      "Id": 140447,
+      "Title": " Шумораи 27",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh27"
+    },
+    {
+      "Id": 140448,
+      "Title": " Шумораи 28",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh28"
+    },
+    {
+      "Id": 140449,
+      "Title": " Шумораи 29",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh29"
+    },
+    {
+      "Id": 140450,
+      "Title": " Шумораи 30",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh30"
+    },
+    {
+      "Id": 140451,
+      "Title": " Шумораи 31",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh31"
+    },
+    {
+      "Id": 140452,
+      "Title": " Шумораи 32",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh32"
+    },
+    {
+      "Id": 140453,
+      "Title": " Шумораи 33",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh33"
+    },
+    {
+      "Id": 140454,
+      "Title": " Шумораи 34",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh34"
+    },
+    {
+      "Id": 140455,
+      "Title": " Шумораи 35",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh35"
+    },
+    {
+      "Id": 140456,
+      "Title": " Шумораи 36",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh36"
+    },
+    {
+      "Id": 140457,
+      "Title": " Шумораи 37",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh37"
+    },
+    {
+      "Id": 140458,
+      "Title": " Шумораи 38",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh38"
+    },
+    {
+      "Id": 140459,
+      "Title": " Шумораи 39",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh39"
+    },
+    {
+      "Id": 140460,
+      "Title": " Шумораи 40",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh40"
+    },
+    {
+      "Id": 140461,
+      "Title": " Шумораи 41",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh41"
+    },
+    {
+      "Id": 140462,
+      "Title": " Шумораи 42",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh42"
+    },
+    {
+      "Id": 140463,
+      "Title": " Шумораи 43",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh43"
+    },
+    {
+      "Id": 140464,
+      "Title": " Шумораи 44",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh44"
+    },
+    {
+      "Id": 140465,
+      "Title": " Шумораи 45",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh45"
+    },
+    {
+      "Id": 140466,
+      "Title": " Шумораи 46",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh46"
+    },
+    {
+      "Id": 140467,
+      "Title": " Шумораи 47",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh47"
+    },
+    {
+      "Id": 140468,
+      "Title": " Шумораи 48",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh48"
+    },
+    {
+      "Id": 140469,
+      "Title": " Шумораи 49",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh49"
+    },
+    {
+      "Id": 140470,
+      "Title": " Шумораи 50",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh50"
+    },
+    {
+      "Id": 140471,
+      "Title": " Шумораи 51",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh51"
+    },
+    {
+      "Id": 140472,
+      "Title": " Шумораи 52",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh52"
+    },
+    {
+      "Id": 140473,
+      "Title": " Шумораи 53",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh53"
+    },
+    {
+      "Id": 140474,
+      "Title": " Шумораи 54",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh54"
+    },
+    {
+      "Id": 140475,
+      "Title": " Шумораи 55",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh55"
+    },
+    {
+      "Id": 140476,
+      "Title": " Шумораи 56",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh56"
+    },
+    {
+      "Id": 140477,
+      "Title": " Шумораи 57",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh57"
+    },
+    {
+      "Id": 140478,
+      "Title": " Шумораи 58",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh58"
+    },
+    {
+      "Id": 140479,
+      "Title": " Шумораи 59",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh59"
+    },
+    {
+      "Id": 140480,
+      "Title": " Шумораи 60",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh60"
+    },
+    {
+      "Id": 140481,
+      "Title": " Шумораи 61",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh61"
+    },
+    {
+      "Id": 140482,
+      "Title": " Шумораи 62",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh62"
+    },
+    {
+      "Id": 140483,
+      "Title": " Шумораи 63",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh63"
+    },
+    {
+      "Id": 140484,
+      "Title": " Шумораи 64",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh64"
+    },
+    {
+      "Id": 140485,
+      "Title": " Шумораи 65",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh65"
+    },
+    {
+      "Id": 140486,
+      "Title": " Шумораи 66",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh66"
+    },
+    {
+      "Id": 140487,
+      "Title": " Шумораи 67",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh67"
+    },
+    {
+      "Id": 140488,
+      "Title": " Шумораи 68",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh68"
+    },
+    {
+      "Id": 140489,
+      "Title": " Шумораи 69",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh69"
+    },
+    {
+      "Id": 140490,
+      "Title": " Шумораи 70",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh70"
+    },
+    {
+      "Id": 140491,
+      "Title": " Шумораи 71",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh71"
+    },
+    {
+      "Id": 140492,
+      "Title": " Шумораи 72",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh72"
+    },
+    {
+      "Id": 140493,
+      "Title": " Шумораи 73",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh73"
+    },
+    {
+      "Id": 140494,
+      "Title": " Шумораи 74",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh74"
+    },
+    {
+      "Id": 140495,
+      "Title": " Шумораи 75",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh75"
+    },
+    {
+      "Id": 140496,
+      "Title": " Шумораи 76",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh76"
+    },
+    {
+      "Id": 140497,
+      "Title": " Шумораи 77",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh77"
+    },
+    {
+      "Id": 140498,
+      "Title": " Шумораи 78",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh78"
+    },
+    {
+      "Id": 140499,
+      "Title": " Шумораи 79",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh79"
+    },
+    {
+      "Id": 140500,
+      "Title": " Шумораи 80",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh80"
+    },
+    {
+      "Id": 140501,
+      "Title": " Шумораи 81",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh81"
+    },
+    {
+      "Id": 140502,
+      "Title": " Шумораи 82",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh82"
+    },
+    {
+      "Id": 140503,
+      "Title": " Шумораи 83",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh83"
+    },
+    {
+      "Id": 140504,
+      "Title": " Шумораи 84",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh84"
+    },
+    {
+      "Id": 140505,
+      "Title": " Шумораи 85",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh85"
+    },
+    {
+      "Id": 140506,
+      "Title": " Шумораи 86",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh86"
+    },
+    {
+      "Id": 140507,
+      "Title": " Шумораи 87",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh87"
+    },
+    {
+      "Id": 140508,
+      "Title": " Шумораи 88",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh88"
+    },
+    {
+      "Id": 140509,
+      "Title": " Шумораи 89",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh89"
+    },
+    {
+      "Id": 140510,
+      "Title": " Шумораи 90",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh90"
+    },
+    {
+      "Id": 140511,
+      "Title": " Шумораи 91",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh91"
+    },
+    {
+      "Id": 140512,
+      "Title": " Шумораи 92",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh92"
+    },
+    {
+      "Id": 140513,
+      "Title": " Шумораи 93",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh93"
+    },
+    {
+      "Id": 140514,
+      "Title": " Шумораи 94",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh94"
+    },
+    {
+      "Id": 140515,
+      "Title": " Шумораи 95",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh95"
+    },
+    {
+      "Id": 140516,
+      "Title": " Шумораи 96",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh96"
+    },
+    {
+      "Id": 140517,
+      "Title": " Шумораи 97",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh97"
+    },
+    {
+      "Id": 140518,
+      "Title": " Шумораи 98",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh98"
+    },
+    {
+      "Id": 140519,
+      "Title": " Шумораи 99",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh99"
+    },
+    {
+      "Id": 140520,
+      "Title": " Шумораи 100",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh100"
+    },
+    {
+      "Id": 140521,
+      "Title": " Шумораи 101",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh101"
+    },
+    {
+      "Id": 140522,
+      "Title": " Шумораи 102",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh102"
+    },
+    {
+      "Id": 140523,
+      "Title": " Шумораи 103",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh103"
+    },
+    {
+      "Id": 140524,
+      "Title": " Шумораи 104",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh104"
+    },
+    {
+      "Id": 140525,
+      "Title": " Шумораи 105",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh105"
+    },
+    {
+      "Id": 140526,
+      "Title": " Шумораи 106",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh106"
+    },
+    {
+      "Id": 140527,
+      "Title": " Шумораи 107",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh107"
+    },
+    {
+      "Id": 140528,
+      "Title": " Шумораи 108",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh108"
+    },
+    {
+      "Id": 140529,
+      "Title": " Шумораи 109",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh109"
+    },
+    {
+      "Id": 140530,
+      "Title": " Шумораи 110",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh110"
+    },
+    {
+      "Id": 140531,
+      "Title": " Шумораи 111",
+      "FullUrl": "/noorali/divan/ghazal/b2/sh111"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 2391,
+  "PoetId": 101,
+  "ParentId": 2389,
+  "TajikTitle": " Боби аввал",
+  "FullUrl": "/osmani/qushayriyya/bab1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91668,
+      "Title": " Боби аввал - дар баёни эътиқоди ин тайифа дар масоили усӯл",
+      "FullUrl": "/osmani/qushayriyya/bab1/sh1"
+    },
+    {
+      "Id": 91669,
+      "Title": " фасл",
+      "FullUrl": "/osmani/qushayriyya/bab1/sh2"
+    }
+  ]
+}

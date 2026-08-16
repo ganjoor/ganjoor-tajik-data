@@ -1,0 +1,35 @@
+{
+  "Id": 2298,
+  "PoetId": 61,
+  "ParentId": 2295,
+  "TajikTitle": " Ашъори ғайри дубайтӣ",
+  "FullUrl": "/fayez/taraneha/digar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 87831,
+      "Title": " Шеърӣ дар қолаби ғазал дар мадҳи эмоми ҳусайн ( ъ )",
+      "FullUrl": "/fayez/taraneha/digar/sh1"
+    },
+    {
+      "Id": 87832,
+      "Title": " Марсия эй дигар",
+      "FullUrl": "/fayez/taraneha/digar/sh2"
+    },
+    {
+      "Id": 87833,
+      "Title": " Шеърии нотамом дар мадҳи аббоси бен алии бен абии толиб ( ъ )",
+      "FullUrl": "/fayez/taraneha/digar/sh3"
+    },
+    {
+      "Id": 87834,
+      "Title": " рубоӣ",
+      "FullUrl": "/fayez/taraneha/digar/sh4"
+    },
+    {
+      "Id": 87835,
+      "Title": " муламмаъ",
+      "FullUrl": "/fayez/taraneha/digar/sh5"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 3025,
+  "PoetId": 176,
+  "ParentId": 3018,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/shooshtari/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 132028,
+      "Title": " Аз афкори абкори вафоеи шӯштарӣ",
+      "FullUrl": "/shooshtari/divan/ghete/sh1"
+    },
+    {
+      "Id": 132029,
+      "Title": " Қитъа дар мадҳи вафое аз ҳоҷи млоосмъил « Форс »",
+      "FullUrl": "/shooshtari/divan/ghete/sh2"
+    },
+    {
+      "Id": 132030,
+      "Title": " Ҷавоби вафое ба Форс",
+      "FullUrl": "/shooshtari/divan/ghete/sh3"
+    },
+    {
+      "Id": 132031,
+      "Title": " Ҷавоб « Форс » ба қитъа « вафое »",
+      "FullUrl": "/shooshtari/divan/ghete/sh4"
+    }
+  ]
+}

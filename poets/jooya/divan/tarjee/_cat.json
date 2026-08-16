@@ -1,0 +1,20 @@
+{
+  "Id": 2541,
+  "PoetId": 121,
+  "ParentId": 2536,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/jooya/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 103052,
+      "Title": " Дар манқибати эмоми алӣ ( ъ ) ‏",
+      "FullUrl": "/jooya/divan/tarjee/sh1"
+    },
+    {
+      "Id": 103053,
+      "Title": " Дар манқибати эмоми ризо ( ъ ) ‏",
+      "FullUrl": "/jooya/divan/tarjee/sh2"
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "Id": 3028,
+  "PoetId": 177,
+  "ParentId": 3027,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/soozani/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 132039,
+      "Title": " Шумораи 1 - дар тавҳид",
+      "FullUrl": "/soozani/divan/ghaside/sh1"
+    },
+    {
+      "Id": 132040,
+      "Title": " Шумораи 2 - дар мадҳи ълоءи аддӣни Муҳамади бен сулаймон",
+      "FullUrl": "/soozani/divan/ghaside/sh2"
+    },
+    {
+      "Id": 132041,
+      "Title": " Шумораи 3 - дар мадҳи шаҳи Музаффари тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh3"
+    },
+    {
+      "Id": 132042,
+      "Title": " Шумораи 4 - дар мадҳи тғони такин",
+      "FullUrl": "/soozani/divan/ghaside/sh4"
+    },
+    {
+      "Id": 132043,
+      "Title": " Шумораи 5 - дар мадҳи султони рукни аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh5"
+    },
+    {
+      "Id": 132044,
+      "Title": " Шумораи 6 - дар мадҳи қлҷи тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh6"
+    },
+    {
+      "Id": 132045,
+      "Title": " Шумораи 7 - худоё маро дарёб",
+      "FullUrl": "/soozani/divan/ghaside/sh7"
+    },
+    {
+      "Id": 132046,
+      "Title": " Шумораи 8 - дар мадҳи султони санҷар",
+      "FullUrl": "/soozani/divan/ghaside/sh8"
+    },
+    {
+      "Id": 132047,
+      "Title": " Шумораи 9 - дар мадҳи нсиролдин",
+      "FullUrl": "/soozani/divan/ghaside/sh9"
+    },
+    {
+      "Id": 132048,
+      "Title": " Шумораи 10 - дар ҳасби ҳол худ гуяд",
+      "FullUrl": "/soozani/divan/ghaside/sh10"
+    },
+    {
+      "Id": 132049,
+      "Title": " Шумораи 11 - дар мавъизау насиҳат",
+      "FullUrl": "/soozani/divan/ghaside/sh11"
+    },
+    {
+      "Id": 132050,
+      "Title": " Шумораи 12 - дар мадҳи султони масъӯди бен алҳусайн",
+      "FullUrl": "/soozani/divan/ghaside/sh12"
+    },
+    {
+      "Id": 132051,
+      "Title": " Шумораи 13 - дар мадҳи султони масъӯди сонӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh13"
+    },
+    {
+      "Id": 132052,
+      "Title": " Шумораи 14 - дар мадҳи алии бен алҳусайн зулфиқор",
+      "FullUrl": "/soozani/divan/ghaside/sh14"
+    },
+    {
+      "Id": 132053,
+      "Title": " Шумораи 15 - дар мадҳи шамси алмалик",
+      "FullUrl": "/soozani/divan/ghaside/sh15"
+    },
+    {
+      "Id": 132054,
+      "Title": " Шумораи 16 - дар мадҳи вазири низоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh16"
+    },
+    {
+      "Id": 132055,
+      "Title": " Шумораи 17 - дар мадҳи нсиролдин",
+      "FullUrl": "/soozani/divan/ghaside/sh17"
+    },
+    {
+      "Id": 132056,
+      "Title": " Шумораи 18 - дар мадҳи тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh18"
+    },
+    {
+      "Id": 132057,
+      "Title": " Шумораи 19 - шоир дурӯғгӯаст ?",
+      "FullUrl": "/soozani/divan/ghaside/sh19"
+    },
+    {
+      "Id": 132058,
+      "Title": " Шумораи 20 - дар мадҳи малики масъӯд",
+      "FullUrl": "/soozani/divan/ghaside/sh20"
+    },
+    {
+      "Id": 132059,
+      "Title": " Шумораи 21 - дар мадҳи қадари тғони хон",
+      "FullUrl": "/soozani/divan/ghaside/sh21"
+    },
+    {
+      "Id": 132060,
+      "Title": " Шумораи 22 - дар мадҳи шамси аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh22"
+    },
+    {
+      "Id": 132061,
+      "Title": " Шумораи 23 - дар мадҳи вазири шамси алмалик",
+      "FullUrl": "/soozani/divan/ghaside/sh23"
+    },
+    {
+      "Id": 132062,
+      "Title": " Шумораи 24 - дар мадҳи шамси алмалик",
+      "FullUrl": "/soozani/divan/ghaside/sh24"
+    },
+    {
+      "Id": 132063,
+      "Title": " Шумораи 25 - дар мадҳи шамси алмалик",
+      "FullUrl": "/soozani/divan/ghaside/sh25"
+    },
+    {
+      "Id": 132064,
+      "Title": " Шумораи 26 - дар мадҳи вазири садриддин",
+      "FullUrl": "/soozani/divan/ghaside/sh26"
+    },
+    {
+      "Id": 132065,
+      "Title": " Шумораи 27 - дар мадҳи вазир",
+      "FullUrl": "/soozani/divan/ghaside/sh27"
+    },
+    {
+      "Id": 132066,
+      "Title": " Шумораи 28 - дар мадҳи съдолмлки вазир",
+      "FullUrl": "/soozani/divan/ghaside/sh28"
+    },
+    {
+      "Id": 132067,
+      "Title": " Шумораи 29 - дар мадҳи мҳмдбни абии бикр",
+      "FullUrl": "/soozani/divan/ghaside/sh29"
+    },
+    {
+      "Id": 132068,
+      "Title": " Шумораи 30 - дар мадҳи тоҷи аддӣни мҳмўдбни абдукарим",
+      "FullUrl": "/soozani/divan/ghaside/sh30"
+    },
+    {
+      "Id": 132069,
+      "Title": " Шумораи 31 - дар мадҳи тоҷи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh31"
+    },
+    {
+      "Id": 132070,
+      "Title": " Шумораи 32 - дар мадҳи тоҷи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh32"
+    },
+    {
+      "Id": 132071,
+      "Title": " Шумораи 33 - дар мадҳи рукни аддӣни тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh33"
+    },
+    {
+      "Id": 132072,
+      "Title": " Шумораи 34 - дар мадҳи султони Маҳмӯди тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh34"
+    },
+    {
+      "Id": 132073,
+      "Title": " Шумораи 35 - фии мадҳи алслтон",
+      "FullUrl": "/soozani/divan/ghaside/sh35"
+    },
+    {
+      "Id": 132074,
+      "Title": " Шумораи 36 - дар мадҳи рукни аддӣни ъқоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh36"
+    },
+    {
+      "Id": 132075,
+      "Title": " Шумораи 37 - дар мадҳи қадари тғони хон",
+      "FullUrl": "/soozani/divan/ghaside/sh37"
+    },
+    {
+      "Id": 132076,
+      "Title": " Шумораи 38 - дар мадҳи шамси аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh38"
+    },
+    {
+      "Id": 132077,
+      "Title": " Шумораи 39 - дар мадеҳаи мейри амиди съдолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh39"
+    },
+    {
+      "Id": 132078,
+      "Title": " Шумораи 40 - дар мадҳи малики алдҳоқин",
+      "FullUrl": "/soozani/divan/ghaside/sh40"
+    },
+    {
+      "Id": 132079,
+      "Title": " Шумораи 41 - дар мадҳи атҳролдини бен ашрафи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh41"
+    },
+    {
+      "Id": 132080,
+      "Title": " Шумораи 42 - дар мадҳи деҳқони съдолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh42"
+    },
+    {
+      "Id": 132081,
+      "Title": " Шумораи 43 - дар мадҳи деҳқони миръмид",
+      "FullUrl": "/soozani/divan/ghaside/sh43"
+    },
+    {
+      "Id": 132082,
+      "Title": " Шумораи 44 - дар мадҳи асФҳсолор",
+      "FullUrl": "/soozani/divan/ghaside/sh44"
+    },
+    {
+      "Id": 132083,
+      "Title": " Шумораи 45 - дар мадҳи соҳиби малики алдҳоқин",
+      "FullUrl": "/soozani/divan/ghaside/sh45"
+    },
+    {
+      "Id": 132084,
+      "Title": " Шумораи 46 - дар мадҳи съдолмлки масъӯд",
+      "FullUrl": "/soozani/divan/ghaside/sh46"
+    },
+    {
+      "Id": 132085,
+      "Title": " Шумораи 47 - дар мадҳи соҳиби ъзолдҳоқин",
+      "FullUrl": "/soozani/divan/ghaside/sh47"
+    },
+    {
+      "Id": 132086,
+      "Title": " Шумораи 48 - дар мадҳи сқаҳи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh48"
+    },
+    {
+      "Id": 132087,
+      "Title": " Шумораи 49 - дар мадҳи муаййид",
+      "FullUrl": "/soozani/divan/ghaside/sh49"
+    },
+    {
+      "Id": 132088,
+      "Title": " Шумораи 50 - дар тавбау аноба",
+      "FullUrl": "/soozani/divan/ghaside/sh50"
+    },
+    {
+      "Id": 132089,
+      "Title": " Шумораи 51 - дар мадҳи қадари хон",
+      "FullUrl": "/soozani/divan/ghaside/sh51"
+    },
+    {
+      "Id": 132090,
+      "Title": " Шумораи 52 - дар мадҳи малики Муҳамади бен сулаймон",
+      "FullUrl": "/soozani/divan/ghaside/sh52"
+    },
+    {
+      "Id": 132091,
+      "Title": " Шумораи 53 - дар мадҳи султони масъӯди бен ҳасан",
+      "FullUrl": "/soozani/divan/ghaside/sh53"
+    },
+    {
+      "Id": 132092,
+      "Title": " Шумораи 54 - дар мадҳи рукни аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh54"
+    },
+    {
+      "Id": 132093,
+      "Title": " Шумораи 55 - дар мадҳи алии бен ҳусайни бен зулфиқор",
+      "FullUrl": "/soozani/divan/ghaside/sh55"
+    },
+    {
+      "Id": 132094,
+      "Title": " Шумораи 56 - дар мадҳи ифтихори аддӣни ризои ибни шамси аддӣни умр",
+      "FullUrl": "/soozani/divan/ghaside/sh56"
+    },
+    {
+      "Id": 132095,
+      "Title": " Шумораи 57 - дар мадҳи фахри аддӣни Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh57"
+    },
+    {
+      "Id": 132096,
+      "Title": " Шумораи 58 - дар мадҳи тоҷи аломрои ҳасан",
+      "FullUrl": "/soozani/divan/ghaside/sh58"
+    },
+    {
+      "Id": 132097,
+      "Title": " Шумораи 59 - дар мадҳи абўолълои ъмрбни Муҳамади бен ъло",
+      "FullUrl": "/soozani/divan/ghaside/sh59"
+    },
+    {
+      "Id": 132098,
+      "Title": " Шумораи 60 - дар сипос аз эзаду мадҳи санҷар",
+      "FullUrl": "/soozani/divan/ghaside/sh60"
+    },
+    {
+      "Id": 132099,
+      "Title": " Шумораи 61 - дар мадҳи соҳиби алсдри умр",
+      "FullUrl": "/soozani/divan/ghaside/sh61"
+    },
+    {
+      "Id": 132100,
+      "Title": " Шумораи 62 - дар мадҳи соҳиби одили зиёи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh62"
+    },
+    {
+      "Id": 132101,
+      "Title": " Шумораи 63 - дар мадҳи соҳиби одили умр",
+      "FullUrl": "/soozani/divan/ghaside/sh63"
+    },
+    {
+      "Id": 132102,
+      "Title": " Шумораи 64 - дар мадҳи съдолмлк",
+      "FullUrl": "/soozani/divan/ghaside/sh64"
+    },
+    {
+      "Id": 132103,
+      "Title": " Шумораи 65 - дар мадҳи бҳоءи аддӣни бен съдолдўлаҳ",
+      "FullUrl": "/soozani/divan/ghaside/sh65"
+    },
+    {
+      "Id": 132104,
+      "Title": " Шумораи 66 - дар мадҳи садри алўзроء",
+      "FullUrl": "/soozani/divan/ghaside/sh66"
+    },
+    {
+      "Id": 132105,
+      "Title": " Шумораи 67 - дар мадҳи низоми аддӣни Муҳамади бен алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh67"
+    },
+    {
+      "Id": 132106,
+      "Title": " Шумораи 68 - дар мадҳи малики алдҳоқин",
+      "FullUrl": "/soozani/divan/ghaside/sh68"
+    },
+    {
+      "Id": 132107,
+      "Title": " Шумораи 69 - дар мадҳи деҳқони алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh69"
+    },
+    {
+      "Id": 132108,
+      "Title": " Шумораи 70 - дар мадҳи деҳқони аҷали Аҳмади симсор",
+      "FullUrl": "/soozani/divan/ghaside/sh70"
+    },
+    {
+      "Id": 132109,
+      "Title": " Шумораи 71 - дар мадҳи деҳқони аҷали Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh71"
+    },
+    {
+      "Id": 132110,
+      "Title": " Шумораи 72 - дар мадҳи съдолдини умр",
+      "FullUrl": "/soozani/divan/ghaside/sh72"
+    },
+    {
+      "Id": 132111,
+      "Title": " Шумораи 73 - дар мадҳи низоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh73"
+    },
+    {
+      "Id": 132112,
+      "Title": " Шумораи 74 - фии мадҳи ашрафи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh74"
+    },
+    {
+      "Id": 132113,
+      "Title": " Шумораи 75 - дар мадҳи миръмиди съдолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh75"
+    },
+    {
+      "Id": 132114,
+      "Title": " Шумораи 76 - дар мадҳи алии бен ҳусайни бен зулфиқор",
+      "FullUrl": "/soozani/divan/ghaside/sh76"
+    },
+    {
+      "Id": 132115,
+      "Title": " Шумораи 77 - дар мадҳи фахриддин",
+      "FullUrl": "/soozani/divan/ghaside/sh77"
+    },
+    {
+      "Id": 132116,
+      "Title": " Шумораи 78 - дар мадҳи алии бен зулфиқор",
+      "FullUrl": "/soozani/divan/ghaside/sh78"
+    },
+    {
+      "Id": 132117,
+      "Title": " Шумораи 79 - дар мадҳи тоҷи аддӣни Маҳмӯд",
+      "FullUrl": "/soozani/divan/ghaside/sh79"
+    },
+    {
+      "Id": 132118,
+      "Title": " Шумораи 80 - дар мадҳи вҷиаҳи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh80"
+    },
+    {
+      "Id": 132119,
+      "Title": " Шумораи 81 - дар мадҳи низоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh81"
+    },
+    {
+      "Id": 132120,
+      "Title": " Шумораи 82 - дар мадҳи иброҳӣми рукни аддӣни ҳабиб",
+      "FullUrl": "/soozani/divan/ghaside/sh82"
+    },
+    {
+      "Id": 132121,
+      "Title": " Шумораи 83 - дар мадҳи съдолдўлаҳ",
+      "FullUrl": "/soozani/divan/ghaside/sh83"
+    },
+    {
+      "Id": 132122,
+      "Title": " Шумораи 84 - дар мадҳи вҷиаҳи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh84"
+    },
+    {
+      "Id": 132123,
+      "Title": " Шумораи 85 - дар мадҳ вазирӣ гуяд",
+      "FullUrl": "/soozani/divan/ghaside/sh85"
+    },
+    {
+      "Id": 132124,
+      "Title": " Шумораи 86 - дар мадҳи съдолмлки масъӯди бен асъад",
+      "FullUrl": "/soozani/divan/ghaside/sh86"
+    },
+    {
+      "Id": 132125,
+      "Title": " Шумораи 87 - дар мадҳи вазири шоҳ",
+      "FullUrl": "/soozani/divan/ghaside/sh87"
+    },
+    {
+      "Id": 132126,
+      "Title": " Шумораи 88 - дар мадҳи амири атобаки брғўш",
+      "FullUrl": "/soozani/divan/ghaside/sh88"
+    },
+    {
+      "Id": 132127,
+      "Title": " Шумораи 89 - дар мадҳи деҳқони алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh89"
+    },
+    {
+      "Id": 132128,
+      "Title": " Шумораи 90 - дар мадҳи алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh90"
+    },
+    {
+      "Id": 132129,
+      "Title": " Шумораи 91 - дар мадҳи фахриддини алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh91"
+    },
+    {
+      "Id": 132130,
+      "Title": " Шумораи 92 - дар мадҳи амири атобаки брғўш",
+      "FullUrl": "/soozani/divan/ghaside/sh92"
+    },
+    {
+      "Id": 132131,
+      "Title": " Шумораи 93 - дар мадҳи шарафи аддӣни Муҳамад",
+      "FullUrl": "/soozani/divan/ghaside/sh93"
+    },
+    {
+      "Id": 132132,
+      "Title": " Шумораи 94 - дар мадҳи муаййиди аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh94"
+    },
+    {
+      "Id": 132133,
+      "Title": " Шумораи 95 - хитоб ба худ",
+      "FullUrl": "/soozani/divan/ghaside/sh95"
+    },
+    {
+      "Id": 132134,
+      "Title": " Шумораи 96 - дар мадҳи фахриддини алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh96"
+    },
+    {
+      "Id": 132135,
+      "Title": " Шумораи 97 - дар мадҳи низоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh97"
+    },
+    {
+      "Id": 132136,
+      "Title": " Шумораи 98 - дар мадҳи тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh98"
+    },
+    {
+      "Id": 132137,
+      "Title": " Шумораи 99 - дар мадҳи аФтхоролдин",
+      "FullUrl": "/soozani/divan/ghaside/sh99"
+    },
+    {
+      "Id": 132138,
+      "Title": " Шумораи 100 - дар мадҳи сафии аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh100"
+    },
+    {
+      "Id": 132139,
+      "Title": " Шумораи 101 - дар мадҳи вазир",
+      "FullUrl": "/soozani/divan/ghaside/sh101"
+    },
+    {
+      "Id": 132140,
+      "Title": " Шумораи 102 - дар мадҳи ҷамоли аддӣни умр",
+      "FullUrl": "/soozani/divan/ghaside/sh102"
+    },
+    {
+      "Id": 132141,
+      "Title": " Шумораи 103 - дар мадҳи алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh103"
+    },
+    {
+      "Id": 132142,
+      "Title": " Шумораи 104 - дар мадҳи ҷамоли аддӣни Маҳмӯд",
+      "FullUrl": "/soozani/divan/ghaside/sh104"
+    },
+    {
+      "Id": 132143,
+      "Title": " Шумораи 105 - дар мадҳи мؤидолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh105"
+    },
+    {
+      "Id": 132144,
+      "Title": " Шумораи 106 - дар мадҳи қадари Арсалон",
+      "FullUrl": "/soozani/divan/ghaside/sh106"
+    },
+    {
+      "Id": 132145,
+      "Title": " Шумораи 107 - чем кӣм",
+      "FullUrl": "/soozani/divan/ghaside/sh107"
+    },
+    {
+      "Id": 132146,
+      "Title": " Шумораи 108 - дар мадҳи шоҳи турон",
+      "FullUrl": "/soozani/divan/ghaside/sh108"
+    },
+    {
+      "Id": 132147,
+      "Title": " Шумораи 109 - дар мадҳи шамси аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh109"
+    },
+    {
+      "Id": 132148,
+      "Title": " Шумораи 110 - дар мадҳи ҳисоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh110"
+    },
+    {
+      "Id": 132149,
+      "Title": " Шумораи 111 - дар мадҳи ҳисоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh111"
+    },
+    {
+      "Id": 132150,
+      "Title": " Шумораи 112 - дар мадҳи вазир",
+      "FullUrl": "/soozani/divan/ghaside/sh112"
+    },
+    {
+      "Id": 132151,
+      "Title": " Шумораи 113 - дар мадҳи съдолмлк",
+      "FullUrl": "/soozani/divan/ghaside/sh113"
+    },
+    {
+      "Id": 132152,
+      "Title": " Шумораи 114 - дар мадҳи низоми аддӣни Муҳамад",
+      "FullUrl": "/soozani/divan/ghaside/sh114"
+    },
+    {
+      "Id": 132153,
+      "Title": " Шумораи 115 - дар мадҳи алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh115"
+    },
+    {
+      "Id": 132154,
+      "Title": " Шумораи 116 - дар мадҳи мҳмўдбни абдукарим",
+      "FullUrl": "/soozani/divan/ghaside/sh116"
+    },
+    {
+      "Id": 132155,
+      "Title": " Шумораи 117 - дар мадҳи низоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh117"
+    },
+    {
+      "Id": 132156,
+      "Title": " Шумораи 118 - дар мадҳи наҷми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh118"
+    },
+    {
+      "Id": 132157,
+      "Title": " Шумораи 119 - дар мадҳи съдолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh119"
+    },
+    {
+      "Id": 132158,
+      "Title": " Шумораи 120 - чаҳ кардам ?",
+      "FullUrl": "/soozani/divan/ghaside/sh120"
+    },
+    {
+      "Id": 132159,
+      "Title": " Шумораи 121 - дар мадҳи муаййиди аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh121"
+    },
+    {
+      "Id": 132160,
+      "Title": " Шумораи 122 - дар мадҳи ифтихори аддӣни алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh122"
+    },
+    {
+      "Id": 132161,
+      "Title": " Шумораи 123 - эмом кист",
+      "FullUrl": "/soozani/divan/ghaside/sh123"
+    },
+    {
+      "Id": 132162,
+      "Title": " Шумораи 124 - дар рсоءи табиби устоди кўсўӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh124"
+    },
+    {
+      "Id": 132163,
+      "Title": " Шумораи 125 - дар мадҳи низоми аддӣни Муҳамади бен алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh125"
+    },
+    {
+      "Id": 132164,
+      "Title": " Шумораи 126 - дар мадҳи низоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh126"
+    },
+    {
+      "Id": 132165,
+      "Title": " Шумораи 127 - дар мадҳи вазир",
+      "FullUrl": "/soozani/divan/ghaside/sh127"
+    },
+    {
+      "Id": 132166,
+      "Title": " Шумораи 128 - дар мадҳи Муҳамади бен алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh128"
+    },
+    {
+      "Id": 132167,
+      "Title": " Шумораи 129 - дар мадҳи сидолоҷли ризо",
+      "FullUrl": "/soozani/divan/ghaside/sh129"
+    },
+    {
+      "Id": 132168,
+      "Title": " Шумораи 130 - дар мадҳи султони санҷар",
+      "FullUrl": "/soozani/divan/ghaside/sh130"
+    },
+    {
+      "Id": 132169,
+      "Title": " Шумораи 131 - дар мадҳи тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh131"
+    },
+    {
+      "Id": 132170,
+      "Title": " Шумораи 132 - дар мадҳи масъӯди бен ҳасан",
+      "FullUrl": "/soozani/divan/ghaside/sh132"
+    },
+    {
+      "Id": 132171,
+      "Title": " Шумораи 133 - дар мадҳи султон",
+      "FullUrl": "/soozani/divan/ghaside/sh133"
+    },
+    {
+      "Id": 132172,
+      "Title": " Шумораи 134 - дар мадҳи шоҳи масъӯд",
+      "FullUrl": "/soozani/divan/ghaside/sh134"
+    },
+    {
+      "Id": 132173,
+      "Title": " Шумораи 135 - дар мадҳи тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh135"
+    },
+    {
+      "Id": 132174,
+      "Title": " Шумораи 136 - дар мадҳи тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh136"
+    },
+    {
+      "Id": 132175,
+      "Title": " Шумораи 137 - дар мадҳи малики тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh137"
+    },
+    {
+      "Id": 132176,
+      "Title": " Шумораи 138 - дар мадҳи масъӯди бен ҳасан",
+      "FullUrl": "/soozani/divan/ghaside/sh138"
+    },
+    {
+      "Id": 132177,
+      "Title": " Шумораи 139 - дар мадҳи малики насраи аддӣни алии бен ҳорӯн",
+      "FullUrl": "/soozani/divan/ghaside/sh139"
+    },
+    {
+      "Id": 132178,
+      "Title": " Шумораи 140 - дар мадҳи бурҳони аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh140"
+    },
+    {
+      "Id": 132179,
+      "Title": " Шумораи 141 - дар мадҳи Усмони ағл",
+      "FullUrl": "/soozani/divan/ghaside/sh141"
+    },
+    {
+      "Id": 132180,
+      "Title": " Шумораи 142 - дар мадҳи насраи аддӣни ҳасан",
+      "FullUrl": "/soozani/divan/ghaside/sh142"
+    },
+    {
+      "Id": 132181,
+      "Title": " Шумораи 143 - дар мадҳи шуҷоъи аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh143"
+    },
+    {
+      "Id": 132182,
+      "Title": " Шумораи 144 - дар мадҳ гуяд",
+      "FullUrl": "/soozani/divan/ghaside/sh144"
+    },
+    {
+      "Id": 132183,
+      "Title": " Шумораи 145 - дар мадҳи ҳмидолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh145"
+    },
+    {
+      "Id": 132184,
+      "Title": " Шумораи 146 - дар мадҳи тоҷи аддӣни Маҳмӯд",
+      "FullUrl": "/soozani/divan/ghaside/sh146"
+    },
+    {
+      "Id": 132185,
+      "Title": " Шумораи 147 - дар мадҳи фазли бен умрон",
+      "FullUrl": "/soozani/divan/ghaside/sh147"
+    },
+    {
+      "Id": 132186,
+      "Title": " Шумораи 148 - дар мадҳи алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh148"
+    },
+    {
+      "Id": 132187,
+      "Title": " Шумораи 149 - дар мадҳи Аҳмади бен алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh149"
+    },
+    {
+      "Id": 132188,
+      "Title": " Шумораи 150 - дар мадҳи нсиролдини Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh150"
+    },
+    {
+      "Id": 132189,
+      "Title": " Шумораи 151 - дар мадҳи шарафи аддавлаи Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh151"
+    },
+    {
+      "Id": 132190,
+      "Title": " Шумораи 152 - дар мадҳи нсиролдини Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh152"
+    },
+    {
+      "Id": 132191,
+      "Title": " Шумораи 153 - дар мадҳи амини аддӣни Муҳамад",
+      "FullUrl": "/soozani/divan/ghaside/sh153"
+    },
+    {
+      "Id": 132192,
+      "Title": " Шумораи 154 - дар мадҳи ифтихори аддӣни умр",
+      "FullUrl": "/soozani/divan/ghaside/sh154"
+    },
+    {
+      "Id": 132193,
+      "Title": " Шумораи 155 - дар мадҳи ълоءи аддӣни Муҳамад",
+      "FullUrl": "/soozani/divan/ghaside/sh155"
+    },
+    {
+      "Id": 132194,
+      "Title": " Шумораи 156 - дар мадҳи Носириддини Муҳамади бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh156"
+    },
+    {
+      "Id": 132195,
+      "Title": " Шумораи 157 - дар мадҳи вазири садриддин",
+      "FullUrl": "/soozani/divan/ghaside/sh157"
+    },
+    {
+      "Id": 132196,
+      "Title": " Шумораи 158 - дар мадҳи ҳисоми аддӣн",
+      "FullUrl": "/soozani/divan/ghaside/sh158"
+    },
+    {
+      "Id": 132197,
+      "Title": " Шумораи 159 - дар мадҳи фахриддини Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh159"
+    },
+    {
+      "Id": 132198,
+      "Title": " Шумораи 160 - дар мадҳи айни алдҳоқини Аҳмади бен алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh160"
+    },
+    {
+      "Id": 132199,
+      "Title": " Шумораи 161 - дар мадҳи съдолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh161"
+    },
+    {
+      "Id": 132200,
+      "Title": " Шумораи 162 - дар мадҳи съдолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh162"
+    },
+    {
+      "Id": 132201,
+      "Title": " Шумораи 163 - дар мадҳи вазири нсиролдин",
+      "FullUrl": "/soozani/divan/ghaside/sh163"
+    },
+    {
+      "Id": 132202,
+      "Title": " Шумораи 164 - дар мадҳи вазири садриддин",
+      "FullUrl": "/soozani/divan/ghaside/sh164"
+    },
+    {
+      "Id": 132203,
+      "Title": " Шумораи 165 - дар мадҳи вазири садриддин",
+      "FullUrl": "/soozani/divan/ghaside/sh165"
+    },
+    {
+      "Id": 132204,
+      "Title": " Шумораи 166 - дар мадҳи деҳқони аҷали Аҳмади симсор",
+      "FullUrl": "/soozani/divan/ghaside/sh166"
+    },
+    {
+      "Id": 132205,
+      "Title": " Шумораи 167 - дар мадҳи нсиролдини алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh167"
+    },
+    {
+      "Id": 132206,
+      "Title": " Шумораи 168 - дар мадҳи тғони хони султон",
+      "FullUrl": "/soozani/divan/ghaside/sh168"
+    },
+    {
+      "Id": 132207,
+      "Title": " Шумораи 169 - дар тавба аз гуноҳон",
+      "FullUrl": "/soozani/divan/ghaside/sh169"
+    },
+    {
+      "Id": 132208,
+      "Title": " Шумораи 170 - дар мадҳи миръмид",
+      "FullUrl": "/soozani/divan/ghaside/sh170"
+    },
+    {
+      "Id": 132209,
+      "Title": " Шумораи 171 - дар мадҳи шоҳи масъӯди ҳасан",
+      "FullUrl": "/soozani/divan/ghaside/sh171"
+    },
+    {
+      "Id": 132210,
+      "Title": " Шумораи 172 - дар мадҳи султони атсз",
+      "FullUrl": "/soozani/divan/ghaside/sh172"
+    },
+    {
+      "Id": 132211,
+      "Title": " Шумораи 173 - дар мадҳи съдолмлк",
+      "FullUrl": "/soozani/divan/ghaside/sh173"
+    },
+    {
+      "Id": 132212,
+      "Title": " Шумораи 174 - дар мадҳи Муҳамади бен Юсуф",
+      "FullUrl": "/soozani/divan/ghaside/sh174"
+    },
+    {
+      "Id": 132213,
+      "Title": " Шумораи 175 -у қоли имдҳи алўзир",
+      "FullUrl": "/soozani/divan/ghaside/sh175"
+    },
+    {
+      "Id": 132214,
+      "Title": " Шумораи 176 - дар мадҳи тмғоҷи хони масъӯди бен ҳасан",
+      "FullUrl": "/soozani/divan/ghaside/sh176"
+    },
+    {
+      "Id": 132215,
+      "Title": " Шумораи 177 - дар мадҳи тмғоҷи хон",
+      "FullUrl": "/soozani/divan/ghaside/sh177"
+    },
+    {
+      "Id": 132216,
+      "Title": " Шумораи 178 - дар мадҳи садри ҷаҳон",
+      "FullUrl": "/soozani/divan/ghaside/sh178"
+    },
+    {
+      "Id": 132217,
+      "Title": " Шумораи 179 - дар мадҳи ризои бен умри бен Муҳамади алҳснӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh179"
+    },
+    {
+      "Id": 132218,
+      "Title": " Шумораи 180 - дар мадҳи Муҳамади бен Муҳамади алҳрўӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh180"
+    },
+    {
+      "Id": 132219,
+      "Title": " Шумораи 181 - дар мадҳи вазир",
+      "FullUrl": "/soozani/divan/ghaside/sh181"
+    },
+    {
+      "Id": 132220,
+      "Title": " Шумораи 182 - дар мадҳи вазири садри ҷаҳон",
+      "FullUrl": "/soozani/divan/ghaside/sh182"
+    },
+    {
+      "Id": 132221,
+      "Title": " Шумораи 183 - дар мадҳи вазир",
+      "FullUrl": "/soozani/divan/ghaside/sh183"
+    },
+    {
+      "Id": 132222,
+      "Title": " Шумораи 184 - дар мадҳи съдолмлк",
+      "FullUrl": "/soozani/divan/ghaside/sh184"
+    },
+    {
+      "Id": 132223,
+      "Title": " Шумораи 185 - дар мадҳи алии бен Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh185"
+    },
+    {
+      "Id": 132224,
+      "Title": " Шумораи 186 - дар мадҳи амиди Аҳмад",
+      "FullUrl": "/soozani/divan/ghaside/sh186"
+    },
+    {
+      "Id": 132225,
+      "Title": " Шумораи 187 - дар мадҳ вазир гуяд",
+      "FullUrl": "/soozani/divan/ghaside/sh187"
+    },
+    {
+      "Id": 132226,
+      "Title": " Шумораи 188 - дар мадҳи деҳқони аҷали ъмидолдин",
+      "FullUrl": "/soozani/divan/ghaside/sh188"
+    },
+    {
+      "Id": 132227,
+      "Title": " Шумораи 189 - дар мадҳи сиррии бен алсрӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh189"
+    },
+    {
+      "Id": 132228,
+      "Title": " Шумораи 190 - дар мадҳи атҳари бен ашрафи бен буъалӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh190"
+    },
+    {
+      "Id": 132229,
+      "Title": " Шумораи 191 - дар мадҳи деҳқони ғозӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh191"
+    },
+    {
+      "Id": 132230,
+      "Title": " Шумораи 192 - дар васфи маъшӯқ",
+      "FullUrl": "/soozani/divan/ghaside/sh192"
+    },
+    {
+      "Id": 132231,
+      "Title": " Шумораи 193 - ғазал ба сифот ту гӯям",
+      "FullUrl": "/soozani/divan/ghaside/sh193"
+    },
+    {
+      "Id": 132232,
+      "Title": " Шумораи 194 - вазири хуҷастаи пай",
+      "FullUrl": "/soozani/divan/ghaside/sh194"
+    },
+    {
+      "Id": 132233,
+      "Title": " Шумораи 195 - дар мадҳи нсиролдини алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh195"
+    },
+    {
+      "Id": 132234,
+      "Title": " Шумораи 196 - дар мадҳи нсиролдини алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh196"
+    },
+    {
+      "Id": 132235,
+      "Title": " Шумораи 197 - дар мадҳи ҷалоли аддӣни алӣ",
+      "FullUrl": "/soozani/divan/ghaside/sh197"
+    }
+  ]
+}

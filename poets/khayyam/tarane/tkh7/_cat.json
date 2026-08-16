@@ -1,0 +1,45 @@
+{
+  "Id": 1818,
+  "PoetId": 3,
+  "ParentId": 1811,
+  "TajikTitle": " Ҳеҷаст [ 107 - 101 ]",
+  "FullUrl": "/khayyam/tarane/tkh7",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 50356,
+      "Title": " Рубои 101",
+      "FullUrl": "/khayyam/tarane/tkh7/sh1"
+    },
+    {
+      "Id": 50357,
+      "Title": " Рубои 102",
+      "FullUrl": "/khayyam/tarane/tkh7/sh2"
+    },
+    {
+      "Id": 50358,
+      "Title": " Рубои 103",
+      "FullUrl": "/khayyam/tarane/tkh7/sh3"
+    },
+    {
+      "Id": 50359,
+      "Title": " Рубои 104",
+      "FullUrl": "/khayyam/tarane/tkh7/sh4"
+    },
+    {
+      "Id": 50360,
+      "Title": " Рубои 105",
+      "FullUrl": "/khayyam/tarane/tkh7/sh5"
+    },
+    {
+      "Id": 50361,
+      "Title": " Рубои 106",
+      "FullUrl": "/khayyam/tarane/tkh7/sh6"
+    },
+    {
+      "Id": 50362,
+      "Title": " Рубои 107",
+      "FullUrl": "/khayyam/tarane/tkh7/sh7"
+    }
+  ]
+}

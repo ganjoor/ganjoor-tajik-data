@@ -1,0 +1,25 @@
+{
+  "Id": 3057,
+  "PoetId": 54,
+  "ParentId": 1809,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/mahsati/divan",
+  "ChildCats": [
+    {
+      "Id": 3058,
+      "Title": " Рубоиёт « нусхаи дувум »",
+      "FullUrl": "/mahsati/divan/robaee"
+    },
+    {
+      "Id": 3059,
+      "Title": " ғазалиёт",
+      "FullUrl": "/mahsati/divan/ghazal"
+    },
+    {
+      "Id": 3060,
+      "Title": " қатаъот",
+      "FullUrl": "/mahsati/divan/ghete"
+    }
+  ],
+  "Poems": []
+}

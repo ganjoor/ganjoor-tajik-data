@@ -1,0 +1,415 @@
+{
+  "Id": 322,
+  "PoetId": 29,
+  "ParentId": 318,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/mohtasham/divan-moh/ghaside-moh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 22339,
+      "Title": " Қасидаи шумораи 1 - дар тавҳиди ҳазрати боритъолӣу мавъиза",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh1"
+    },
+    {
+      "Id": 22340,
+      "Title": " Қасидаи шумораи 2 - қасида",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh2"
+    },
+    {
+      "Id": 22341,
+      "Title": " Қасидаи шумораи 3 - таҷдиди матлаъ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh3"
+    },
+    {
+      "Id": 22342,
+      "Title": " Қасидаи шумораи 4 - дар мадҳи шоҳзодаи шаҳиди султони Ҳамзаи мирзо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh4"
+    },
+    {
+      "Id": 22343,
+      "Title": " Қасидаи шумораи 5 - дар мадҳи прихони хони хонум",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh5"
+    },
+    {
+      "Id": 22344,
+      "Title": " Қасидаи шумораи 6 - вела фии мдиҳи наввоб вале султони бен Муҳаммадхон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh6"
+    },
+    {
+      "Id": 22345,
+      "Title": " Қасидаи шумораи 7 - вела аизои ман бадоеъи афкора",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh7"
+    },
+    {
+      "Id": 22346,
+      "Title": " Қасидаи шумораи 8 - фии мадҳи миҳроби бик",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh8"
+    },
+    {
+      "Id": 22347,
+      "Title": " Қасидаи шумораи 9 - дар мадҳи ҳазрати хатмии моби салавоти аллоҳи алайҳ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh9"
+    },
+    {
+      "Id": 22348,
+      "Title": " Қасидаи шумораи 10 - дар мадҳи мейри Маҳмадӣ хон фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh10"
+    },
+    {
+      "Id": 22349,
+      "Title": " Қасидаи шумораи 11 - дар мадҳи мхторолдўлаҳи муршиди қулии хони астоҷлўи алайҳ алрҳмаҳ гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh11"
+    },
+    {
+      "Id": 22350,
+      "Title": " Қасидаи шумораи 12 - қасида дар мадҳи амири қосими бик табиб фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh12"
+    },
+    {
+      "Id": 22351,
+      "Title": " Қасидаи шумораи 13 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh13"
+    },
+    {
+      "Id": 22352,
+      "Title": " Қасидаи шумораи 14 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh14"
+    },
+    {
+      "Id": 22353,
+      "Title": " Қасидаи шумораи 15 - дар мадҳи олами фозили шайхи ъбдолъол",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh15"
+    },
+    {
+      "Id": 22354,
+      "Title": " Қасидаи шумораи 16 - дар мадҳи подшоҳ дкн гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh16"
+    },
+    {
+      "Id": 22355,
+      "Title": " Қасидаи шумораи 17 - ин қасидаро дар мадҳи хоҷаи осифи сифоти Абулқосими бк вазир гуфта анд",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh17"
+    },
+    {
+      "Id": 22356,
+      "Title": " Қасидаи шумораи 18 - дар мадҳи шоҳи Таҳмосби сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh18"
+    },
+    {
+      "Id": 22357,
+      "Title": " Қасидаи шумораи 19 - дар мадҳи шоҳи Таҳмосби сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh19"
+    },
+    {
+      "Id": 22358,
+      "Title": " Қасидаи шумораи 20 - таҷдиди матлаъ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh20"
+    },
+    {
+      "Id": 22359,
+      "Title": " Қасидаи шумораи 21 - вела ман ҷавоҳири алмнзўмотаҳи фии мадҳи Муҳаммадхон таркмон гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh21"
+    },
+    {
+      "Id": 22360,
+      "Title": " Қасидаи шумораи 22 - вела фӣ дар алфозаи фии мадеҳаи аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh22"
+    },
+    {
+      "Id": 22361,
+      "Title": " Қасидаи шумораи 23 - қасида дар мадҳи низоми шоҳи подшоҳи дкн",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh23"
+    },
+    {
+      "Id": 22362,
+      "Title": " Қасидаи шумораи 24 - аизои фии мадҳи мхторолдўлаҳи мирзои шоҳ вале",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh24"
+    },
+    {
+      "Id": 22363,
+      "Title": " Қасидаи шумораи 25 - вела аизои қасида",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh25"
+    },
+    {
+      "Id": 22364,
+      "Title": " Қасидаи шумораи 26 - аизои фии мадҳи шоҳзодаи мзФрлўои султони Ҳамза мирзо гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh26"
+    },
+    {
+      "Id": 22365,
+      "Title": " Қасидаи шумораи 27 - фии мадҳи Муҳаммадхони таркмони фии ҳолаи нузула ба Кошон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh27"
+    },
+    {
+      "Id": 22366,
+      "Title": " Қасидаи шумораи 28 - дар мадҳи билқиси замони брихони хонуми сбиаҳи шоҳи Таҳмосби сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh28"
+    },
+    {
+      "Id": 22367,
+      "Title": " Қасидаи шумораи 29 - қасида дар мадҳи Муртазои низоми шоҳи баҳрӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh29"
+    },
+    {
+      "Id": 22368,
+      "Title": " Қасидаи шумораи 30 - таҷдиди матлаъ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh30"
+    },
+    {
+      "Id": 22369,
+      "Title": " Қасидаи шумораи 31 - дар ситоиши ҷалоли аддӣни Муҳамади Акбар подшоҳ фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh31"
+    },
+    {
+      "Id": 22370,
+      "Title": " Қасидаи шумораи 32 - қасида",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh32"
+    },
+    {
+      "Id": 22371,
+      "Title": " Қасидаи шумораи 33 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh33"
+    },
+    {
+      "Id": 22372,
+      "Title": " Қасидаи шумораи 34 - аизои фии мадҳ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh34"
+    },
+    {
+      "Id": 22373,
+      "Title": " Қасидаи шумораи 35 - таҷдиди матлаъ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh35"
+    },
+    {
+      "Id": 22374,
+      "Title": " Қасидаи шумораи 36 - аизо дар мадҳи шоҳи зодаи прихон хонум фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh36"
+    },
+    {
+      "Id": 22375,
+      "Title": " Қасидаи шумораи 37 - дар мадҳи шоҳзодаи прихони хонуми бинти шоҳи Таҳмосби сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh37"
+    },
+    {
+      "Id": 22376,
+      "Title": " Қасидаи шумораи 38 - ин қасидаро ба ҷиҳати Муҳамад номӣ гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh38"
+    },
+    {
+      "Id": 22377,
+      "Title": " Қасидаи шумораи 39 - аизои ман натоиҷи табъаи фии мадҳи султони алоФҳми Муҳамади амини султони таркмон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh39"
+    },
+    {
+      "Id": 22378,
+      "Title": " Қасидаи шумораи 40 - вела аизои фии мадҳи бинти шоҳи дайни паноҳи шоҳи Таҳмосби анороллаҳи барраона",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh40"
+    },
+    {
+      "Id": 22379,
+      "Title": " Қасидаи шумораи 41 - дар мадҳи Фарҳоди бики ғуломи ҳокими доруссалтанаи Исфаҳон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh41"
+    },
+    {
+      "Id": 22380,
+      "Title": " Қасидаи шумораи 42 - вела аизои ман лутфи анфосаи фии мадҳи аътмодолдўлаҳи мирзои салмони ҷобирӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh42"
+    },
+    {
+      "Id": 22381,
+      "Title": " Қасидаи шумораи 43 - дар мадҳу манқибати ҳазрати амӣралмуъминӣни алии ибни абии толиби алайҳи ассалом",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh43"
+    },
+    {
+      "Id": 22382,
+      "Title": " Қасидаи шумораи 44 - фии мадҳи хулосаи алўзроءи мирзои Абдуллоҳи ҷобирӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh44"
+    },
+    {
+      "Id": 22383,
+      "Title": " Қасидаи шумораи 45 - қасида дар мадҳи Юсуфи одил шоҳ фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh45"
+    },
+    {
+      "Id": 22384,
+      "Title": " Қасидаи шумораи 46 - вела фии мдиҳи султони халили валади шмхоли султон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh46"
+    },
+    {
+      "Id": 22385,
+      "Title": " Қасидаи шумораи 47 - дар манқибати ҳазрати амӣралмуъминӣни алии ибни абии толиб",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh47"
+    },
+    {
+      "Id": 22386,
+      "Title": " Қасидаи шумораи 48 - таҷдиди матлаъ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh48"
+    },
+    {
+      "Id": 22387,
+      "Title": " Қасидаи шумораи 49 - дар манқибати ҳазрати амӣралмуъминӣни алии ибни абитолб",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh49"
+    },
+    {
+      "Id": 22388,
+      "Title": " Қасидаи шумораи 50 - аизои фии мдиҳи влихони султони таркмон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh50"
+    },
+    {
+      "Id": 22389,
+      "Title": " Қасидаи шумораи 51 - вела аизои ман дрри мнзўмотаҳи фии мадҳи дстўролоъзми мирзомҳмд",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh51"
+    },
+    {
+      "Id": 22390,
+      "Title": " Қасидаи шумораи 52 - фии мадҳи сдролоҷли амири шамси аддӣни Муҳамад кирмонӣ гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh52"
+    },
+    {
+      "Id": 22391,
+      "Title": " Қасидаи шумораи 53 - аизои фии мадеҳа",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh53"
+    },
+    {
+      "Id": 22392,
+      "Title": " Қасидаи шумораи 54 - дар шикояти аҳли рӯзгору ҳасби ҳол худ гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh54"
+    },
+    {
+      "Id": 22393,
+      "Title": " Қасидаи шумораи 55 - дар мадҳи шоҳи Таҳмосби сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh55"
+    },
+    {
+      "Id": 22394,
+      "Title": " Қасидаи шумораи 56 - дар мадҳи шоҳзодаи шаҳиди султони Ҳамзаи мирзо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh56"
+    },
+    {
+      "Id": 22395,
+      "Title": " Қасидаи шумораи 57 - аизо дар мадҳи шоҳзодаи Ҳамзаи мирзо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh57"
+    },
+    {
+      "Id": 22396,
+      "Title": " Қасидаи шумораи 58 - дар мадҳи Муртазои низоми шоҳи подшоҳи дкн",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh58"
+    },
+    {
+      "Id": 22397,
+      "Title": " Қасидаи шумораи 59 - дар мадҳи султон ҳасан фармоед",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh59"
+    },
+    {
+      "Id": 22398,
+      "Title": " Қасидаи шумораи 60 - дар мадҳи волии Гелони ҷамшед замон гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh60"
+    },
+    {
+      "Id": 22399,
+      "Title": " Қасидаи шумораи 61 - аизои ман бадоеъи афкораи фии мадҳи аътмодолдўлаҳи мирзои лутфи аллоҳ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh61"
+    },
+    {
+      "Id": 22400,
+      "Title": " Қасидаи шумораи 62 - фии мадҳи амири аъзами Юсуфи бики бен Муҳаммадхони таркмон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh62"
+    },
+    {
+      "Id": 22401,
+      "Title": " Қасидаи шумораи 63 - дар мадҳи султони алаъзами алоъдли абўолмзФри шоҳи аббоси алмўсўӣ алсФўӣ гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh63"
+    },
+    {
+      "Id": 22402,
+      "Title": " Қасидаи шумораи 64 - фии мадҳи валадаи влиҷони султон таркмон гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh64"
+    },
+    {
+      "Id": 22403,
+      "Title": " Қасидаи шумораи 65 - фии мадҳи дстўролоъзми абўолмиди мирзои ҷобирии тоби сроаҳ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh65"
+    },
+    {
+      "Id": 22404,
+      "Title": " Қасидаи шумораи 66 - фии мадҳи султони Муҳамади сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh66"
+    },
+    {
+      "Id": 22405,
+      "Title": " Қасидаи шумораи 67 - фии мадҳи султони алъодли Ҳамзаи мирзо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh67"
+    },
+    {
+      "Id": 22406,
+      "Title": " Қасидаи шумораи 68 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh68"
+    },
+    {
+      "Id": 22407,
+      "Title": " Қасидаи шумораи 69 - дар мадҳи шоҳи асмъили бен шоҳи Таҳмосби сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh69"
+    },
+    {
+      "Id": 22408,
+      "Title": " Қасидаи шумораи 70 - вела аизои фии мадҳи ухувватаи Муҳамади ммни султони таркмон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh70"
+    },
+    {
+      "Id": 22409,
+      "Title": " Қасидаи шумораи 71 - дар мадҳи шоҳзодаи шаҳиди султони Ҳамзаи сафавӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh71"
+    },
+    {
+      "Id": 22410,
+      "Title": " Қасидаи шумораи 72 - аизои ман ҷумлаи ашъораи фии мадҳи мейри Маҳмадамӣни хон таркмон гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh72"
+    },
+    {
+      "Id": 22411,
+      "Title": " Қасидаи шумораи 73 - дар мадҳи шоҳи султони мҳмдбни шоҳи Таҳмосби сафавии анороллаҳи барраона",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh73"
+    },
+    {
+      "Id": 22412,
+      "Title": " Қасидаи шумораи 74 - вела аизо",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh74"
+    },
+    {
+      "Id": 22413,
+      "Title": " Қасидаи шумораи 75 - фии мадҳи хоҷаи муайяни аддӣни Аҳмади шаҳриёрӣ",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh75"
+    },
+    {
+      "Id": 22414,
+      "Title": " Қасидаи шумораи 76 - вела аизои ман бадеъи афкора",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh76"
+    },
+    {
+      "Id": 22415,
+      "Title": " Қасидаи шумораи 77 - аизои фии мадеҳа",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh77"
+    },
+    {
+      "Id": 22416,
+      "Title": " Қасидаи шумораи 78 - дар мадҳи мхторолдўлаҳи алълиаҳи мирзомҳмд кҷҷӣ гуфта",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh78"
+    },
+    {
+      "Id": 22417,
+      "Title": " Қасидаи шумораи 79 - вела аизои ман бадоеъи афкора",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh79"
+    },
+    {
+      "Id": 22418,
+      "Title": " Қасидаи шумораи 80 - вела аизои фии мадҳи Муҳаммадхони таркмон",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh80"
+    },
+    {
+      "Id": 22419,
+      "Title": " Қасидаи шумораи 81 - аизои фии мадҳи Муҳаммадхон таркмон гуфта шуда",
+      "FullUrl": "/mohtasham/divan-moh/ghaside-moh/sh81"
+    }
+  ]
+}

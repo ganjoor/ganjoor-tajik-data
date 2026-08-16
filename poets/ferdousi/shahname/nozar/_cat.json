@@ -1,0 +1,75 @@
+{
+  "Id": 42,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии навзар",
+  "FullUrl": "/ferdousi/shahname/nozar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1406,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/nozar/sh1"
+    },
+    {
+      "Id": 1407,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/nozar/sh2"
+    },
+    {
+      "Id": 1408,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/nozar/sh3"
+    },
+    {
+      "Id": 1409,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/nozar/sh4"
+    },
+    {
+      "Id": 1410,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/nozar/sh5"
+    },
+    {
+      "Id": 1411,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/nozar/sh6"
+    },
+    {
+      "Id": 1412,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/nozar/sh7"
+    },
+    {
+      "Id": 1413,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/nozar/sh8"
+    },
+    {
+      "Id": 1414,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/nozar/sh9"
+    },
+    {
+      "Id": 1415,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/nozar/sh10"
+    },
+    {
+      "Id": 1416,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/nozar/sh11"
+    },
+    {
+      "Id": 1417,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/nozar/sh12"
+    },
+    {
+      "Id": 1418,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/nozar/sh13"
+    }
+  ]
+}

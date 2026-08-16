@@ -1,0 +1,30 @@
+{
+  "Id": 2937,
+  "PoetId": 20,
+  "ParentId": 2920,
+  "TajikTitle": " Бадоеъи алҷмол",
+  "FullUrl": "/khajoo/divan/bj",
+  "ChildCats": [
+    {
+      "Id": 2938,
+      "Title": " Мадоеҳу маноқиб",
+      "FullUrl": "/khajoo/divan/bj/madayeh"
+    },
+    {
+      "Id": 2939,
+      "Title": " таркибот",
+      "FullUrl": "/khajoo/divan/bj/tarkib"
+    },
+    {
+      "Id": 2940,
+      "Title": " шўқёт",
+      "FullUrl": "/khajoo/divan/bj/ghazal"
+    },
+    {
+      "Id": 2941,
+      "Title": " рубоиёт",
+      "FullUrl": "/khajoo/divan/bj/robaee"
+    }
+  ],
+  "Poems": []
+}

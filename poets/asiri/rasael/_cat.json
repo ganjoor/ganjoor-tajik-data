@@ -1,0 +1,30 @@
+{
+  "Id": 2360,
+  "PoetId": 97,
+  "ParentId": 2358,
+  "TajikTitle": " расоъл",
+  "FullUrl": "/asiri/rasael",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89760,
+      "Title": " Шарҳи ду байт аз маснавӣ",
+      "FullUrl": "/asiri/rasael/sh1"
+    },
+    {
+      "Id": 89761,
+      "Title": " Шарҳи байтӣ аз аттор",
+      "FullUrl": "/asiri/rasael/sh2"
+    },
+    {
+      "Id": 89762,
+      "Title": " Шарҳӣ бар як рубои ирфонӣ",
+      "FullUrl": "/asiri/rasael/sh3"
+    },
+    {
+      "Id": 89763,
+      "Title": " Шарҳи байтӣ аз сенае",
+      "FullUrl": "/asiri/rasael/sh4"
+    }
+  ]
+}

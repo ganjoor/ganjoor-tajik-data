@@ -1,0 +1,70 @@
+{
+  "Id": 2556,
+  "PoetId": 122,
+  "ParentId": 2554,
+  "TajikTitle": " Қасидаи дувум дар мадҳи султони ёқӯб",
+  "FullUrl": "/ahli/divan/masnoo/gh2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105530,
+      "Title": " Бахши 1 - қасидаи дувум ( дар мадҳи султони ёқӯб )",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh1"
+    },
+    {
+      "Id": 105531,
+      "Title": " Бахши 2 - қасидаи маснӯъи сонӣ дар мадҳи султони ёқӯб",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh2"
+    },
+    {
+      "Id": 105532,
+      "Title": " Бахши 3 - доира",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh3"
+    },
+    {
+      "Id": 105533,
+      "Title": " Бахши 4 - доираи мҷтлбаҳ",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh4"
+    },
+    {
+      "Id": 105534,
+      "Title": " Бахши 5 - доираи муттафиқа",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh5"
+    },
+    {
+      "Id": 105535,
+      "Title": " Бахши 6 - доираи муштабаҳа",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh6"
+    },
+    {
+      "Id": 105536,
+      "Title": " Бахши 7 - доираи муталафа",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh7"
+    },
+    {
+      "Id": 105537,
+      "Title": " Бахши 8 - доираи мухталифа",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh8"
+    },
+    {
+      "Id": 105538,
+      "Title": " Бахши 9 - доираи мнтзъаҳ",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh9"
+    },
+    {
+      "Id": 105539,
+      "Title": " Бахши 10 - доираи тдўир",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh10"
+    },
+    {
+      "Id": 105540,
+      "Title": " Бахши 11 - аз абёти маснӯъаи ин ғазал берун меояд",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh11"
+    },
+    {
+      "Id": 105541,
+      "Title": " Бахши 12 - ин қитъа аз ҳшўи мсоръи аввали қасида мустахраҷ мешавад ва аз алиф холӣаст",
+      "FullUrl": "/ahli/divan/masnoo/gh2/sh12"
+    }
+  ]
+}

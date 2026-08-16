@@ -1,0 +1,44 @@
+{
+  "Id": 2169,
+  "PoetId": 76,
+  "TajikTitle": " Ҳазини Лоҳиҷӣ",
+  "FullUrl": "/hazin",
+  "ChildCats": [
+    {
+      "Id": 2170,
+      "Title": " қасоид",
+      "FullUrl": "/hazin/ghaside-hz"
+    },
+    {
+      "Id": 2171,
+      "Title": " ғазалиёт",
+      "FullUrl": "/hazin/ghazal-hz"
+    },
+    {
+      "Id": 2172,
+      "Title": " қатаъот",
+      "FullUrl": "/hazin/ghete-hz"
+    },
+    {
+      "Id": 2173,
+      "Title": " рубоиёт",
+      "FullUrl": "/hazin/robaee-hz"
+    },
+    {
+      "Id": 2174,
+      "Title": " Ғазалиёти нотамом",
+      "FullUrl": "/hazin/ghazal-natamam-hz"
+    },
+    {
+      "Id": 2175,
+      "Title": " Ашъори арабӣ",
+      "FullUrl": "/hazin/arabi-hz"
+    },
+    {
+      "Id": 2176,
+      "Title": " маснавӣот",
+      "FullUrl": "/hazin/manavi-hz"
+    }
+  ],
+  "Poems": []
+}

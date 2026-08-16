@@ -1,0 +1,75 @@
+{
+  "Id": 766,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши ҳафдаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh17",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33455,
+      "Title": " Алмқолаҳи алсобъи ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh1"
+    },
+    {
+      "Id": 33456,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh2"
+    },
+    {
+      "Id": 33457,
+      "Title": " ( 1 ) ҳикояти гӯсфандону қассоб",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh3"
+    },
+    {
+      "Id": 33458,
+      "Title": " ( 2 ) ҳикояти боз бо мурғи хонагӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh4"
+    },
+    {
+      "Id": 33459,
+      "Title": " ( 3 ) ҳикояти он бинанда ки аз аҳволи мурдагон хабар медод",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh5"
+    },
+    {
+      "Id": 33460,
+      "Title": " ( 4 ) ҳикояти ҷавоби он шӯридаи ҳол дар кори ҷаҳон",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh6"
+    },
+    {
+      "Id": 33461,
+      "Title": " ( 5 ) ҳикояти савол кардан он марди девона аз кори ҳақи таъолӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh7"
+    },
+    {
+      "Id": 33462,
+      "Title": " ( 6 ) ҳикояти ҷҳози Фотимаи разии аллоҳи анҳо",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh8"
+    },
+    {
+      "Id": 33463,
+      "Title": " ( 7 ) ҳикояти он пер ки духтари ҷавони хост",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh9"
+    },
+    {
+      "Id": 33464,
+      "Title": " ( 8 ) ҳикояти он дарвеш бо Абубакри вроқ",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh10"
+    },
+    {
+      "Id": 33465,
+      "Title": " ( 9 ) ҳикояти он пер ки хост ки ӯро миёни ду гӯристон дафн кунанд",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh11"
+    },
+    {
+      "Id": 33466,
+      "Title": " ( 10 ) ҳикояти Сафёни саврии раҳмаи аллоҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh12"
+    },
+    {
+      "Id": 33467,
+      "Title": " ( 11 ) ҳикояти мусулмон шудани яҳӯдии вҳол ӯ",
+      "FullUrl": "/attar/elahiname/ebkhsh17/sh13"
+    }
+  ]
+}

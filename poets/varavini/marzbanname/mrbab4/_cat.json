@@ -1,0 +1,40 @@
+{
+  "Id": 2053,
+  "PoetId": 66,
+  "ParentId": 2049,
+  "TajikTitle": " Боби чаҳорум",
+  "FullUrl": "/varavini/marzbanname/mrbab4",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 71265,
+      "Title": " Дар деви гови пойу донои динӣ",
+      "FullUrl": "/varavini/marzbanname/mrbab4/sh1"
+    },
+    {
+      "Id": 71266,
+      "Title": " Достони писари аҳвали мизбон",
+      "FullUrl": "/varavini/marzbanname/mrbab4/sh2"
+    },
+    {
+      "Id": 71267,
+      "Title": " Достони марди меҳмон бо хонаи худоӣ",
+      "FullUrl": "/varavini/marzbanname/mrbab4/sh3"
+    },
+    {
+      "Id": 71268,
+      "Title": " Достони мӯшу мор",
+      "FullUrl": "/varavini/marzbanname/mrbab4/sh4"
+    },
+    {
+      "Id": 71269,
+      "Title": " Достони бзўрҷмҳр бо хусрав",
+      "FullUrl": "/varavini/marzbanname/mrbab4/sh5"
+    },
+    {
+      "Id": 71270,
+      "Title": " Мунозираи деви гоўпоӣ бо донои динӣ",
+      "FullUrl": "/varavini/marzbanname/mrbab4/sh6"
+    }
+  ]
+}

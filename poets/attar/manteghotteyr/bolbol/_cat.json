@@ -1,0 +1,20 @@
+{
+  "Id": 164,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҳикояти булбул",
+  "FullUrl": "/attar/manteghotteyr/bolbol",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11877,
+      "Title": " Ҳикояти булбул",
+      "FullUrl": "/attar/manteghotteyr/bolbol/sh1"
+    },
+    {
+      "Id": 11878,
+      "Title": " Ҳикояти дарвешӣ ки ошиқи духтар подшоҳ шуд",
+      "FullUrl": "/attar/manteghotteyr/bolbol/sh2"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "Id": 2671,
+  "PoetId": 141,
+  "ParentId": 2670,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/falaki/divan",
+  "ChildCats": [
+    {
+      "Id": 2672,
+      "Title": " қасоид",
+      "FullUrl": "/falaki/divan/ghaside"
+    },
+    {
+      "Id": 2673,
+      "Title": " ғазалиёт",
+      "FullUrl": "/falaki/divan/ghazal"
+    },
+    {
+      "Id": 2674,
+      "Title": " рубоиёт",
+      "FullUrl": "/falaki/divan/robaee"
+    },
+    {
+      "Id": 2675,
+      "Title": " қатаъот",
+      "FullUrl": "/falaki/divan/ghete"
+    },
+    {
+      "Id": 2676,
+      "Title": " Ашъори пароканда",
+      "FullUrl": "/falaki/divan/digar"
+    },
+    {
+      "Id": 2677,
+      "Title": " таркибот",
+      "FullUrl": "/falaki/divan/tarkib"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 1700,
+  "PoetId": 49,
+  "ParentId": 1690,
+  "TajikTitle": " Боби алзоҳди вобни ърс",
+  "FullUrl": "/monshi/kelile-demni/zahedorasoo",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45197,
+      "Title": " Бахши 1 - боби зоҳиду росу",
+      "FullUrl": "/monshi/kelile-demni/zahedorasoo/sh1"
+    },
+    {
+      "Id": 45198,
+      "Title": " Бахши 2",
+      "FullUrl": "/monshi/kelile-demni/zahedorasoo/sh2"
+    },
+    {
+      "Id": 45199,
+      "Title": " Бахши 3",
+      "FullUrl": "/monshi/kelile-demni/zahedorasoo/sh3"
+    },
+    {
+      "Id": 45200,
+      "Title": " Бахши 4",
+      "FullUrl": "/monshi/kelile-demni/zahedorasoo/sh4"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 155,
+  "PoetId": 9,
+  "ParentId": 152,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/attar/divana/tarjeeat-attar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11839,
+      "Title": " Шумораи 1",
+      "FullUrl": "/attar/divana/tarjeeat-attar/sh1"
+    },
+    {
+      "Id": 11840,
+      "Title": " Шумораи 2",
+      "FullUrl": "/attar/divana/tarjeeat-attar/sh2"
+    },
+    {
+      "Id": 11841,
+      "Title": " Шумораи 3",
+      "FullUrl": "/attar/divana/tarjeeat-attar/sh3"
+    }
+  ]
+}

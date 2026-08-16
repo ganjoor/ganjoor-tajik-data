@@ -1,0 +1,80 @@
+{
+  "Id": 55,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Достони бежану Манижа",
+  "FullUrl": "/ferdousi/shahname/bizhan",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1507,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh1"
+    },
+    {
+      "Id": 88011,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh2"
+    },
+    {
+      "Id": 88012,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh3"
+    },
+    {
+      "Id": 88013,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh4"
+    },
+    {
+      "Id": 88014,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh5"
+    },
+    {
+      "Id": 88015,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh6"
+    },
+    {
+      "Id": 88016,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh7"
+    },
+    {
+      "Id": 88017,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh8"
+    },
+    {
+      "Id": 88018,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh9"
+    },
+    {
+      "Id": 88019,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh10"
+    },
+    {
+      "Id": 88020,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh11"
+    },
+    {
+      "Id": 88021,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh12"
+    },
+    {
+      "Id": 88022,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh13"
+    },
+    {
+      "Id": 88023,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/bizhan/sh14"
+    }
+  ]
+}

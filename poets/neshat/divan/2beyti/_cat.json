@@ -1,0 +1,65 @@
+{
+  "Id": 2754,
+  "PoetId": 149,
+  "ParentId": 2748,
+  "TajikTitle": " Дубайтӣ ҳо",
+  "FullUrl": "/neshat/divan/2beyti",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 119609,
+      "Title": " Шумораи 1",
+      "FullUrl": "/neshat/divan/2beyti/sh1"
+    },
+    {
+      "Id": 119610,
+      "Title": " Шумораи 2",
+      "FullUrl": "/neshat/divan/2beyti/sh2"
+    },
+    {
+      "Id": 119611,
+      "Title": " Шумораи 3",
+      "FullUrl": "/neshat/divan/2beyti/sh3"
+    },
+    {
+      "Id": 119612,
+      "Title": " Шумораи 4",
+      "FullUrl": "/neshat/divan/2beyti/sh4"
+    },
+    {
+      "Id": 119613,
+      "Title": " Шумораи 5",
+      "FullUrl": "/neshat/divan/2beyti/sh5"
+    },
+    {
+      "Id": 119614,
+      "Title": " Шумораи 6",
+      "FullUrl": "/neshat/divan/2beyti/sh6"
+    },
+    {
+      "Id": 119615,
+      "Title": " Шумораи 7",
+      "FullUrl": "/neshat/divan/2beyti/sh7"
+    },
+    {
+      "Id": 119616,
+      "Title": " Шумораи 8",
+      "FullUrl": "/neshat/divan/2beyti/sh8"
+    },
+    {
+      "Id": 119617,
+      "Title": " Шумораи 9",
+      "FullUrl": "/neshat/divan/2beyti/sh9"
+    },
+    {
+      "Id": 119618,
+      "Title": " Шумораи 10",
+      "FullUrl": "/neshat/divan/2beyti/sh10"
+    },
+    {
+      "Id": 119619,
+      "Title": " Шумораи 11",
+      "FullUrl": "/neshat/divan/2beyti/sh11"
+    }
+  ]
+}

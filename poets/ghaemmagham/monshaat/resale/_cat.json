@@ -1,0 +1,30 @@
+{
+  "Id": 2370,
+  "PoetId": 98,
+  "ParentId": 2367,
+  "TajikTitle": " Рисола ҳо",
+  "FullUrl": "/ghaemmagham/monshaat/resale",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 90022,
+      "Title": " Шарҳи ҳоли нишот",
+      "FullUrl": "/ghaemmagham/monshaat/resale/sh1"
+    },
+    {
+      "Id": 90023,
+      "Title": " Рисолаи ърўзиаҳ",
+      "FullUrl": "/ghaemmagham/monshaat/resale/sh2"
+    },
+    {
+      "Id": 90024,
+      "Title": " Шамоили хоқон - қисмати аввал",
+      "FullUrl": "/ghaemmagham/monshaat/resale/sh3"
+    },
+    {
+      "Id": 90025,
+      "Title": " Шамоили хоқон - қисмати дувум",
+      "FullUrl": "/ghaemmagham/monshaat/resale/sh4"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "Id": 1716,
+  "PoetId": 13,
+  "ParentId": 212,
+  "TajikTitle": " сафарнома",
+  "FullUrl": "/naserkhosro/safarname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45439,
+      "Title": " Бахши 1 - зиндагӣ дар Марв",
+      "FullUrl": "/naserkhosro/safarname/sh1"
+    },
+    {
+      "Id": 45440,
+      "Title": " Бахши 2 - хоби Носири хусрав",
+      "FullUrl": "/naserkhosro/safarname/sh2"
+    },
+    {
+      "Id": 45441,
+      "Title": " Бахши 3 - тавбау азми сафари ҳаҷ",
+      "FullUrl": "/naserkhosro/safarname/sh3"
+    },
+    {
+      "Id": 45442,
+      "Title": " Бахши 4 - азми Найшобӯру кусуф",
+      "FullUrl": "/naserkhosro/safarname/sh4"
+    },
+    {
+      "Id": 45443,
+      "Title": " Бахши 5 - зиёрати шайхи боязиди бастомӣу талаби аҳли илм",
+      "FullUrl": "/naserkhosro/safarname/sh5"
+    },
+    {
+      "Id": 45444,
+      "Title": " Бахши 6 - рай , кӯҳи дамованду нўшодр",
+      "FullUrl": "/naserkhosro/safarname/sh6"
+    },
+    {
+      "Id": 45445,
+      "Title": " Бахши 7 - Қазвӣн , раиси алавии ону санъати кафшгарӣ дар Қазвӣн",
+      "FullUrl": "/naserkhosro/safarname/sh7"
+    },
+    {
+      "Id": 45446,
+      "Title": " Бахши 8 - баққоли хрзўил",
+      "FullUrl": "/naserkhosro/safarname/sh8"
+    },
+    {
+      "Id": 45447,
+      "Title": " Бахши 9 - шоҳ равад , спидрўду дарёии обскўн",
+      "FullUrl": "/naserkhosro/safarname/sh9"
+    },
+    {
+      "Id": 45448,
+      "Title": " Бахши 10 - шимӣрон дар вилояти Дайлам",
+      "FullUrl": "/naserkhosro/safarname/sh10"
+    },
+    {
+      "Id": 45449,
+      "Title": " Бахши 11 - аз шимӣрон то табриз",
+      "FullUrl": "/naserkhosro/safarname/sh11"
+    },
+    {
+      "Id": 45450,
+      "Title": " Бахши 12 - Қатарони табризӣ",
+      "FullUrl": "/naserkhosro/safarname/sh12"
+    },
+    {
+      "Id": 45451,
+      "Title": " Бахши 13 - Маранд , хуй , бркрӣ , ваон , ахлоту бтлис",
+      "FullUrl": "/naserkhosro/safarname/sh13"
+    },
+    {
+      "Id": 45452,
+      "Title": " Бахши 14 - арзан , мёФорқин , нсриаҳ",
+      "FullUrl": "/naserkhosro/safarname/sh14"
+    },
+    {
+      "Id": 45453,
+      "Title": " Бахши 15 - омад",
+      "FullUrl": "/naserkhosro/safarname/sh15"
+    },
+    {
+      "Id": 45454,
+      "Title": " Бахши 16 - ҳурон",
+      "FullUrl": "/naserkhosro/safarname/sh16"
+    },
+    {
+      "Id": 45455,
+      "Title": " Бахши 17 - қрўлу марди араби шаст сола",
+      "FullUrl": "/naserkhosro/safarname/sh17"
+    },
+    {
+      "Id": 45456,
+      "Title": " Бахши 18 - срўҷ , Фурот , мнбҷ , ҳалаб",
+      "FullUrl": "/naserkhosro/safarname/sh18"
+    },
+    {
+      "Id": 45457,
+      "Title": " Бахши 19 - ҷанд қнсрин , серумин , Муъаммараи алнъмону устувонаи сангинаш",
+      "FullUrl": "/naserkhosro/safarname/sh19"
+    },
+    {
+      "Id": 45458,
+      "Title": " Бахши 20 - абўолълоءи мърӣ",
+      "FullUrl": "/naserkhosro/safarname/sh20"
+    },
+    {
+      "Id": 45459,
+      "Title": " Бахши 21 - кўимот , ҳмоаҳ , оби осӣ",
+      "FullUrl": "/naserkhosro/safarname/sh21"
+    },
+    {
+      "Id": 45460,
+      "Title": " Бахши 22 - арақа , Таробулусу мардумони шиъа аш",
+      "FullUrl": "/naserkhosro/safarname/sh22"
+    },
+    {
+      "Id": 45461,
+      "Title": " Бахши 23 - тробрзн , ҷебайлу байрӯт",
+      "FullUrl": "/naserkhosro/safarname/sh23"
+    },
+    {
+      "Id": 45462,
+      "Title": " Бахши 24 - сидо",
+      "FullUrl": "/naserkhosro/safarname/sh24"
+    },
+    {
+      "Id": 45463,
+      "Title": " Бахши 25 - сувар",
+      "FullUrl": "/naserkhosro/safarname/sh25"
+    },
+    {
+      "Id": 45464,
+      "Title": " Бахши 26 - ъкаҳ , айни албқр",
+      "FullUrl": "/naserkhosro/safarname/sh26"
+    },
+    {
+      "Id": 45465,
+      "Title": " Бахши 27 - зиёрати қубӯри анбиёӣ банӣ Исроил",
+      "FullUrl": "/naserkhosro/safarname/sh27"
+    },
+    {
+      "Id": 45466,
+      "Title": " Бахши 28 - шаҳри табарӣа",
+      "FullUrl": "/naserkhosro/safarname/sh28"
+    },
+    {
+      "Id": 45467,
+      "Title": " Бахши 29 - ҳайфа",
+      "FullUrl": "/naserkhosro/safarname/sh29"
+    },
+    {
+      "Id": 45468,
+      "Title": " Бахши 30 - қисориаҳ , кФрсобо , куфри салом",
+      "FullUrl": "/naserkhosro/safarname/sh30"
+    },
+    {
+      "Id": 45469,
+      "Title": " Бахши 31 - рамла , хотун , қарияи алънб",
+      "FullUrl": "/naserkhosro/safarname/sh31"
+    },
+    {
+      "Id": 45470,
+      "Title": " Бахши 32 - байти алмуқаддас",
+      "FullUrl": "/naserkhosro/safarname/sh32"
+    },
+    {
+      "Id": 45471,
+      "Title": " Бахши 33 - масҷиди қудсу ҷавониби он",
+      "FullUrl": "/naserkhosro/safarname/sh33"
+    },
+    {
+      "Id": 45472,
+      "Title": " Бахши 34 - байти аллҳм",
+      "FullUrl": "/naserkhosro/safarname/sh34"
+    },
+    {
+      "Id": 45473,
+      "Title": " Бахши 35 - сафар ба ҳиҷоз",
+      "FullUrl": "/naserkhosro/safarname/sh35"
+    },
+    {
+      "Id": 45474,
+      "Title": " Бахши 36 - бозгашт ба байти алмуқаддас",
+      "FullUrl": "/naserkhosro/safarname/sh36"
+    },
+    {
+      "Id": 45475,
+      "Title": " Бахши 37 - рамла , ъсқлон , тинаҳ , тенис",
+      "FullUrl": "/naserkhosro/safarname/sh37"
+    },
+    {
+      "Id": 45476,
+      "Title": " Бахши 38 - Қоҳира",
+      "FullUrl": "/naserkhosro/safarname/sh38"
+    },
+    {
+      "Id": 45477,
+      "Title": " Бахши 39 - сифати шаҳри Мисру вилояташ",
+      "FullUrl": "/naserkhosro/safarname/sh39"
+    },
+    {
+      "Id": 45478,
+      "Title": " Бахши 40 - Искандарияу минораи он",
+      "FullUrl": "/naserkhosro/safarname/sh40"
+    },
+    {
+      "Id": 45479,
+      "Title": " Бахши 41 - қирвон , слҷмосаҳу ондилус",
+      "FullUrl": "/naserkhosro/safarname/sh41"
+    },
+    {
+      "Id": 45480,
+      "Title": " Бахши 42 - дарёии қулзум",
+      "FullUrl": "/naserkhosro/safarname/sh42"
+    },
+    {
+      "Id": 45481,
+      "Title": " Бахши 43 - ҷануби Миср",
+      "FullUrl": "/naserkhosro/safarname/sh43"
+    },
+    {
+      "Id": 45482,
+      "Title": " Бахши 44 - сифати шаҳри Қоҳира",
+      "FullUrl": "/naserkhosro/safarname/sh44"
+    },
+    {
+      "Id": 45483,
+      "Title": " Бахши 45 - сифати фатҳи халиҷ",
+      "FullUrl": "/naserkhosro/safarname/sh45"
+    },
+    {
+      "Id": 45484,
+      "Title": " Бахши 46 - сифати шаҳри Миср , пӯсти палангии говҳо , мурғи хонагии бузурги ҳбшиҳо , харҳои аблақ",
+      "FullUrl": "/naserkhosro/safarname/sh46"
+    },
+    {
+      "Id": 45485,
+      "Title": " Бахши 47 - осоиш дар Миср",
+      "FullUrl": "/naserkhosro/safarname/sh47"
+    },
+    {
+      "Id": 45486,
+      "Title": " Бахши 48 - сифат хон султону қиёс бо боргоҳи салотини аҷами султони Маҳмӯду ғазнавӣу писараши масъӯд",
+      "FullUrl": "/naserkhosro/safarname/sh48"
+    },
+    {
+      "Id": 45487,
+      "Title": " Бахши 49 - сайри султони Миср",
+      "FullUrl": "/naserkhosro/safarname/sh49"
+    },
+    {
+      "Id": 45488,
+      "Title": " Бахши 50 - берун шудан аз Мисру сифати Мадина алнабӣ",
+      "FullUrl": "/naserkhosro/safarname/sh50"
+    },
+    {
+      "Id": 45489,
+      "Title": " Бахши 51 - Макка",
+      "FullUrl": "/naserkhosro/safarname/sh51"
+    },
+    {
+      "Id": 45490,
+      "Title": " Бахши 52 - бозгашт ба Миср",
+      "FullUrl": "/naserkhosro/safarname/sh52"
+    },
+    {
+      "Id": 45491,
+      "Title": " Бахши 53 - бозгашт ба хона , асиўт , хашхошу афюн",
+      "FullUrl": "/naserkhosro/safarname/sh53"
+    },
+    {
+      "Id": 45492,
+      "Title": " Бахши 54 - ахмем , асўону навба",
+      "FullUrl": "/naserkhosro/safarname/sh54"
+    },
+    {
+      "Id": 45493,
+      "Title": " Бахши 55 - зиқа",
+      "FullUrl": "/naserkhosro/safarname/sh55"
+    },
+    {
+      "Id": 45494,
+      "Title": " Бахши 56 - ъизоб",
+      "FullUrl": "/naserkhosro/safarname/sh56"
+    },
+    {
+      "Id": 45495,
+      "Title": " Бахши 57 - ҷадда",
+      "FullUrl": "/naserkhosro/safarname/sh57"
+    },
+    {
+      "Id": 45496,
+      "Title": " Бахши 58 - сифати шаҳри Маккаи шарафҳо аллоҳи таъолӣ",
+      "FullUrl": "/naserkhosro/safarname/sh58"
+    },
+    {
+      "Id": 45497,
+      "Title": " Бахши 59 - сифати замини арабу Яман",
+      "FullUrl": "/naserkhosro/safarname/sh59"
+    },
+    {
+      "Id": 45498,
+      "Title": " Бахши 60 - сифати масҷидулҳарому байти каъба",
+      "FullUrl": "/naserkhosro/safarname/sh60"
+    },
+    {
+      "Id": 45499,
+      "Title": " Бахши 61 - сифати каъба",
+      "FullUrl": "/naserkhosro/safarname/sh61"
+    },
+    {
+      "Id": 45500,
+      "Title": " Бахши 62 - сифати андаруни каъба",
+      "FullUrl": "/naserkhosro/safarname/sh62"
+    },
+    {
+      "Id": 45501,
+      "Title": " Бахши 63 - сифат гушӯдан дар каъбаи шрФҳооллаҳи таъолӣ",
+      "FullUrl": "/naserkhosro/safarname/sh63"
+    },
+    {
+      "Id": 45502,
+      "Title": " Бахши 64 - умраи ҷъронаҳ",
+      "FullUrl": "/naserkhosro/safarname/sh64"
+    },
+    {
+      "Id": 45503,
+      "Title": " Бахши 65 - пас аз ҳаҷи чаҳорум",
+      "FullUrl": "/naserkhosro/safarname/sh65"
+    },
+    {
+      "Id": 45504,
+      "Title": " Бахши 66 - лҳсоу тоӣФ",
+      "FullUrl": "/naserkhosro/safarname/sh66"
+    },
+    {
+      "Id": 45505,
+      "Title": " Бахши 67 - пас аз тоӣФ",
+      "FullUrl": "/naserkhosro/safarname/sh67"
+    },
+    {
+      "Id": 45506,
+      "Title": " Бахши 68 - аъроби бадавӣу хӯроки эшон",
+      "FullUrl": "/naserkhosro/safarname/sh68"
+    },
+    {
+      "Id": 45507,
+      "Title": " Бахши 69 - фалаҷу мардуми фақири ҷанги талабаш",
+      "FullUrl": "/naserkhosro/safarname/sh69"
+    },
+    {
+      "Id": 45508,
+      "Title": " Бахши 70 - наққошии Носирхусраву ҳайрати аъроби бадавӣ",
+      "FullUrl": "/naserkhosro/safarname/sh70"
+    },
+    {
+      "Id": 45509,
+      "Title": " Бахши 71 - ба сӯии Басра",
+      "FullUrl": "/naserkhosro/safarname/sh71"
+    },
+    {
+      "Id": 45510,
+      "Title": " Бахши 72 - имомаҳу мардумони зайдии мазҳабаш",
+      "FullUrl": "/naserkhosro/safarname/sh72"
+    },
+    {
+      "Id": 45511,
+      "Title": " Бахши 73 - лҳсо",
+      "FullUrl": "/naserkhosro/safarname/sh73"
+    },
+    {
+      "Id": 45512,
+      "Title": " Бахши 74 - бўсъидёни шаҳри лҳсо",
+      "FullUrl": "/naserkhosro/safarname/sh74"
+    },
+    {
+      "Id": 45513,
+      "Title": " Бахши 75 - то касе даъвӣ бўсъидӣ накунад",
+      "FullUrl": "/naserkhosro/safarname/sh75"
+    },
+    {
+      "Id": 45514,
+      "Title": " Бахши 76 - ЊАЉАРУЛАСВАДи миғнотис мардумонаст !",
+      "FullUrl": "/naserkhosro/safarname/sh76"
+    },
+    {
+      "Id": 45515,
+      "Title": " Бахши 77 - хӯроки мардумони лҳсо",
+      "FullUrl": "/naserkhosro/safarname/sh77"
+    },
+    {
+      "Id": 45516,
+      "Title": " Бахши 78 - ҳудӯди лҳсо",
+      "FullUrl": "/naserkhosro/safarname/sh78"
+    },
+    {
+      "Id": 45517,
+      "Title": " Бахши 79 - наздики ман бадвён бо аҳли лҳсо наздик бошанд ба бе динӣ",
+      "FullUrl": "/naserkhosro/safarname/sh79"
+    },
+    {
+      "Id": 45518,
+      "Title": " Бахши 80 - Басра",
+      "FullUrl": "/naserkhosro/safarname/sh80"
+    },
+    {
+      "Id": 45519,
+      "Title": " Бахши 81 - амирони порсии Басра",
+      "FullUrl": "/naserkhosro/safarname/sh81"
+    },
+    {
+      "Id": 45520,
+      "Title": " Бахши 82 - гармобаи бони моро ба гармобаи роҳи надод",
+      "FullUrl": "/naserkhosro/safarname/sh82"
+    },
+    {
+      "Id": 45521,
+      "Title": " Бахши 83 - мшоҳди амӣралмуъминӣни алӣ ( ъ ) дар Басра",
+      "FullUrl": "/naserkhosro/safarname/sh83"
+    },
+    {
+      "Id": 45522,
+      "Title": " Бахши 84 - идомаи ҳикояти гармобау гармобаи бон",
+      "FullUrl": "/naserkhosro/safarname/sh84"
+    },
+    {
+      "Id": 45523,
+      "Title": " Бахши 85 - сифати маду ҷзри Басрау ҷӯйҳои он",
+      "FullUrl": "/naserkhosro/safarname/sh85"
+    },
+    {
+      "Id": 45524,
+      "Title": " Бахши 86 - шаҳри аблаҳ",
+      "FullUrl": "/naserkhosro/safarname/sh86"
+    },
+    {
+      "Id": 45525,
+      "Title": " Бахши 87 - сифати аъмоли Басра",
+      "FullUrl": "/naserkhosro/safarname/sh87"
+    },
+    {
+      "Id": 45526,
+      "Title": " Бахши 88 - пас аз Басра",
+      "FullUrl": "/naserkhosro/safarname/sh88"
+    },
+    {
+      "Id": 45527,
+      "Title": " Бахши 89 - ободон",
+      "FullUrl": "/naserkhosro/safarname/sh89"
+    },
+    {
+      "Id": 45528,
+      "Title": " Бахши 90 - пас аз ободон",
+      "FullUrl": "/naserkhosro/safarname/sh90"
+    },
+    {
+      "Id": 45529,
+      "Title": " Бахши 91 - мҳрўбон",
+      "FullUrl": "/naserkhosro/safarname/sh91"
+    },
+    {
+      "Id": 45530,
+      "Title": " Бахши 92 - арҷон",
+      "FullUrl": "/naserkhosro/safarname/sh92"
+    },
+    {
+      "Id": 45531,
+      "Title": " Бахши 93 - лурдигону линҷон",
+      "FullUrl": "/naserkhosro/safarname/sh93"
+    },
+    {
+      "Id": 45532,
+      "Title": " Бахши 94 - Исфаҳон",
+      "FullUrl": "/naserkhosro/safarname/sh94"
+    },
+    {
+      "Id": 45533,
+      "Title": " Бахши 95 - аз Исфаҳон то табас",
+      "FullUrl": "/naserkhosro/safarname/sh95"
+    },
+    {
+      "Id": 45534,
+      "Title": " Бахши 96 - табас",
+      "FullUrl": "/naserkhosro/safarname/sh96"
+    },
+    {
+      "Id": 45535,
+      "Title": " Бахши 97 - пас аз табас",
+      "FullUrl": "/naserkhosro/safarname/sh97"
+    },
+    {
+      "Id": 45536,
+      "Title": " Бахши 98 - Қойин",
+      "FullUrl": "/naserkhosro/safarname/sh98"
+    },
+    {
+      "Id": 45537,
+      "Title": " Бахши 99 - сарахс , мрўолрўд , борёбу снглон",
+      "FullUrl": "/naserkhosro/safarname/sh99"
+    },
+    {
+      "Id": 45538,
+      "Title": " Бахши 100 - поёни сафар",
+      "FullUrl": "/naserkhosro/safarname/sh100"
+    }
+  ]
+}

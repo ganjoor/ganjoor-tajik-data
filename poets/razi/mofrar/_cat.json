@@ -1,0 +1,55 @@
+{
+  "Id": 1686,
+  "PoetId": 47,
+  "ParentId": 1681,
+  "TajikTitle": " муфрадот",
+  "FullUrl": "/razi/mofrar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 43198,
+      "Title": " Шумораи 1",
+      "FullUrl": "/razi/mofrar/sh1"
+    },
+    {
+      "Id": 43199,
+      "Title": " Шумораи 2",
+      "FullUrl": "/razi/mofrar/sh2"
+    },
+    {
+      "Id": 43200,
+      "Title": " Шумораи 3",
+      "FullUrl": "/razi/mofrar/sh3"
+    },
+    {
+      "Id": 43201,
+      "Title": " Шумораи 4",
+      "FullUrl": "/razi/mofrar/sh4"
+    },
+    {
+      "Id": 43202,
+      "Title": " Шумораи 5",
+      "FullUrl": "/razi/mofrar/sh5"
+    },
+    {
+      "Id": 43203,
+      "Title": " Шумораи 6",
+      "FullUrl": "/razi/mofrar/sh6"
+    },
+    {
+      "Id": 43204,
+      "Title": " Шумораи 7",
+      "FullUrl": "/razi/mofrar/sh7"
+    },
+    {
+      "Id": 43205,
+      "Title": " Шумораи 8",
+      "FullUrl": "/razi/mofrar/sh8"
+    },
+    {
+      "Id": 43206,
+      "Title": " Шумораи 9",
+      "FullUrl": "/razi/mofrar/sh9"
+    }
+  ]
+}

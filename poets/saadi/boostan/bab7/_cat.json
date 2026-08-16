@@ -1,0 +1,155 @@
+{
+  "Id": 131,
+  "PoetId": 7,
+  "ParentId": 123,
+  "TajikTitle": " Боби ҳафтум дар олами тарбият",
+  "FullUrl": "/saadi/boostan/bab7",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10369,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/saadi/boostan/bab7/sh1"
+    },
+    {
+      "Id": 10370,
+      "Title": " Бахши 2 - гуфтори андари фазилати хомӯшӣ",
+      "FullUrl": "/saadi/boostan/bab7/sh2"
+    },
+    {
+      "Id": 10371,
+      "Title": " Бахши 3 - ҳикояти султони такашу ҳифзи асрор",
+      "FullUrl": "/saadi/boostan/bab7/sh3"
+    },
+    {
+      "Id": 10372,
+      "Title": " Бахши 4 - ҳикоят дар маънии саломати ҷоҳил дар хомӯшӣ",
+      "FullUrl": "/saadi/boostan/bab7/sh4"
+    },
+    {
+      "Id": 10373,
+      "Title": " Бахши 5 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh5"
+    },
+    {
+      "Id": 10374,
+      "Title": " Бахши 6 - ҳикояти ъзду мурғони хуши овоз",
+      "FullUrl": "/saadi/boostan/bab7/sh6"
+    },
+    {
+      "Id": 10375,
+      "Title": " Бахши 7 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh7"
+    },
+    {
+      "Id": 10376,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh8"
+    },
+    {
+      "Id": 10377,
+      "Title": " Бахши 9 - ҳикоят дар фазилати хомӯшӣу офат бисёр суханӣ",
+      "FullUrl": "/saadi/boostan/bab7/sh9"
+    },
+    {
+      "Id": 10378,
+      "Title": " Бахши 10 - ҳикоят дар хосияти пардаи пӯшӣу саломати хомӯшӣ",
+      "FullUrl": "/saadi/boostan/bab7/sh10"
+    },
+    {
+      "Id": 10379,
+      "Title": " Бахши 11 - гуфтори андари ғайбату халалҳоӣ ки аз вай содир шавад",
+      "FullUrl": "/saadi/boostan/bab7/sh11"
+    },
+    {
+      "Id": 10380,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh12"
+    },
+    {
+      "Id": 10381,
+      "Title": " Бахши 13 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh13"
+    },
+    {
+      "Id": 10382,
+      "Title": " Бахши 14 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh14"
+    },
+    {
+      "Id": 10383,
+      "Title": " Бахши 15 - ҳикояти рӯза дар ҳоли туфулият",
+      "FullUrl": "/saadi/boostan/bab7/sh15"
+    },
+    {
+      "Id": 10384,
+      "Title": " Бахши 16 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh16"
+    },
+    {
+      "Id": 10385,
+      "Title": " Бахши 17 - гуфтори андари касоне ки ғайбати эшон раво бошад",
+      "FullUrl": "/saadi/boostan/bab7/sh17"
+    },
+    {
+      "Id": 10386,
+      "Title": " Бахши 18 - ҳикояти дузду систонӣ",
+      "FullUrl": "/saadi/boostan/bab7/sh18"
+    },
+    {
+      "Id": 10387,
+      "Title": " Бахши 19 - ҳикояти андари накӯҳиши ғаммозӣу мазаллати ғаммозон",
+      "FullUrl": "/saadi/boostan/bab7/sh19"
+    },
+    {
+      "Id": 10388,
+      "Title": " Бахши 20 - ҳикояти Фаридуну вазиру ғаммоз",
+      "FullUrl": "/saadi/boostan/bab7/sh20"
+    },
+    {
+      "Id": 10389,
+      "Title": " Бахши 21 - гуфтори андари парвариши занону зикри салоҳу фасоди эшон",
+      "FullUrl": "/saadi/boostan/bab7/sh21"
+    },
+    {
+      "Id": 10390,
+      "Title": " Бахши 22 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh22"
+    },
+    {
+      "Id": 10391,
+      "Title": " Бахши 23 - гуфтори андар парвардани фарзандон",
+      "FullUrl": "/saadi/boostan/bab7/sh23"
+    },
+    {
+      "Id": 10392,
+      "Title": " Бахши 24 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh24"
+    },
+    {
+      "Id": 10393,
+      "Title": " Бахши 25 - гуфтори андари парҳез кардан аз суҳбати эҳдос",
+      "FullUrl": "/saadi/boostan/bab7/sh25"
+    },
+    {
+      "Id": 10394,
+      "Title": " Бахши 26 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh26"
+    },
+    {
+      "Id": 10395,
+      "Title": " Бахши 27 - ҳикояти дарвеши соҳиби назару Буқроти ҳаким",
+      "FullUrl": "/saadi/boostan/bab7/sh27"
+    },
+    {
+      "Id": 10396,
+      "Title": " Бахши 28 - гуфтори андари саломати гӯшаи нишинӣу сабр бар аизоءи халқ",
+      "FullUrl": "/saadi/boostan/bab7/sh28"
+    },
+    {
+      "Id": 10397,
+      "Title": " Бахши 29 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab7/sh29"
+    }
+  ]
+}

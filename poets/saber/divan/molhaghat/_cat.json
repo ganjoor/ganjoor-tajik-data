@@ -1,0 +1,30 @@
+{
+  "Id": 2823,
+  "PoetId": 156,
+  "ParentId": 2817,
+  "TajikTitle": " мулҳақот",
+  "FullUrl": "/saber/divan/molhaghat",
+  "ChildCats": [
+    {
+      "Id": 2824,
+      "Title": " қасоид",
+      "FullUrl": "/saber/divan/molhaghat/ghaside"
+    },
+    {
+      "Id": 2825,
+      "Title": " қатаъот",
+      "FullUrl": "/saber/divan/molhaghat/ghete"
+    },
+    {
+      "Id": 2826,
+      "Title": " рубоиёт",
+      "FullUrl": "/saber/divan/molhaghat/robaee"
+    },
+    {
+      "Id": 2827,
+      "Title": " муфрадот",
+      "FullUrl": "/saber/divan/molhaghat/mofradat"
+    }
+  ],
+  "Poems": []
+}

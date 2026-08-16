@@ -1,0 +1,14 @@
+{
+  "Id": 2775,
+  "PoetId": 152,
+  "TajikTitle": " Маҷд ҳамгар",
+  "FullUrl": "/hamgar",
+  "ChildCats": [
+    {
+      "Id": 2776,
+      "Title": " Девони ашъор",
+      "FullUrl": "/hamgar/divan"
+    }
+  ],
+  "Poems": []
+}

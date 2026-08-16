@@ -1,0 +1,25 @@
+{
+  "Id": 3128,
+  "PoetId": 187,
+  "ParentId": 3125,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/safi/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 138661,
+      "Title": " Шумораи 1",
+      "FullUrl": "/safi/divan/tarjee/sh1"
+    },
+    {
+      "Id": 138662,
+      "Title": " Шумораи 2",
+      "FullUrl": "/safi/divan/tarjee/sh2"
+    },
+    {
+      "Id": 138663,
+      "Title": " Шумораи 3",
+      "FullUrl": "/safi/divan/tarjee/sh3"
+    }
+  ]
+}

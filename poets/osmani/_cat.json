@@ -1,0 +1,14 @@
+{
+  "Id": 2388,
+  "PoetId": 101,
+  "TajikTitle": " Абӯалии усмонӣ",
+  "FullUrl": "/osmani",
+  "ChildCats": [
+    {
+      "Id": 2389,
+      "Title": " Баргардони рисолаи қшириаҳ",
+      "FullUrl": "/osmani/qushayriyya"
+    }
+  ],
+  "Poems": []
+}

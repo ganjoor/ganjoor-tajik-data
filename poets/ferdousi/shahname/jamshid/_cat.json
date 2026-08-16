@@ -1,0 +1,30 @@
+{
+  "Id": 38,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " ҷамшед",
+  "FullUrl": "/ferdousi/shahname/jamshid",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1342,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/jamshid/sh1"
+    },
+    {
+      "Id": 1343,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/jamshid/sh2"
+    },
+    {
+      "Id": 1344,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/jamshid/sh3"
+    },
+    {
+      "Id": 1345,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/jamshid/sh4"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "Id": 127,
+  "PoetId": 7,
+  "ParentId": 123,
+  "TajikTitle": " Боби сеюм дар ишқу мастӣу шӯр",
+  "FullUrl": "/saadi/boostan/bab3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10286,
+      "Title": " Бахши 1 - сароғоз",
+      "FullUrl": "/saadi/boostan/bab3/sh1"
+    },
+    {
+      "Id": 10287,
+      "Title": " Бахши 2 - тақрири ишқи маҷозӣу қӯти он",
+      "FullUrl": "/saadi/boostan/bab3/sh2"
+    },
+    {
+      "Id": 10288,
+      "Title": " Бахши 3 - дар муҳаббати рӯҳонӣ",
+      "FullUrl": "/saadi/boostan/bab3/sh3"
+    },
+    {
+      "Id": 10289,
+      "Title": " Бахши 4 - ҳикоят дар маънии таҳаммули муҳиби содиқ",
+      "FullUrl": "/saadi/boostan/bab3/sh4"
+    },
+    {
+      "Id": 10290,
+      "Title": " Бахши 5 - ҳикоят дар маънии аҳли муҳаббат",
+      "FullUrl": "/saadi/boostan/bab3/sh5"
+    },
+    {
+      "Id": 10291,
+      "Title": " Бахши 6 - ҳикоят дар маънии ғалабаи ваҷду салтанати ишқ",
+      "FullUrl": "/saadi/boostan/bab3/sh6"
+    },
+    {
+      "Id": 10292,
+      "Title": " Бахши 7 - ҳикоят дар фидо шудани аҳли муҳаббату ғанимат шумурдан",
+      "FullUrl": "/saadi/boostan/bab3/sh7"
+    },
+    {
+      "Id": 10293,
+      "Title": " Бахши 8 - ҳикояти сабру саботи рўндгон",
+      "FullUrl": "/saadi/boostan/bab3/sh8"
+    },
+    {
+      "Id": 10294,
+      "Title": " Бахши 9 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab3/sh9"
+    },
+    {
+      "Id": 10295,
+      "Title": " Бахши 10 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab3/sh10"
+    },
+    {
+      "Id": 10296,
+      "Title": " Бахши 11 - ҳикоят дар сабр бар ҷафои он ки аз ӯ сабр натавон кард",
+      "FullUrl": "/saadi/boostan/bab3/sh11"
+    },
+    {
+      "Id": 10297,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab3/sh12"
+    },
+    {
+      "Id": 10298,
+      "Title": " Бахши 13 - ҳикоят дар маънии истилои ишқ бар ақл",
+      "FullUrl": "/saadi/boostan/bab3/sh13"
+    },
+    {
+      "Id": 10299,
+      "Title": " Бахши 14 - ҳикоят дар маънии иззати маҳбӯб дар назари муҳиб",
+      "FullUrl": "/saadi/boostan/bab3/sh14"
+    },
+    {
+      "Id": 10300,
+      "Title": " Бахши 15 - ҳикояти маҷнӯну сидқи муҳаббат ӯ",
+      "FullUrl": "/saadi/boostan/bab3/sh15"
+    },
+    {
+      "Id": 10301,
+      "Title": " Бахши 16 - ҳикояти султони Маҳмӯду сирати Аёз",
+      "FullUrl": "/saadi/boostan/bab3/sh16"
+    },
+    {
+      "Id": 10302,
+      "Title": " Бахши 17 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab3/sh17"
+    },
+    {
+      "Id": 10303,
+      "Title": " Бахши 18 - гуфтор дар маънии фанои мавҷӯдот дар маърази вуҷӯди борӣ",
+      "FullUrl": "/saadi/boostan/bab3/sh18"
+    },
+    {
+      "Id": 10304,
+      "Title": " Бахши 19 - ҳикояти деҳқон дар лашкари султон",
+      "FullUrl": "/saadi/boostan/bab3/sh19"
+    },
+    {
+      "Id": 10305,
+      "Title": " Бахши 20 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab3/sh20"
+    },
+    {
+      "Id": 10306,
+      "Title": " Бахши 21 - ҳикояти соҳиби назари порсо",
+      "FullUrl": "/saadi/boostan/bab3/sh21"
+    },
+    {
+      "Id": 10307,
+      "Title": " Бахши 22 - гуфтори андари самоъи аҳли дилу тақрири ҳақу ботили он",
+      "FullUrl": "/saadi/boostan/bab3/sh22"
+    },
+    {
+      "Id": 10308,
+      "Title": " Бахши 23 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab3/sh23"
+    },
+    {
+      "Id": 10309,
+      "Title": " Бахши 24 - ҳикояти парвонау сидқи муҳаббат ӯ",
+      "FullUrl": "/saadi/boostan/bab3/sh24"
+    },
+    {
+      "Id": 10310,
+      "Title": " Бахши 25 - мухотабаи шамъу парвона",
+      "FullUrl": "/saadi/boostan/bab3/sh25"
+    }
+  ]
+}

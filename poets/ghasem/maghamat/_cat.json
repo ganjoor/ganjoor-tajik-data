@@ -1,0 +1,75 @@
+{
+  "Id": 2608,
+  "PoetId": 129,
+  "ParentId": 2597,
+  "TajikTitle": " Мақомоти алъорФин",
+  "FullUrl": "/ghasem/maghamat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 108896,
+      "Title": " Бахши 1 - сад мақом дар истилоҳи сӯфия ё рисолаи адади мақомоти тамҳид",
+      "FullUrl": "/ghasem/maghamat/sh1"
+    },
+    {
+      "Id": 108897,
+      "Title": " Бахши 2 - хитоб",
+      "FullUrl": "/ghasem/maghamat/sh2"
+    },
+    {
+      "Id": 108898,
+      "Title": " Бахши 3 - адади мақомоти бтриқи иҷмол",
+      "FullUrl": "/ghasem/maghamat/sh3"
+    },
+    {
+      "Id": 108899,
+      "Title": " Бахши 4 - қисми бдоёт",
+      "FullUrl": "/ghasem/maghamat/sh4"
+    },
+    {
+      "Id": 108900,
+      "Title": " Бахши 5 - қисми абвоб",
+      "FullUrl": "/ghasem/maghamat/sh5"
+    },
+    {
+      "Id": 108901,
+      "Title": " Бахши 6 - қисми муомилот",
+      "FullUrl": "/ghasem/maghamat/sh6"
+    },
+    {
+      "Id": 108902,
+      "Title": " Бахши 7 - қисми ахлоқ",
+      "FullUrl": "/ghasem/maghamat/sh7"
+    },
+    {
+      "Id": 108903,
+      "Title": " Бахши 8 - қисми вусӯл",
+      "FullUrl": "/ghasem/maghamat/sh8"
+    },
+    {
+      "Id": 108904,
+      "Title": " Бахши 9 - қисми аўдит",
+      "FullUrl": "/ghasem/maghamat/sh9"
+    },
+    {
+      "Id": 108905,
+      "Title": " Бахши 10 - қисми аҳвол",
+      "FullUrl": "/ghasem/maghamat/sh10"
+    },
+    {
+      "Id": 108906,
+      "Title": " Бахши 11 - қисми вилоёт",
+      "FullUrl": "/ghasem/maghamat/sh11"
+    },
+    {
+      "Id": 108907,
+      "Title": " Бахши 12 - қисми ҳақоиқ",
+      "FullUrl": "/ghasem/maghamat/sh12"
+    },
+    {
+      "Id": 108908,
+      "Title": " Бахши 13 - қисми нҳоёт",
+      "FullUrl": "/ghasem/maghamat/sh13"
+    }
+  ]
+}

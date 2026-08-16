@@ -1,0 +1,60 @@
+{
+  "Id": 2244,
+  "PoetId": 86,
+  "ParentId": 2241,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/ghassab/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86072,
+      "Title": " Шумораи 1 - ғами танҳоӣ",
+      "FullUrl": "/ghassab/divan/tarkib/sh1"
+    },
+    {
+      "Id": 86073,
+      "Title": " Шумораи 2 - ҷавлони ҳасан",
+      "FullUrl": "/ghassab/divan/tarkib/sh2"
+    },
+    {
+      "Id": 86074,
+      "Title": " Шумораи 3 - тағофул",
+      "FullUrl": "/ghassab/divan/tarkib/sh3"
+    },
+    {
+      "Id": 86075,
+      "Title": " Шумораи 4 - шамъи шабистон",
+      "FullUrl": "/ghassab/divan/tarkib/sh4"
+    },
+    {
+      "Id": 86076,
+      "Title": " Шумораи 5 - оташи тавр",
+      "FullUrl": "/ghassab/divan/tarkib/sh5"
+    },
+    {
+      "Id": 86077,
+      "Title": " Шумораи 6 - кӯии вафо",
+      "FullUrl": "/ghassab/divan/tarkib/sh6"
+    },
+    {
+      "Id": 86078,
+      "Title": " Шумораи 7 - домони рақиб",
+      "FullUrl": "/ghassab/divan/tarkib/sh7"
+    },
+    {
+      "Id": 86079,
+      "Title": " Шумораи 8 - хиҷлати гуфтор",
+      "FullUrl": "/ghassab/divan/tarkib/sh8"
+    },
+    {
+      "Id": 86080,
+      "Title": " Шумораи 9 - файзи лаби кавсар",
+      "FullUrl": "/ghassab/divan/tarkib/sh9"
+    },
+    {
+      "Id": 86081,
+      "Title": " Шумораи 10",
+      "FullUrl": "/ghassab/divan/tarkib/sh10"
+    }
+  ]
+}

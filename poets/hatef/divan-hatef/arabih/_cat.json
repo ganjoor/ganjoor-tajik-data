@@ -1,0 +1,25 @@
+{
+  "Id": 303,
+  "PoetId": 25,
+  "ParentId": 295,
+  "TajikTitle": " Ашъори арабӣ",
+  "FullUrl": "/hatef/divan-hatef/arabih",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 20495,
+      "Title": " Шумораи 1",
+      "FullUrl": "/hatef/divan-hatef/arabih/sh1"
+    },
+    {
+      "Id": 20496,
+      "Title": " Шумораи 2",
+      "FullUrl": "/hatef/divan-hatef/arabih/sh2"
+    },
+    {
+      "Id": 20497,
+      "Title": " Шумораи 3 - фии мдиҳ алрасул слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/hatef/divan-hatef/arabih/sh3"
+    }
+  ]
+}

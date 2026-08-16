@@ -1,0 +1,19 @@
+{
+  "Id": 237,
+  "PoetId": 17,
+  "TajikTitle": " Масъӯди саъди салмон",
+  "FullUrl": "/masood",
+  "ChildCats": [
+    {
+      "Id": 238,
+      "Title": " Девони ашъор",
+      "FullUrl": "/masood/divan-masood"
+    },
+    {
+      "Id": 2160,
+      "Title": " тавсифот",
+      "FullUrl": "/masood/towsifat"
+    }
+  ],
+  "Poems": []
+}

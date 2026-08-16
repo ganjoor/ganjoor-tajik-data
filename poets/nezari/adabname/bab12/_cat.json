@@ -1,0 +1,25 @@
+{
+  "Id": 2910,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби давоздаҳум - дар тазаррӯъу хотамати китоб",
+  "FullUrl": "/nezari/adabname/bab12",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126533,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab12/sh1"
+    },
+    {
+      "Id": 126534,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab12/sh2"
+    },
+    {
+      "Id": 126535,
+      "Title": " Бахши 3 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab12/sh3"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 98,
+  "PoetId": 5,
+  "ParentId": 97,
+  "TajikTitle": " Девони шамс",
+  "FullUrl": "/moulavi/shams",
+  "ChildCats": [
+    {
+      "Id": 99,
+      "Title": " ғазалиёт",
+      "FullUrl": "/moulavi/shams/ghazalsh"
+    },
+    {
+      "Id": 100,
+      "Title": " мустадрикот",
+      "FullUrl": "/moulavi/shams/mostadrakat"
+    },
+    {
+      "Id": 101,
+      "Title": " тарҷеъот",
+      "FullUrl": "/moulavi/shams/tarjeeat"
+    },
+    {
+      "Id": 102,
+      "Title": " рубоиёт",
+      "FullUrl": "/moulavi/shams/robaeesh"
+    }
+  ],
+  "Poems": []
+}

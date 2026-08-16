@@ -1,0 +1,45 @@
+{
+  "Id": 2766,
+  "PoetId": 150,
+  "ParentId": 2759,
+  "TajikTitle": " Дубайтӣ ҳо",
+  "FullUrl": "/toghrol/divan/dobeyti",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 120011,
+      "Title": " Шумораи 1 - хонумҳои рӯс дар Бухоро",
+      "FullUrl": "/toghrol/divan/dobeyti/sh1"
+    },
+    {
+      "Id": 120012,
+      "Title": " Шумораи 2",
+      "FullUrl": "/toghrol/divan/dobeyti/sh2"
+    },
+    {
+      "Id": 120013,
+      "Title": " Шумораи 3 - ба гулшании Бухорое",
+      "FullUrl": "/toghrol/divan/dobeyti/sh3"
+    },
+    {
+      "Id": 120014,
+      "Title": " Шумораи 4 - нахустин мактаби нав",
+      "FullUrl": "/toghrol/divan/dobeyti/sh4"
+    },
+    {
+      "Id": 120015,
+      "Title": " Шумораи 5 - дар насиҳати босмаҳи чён",
+      "FullUrl": "/toghrol/divan/dobeyti/sh5"
+    },
+    {
+      "Id": 120016,
+      "Title": " Шумораи 6",
+      "FullUrl": "/toghrol/divan/dobeyti/sh6"
+    },
+    {
+      "Id": 120017,
+      "Title": " Шумораи 7",
+      "FullUrl": "/toghrol/divan/dobeyti/sh7"
+    }
+  ]
+}

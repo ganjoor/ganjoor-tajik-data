@@ -1,0 +1,35 @@
+{
+  "Id": 223,
+  "PoetId": 15,
+  "ParentId": 222,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/farrokhi/divanf",
+  "ChildCats": [
+    {
+      "Id": 226,
+      "Title": " тарҷеъот",
+      "FullUrl": "/farrokhi/divanf/tarjeeatf"
+    },
+    {
+      "Id": 227,
+      "Title": " рубоиёт",
+      "FullUrl": "/farrokhi/divanf/robaeef"
+    },
+    {
+      "Id": 1859,
+      "Title": " қасоид",
+      "FullUrl": "/farrokhi/divanf/ghasidefk"
+    },
+    {
+      "Id": 1860,
+      "Title": " Қатаъоту абёти бозмондаи қасоид",
+      "FullUrl": "/farrokhi/divanf/ghetefk"
+    },
+    {
+      "Id": 1869,
+      "Title": " Абёти пароканда",
+      "FullUrl": "/farrokhi/divanf/parakandefk"
+    }
+  ],
+  "Poems": []
+}

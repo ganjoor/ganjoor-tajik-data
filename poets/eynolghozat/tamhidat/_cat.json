@@ -1,0 +1,65 @@
+{
+  "Id": 2308,
+  "PoetId": 94,
+  "ParentId": 2307,
+  "TajikTitle": " тамҳидот",
+  "FullUrl": "/eynolghozat/tamhidat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 88466,
+      "Title": " Бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/eynolghozat/tamhidat/sh1"
+    },
+    {
+      "Id": 88467,
+      "Title": " Тамҳиди асли аввал - фарқи илми мктсб бо илми ладуннӣ",
+      "FullUrl": "/eynolghozat/tamhidat/sh2"
+    },
+    {
+      "Id": 88468,
+      "Title": " Тамҳиди асли сонӣ - шартҳои солик дар роҳи худо",
+      "FullUrl": "/eynolghozat/tamhidat/sh3"
+    },
+    {
+      "Id": 88469,
+      "Title": " Тамҳиди асли солис - одамиён бар се гӯнаи фитрати офарӣдаи шдҳ​онд",
+      "FullUrl": "/eynolghozat/tamhidat/sh4"
+    },
+    {
+      "Id": 88470,
+      "Title": " Тамҳиди асли робъ - худро бишнос то худоро бишносӣ",
+      "FullUrl": "/eynolghozat/tamhidat/sh5"
+    },
+    {
+      "Id": 88471,
+      "Title": " Тамҳиди асли хомс - шарҳи арқони панҷгонаи ислом",
+      "FullUrl": "/eynolghozat/tamhidat/sh6"
+    },
+    {
+      "Id": 88472,
+      "Title": " Тамҳиди асли содс - ҳақиқату ҳолоти ишқ",
+      "FullUrl": "/eynolghozat/tamhidat/sh7"
+    },
+    {
+      "Id": 88473,
+      "Title": " Тамҳиди асли собъ - ҳақиқати рӯҳу дил",
+      "FullUrl": "/eynolghozat/tamhidat/sh8"
+    },
+    {
+      "Id": 88474,
+      "Title": " Тамҳиди асли сомин - асрори қуръону ҳикмати хилқати инсон",
+      "FullUrl": "/eynolghozat/tamhidat/sh9"
+    },
+    {
+      "Id": 88475,
+      "Title": " Тамҳиди асли тосъ - баёни ҳақиқати имону куфр",
+      "FullUrl": "/eynolghozat/tamhidat/sh10"
+    },
+    {
+      "Id": 88476,
+      "Title": " Тамҳиди асли ъошр - аслу ҳақиқати осмону замини нури Муҳамади с ва Иблис омад",
+      "FullUrl": "/eynolghozat/tamhidat/sh11"
+    }
+  ]
+}

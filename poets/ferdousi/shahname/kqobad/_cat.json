@@ -1,0 +1,35 @@
+{
+  "Id": 45,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " киқбод",
+  "FullUrl": "/ferdousi/shahname/kqobad",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1425,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/kqobad/sh1"
+    },
+    {
+      "Id": 1426,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/kqobad/sh2"
+    },
+    {
+      "Id": 1427,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/kqobad/sh3"
+    },
+    {
+      "Id": 1428,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/kqobad/sh4"
+    },
+    {
+      "Id": 1429,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/kqobad/sh5"
+    }
+  ]
+}

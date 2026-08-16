@@ -1,0 +1,14 @@
+{
+  "Id": 2528,
+  "PoetId": 120,
+  "TajikTitle": " Салими теҳронӣ",
+  "FullUrl": "/salim",
+  "ChildCats": [
+    {
+      "Id": 2529,
+      "Title": " Девони ашъор",
+      "FullUrl": "/salim/divan"
+    }
+  ],
+  "Poems": []
+}

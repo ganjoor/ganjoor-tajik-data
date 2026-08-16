@@ -1,0 +1,65 @@
+{
+  "Id": 2275,
+  "PoetId": 88,
+  "ParentId": 2274,
+  "TajikTitle": " Орифи нома",
+  "FullUrl": "/iraj/masnavi/arefname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86420,
+      "Title": " Бахши 1",
+      "FullUrl": "/iraj/masnavi/arefname/sh1"
+    },
+    {
+      "Id": 86421,
+      "Title": " Бахши 2",
+      "FullUrl": "/iraj/masnavi/arefname/sh2"
+    },
+    {
+      "Id": 86422,
+      "Title": " Бахши 3",
+      "FullUrl": "/iraj/masnavi/arefname/sh3"
+    },
+    {
+      "Id": 86423,
+      "Title": " Бахши 4",
+      "FullUrl": "/iraj/masnavi/arefname/sh4"
+    },
+    {
+      "Id": 86424,
+      "Title": " Бахши 5",
+      "FullUrl": "/iraj/masnavi/arefname/sh5"
+    },
+    {
+      "Id": 86425,
+      "Title": " Бахши 6",
+      "FullUrl": "/iraj/masnavi/arefname/sh6"
+    },
+    {
+      "Id": 86426,
+      "Title": " Бахши 7",
+      "FullUrl": "/iraj/masnavi/arefname/sh7"
+    },
+    {
+      "Id": 86427,
+      "Title": " Бахши 8",
+      "FullUrl": "/iraj/masnavi/arefname/sh8"
+    },
+    {
+      "Id": 86428,
+      "Title": " Бахши 9",
+      "FullUrl": "/iraj/masnavi/arefname/sh9"
+    },
+    {
+      "Id": 86429,
+      "Title": " Бахши 10",
+      "FullUrl": "/iraj/masnavi/arefname/sh10"
+    },
+    {
+      "Id": 86430,
+      "Title": " Бахши 11",
+      "FullUrl": "/iraj/masnavi/arefname/sh11"
+    }
+  ]
+}

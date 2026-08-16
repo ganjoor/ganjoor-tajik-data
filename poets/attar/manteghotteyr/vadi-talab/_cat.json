@@ -1,0 +1,50 @@
+{
+  "Id": 178,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Баёни водии талаб",
+  "FullUrl": "/attar/manteghotteyr/vadi-talab",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12003,
+      "Title": " Баёни водии талаб",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh1"
+    },
+    {
+      "Id": 12004,
+      "Title": " Ҳикояти саҷда накардани Иблис бар одам",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh2"
+    },
+    {
+      "Id": 12005,
+      "Title": " Ҳикояти шблӣ ки гоҳи мурдани зуннори баста буд",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh3"
+    },
+    {
+      "Id": 12006,
+      "Title": " Ҳикояти маҷнӯн ки хок май бехат то Лайлиро биёбад",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh4"
+    },
+    {
+      "Id": 12007,
+      "Title": " Гуфтори Юсуфи Ҳамадон дарбора сабр",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh5"
+    },
+    {
+      "Id": 12008,
+      "Title": " Гуфтугӯии шайхи Абӯсаиди мҳнаҳ бо перии равшани замир дарбора сабр",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh6"
+    },
+    {
+      "Id": 12009,
+      "Title": " Ҳикояти Маҳмӯду мардии хоки без",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh7"
+    },
+    {
+      "Id": 12010,
+      "Title": " Ҳикояти мардӣ ки гушоиш мехосту ҷавоби робиъа ба ӯ",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab/sh8"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 2416,
+  "PoetId": 104,
+  "ParentId": 2412,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/khaled/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92257,
+      "Title": " муноҷот",
+      "FullUrl": "/khaled/masnavi/sh1"
+    },
+    {
+      "Id": 92258,
+      "Title": " Дар ситоиши сарвари коиноти расӯли акрами ﷺ",
+      "FullUrl": "/khaled/masnavi/sh2"
+    },
+    {
+      "Id": 92259,
+      "Title": " Марсия эй дар сӯги абдукарими брзнҷӣ",
+      "FullUrl": "/khaled/masnavi/sh3"
+    },
+    {
+      "Id": 92260,
+      "Title": " Дар васфи расӯли акрами ﷺ",
+      "FullUrl": "/khaled/masnavi/sh4"
+    }
+  ]
+}

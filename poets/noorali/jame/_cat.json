@@ -1,0 +1,85 @@
+{
+  "Id": 3157,
+  "PoetId": 191,
+  "ParentId": 3151,
+  "TajikTitle": " Ҷомеъи алосрор",
+  "FullUrl": "/noorali/jame",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 140539,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/noorali/jame/sh1"
+    },
+    {
+      "Id": 140540,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh2"
+    },
+    {
+      "Id": 140541,
+      "Title": " Бахши 3 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh3"
+    },
+    {
+      "Id": 140542,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh4"
+    },
+    {
+      "Id": 140543,
+      "Title": " Бахши 5 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh5"
+    },
+    {
+      "Id": 140544,
+      "Title": " Бахши 6 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh6"
+    },
+    {
+      "Id": 140545,
+      "Title": " Бахши 7 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh7"
+    },
+    {
+      "Id": 140546,
+      "Title": " Бахши 8 - ҳикоят дар Фўоӣди хомӯшӣ",
+      "FullUrl": "/noorali/jame/sh8"
+    },
+    {
+      "Id": 140547,
+      "Title": " Бахши 9 - ҳикоят дар Фўоӣди сухан",
+      "FullUrl": "/noorali/jame/sh9"
+    },
+    {
+      "Id": 140548,
+      "Title": " Бахши 10 - ҳикояти мармуза",
+      "FullUrl": "/noorali/jame/sh10"
+    },
+    {
+      "Id": 140549,
+      "Title": " Бахши 11 - ҳикоят дар фазилати қаноат",
+      "FullUrl": "/noorali/jame/sh11"
+    },
+    {
+      "Id": 140550,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh12"
+    },
+    {
+      "Id": 140551,
+      "Title": " Бахши 13 - ҳикоят дар нўоснҷии адолат",
+      "FullUrl": "/noorali/jame/sh13"
+    },
+    {
+      "Id": 140552,
+      "Title": " Бахши 14 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh14"
+    },
+    {
+      "Id": 140553,
+      "Title": " Бахши 15 - ҳикоят",
+      "FullUrl": "/noorali/jame/sh15"
+    }
+  ]
+}

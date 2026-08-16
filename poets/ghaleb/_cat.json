@@ -1,0 +1,14 @@
+{
+  "Id": 2570,
+  "PoetId": 123,
+  "TajikTitle": " Ғолиби Деҳлавӣ",
+  "FullUrl": "/ghaleb",
+  "ChildCats": [
+    {
+      "Id": 2571,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ghaleb/divan"
+    }
+  ],
+  "Poems": []
+}

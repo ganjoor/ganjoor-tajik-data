@@ -1,0 +1,30 @@
+{
+  "Id": 2863,
+  "PoetId": 161,
+  "ParentId": 2862,
+  "TajikTitle": " Ахлоқи носирӣ",
+  "FullUrl": "/khajenasir/akhlagh",
+  "ChildCats": [
+    {
+      "Id": 2864,
+      "Title": " муқаддама",
+      "FullUrl": "/khajenasir/akhlagh/dibache"
+    },
+    {
+      "Id": 2865,
+      "Title": " Мақолати аввал дар таҳзиби ахлоқ",
+      "FullUrl": "/khajenasir/akhlagh/m1"
+    },
+    {
+      "Id": 2868,
+      "Title": " Мақолати дувум дар тадбири манозил",
+      "FullUrl": "/khajenasir/akhlagh/m2"
+    },
+    {
+      "Id": 2869,
+      "Title": " Мақолати сим дар сиёсати мдн",
+      "FullUrl": "/khajenasir/akhlagh/m3"
+    }
+  ],
+  "Poems": []
+}

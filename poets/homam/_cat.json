@@ -1,0 +1,29 @@
+{
+  "Id": 2114,
+  "PoetId": 75,
+  "TajikTitle": " Ҳамам табризӣ",
+  "FullUrl": "/homam",
+  "ChildCats": [
+    {
+      "Id": 2115,
+      "Title": " ғазалиёт",
+      "FullUrl": "/homam/ghazalho"
+    },
+    {
+      "Id": 2116,
+      "Title": " рубоиёт",
+      "FullUrl": "/homam/robaeeho"
+    },
+    {
+      "Id": 2117,
+      "Title": " муфрадот",
+      "FullUrl": "/homam/mofradatho"
+    },
+    {
+      "Id": 2118,
+      "Title": " маснавӣот",
+      "FullUrl": "/homam/masnaviatho"
+    }
+  ],
+  "Poems": []
+}

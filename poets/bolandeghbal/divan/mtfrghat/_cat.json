@@ -1,0 +1,50 @@
+{
+  "Id": 3005,
+  "PoetId": 173,
+  "ParentId": 2993,
+  "TajikTitle": " мутафарриқот",
+  "FullUrl": "/bolandeghbal/divan/mtfrghat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131701,
+      "Title": " Шумораи 1 - дар марсия бар шаҳидони Карбало",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh1"
+    },
+    {
+      "Id": 131702,
+      "Title": " Шумораи 2 - видоъи шоҳи шаҳид бо аҳли ҳарам",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh2"
+    },
+    {
+      "Id": 131703,
+      "Title": " Шумораи 3",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh3"
+    },
+    {
+      "Id": 131704,
+      "Title": " Шумораи 4",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh4"
+    },
+    {
+      "Id": 131705,
+      "Title": " Шумораи 5",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh5"
+    },
+    {
+      "Id": 131706,
+      "Title": " Шумораи 6",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh6"
+    },
+    {
+      "Id": 131707,
+      "Title": " Шумораи 7",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh7"
+    },
+    {
+      "Id": 140648,
+      "Title": " Шумораи 8",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat/sh8"
+    }
+  ]
+}

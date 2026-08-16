@@ -1,0 +1,30 @@
+{
+  "Id": 2250,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " Мадоеҳу мросии Фотимаи алзҳроءи саломи аллоҳи алайҳо",
+  "FullUrl": "/moftagher/divan/madayeh/b3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86098,
+      "Title": " Шумораи 1 - фии влодаҳи алсдиқаҳи саломи аллоҳи алайҳо",
+      "FullUrl": "/moftagher/divan/madayeh/b3/sh1"
+    },
+    {
+      "Id": 86099,
+      "Title": " Шумораи 2 - фии мадҳи саййидаи алнсоءи саломи аллоҳи алайҳо",
+      "FullUrl": "/moftagher/divan/madayeh/b3/sh2"
+    },
+    {
+      "Id": 86100,
+      "Title": " Шумораи 3 - фии рсоءи алсдиқаҳи алтоҳраҳи саломи аллоҳи алайҳо",
+      "FullUrl": "/moftagher/divan/madayeh/b3/sh3"
+    },
+    {
+      "Id": 86101,
+      "Title": " Шумораи 4 - фии рсоءи алсдиқаҳи алтоҳраҳи саломи аллоҳи алайҳо",
+      "FullUrl": "/moftagher/divan/madayeh/b3/sh4"
+    }
+  ]
+}

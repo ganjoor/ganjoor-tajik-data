@@ -1,0 +1,54 @@
+{
+  "Id": 2088,
+  "PoetId": 72,
+  "TajikTitle": " Хоҷаи Абдуллоҳи Ансорӣ",
+  "FullUrl": "/abdullah",
+  "ChildCats": [
+    {
+      "Id": 2089,
+      "Title": " Муноҷоти нома",
+      "FullUrl": "/abdullah/monajat"
+    },
+    {
+      "Id": 2328,
+      "Title": " Табақоти алсўФиаҳ - амолии пери Ҳирот",
+      "FullUrl": "/abdullah/tabaghat"
+    },
+    {
+      "Id": 2329,
+      "Title": " Сад майдон",
+      "FullUrl": "/abdullah/100meydan"
+    },
+    {
+      "Id": 3185,
+      "Title": " Рубоиёти шайхи Ансорӣ ( нақл аз кашфи алосрору анўоролтҳқиқ )",
+      "FullUrl": "/abdullah/robaee"
+    },
+    {
+      "Id": 3186,
+      "Title": " мавоъиз",
+      "FullUrl": "/abdullah/mavaez"
+    },
+    {
+      "Id": 3187,
+      "Title": " мухотабот",
+      "FullUrl": "/abdullah/mokha"
+    },
+    {
+      "Id": 3188,
+      "Title": " Суханони пери тариқат",
+      "FullUrl": "/abdullah/sokhanan"
+    },
+    {
+      "Id": 3189,
+      "Title": " мақомот",
+      "FullUrl": "/abdullah/maghamat"
+    },
+    {
+      "Id": 3190,
+      "Title": " Муноҷоти пери ансор",
+      "FullUrl": "/abdullah/ansar"
+    }
+  ],
+  "Poems": []
+}

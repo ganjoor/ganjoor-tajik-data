@@ -1,0 +1,185 @@
+{
+  "Id": 2301,
+  "PoetId": 92,
+  "ParentId": 2300,
+  "TajikTitle": " Кӯруши нома",
+  "FullUrl": "/afsar/kooroshname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 87918,
+      "Title": " Бахши 1 - пеши гуфтор",
+      "FullUrl": "/afsar/kooroshname/sh1"
+    },
+    {
+      "Id": 87919,
+      "Title": " Бахши 2 - подшоҳии диўкси нахустин шоҳи Мод",
+      "FullUrl": "/afsar/kooroshname/sh2"
+    },
+    {
+      "Id": 87920,
+      "Title": " Бахши 3 - васияти диўкс ба фарзанди худ",
+      "FullUrl": "/afsar/kooroshname/sh3"
+    },
+    {
+      "Id": 87921,
+      "Title": " Бахши 4 - бар тахти нишастани фараи Фртиш",
+      "FullUrl": "/afsar/kooroshname/sh4"
+    },
+    {
+      "Id": 87922,
+      "Title": " Бахши 5 - ҷанги фараи Фртиш бобанӣ боли шоҳи Ошӯр",
+      "FullUrl": "/afsar/kooroshname/sh5"
+    },
+    {
+      "Id": 87923,
+      "Title": " Бахши 6 - ху нахоҳӣ ҳўи хаштар аз подшоҳи Ошӯр",
+      "FullUrl": "/afsar/kooroshname/sh6"
+    },
+    {
+      "Id": 87924,
+      "Title": " Бахши 7 - оташ задани писар банӣ поли брхўду хонивода аш",
+      "FullUrl": "/afsar/kooroshname/sh7"
+    },
+    {
+      "Id": 87925,
+      "Title": " Бахши 8 - сулҳи шоҳи Моди валидии пас аз шаш сол",
+      "FullUrl": "/afsar/kooroshname/sh8"
+    },
+    {
+      "Id": 87926,
+      "Title": " Бахши 9 - бар тахт нишастан озед ҳоки подшоҳи Мод",
+      "FullUrl": "/afsar/kooroshname/sh9"
+    },
+    {
+      "Id": 87927,
+      "Title": " Бахши 10 - хоб дидани ожиди ҳоку таъбири он",
+      "FullUrl": "/afsar/kooroshname/sh10"
+    },
+    {
+      "Id": 87928,
+      "Title": " Бахши 11 - бадунё омадани Кӯруш",
+      "FullUrl": "/afsar/kooroshname/sh11"
+    },
+    {
+      "Id": 87929,
+      "Title": " Бахши 12 - бар тахти нишастани Кӯруш дар порс",
+      "FullUrl": "/afsar/kooroshname/sh12"
+    },
+    {
+      "Id": 87930,
+      "Title": " Бахши 13 - фатҳи Мод",
+      "FullUrl": "/afsar/kooroshname/sh13"
+    },
+    {
+      "Id": 87931,
+      "Title": " Бахши 14 - сари кӯбии сакоҳо",
+      "FullUrl": "/afsar/kooroshname/sh14"
+    },
+    {
+      "Id": 87932,
+      "Title": " Бахши 15 - фатҳи лейдӣ",
+      "FullUrl": "/afsar/kooroshname/sh15"
+    },
+    {
+      "Id": 87933,
+      "Title": " Бахши 16 - фатҳи Бобул",
+      "FullUrl": "/afsar/kooroshname/sh16"
+    },
+    {
+      "Id": 87934,
+      "Title": " Бахши 17 - озоди сохтани асирони яҳуд",
+      "FullUrl": "/afsar/kooroshname/sh17"
+    },
+    {
+      "Id": 87935,
+      "Title": " Бахши 18 - кушта шудани Кӯруш дар масажат",
+      "FullUrl": "/afsar/kooroshname/sh18"
+    },
+    {
+      "Id": 87936,
+      "Title": " Бахши 19 - бар тахти нишастани комбўҷиаҳи писари Кӯруш",
+      "FullUrl": "/afsar/kooroshname/sh19"
+    },
+    {
+      "Id": 87937,
+      "Title": " Бахши 20 - гашта шудани бардё и бадасти бародари худ комбўҷиаҳ",
+      "FullUrl": "/afsar/kooroshname/sh20"
+    },
+    {
+      "Id": 87938,
+      "Title": " Бахши 21 - фатҳи Миср",
+      "FullUrl": "/afsar/kooroshname/sh21"
+    },
+    {
+      "Id": 87939,
+      "Title": " Бахши 22 - урдӯи кашӣ ба ҷануби Миср",
+      "FullUrl": "/afsar/kooroshname/sh22"
+    },
+    {
+      "Id": 87940,
+      "Title": " Бахши 23 - худ кашии комбўҷиаҳ",
+      "FullUrl": "/afsar/kooroshname/sh23"
+    },
+    {
+      "Id": 87941,
+      "Title": " Бахши 24 - подшоҳии Дориюши кабӣр",
+      "FullUrl": "/afsar/kooroshname/sh24"
+    },
+    {
+      "Id": 87942,
+      "Title": " Бахши 25 - сари кӯбии шӯриш дар Миср",
+      "FullUrl": "/afsar/kooroshname/sh25"
+    },
+    {
+      "Id": 87943,
+      "Title": " Бахши 26 - кандан туръаи бФрмони Дориюш",
+      "FullUrl": "/afsar/kooroshname/sh26"
+    },
+    {
+      "Id": 87944,
+      "Title": " Бахши 27 - сари кӯбии сакоҳо",
+      "FullUrl": "/afsar/kooroshname/sh27"
+    },
+    {
+      "Id": 87945,
+      "Title": " Бахши 28 - фатҳи трокиаҳ",
+      "FullUrl": "/afsar/kooroshname/sh28"
+    },
+    {
+      "Id": 87946,
+      "Title": " Бахши 29 - урдӯи кашии бмқдўниаҳу Юнон",
+      "FullUrl": "/afsar/kooroshname/sh29"
+    },
+    {
+      "Id": 87947,
+      "Title": " Бахши 30 - ошиқ шудани духтари Дориюш бар мрдўниаҳ , сардори ҷавони Эронӣ",
+      "FullUrl": "/afsar/kooroshname/sh30"
+    },
+    {
+      "Id": 87948,
+      "Title": " Бахши 31 - суханони Дориюши бузург",
+      "FullUrl": "/afsar/kooroshname/sh31"
+    },
+    {
+      "Id": 87949,
+      "Title": " Бахши 32 - урдӯи кашии Дориюш ба Ҳиндӯстон",
+      "FullUrl": "/afsar/kooroshname/sh32"
+    },
+    {
+      "Id": 87950,
+      "Title": " Бахши 33 - бадунё омадани хашоёршо",
+      "FullUrl": "/afsar/kooroshname/sh33"
+    },
+    {
+      "Id": 87951,
+      "Title": " Бахши 34 - таҳсили иҷозаи хашоёр аз падараш барои рафтан ба шикор",
+      "FullUrl": "/afsar/kooroshname/sh34"
+    },
+    {
+      "Id": 87952,
+      "Title": " Бахши 35 - васияти Дориюш ба фарзанди худ ва бар тахти нишастани хашоёршо",
+      "FullUrl": "/afsar/kooroshname/sh35"
+    }
+  ]
+}

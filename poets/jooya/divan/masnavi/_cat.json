@@ -1,0 +1,60 @@
+{
+  "Id": 2540,
+  "PoetId": 121,
+  "ParentId": 2536,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/jooya/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 103041,
+      "Title": " Шумораи 1",
+      "FullUrl": "/jooya/divan/masnavi/sh1"
+    },
+    {
+      "Id": 103042,
+      "Title": " Шумораи 2",
+      "FullUrl": "/jooya/divan/masnavi/sh2"
+    },
+    {
+      "Id": 103043,
+      "Title": " Шумораи 3",
+      "FullUrl": "/jooya/divan/masnavi/sh3"
+    },
+    {
+      "Id": 103044,
+      "Title": " Шумораи 4 - тарҷумаи ҳадисӣ ки фозили маноқиби алсодот аз тафсири ҳиндӣ дар китоби ояи алсъдоءи бухорӣ нақл кардааст : ‏",
+      "FullUrl": "/jooya/divan/masnavi/sh4"
+    },
+    {
+      "Id": 103045,
+      "Title": " Шумораи 5 - ҳикояти ҳотаму саховат ӯ",
+      "FullUrl": "/jooya/divan/masnavi/sh5"
+    },
+    {
+      "Id": 103046,
+      "Title": " Шумораи 6 - бо дили пурхӯну лаби узрхоҳ",
+      "FullUrl": "/jooya/divan/masnavi/sh6"
+    },
+    {
+      "Id": 103047,
+      "Title": " Шумораи 7 - маснавӣ дар таърифи чироғон рӯй дил",
+      "FullUrl": "/jooya/divan/masnavi/sh7"
+    },
+    {
+      "Id": 103048,
+      "Title": " Шумораи 8 - маснавии тавсифи кӯҳи пери пнчолу сахтии роҳу таърифи Кашмӣри минӯи назар",
+      "FullUrl": "/jooya/divan/masnavi/sh8"
+    },
+    {
+      "Id": 103049,
+      "Title": " Шумораи 9 - маснавӣ дар таърифи Баҳодури шоҳу таърих",
+      "FullUrl": "/jooya/divan/masnavi/sh9"
+    },
+    {
+      "Id": 103050,
+      "Title": " Шумораи 10 - дар таърифи асб",
+      "FullUrl": "/jooya/divan/masnavi/sh10"
+    }
+  ]
+}

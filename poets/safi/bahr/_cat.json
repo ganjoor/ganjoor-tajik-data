@@ -1,0 +1,2620 @@
+{
+  "Id": 3132,
+  "PoetId": 187,
+  "ParentId": 3124,
+  "TajikTitle": " бҳролҳқоиқ",
+  "FullUrl": "/safi/bahr",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 138847,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/safi/bahr/sh1"
+    },
+    {
+      "Id": 138848,
+      "Title": " Бахши 2 - боби алолФ",
+      "FullUrl": "/safi/bahr/sh2"
+    },
+    {
+      "Id": 138849,
+      "Title": " Бахши 3 - баёни алотҳод",
+      "FullUrl": "/safi/bahr/sh3"
+    },
+    {
+      "Id": 138850,
+      "Title": " Бахши 4 - алотсол",
+      "FullUrl": "/safi/bahr/sh4"
+    },
+    {
+      "Id": 138851,
+      "Title": " Бахши 5 - алоҳд",
+      "FullUrl": "/safi/bahr/sh5"
+    },
+    {
+      "Id": 138852,
+      "Title": " Бахши 6 - алоҳдиаҳ",
+      "FullUrl": "/safi/bahr/sh6"
+    },
+    {
+      "Id": 138853,
+      "Title": " Бахши 7 - аҳдиаҳи алҷмъ",
+      "FullUrl": "/safi/bahr/sh7"
+    },
+    {
+      "Id": 138854,
+      "Title": " Бахши 8 - аҳсоءи алосмоء",
+      "FullUrl": "/safi/bahr/sh8"
+    },
+    {
+      "Id": 138855,
+      "Title": " Бахши 9 - алаҳвол",
+      "FullUrl": "/safi/bahr/sh9"
+    },
+    {
+      "Id": 138856,
+      "Title": " Бахши 10 - алоҳсон",
+      "FullUrl": "/safi/bahr/sh10"
+    },
+    {
+      "Id": 138857,
+      "Title": " Бахши 11 - алородаҳ",
+      "FullUrl": "/safi/bahr/sh11"
+    },
+    {
+      "Id": 138858,
+      "Title": " Бахши 12 - ароӣки алтўҳид",
+      "FullUrl": "/safi/bahr/sh12"
+    },
+    {
+      "Id": 138859,
+      "Title": " Бахши 13 - алосм",
+      "FullUrl": "/safi/bahr/sh13"
+    },
+    {
+      "Id": 138860,
+      "Title": " Бахши 14 - алосмоءи алзотиаҳ",
+      "FullUrl": "/safi/bahr/sh14"
+    },
+    {
+      "Id": 138861,
+      "Title": " Бахши 15 - алосми алаъзам",
+      "FullUrl": "/safi/bahr/sh15"
+    },
+    {
+      "Id": 138862,
+      "Title": " Бахши 16 - алостлом",
+      "FullUrl": "/safi/bahr/sh16"
+    },
+    {
+      "Id": 138863,
+      "Title": " Бахши 17 - алоъроФ",
+      "FullUrl": "/safi/bahr/sh17"
+    },
+    {
+      "Id": 138864,
+      "Title": " Бахши 18 - алоъёни алсобтаҳ",
+      "FullUrl": "/safi/bahr/sh18"
+    },
+    {
+      "Id": 138865,
+      "Title": " Бахши 19 - алоФқи улмубини волоФқи алоълӣ",
+      "FullUrl": "/safi/bahr/sh19"
+    },
+    {
+      "Id": 138866,
+      "Title": " Бахши 20 - алоФроду аломинон",
+      "FullUrl": "/safi/bahr/sh20"
+    },
+    {
+      "Id": 138867,
+      "Title": " Бахши 21 - аломомон",
+      "FullUrl": "/safi/bahr/sh21"
+    },
+    {
+      "Id": 138868,
+      "Title": " Бахши 22 -ам алкитоб",
+      "FullUrl": "/safi/bahr/sh22"
+    },
+    {
+      "Id": 138869,
+      "Title": " Бахши 23 - алони алдоӣм",
+      "FullUrl": "/safi/bahr/sh23"
+    },
+    {
+      "Id": 138870,
+      "Title": " Бахши 24 - алононит",
+      "FullUrl": "/safi/bahr/sh24"
+    },
+    {
+      "Id": 138871,
+      "Title": " Бахши 25 - алонят",
+      "FullUrl": "/safi/bahr/sh25"
+    },
+    {
+      "Id": 138872,
+      "Title": " Бахши 26 - алонзъоҷ",
+      "FullUrl": "/safi/bahr/sh26"
+    },
+    {
+      "Id": 138873,
+      "Title": " Бахши 27 - ансдоъи алҷмъ",
+      "FullUrl": "/safi/bahr/sh27"
+    },
+    {
+      "Id": 138874,
+      "Title": " Бахши 28 - алоўтод",
+      "FullUrl": "/safi/bahr/sh28"
+    },
+    {
+      "Id": 138875,
+      "Title": " Бахши 29 - боби албоء",
+      "FullUrl": "/safi/bahr/sh29"
+    },
+    {
+      "Id": 138876,
+      "Title": " Бахши 30 - боби алобўоб",
+      "FullUrl": "/safi/bahr/sh30"
+    },
+    {
+      "Id": 138877,
+      "Title": " Бахши 31 - алборқаҳ",
+      "FullUrl": "/safi/bahr/sh31"
+    },
+    {
+      "Id": 138878,
+      "Title": " Бахши 32 - алботл",
+      "FullUrl": "/safi/bahr/sh32"
+    },
+    {
+      "Id": 138879,
+      "Title": " Бахши 33 - албдлоء",
+      "FullUrl": "/safi/bahr/sh33"
+    },
+    {
+      "Id": 138880,
+      "Title": " Бахши 34 - албднаҳ",
+      "FullUrl": "/safi/bahr/sh34"
+    },
+    {
+      "Id": 138881,
+      "Title": " Бахши 35 - албрқ",
+      "FullUrl": "/safi/bahr/sh35"
+    },
+    {
+      "Id": 138882,
+      "Title": " Бахши 36 - албрзх",
+      "FullUrl": "/safi/bahr/sh36"
+    },
+    {
+      "Id": 138883,
+      "Title": " Бахши 37 - албрзҳи алҷомъ",
+      "FullUrl": "/safi/bahr/sh37"
+    },
+    {
+      "Id": 138884,
+      "Title": " Бахши 38 - албст",
+      "FullUrl": "/safi/bahr/sh38"
+    },
+    {
+      "Id": 138885,
+      "Title": " Бахши 39 - албсираҳ",
+      "FullUrl": "/safi/bahr/sh39"
+    },
+    {
+      "Id": 138886,
+      "Title": " Бахши 40 - албқраҳ",
+      "FullUrl": "/safi/bahr/sh40"
+    },
+    {
+      "Id": 138887,
+      "Title": " Бахши 41 - албўодр",
+      "FullUrl": "/safi/bahr/sh41"
+    },
+    {
+      "Id": 138888,
+      "Title": " Бахши 42 - байти алҳкмаҳ",
+      "FullUrl": "/safi/bahr/sh42"
+    },
+    {
+      "Id": 138889,
+      "Title": " Бахши 43 - байти алмуқаддас",
+      "FullUrl": "/safi/bahr/sh43"
+    },
+    {
+      "Id": 138890,
+      "Title": " Бахши 44 - байти алмҳрм",
+      "FullUrl": "/safi/bahr/sh44"
+    },
+    {
+      "Id": 138891,
+      "Title": " Бахши 45 - байти алъзаҳ",
+      "FullUrl": "/safi/bahr/sh45"
+    },
+    {
+      "Id": 138892,
+      "Title": " Бахши 46 - боби алтоء",
+      "FullUrl": "/safi/bahr/sh46"
+    },
+    {
+      "Id": 138893,
+      "Title": " Бахши 47 - алтонис",
+      "FullUrl": "/safi/bahr/sh47"
+    },
+    {
+      "Id": 138894,
+      "Title": " Бахши 48 - алтҷлӣ",
+      "FullUrl": "/safi/bahr/sh48"
+    },
+    {
+      "Id": 138895,
+      "Title": " Бахши 49 - алтҷлии алшҳўдӣ",
+      "FullUrl": "/safi/bahr/sh49"
+    },
+    {
+      "Id": 138896,
+      "Title": " Бахши 50 - алтҳқиқ",
+      "FullUrl": "/safi/bahr/sh50"
+    },
+    {
+      "Id": 138897,
+      "Title": " Бахши 51 - алтсўФ",
+      "FullUrl": "/safi/bahr/sh51"
+    },
+    {
+      "Id": 138898,
+      "Title": " Бахши 52 - алтлўин",
+      "FullUrl": "/safi/bahr/sh52"
+    },
+    {
+      "Id": 138899,
+      "Title": " Бахши 53 - боби алсоء",
+      "FullUrl": "/safi/bahr/sh53"
+    },
+    {
+      "Id": 138900,
+      "Title": " Бахши 54 - алсқаҳ",
+      "FullUrl": "/safi/bahr/sh54"
+    },
+    {
+      "Id": 138901,
+      "Title": " Бахши 55 - боби алҷими алҷзбаҳ",
+      "FullUrl": "/safi/bahr/sh55"
+    },
+    {
+      "Id": 138902,
+      "Title": " Бахши 56 - алҷрс",
+      "FullUrl": "/safi/bahr/sh56"
+    },
+    {
+      "Id": 138903,
+      "Title": " Бахши 57 - алҷсд",
+      "FullUrl": "/safi/bahr/sh57"
+    },
+    {
+      "Id": 138904,
+      "Title": " Бахши 58 - алҷлоء",
+      "FullUrl": "/safi/bahr/sh58"
+    },
+    {
+      "Id": 138905,
+      "Title": " Бахши 59 - алҷлол",
+      "FullUrl": "/safi/bahr/sh59"
+    },
+    {
+      "Id": 138906,
+      "Title": " Бахши 60 - алҷмол",
+      "FullUrl": "/safi/bahr/sh60"
+    },
+    {
+      "Id": 138907,
+      "Title": " Бахши 61 - алҷмъиаҳ",
+      "FullUrl": "/safi/bahr/sh61"
+    },
+    {
+      "Id": 138908,
+      "Title": " Бахши 62 - алҷмъ",
+      "FullUrl": "/safi/bahr/sh62"
+    },
+    {
+      "Id": 138909,
+      "Title": " Бахши 63 - ҷамъи алҷмъ",
+      "FullUrl": "/safi/bahr/sh63"
+    },
+    {
+      "Id": 138910,
+      "Title": " Бахши 64 - ҷинаи алоФъол",
+      "FullUrl": "/safi/bahr/sh64"
+    },
+    {
+      "Id": 138911,
+      "Title": " Бахши 65 - ҷинаи алўросаҳ",
+      "FullUrl": "/safi/bahr/sh65"
+    },
+    {
+      "Id": 138912,
+      "Title": " Бахши 66 - ҷинаи алсФот",
+      "FullUrl": "/safi/bahr/sh66"
+    },
+    {
+      "Id": 138913,
+      "Title": " Бахши 67 - ҷинаи алзот",
+      "FullUrl": "/safi/bahr/sh67"
+    },
+    {
+      "Id": 138914,
+      "Title": " Бахши 68 - алҷноӣб",
+      "FullUrl": "/safi/bahr/sh68"
+    },
+    {
+      "Id": 138915,
+      "Title": " Бахши 69 - ҷҳтои алзиқи волсъаҳ",
+      "FullUrl": "/safi/bahr/sh69"
+    },
+    {
+      "Id": 138916,
+      "Title": " Бахши 70 - ҷҳтоолтлб",
+      "FullUrl": "/safi/bahr/sh70"
+    },
+    {
+      "Id": 138917,
+      "Title": " Бахши 71 - ҷавоҳири олълуму алонбоءу алмаъориф",
+      "FullUrl": "/safi/bahr/sh71"
+    },
+    {
+      "Id": 138918,
+      "Title": " Бахши 72 - боби алҳоءи улҳол",
+      "FullUrl": "/safi/bahr/sh72"
+    },
+    {
+      "Id": 138919,
+      "Title": " Бахши 73 - ҳаҷа алҳақ",
+      "FullUrl": "/safi/bahr/sh73"
+    },
+    {
+      "Id": 138920,
+      "Title": " Бахши 74 - алҳҷоб",
+      "FullUrl": "/safi/bahr/sh74"
+    },
+    {
+      "Id": 138921,
+      "Title": " Бахши 75 - алҳрўФ",
+      "FullUrl": "/safi/bahr/sh75"
+    },
+    {
+      "Id": 138922,
+      "Title": " Бахши 76 - алҳриаҳ",
+      "FullUrl": "/safi/bahr/sh76"
+    },
+    {
+      "Id": 138923,
+      "Title": " Бахши 77 - алҳрқ",
+      "FullUrl": "/safi/bahr/sh77"
+    },
+    {
+      "Id": 138924,
+      "Title": " Бахши 78 - ҳифзи алъҳд",
+      "FullUrl": "/safi/bahr/sh78"
+    },
+    {
+      "Id": 138925,
+      "Title": " Бахши 79 - ҳифзи аҳди алрбўбиаҳу алъбўдиаҳ",
+      "FullUrl": "/safi/bahr/sh79"
+    },
+    {
+      "Id": 138926,
+      "Title": " Бахши 80 - ҳқиқаҳи алҳқоиқ",
+      "FullUrl": "/safi/bahr/sh80"
+    },
+    {
+      "Id": 138927,
+      "Title": " Бахши 81 - ҳқиқаҳи алмҳдиаҳ",
+      "FullUrl": "/safi/bahr/sh81"
+    },
+    {
+      "Id": 138928,
+      "Title": " Бахши 82 - ҳақоиқи алосмоء",
+      "FullUrl": "/safi/bahr/sh82"
+    },
+    {
+      "Id": 138929,
+      "Title": " Бахши 83 - ҳақи алиқин",
+      "FullUrl": "/safi/bahr/sh83"
+    },
+    {
+      "Id": 138930,
+      "Title": " Бахши 84 - алҳкмаҳ",
+      "FullUrl": "/safi/bahr/sh84"
+    },
+    {
+      "Id": 138931,
+      "Title": " Бахши 85 - боби алхоءи алхотр",
+      "FullUrl": "/safi/bahr/sh85"
+    },
+    {
+      "Id": 138932,
+      "Title": " Бахши 86 - алхотм",
+      "FullUrl": "/safi/bahr/sh86"
+    },
+    {
+      "Id": 138933,
+      "Title": " Бахши 87 - алхрқаҳ",
+      "FullUrl": "/safi/bahr/sh87"
+    },
+    {
+      "Id": 138934,
+      "Title": " Бахши 88 - алхзр",
+      "FullUrl": "/safi/bahr/sh88"
+    },
+    {
+      "Id": 138935,
+      "Title": " Бахши 89 - алхтраҳ",
+      "FullUrl": "/safi/bahr/sh89"
+    },
+    {
+      "Id": 138936,
+      "Title": " Бахши 90 - алхлаҳ",
+      "FullUrl": "/safi/bahr/sh90"
+    },
+    {
+      "Id": 138937,
+      "Title": " Бахши 91 - алхлўаҳ",
+      "FullUrl": "/safi/bahr/sh91"
+    },
+    {
+      "Id": 138938,
+      "Title": " Бахши 92 - халъи алъодт",
+      "FullUrl": "/safi/bahr/sh92"
+    },
+    {
+      "Id": 138939,
+      "Title": " Бахши 93 - халқи ҷадид",
+      "FullUrl": "/safi/bahr/sh93"
+    },
+    {
+      "Id": 138940,
+      "Title": " Бахши 94 - боби алдоли алдбўр",
+      "FullUrl": "/safi/bahr/sh94"
+    },
+    {
+      "Id": 138941,
+      "Title": " Бахши 95 - дарраи албизоء",
+      "FullUrl": "/safi/bahr/sh95"
+    },
+    {
+      "Id": 138942,
+      "Title": " Бахши 96 - боби алзоли алзхоир",
+      "FullUrl": "/safi/bahr/sh96"
+    },
+    {
+      "Id": 138943,
+      "Title": " Бахши 97 - алзўқ",
+      "FullUrl": "/safi/bahr/sh97"
+    },
+    {
+      "Id": 138944,
+      "Title": " Бахши 98 - зўолъқл",
+      "FullUrl": "/safi/bahr/sh98"
+    },
+    {
+      "Id": 138945,
+      "Title": " Бахши 99 - зўолъин",
+      "FullUrl": "/safi/bahr/sh99"
+    },
+    {
+      "Id": 138946,
+      "Title": " Бахши 100 - зўолъқлу алъайн",
+      "FullUrl": "/safi/bahr/sh100"
+    },
+    {
+      "Id": 138947,
+      "Title": " Бахши 101 - боби алроء",
+      "FullUrl": "/safi/bahr/sh101"
+    },
+    {
+      "Id": 138948,
+      "Title": " Бахши 102 - алрон",
+      "FullUrl": "/safi/bahr/sh102"
+    },
+    {
+      "Id": 138949,
+      "Title": " Бахши 103 - алрб",
+      "FullUrl": "/safi/bahr/sh103"
+    },
+    {
+      "Id": 138950,
+      "Title": " Бахши 104 - раби алорбоб",
+      "FullUrl": "/safi/bahr/sh104"
+    },
+    {
+      "Id": 138951,
+      "Title": " Бахши 105 - алртқ",
+      "FullUrl": "/safi/bahr/sh105"
+    },
+    {
+      "Id": 138952,
+      "Title": " Бахши 106 - арраҳмон",
+      "FullUrl": "/safi/bahr/sh106"
+    },
+    {
+      "Id": 138953,
+      "Title": " Бахши 107 - арраҳим",
+      "FullUrl": "/safi/bahr/sh107"
+    },
+    {
+      "Id": 138954,
+      "Title": " Бахши 108 - алрҳмаҳу ҳўи аломтнониаҳу алўҷўдиаҳ",
+      "FullUrl": "/safi/bahr/sh108"
+    },
+    {
+      "Id": 138955,
+      "Title": " Бахши 109 - алрдоءи волрдӣ",
+      "FullUrl": "/safi/bahr/sh109"
+    },
+    {
+      "Id": 138956,
+      "Title": " Бахши 110 - алрсм",
+      "FullUrl": "/safi/bahr/sh110"
+    },
+    {
+      "Id": 138957,
+      "Title": " Бахши 111 - русуми олълуму рқўми олълум",
+      "FullUrl": "/safi/bahr/sh111"
+    },
+    {
+      "Id": 138958,
+      "Title": " Бахши 112 - алръўнаҳ",
+      "FullUrl": "/safi/bahr/sh112"
+    },
+    {
+      "Id": 138959,
+      "Title": " Бахши 113 - алрқиқаҳ",
+      "FullUrl": "/safi/bahr/sh113"
+    },
+    {
+      "Id": 138960,
+      "Title": " Бахши 114 - алрўҳ",
+      "FullUrl": "/safi/bahr/sh114"
+    },
+    {
+      "Id": 138961,
+      "Title": " Бахши 115 - боби алзоءолзоҷр",
+      "FullUrl": "/safi/bahr/sh115"
+    },
+    {
+      "Id": 138962,
+      "Title": " Бахши 116 - алзҷоҷаҳ",
+      "FullUrl": "/safi/bahr/sh116"
+    },
+    {
+      "Id": 138963,
+      "Title": " Бахши 117 - таҳқиқи ояи алнўр",
+      "FullUrl": "/safi/bahr/sh117"
+    },
+    {
+      "Id": 138964,
+      "Title": " Бахши 118 - татбиқ",
+      "FullUrl": "/safi/bahr/sh118"
+    },
+    {
+      "Id": 138965,
+      "Title": " Бахши 119 - алзмрдаҳ",
+      "FullUrl": "/safi/bahr/sh119"
+    },
+    {
+      "Id": 138966,
+      "Title": " Бахши 120 - алзмон",
+      "FullUrl": "/safi/bahr/sh120"
+    },
+    {
+      "Id": 138967,
+      "Title": " Бахши 121 - алзўоҳр",
+      "FullUrl": "/safi/bahr/sh121"
+    },
+    {
+      "Id": 138968,
+      "Title": " Бахши 122 - алзитўн",
+      "FullUrl": "/safi/bahr/sh122"
+    },
+    {
+      "Id": 138969,
+      "Title": " Бахши 123 - алзит",
+      "FullUrl": "/safi/bahr/sh123"
+    },
+    {
+      "Id": 138970,
+      "Title": " Бахши 124 - боби алсини алсобқаҳ",
+      "FullUrl": "/safi/bahr/sh124"
+    },
+    {
+      "Id": 138971,
+      "Title": " Бахши 125 - алсолк",
+      "FullUrl": "/safi/bahr/sh125"
+    },
+    {
+      "Id": 138972,
+      "Title": " Бахши 126 - алсбхаҳ",
+      "FullUrl": "/safi/bahr/sh126"
+    },
+    {
+      "Id": 138973,
+      "Title": " Бахши 127 - алстр",
+      "FullUrl": "/safi/bahr/sh127"
+    },
+    {
+      "Id": 138974,
+      "Title": " Бахши 128 - алстоӣр",
+      "FullUrl": "/safi/bahr/sh128"
+    },
+    {
+      "Id": 138975,
+      "Title": " Бахши 129 - алстўр",
+      "FullUrl": "/safi/bahr/sh129"
+    },
+    {
+      "Id": 138976,
+      "Title": " Бахши 130 - сҷўдолқлб",
+      "FullUrl": "/safi/bahr/sh130"
+    },
+    {
+      "Id": 138977,
+      "Title": " Бахши 131 - алсҳқ",
+      "FullUrl": "/safi/bahr/sh131"
+    },
+    {
+      "Id": 138978,
+      "Title": " Бахши 132 - алсдраҳ",
+      "FullUrl": "/safi/bahr/sh132"
+    },
+    {
+      "Id": 138979,
+      "Title": " Бахши 133 - алср",
+      "FullUrl": "/safi/bahr/sh133"
+    },
+    {
+      "Id": 138980,
+      "Title": " Бахши 134 - сролълм",
+      "FullUrl": "/safi/bahr/sh134"
+    },
+    {
+      "Id": 138981,
+      "Title": " Бахши 135 - сролҳол",
+      "FullUrl": "/safi/bahr/sh135"
+    },
+    {
+      "Id": 138982,
+      "Title": " Бахши 136 - сролҳқиқаҳ",
+      "FullUrl": "/safi/bahr/sh136"
+    },
+    {
+      "Id": 138983,
+      "Title": " Бахши 137 - ҳикоят",
+      "FullUrl": "/safi/bahr/sh137"
+    },
+    {
+      "Id": 138984,
+      "Title": " Бахши 138 - сролтҷлӣ",
+      "FullUrl": "/safi/bahr/sh138"
+    },
+    {
+      "Id": 138985,
+      "Title": " Бахши 139 - сролқдр",
+      "FullUrl": "/safi/bahr/sh139"
+    },
+    {
+      "Id": 138986,
+      "Title": " Бахши 140 - сролрбўбиаҳ",
+      "FullUrl": "/safi/bahr/sh140"
+    },
+    {
+      "Id": 138987,
+      "Title": " Бахши 141 - срсролрбўбиаҳ",
+      "FullUrl": "/safi/bahr/sh141"
+    },
+    {
+      "Id": 138988,
+      "Title": " Бахши 142 - сроӣри алосор",
+      "FullUrl": "/safi/bahr/sh142"
+    },
+    {
+      "Id": 138989,
+      "Title": " Бахши 143 - алсроӣр",
+      "FullUrl": "/safi/bahr/sh143"
+    },
+    {
+      "Id": 138990,
+      "Title": " Бахши 144 - алсъаҳ",
+      "FullUrl": "/safi/bahr/sh144"
+    },
+    {
+      "Id": 138991,
+      "Title": " Бахши 145 - алсФр",
+      "FullUrl": "/safi/bahr/sh145"
+    },
+    {
+      "Id": 138992,
+      "Title": " Бахши 146 - суқӯти алоътборот",
+      "FullUrl": "/safi/bahr/sh146"
+    },
+    {
+      "Id": 138993,
+      "Title": " Бахши 147 - алсмсмаҳ",
+      "FullUrl": "/safi/bahr/sh147"
+    },
+    {
+      "Id": 138994,
+      "Title": " Бахши 148 - суоли алҳзртин",
+      "FullUrl": "/safi/bahr/sh148"
+    },
+    {
+      "Id": 138995,
+      "Title": " Бахши 149 - сўодолўҷаҳ",
+      "FullUrl": "/safi/bahr/sh149"
+    },
+    {
+      "Id": 138996,
+      "Title": " Бахши 150 - боби алшини алшоҳд",
+      "FullUrl": "/safi/bahr/sh150"
+    },
+    {
+      "Id": 138997,
+      "Title": " Бахши 151 - шуъаби алсдъ",
+      "FullUrl": "/safi/bahr/sh151"
+    },
+    {
+      "Id": 138998,
+      "Title": " Бахши 152 - алшФъ",
+      "FullUrl": "/safi/bahr/sh152"
+    },
+    {
+      "Id": 138999,
+      "Title": " Бахши 153 - алшҳўд",
+      "FullUrl": "/safi/bahr/sh153"
+    },
+    {
+      "Id": 139000,
+      "Title": " Бахши 154 - шуҳуди алмФсли фии алмҷмл",
+      "FullUrl": "/safi/bahr/sh154"
+    },
+    {
+      "Id": 139001,
+      "Title": " Бахши 155 - шуҳуди алмҷмли фии алмФсл",
+      "FullUrl": "/safi/bahr/sh155"
+    },
+    {
+      "Id": 139002,
+      "Title": " Бахши 156 - шўоҳдолҳқ",
+      "FullUrl": "/safi/bahr/sh156"
+    },
+    {
+      "Id": 139003,
+      "Title": " Бахши 157 - шўоҳдолтўҳид",
+      "FullUrl": "/safi/bahr/sh157"
+    },
+    {
+      "Id": 139004,
+      "Title": " Бахши 158 - шавоҳиди алосмоء",
+      "FullUrl": "/safi/bahr/sh158"
+    },
+    {
+      "Id": 139005,
+      "Title": " Бахши 159 - алшӣўн",
+      "FullUrl": "/safi/bahr/sh159"
+    },
+    {
+      "Id": 139006,
+      "Title": " Бахши 160 - ашшайх",
+      "FullUrl": "/safi/bahr/sh160"
+    },
+    {
+      "Id": 139007,
+      "Title": " Бахши 161 - ъломоти ашшайхи алкомл",
+      "FullUrl": "/safi/bahr/sh161"
+    },
+    {
+      "Id": 139008,
+      "Title": " Бахши 162 - ҳикояти АбуҲамза",
+      "FullUrl": "/safi/bahr/sh162"
+    },
+    {
+      "Id": 139009,
+      "Title": " Бахши 163 - алтмиз",
+      "FullUrl": "/safi/bahr/sh163"
+    },
+    {
+      "Id": 139010,
+      "Title": " Бахши 164 - боби алсоди соҳиб алзмону алўқту улҳол",
+      "FullUrl": "/safi/bahr/sh164"
+    },
+    {
+      "Id": 139011,
+      "Title": " Бахши 165 - сбиҳи алўҷаҳ",
+      "FullUrl": "/safi/bahr/sh165"
+    },
+    {
+      "Id": 139012,
+      "Title": " Бахши 166 - алсбо",
+      "FullUrl": "/safi/bahr/sh166"
+    },
+    {
+      "Id": 139013,
+      "Title": " Бахши 167 - алсдиқ",
+      "FullUrl": "/safi/bahr/sh167"
+    },
+    {
+      "Id": 139014,
+      "Title": " Бахши 168 - сидқи алнўр",
+      "FullUrl": "/safi/bahr/sh168"
+    },
+    {
+      "Id": 139015,
+      "Title": " Бахши 169 - алсдоء",
+      "FullUrl": "/safi/bahr/sh169"
+    },
+    {
+      "Id": 139016,
+      "Title": " Бахши 170 - алсъқ",
+      "FullUrl": "/safi/bahr/sh170"
+    },
+    {
+      "Id": 139017,
+      "Title": " Бахши 171 - алсФўаҳ",
+      "FullUrl": "/safi/bahr/sh171"
+    },
+    {
+      "Id": 139018,
+      "Title": " Бахши 172 - сувара алҳақ",
+      "FullUrl": "/safi/bahr/sh172"
+    },
+    {
+      "Id": 139019,
+      "Title": " Бахши 173 - сўрололаҳ",
+      "FullUrl": "/safi/bahr/sh173"
+    },
+    {
+      "Id": 139020,
+      "Title": " Бахши 174 - сўомъи аззикр",
+      "FullUrl": "/safi/bahr/sh174"
+    },
+    {
+      "Id": 139021,
+      "Title": " Бахши 175 - сўролородаҳ",
+      "FullUrl": "/safi/bahr/sh175"
+    },
+    {
+      "Id": 139022,
+      "Title": " Бахши 176 - боби алзоди алзноӣн",
+      "FullUrl": "/safi/bahr/sh176"
+    },
+    {
+      "Id": 139023,
+      "Title": " Бахши 177 - алзёء",
+      "FullUrl": "/safi/bahr/sh177"
+    },
+    {
+      "Id": 139024,
+      "Title": " Бахши 178 - боби алтоءи алтўил",
+      "FullUrl": "/safi/bahr/sh178"
+    },
+    {
+      "Id": 139025,
+      "Title": " Бахши 179 - алтоҳр",
+      "FullUrl": "/safi/bahr/sh179"
+    },
+    {
+      "Id": 139026,
+      "Title": " Бахши 180 - тоҳири аззоҳир",
+      "FullUrl": "/safi/bahr/sh180"
+    },
+    {
+      "Id": 139027,
+      "Title": " Бахши 181 - тоҳири алботн",
+      "FullUrl": "/safi/bahr/sh181"
+    },
+    {
+      "Id": 139028,
+      "Title": " Бахши 182 - тоҳролср",
+      "FullUrl": "/safi/bahr/sh182"
+    },
+    {
+      "Id": 139029,
+      "Title": " Бахши 183 - алтби алрўҳонӣ",
+      "FullUrl": "/safi/bahr/sh183"
+    },
+    {
+      "Id": 139030,
+      "Title": " Бахши 184 - алтриқаҳ",
+      "FullUrl": "/safi/bahr/sh184"
+    },
+    {
+      "Id": 139031,
+      "Title": " Бахши 185 - алтФриқи байни алкомлу алғоФл",
+      "FullUrl": "/safi/bahr/sh185"
+    },
+    {
+      "Id": 139032,
+      "Title": " Бахши 186 - алтмс",
+      "FullUrl": "/safi/bahr/sh186"
+    },
+    {
+      "Id": 139033,
+      "Title": " Бахши 187 - боби алзоءи зоҳири алммкнот",
+      "FullUrl": "/safi/bahr/sh187"
+    },
+    {
+      "Id": 139034,
+      "Title": " Бахши 188 - алзл",
+      "FullUrl": "/safi/bahr/sh188"
+    },
+    {
+      "Id": 139035,
+      "Title": " Бахши 189 - зилли алаввал",
+      "FullUrl": "/safi/bahr/sh189"
+    },
+    {
+      "Id": 139036,
+      "Title": " Бахши 190 - зилли алолаҳ",
+      "FullUrl": "/safi/bahr/sh190"
+    },
+    {
+      "Id": 139037,
+      "Title": " Бахши 191 - боби алъайни Алъолами бФтҳи аллом",
+      "FullUrl": "/safi/bahr/sh191"
+    },
+    {
+      "Id": 139038,
+      "Title": " Бахши 192 - аволими алҷбрўту алмкўту алмалик",
+      "FullUrl": "/safi/bahr/sh192"
+    },
+    {
+      "Id": 139039,
+      "Title": " Бахши 193 - алъорФ",
+      "FullUrl": "/safi/bahr/sh193"
+    },
+    {
+      "Id": 139040,
+      "Title": " Бахши 194 - алтърФ",
+      "FullUrl": "/safi/bahr/sh194"
+    },
+    {
+      "Id": 139041,
+      "Title": " Бахши 195 - фирқаи ман алмтърФин",
+      "FullUrl": "/safi/bahr/sh195"
+    },
+    {
+      "Id": 139042,
+      "Title": " Бахши 196 - ва ман алмтърФин",
+      "FullUrl": "/safi/bahr/sh196"
+    },
+    {
+      "Id": 139043,
+      "Title": " Бахши 197 - ва ман алмтърФин",
+      "FullUrl": "/safi/bahr/sh197"
+    },
+    {
+      "Id": 139044,
+      "Title": " Бахши 198 - каломи охир",
+      "FullUrl": "/safi/bahr/sh198"
+    },
+    {
+      "Id": 139045,
+      "Title": " Бахши 199 - тарофаи мамдуҳ",
+      "FullUrl": "/safi/bahr/sh199"
+    },
+    {
+      "Id": 139046,
+      "Title": " Бахши 200 - ирфон",
+      "FullUrl": "/safi/bahr/sh200"
+    },
+    {
+      "Id": 139047,
+      "Title": " Бахши 201 - Алъолами бксроллом",
+      "FullUrl": "/safi/bahr/sh201"
+    },
+    {
+      "Id": 139048,
+      "Title": " Бахши 202 - алъомаҳ",
+      "FullUrl": "/safi/bahr/sh202"
+    },
+    {
+      "Id": 139049,
+      "Title": " Бахши 203 - алъоролъзим",
+      "FullUrl": "/safi/bahr/sh203"
+    },
+    {
+      "Id": 139050,
+      "Title": " Бахши 204 - алъбодаҳу алъбўдиаҳи волъбўдаҳ",
+      "FullUrl": "/safi/bahr/sh204"
+    },
+    {
+      "Id": 139051,
+      "Title": " Бахши 205 - алъбодлаҳ",
+      "FullUrl": "/safi/bahr/sh205"
+    },
+    {
+      "Id": 139052,
+      "Title": " Бахши 206 - алъбоди алҳқиқӣ ва ҳам мазоҳири алосмоء",
+      "FullUrl": "/safi/bahr/sh206"
+    },
+    {
+      "Id": 139053,
+      "Title": " Бахши 207 - Абдуллоҳ",
+      "FullUrl": "/safi/bahr/sh207"
+    },
+    {
+      "Id": 139054,
+      "Title": " Бахши 208 - абдурраҳмон",
+      "FullUrl": "/safi/bahr/sh208"
+    },
+    {
+      "Id": 139055,
+      "Title": " Бахши 209 - абдураҳим",
+      "FullUrl": "/safi/bahr/sh209"
+    },
+    {
+      "Id": 139056,
+      "Title": " Бахши 210 - Абдулмалик",
+      "FullUrl": "/safi/bahr/sh210"
+    },
+    {
+      "Id": 139057,
+      "Title": " Бахши 211 - ъбдолқдўс",
+      "FullUrl": "/safi/bahr/sh211"
+    },
+    {
+      "Id": 139058,
+      "Title": " Бахши 212 - Абдусалом",
+      "FullUrl": "/safi/bahr/sh212"
+    },
+    {
+      "Id": 139059,
+      "Title": " Бахши 213 - ъбдолмؤмн",
+      "FullUrl": "/safi/bahr/sh213"
+    },
+    {
+      "Id": 139060,
+      "Title": " Бахши 214 - ъбдолмҳимн",
+      "FullUrl": "/safi/bahr/sh214"
+    },
+    {
+      "Id": 139061,
+      "Title": " Бахши 215 - абдулазиз",
+      "FullUrl": "/safi/bahr/sh215"
+    },
+    {
+      "Id": 139062,
+      "Title": " Бахши 216 - абдулҷаббор",
+      "FullUrl": "/safi/bahr/sh216"
+    },
+    {
+      "Id": 139063,
+      "Title": " Бахши 217 - ъбдолмткбр",
+      "FullUrl": "/safi/bahr/sh217"
+    },
+    {
+      "Id": 139064,
+      "Title": " Бахши 218 - Абдухалил",
+      "FullUrl": "/safi/bahr/sh218"
+    },
+    {
+      "Id": 139065,
+      "Title": " Бахши 219 - ъбдолборӣ",
+      "FullUrl": "/safi/bahr/sh219"
+    },
+    {
+      "Id": 139066,
+      "Title": " Бахши 220 - ъбдолмсўр",
+      "FullUrl": "/safi/bahr/sh220"
+    },
+    {
+      "Id": 139067,
+      "Title": " Бахши 221 - абдуғаффор",
+      "FullUrl": "/safi/bahr/sh221"
+    },
+    {
+      "Id": 139068,
+      "Title": " Бахши 222 - ъбдолқҳор",
+      "FullUrl": "/safi/bahr/sh222"
+    },
+    {
+      "Id": 139069,
+      "Title": " Бахши 223 - абдулваҳҳоб",
+      "FullUrl": "/safi/bahr/sh223"
+    },
+    {
+      "Id": 139070,
+      "Title": " Бахши 224 - ъбдолрзқ",
+      "FullUrl": "/safi/bahr/sh224"
+    },
+    {
+      "Id": 139071,
+      "Title": " Бахши 225 - абдулфаттоҳ",
+      "FullUrl": "/safi/bahr/sh225"
+    },
+    {
+      "Id": 139072,
+      "Title": " Бахши 226 - абдулалӣам",
+      "FullUrl": "/safi/bahr/sh226"
+    },
+    {
+      "Id": 139073,
+      "Title": " Бахши 227 - ъбдолқобз",
+      "FullUrl": "/safi/bahr/sh227"
+    },
+    {
+      "Id": 139074,
+      "Title": " Бахши 228 -  абдолбосит",
+      "FullUrl": "/safi/bahr/sh228"
+    },
+    {
+      "Id": 139075,
+      "Title": " Бахши 229 - ъбдолхоФз",
+      "FullUrl": "/safi/bahr/sh229"
+    },
+    {
+      "Id": 139076,
+      "Title": " Бахши 230 - ъбдолроФъ",
+      "FullUrl": "/safi/bahr/sh230"
+    },
+    {
+      "Id": 139077,
+      "Title": " Бахши 231 - ъбдолмъз",
+      "FullUrl": "/safi/bahr/sh231"
+    },
+    {
+      "Id": 139078,
+      "Title": " Бахши 232 - ъбдолмзл",
+      "FullUrl": "/safi/bahr/sh232"
+    },
+    {
+      "Id": 139079,
+      "Title": " Бахши 233 - абдусамиъу албсир",
+      "FullUrl": "/safi/bahr/sh233"
+    },
+    {
+      "Id": 139080,
+      "Title": " Бахши 234 - ъбдолҳкм",
+      "FullUrl": "/safi/bahr/sh234"
+    },
+    {
+      "Id": 139081,
+      "Title": " Бахши 235 - ъбдолъдл",
+      "FullUrl": "/safi/bahr/sh235"
+    },
+    {
+      "Id": 139082,
+      "Title": " Бахши 236 - Абдуллатиф",
+      "FullUrl": "/safi/bahr/sh236"
+    },
+    {
+      "Id": 139083,
+      "Title": " Бахши 237 - ъбдолхбир",
+      "FullUrl": "/safi/bahr/sh237"
+    },
+    {
+      "Id": 139084,
+      "Title": " Бахши 238 - ъбдолҳлим",
+      "FullUrl": "/safi/bahr/sh238"
+    },
+    {
+      "Id": 139085,
+      "Title": " Бахши 239 - Абдулазем",
+      "FullUrl": "/safi/bahr/sh239"
+    },
+    {
+      "Id": 139086,
+      "Title": " Бахши 240 - ъбдолғФўр",
+      "FullUrl": "/safi/bahr/sh240"
+    },
+    {
+      "Id": 139087,
+      "Title": " Бахши 241 - ъбдолшкўр",
+      "FullUrl": "/safi/bahr/sh241"
+    },
+    {
+      "Id": 139088,
+      "Title": " Бахши 242 - абдулалӣ",
+      "FullUrl": "/safi/bahr/sh242"
+    },
+    {
+      "Id": 139089,
+      "Title": " Бахши 243 - ъбдолкбир",
+      "FullUrl": "/safi/bahr/sh243"
+    },
+    {
+      "Id": 139090,
+      "Title": " Бахши 244 - ъбдолҳФиз",
+      "FullUrl": "/safi/bahr/sh244"
+    },
+    {
+      "Id": 139091,
+      "Title": " Бахши 245 - ъбдолмқит",
+      "FullUrl": "/safi/bahr/sh245"
+    },
+    {
+      "Id": 139092,
+      "Title": " Бахши 246 - ъбдолҳсиб",
+      "FullUrl": "/safi/bahr/sh246"
+    },
+    {
+      "Id": 139093,
+      "Title": " Бахши 247 - ъбдолҷлил",
+      "FullUrl": "/safi/bahr/sh247"
+    },
+    {
+      "Id": 139094,
+      "Title": " Бахши 248 - абдукарим",
+      "FullUrl": "/safi/bahr/sh248"
+    },
+    {
+      "Id": 139095,
+      "Title": " Бахши 249 - ъбдолрқиб",
+      "FullUrl": "/safi/bahr/sh249"
+    },
+    {
+      "Id": 139096,
+      "Title": " Бахши 250 - ъбдолмҷиб",
+      "FullUrl": "/safi/bahr/sh250"
+    },
+    {
+      "Id": 139097,
+      "Title": " Бахши 251 - ъбдолўосъ",
+      "FullUrl": "/safi/bahr/sh251"
+    },
+    {
+      "Id": 139098,
+      "Title": " Бахши 252 - абдулҳаким",
+      "FullUrl": "/safi/bahr/sh252"
+    },
+    {
+      "Id": 139099,
+      "Title": " Бахши 253 - ъбдолўдўд",
+      "FullUrl": "/safi/bahr/sh253"
+    },
+    {
+      "Id": 139100,
+      "Title": " Бахши 254 - абдулмаҷид",
+      "FullUrl": "/safi/bahr/sh254"
+    },
+    {
+      "Id": 139101,
+      "Title": " Бахши 255 - ъбдолбоъс",
+      "FullUrl": "/safi/bahr/sh255"
+    },
+    {
+      "Id": 139102,
+      "Title": " Бахши 256 - ъбдолшҳид",
+      "FullUrl": "/safi/bahr/sh256"
+    },
+    {
+      "Id": 139103,
+      "Title": " Бахши 257 - ъбдолҳқ",
+      "FullUrl": "/safi/bahr/sh257"
+    },
+    {
+      "Id": 139104,
+      "Title": " Бахши 258 - ъбдолўкил",
+      "FullUrl": "/safi/bahr/sh258"
+    },
+    {
+      "Id": 139105,
+      "Title": " Бахши 259 - ъбдолқўӣ",
+      "FullUrl": "/safi/bahr/sh259"
+    },
+    {
+      "Id": 139106,
+      "Title": " Бахши 260 - ъбдолмтин",
+      "FullUrl": "/safi/bahr/sh260"
+    },
+    {
+      "Id": 139107,
+      "Title": " Бахши 261 - ъбдолўлӣ",
+      "FullUrl": "/safi/bahr/sh261"
+    },
+    {
+      "Id": 139108,
+      "Title": " Бахши 262 - абдулҳамид",
+      "FullUrl": "/safi/bahr/sh262"
+    },
+    {
+      "Id": 139109,
+      "Title": " Бахши 263 - ъбдолмҳсӣ",
+      "FullUrl": "/safi/bahr/sh263"
+    },
+    {
+      "Id": 139110,
+      "Title": " Бахши 264 - ъбдолмбдӣ",
+      "FullUrl": "/safi/bahr/sh264"
+    },
+    {
+      "Id": 139111,
+      "Title": " Бахши 265 - ъбдолмъид",
+      "FullUrl": "/safi/bahr/sh265"
+    },
+    {
+      "Id": 139112,
+      "Title": " Бахши 266 - ъбдолмҳиӣ",
+      "FullUrl": "/safi/bahr/sh266"
+    },
+    {
+      "Id": 139113,
+      "Title": " Бахши 267 - ъбдолммит",
+      "FullUrl": "/safi/bahr/sh267"
+    },
+    {
+      "Id": 139114,
+      "Title": " Бахши 268 - ъбдолҳӣ",
+      "FullUrl": "/safi/bahr/sh268"
+    },
+    {
+      "Id": 139115,
+      "Title": " Бахши 269 - абдуқайюм",
+      "FullUrl": "/safi/bahr/sh269"
+    },
+    {
+      "Id": 139116,
+      "Title": " Бахши 270 - ъбдолўоҷд",
+      "FullUrl": "/safi/bahr/sh270"
+    },
+    {
+      "Id": 139117,
+      "Title": " Бахши 271 - ъбдолмоҷд",
+      "FullUrl": "/safi/bahr/sh271"
+    },
+    {
+      "Id": 139118,
+      "Title": " Бахши 272 - Абдулвоҳид",
+      "FullUrl": "/safi/bahr/sh272"
+    },
+    {
+      "Id": 139119,
+      "Title": " Бахши 273 - ъбдолоҳд",
+      "FullUrl": "/safi/bahr/sh273"
+    },
+    {
+      "Id": 139120,
+      "Title": " Бахши 274 - Абдуссамад",
+      "FullUrl": "/safi/bahr/sh274"
+    },
+    {
+      "Id": 139121,
+      "Title": " Бахши 275 - абдуқодир",
+      "FullUrl": "/safi/bahr/sh275"
+    },
+    {
+      "Id": 139122,
+      "Title": " Бахши 276 - ъбдолмқтдр",
+      "FullUrl": "/safi/bahr/sh276"
+    },
+    {
+      "Id": 139123,
+      "Title": " Бахши 277 - ъбдолмқдм",
+      "FullUrl": "/safi/bahr/sh277"
+    },
+    {
+      "Id": 139124,
+      "Title": " Бахши 278 - ъбдолмؤхр",
+      "FullUrl": "/safi/bahr/sh278"
+    },
+    {
+      "Id": 139125,
+      "Title": " Бахши 279 - ъбдолоўл",
+      "FullUrl": "/safi/bahr/sh279"
+    },
+    {
+      "Id": 139126,
+      "Title": " Бахши 280 - ъбдолохр",
+      "FullUrl": "/safi/bahr/sh280"
+    },
+    {
+      "Id": 139127,
+      "Title": " Бахши 281 - ъбдолзоҳр",
+      "FullUrl": "/safi/bahr/sh281"
+    },
+    {
+      "Id": 139128,
+      "Title": " Бахши 282 - ъбдолботн",
+      "FullUrl": "/safi/bahr/sh282"
+    },
+    {
+      "Id": 139129,
+      "Title": " Бахши 283 - ъбдолўолӣ",
+      "FullUrl": "/safi/bahr/sh283"
+    },
+    {
+      "Id": 139130,
+      "Title": " Бахши 284 - ъбдолмтъол",
+      "FullUrl": "/safi/bahr/sh284"
+    },
+    {
+      "Id": 139131,
+      "Title": " Бахши 285 - ъбдолбр",
+      "FullUrl": "/safi/bahr/sh285"
+    },
+    {
+      "Id": 139132,
+      "Title": " Бахши 286 - ъбдолтўоб",
+      "FullUrl": "/safi/bahr/sh286"
+    },
+    {
+      "Id": 139133,
+      "Title": " Бахши 287 - ъбдолмнтқм",
+      "FullUrl": "/safi/bahr/sh287"
+    },
+    {
+      "Id": 139134,
+      "Title": " Бахши 288 - ъбдолъФў",
+      "FullUrl": "/safi/bahr/sh288"
+    },
+    {
+      "Id": 139135,
+      "Title": " Бахши 289 - ъбдолрўФ",
+      "FullUrl": "/safi/bahr/sh289"
+    },
+    {
+      "Id": 139136,
+      "Title": " Бахши 290 - ъбдмолки алмалик",
+      "FullUrl": "/safi/bahr/sh290"
+    },
+    {
+      "Id": 139137,
+      "Title": " Бахши 291 - ъбдзии иҷлолу алокром",
+      "FullUrl": "/safi/bahr/sh291"
+    },
+    {
+      "Id": 139138,
+      "Title": " Бахши 292 - ъбдолмқст",
+      "FullUrl": "/safi/bahr/sh292"
+    },
+    {
+      "Id": 139139,
+      "Title": " Бахши 293 - ъбдолҷомъ",
+      "FullUrl": "/safi/bahr/sh293"
+    },
+    {
+      "Id": 139140,
+      "Title": " Бахши 294 - абдулғанӣ",
+      "FullUrl": "/safi/bahr/sh294"
+    },
+    {
+      "Id": 139141,
+      "Title": " Бахши 295 - ъбдолмғнӣ",
+      "FullUrl": "/safi/bahr/sh295"
+    },
+    {
+      "Id": 139142,
+      "Title": " Бахши 296 - ъбдолмонъ",
+      "FullUrl": "/safi/bahr/sh296"
+    },
+    {
+      "Id": 139143,
+      "Title": " Бахши 297 - ъбдолзору алноФъ",
+      "FullUrl": "/safi/bahr/sh297"
+    },
+    {
+      "Id": 139144,
+      "Title": " Бахши 298 - ъбдолнўр",
+      "FullUrl": "/safi/bahr/sh298"
+    },
+    {
+      "Id": 139145,
+      "Title": " Бахши 299 - Абдуллоҳодӣ",
+      "FullUrl": "/safi/bahr/sh299"
+    },
+    {
+      "Id": 139146,
+      "Title": " Бахши 300 - ъбдолбоқӣ",
+      "FullUrl": "/safi/bahr/sh300"
+    },
+    {
+      "Id": 139147,
+      "Title": " Бахши 301 - ъбдолўорс",
+      "FullUrl": "/safi/bahr/sh301"
+    },
+    {
+      "Id": 139148,
+      "Title": " Бахши 302 - абдурашид",
+      "FullUrl": "/safi/bahr/sh302"
+    },
+    {
+      "Id": 139149,
+      "Title": " Бахши 303 - ъбдолсбўр",
+      "FullUrl": "/safi/bahr/sh303"
+    },
+    {
+      "Id": 139150,
+      "Title": " Бахши 304 - алъбраҳ",
+      "FullUrl": "/safi/bahr/sh304"
+    },
+    {
+      "Id": 139151,
+      "Title": " Бахши 305 - алъқоб",
+      "FullUrl": "/safi/bahr/sh305"
+    },
+    {
+      "Id": 139152,
+      "Title": " Бахши 306 - алълаҳ",
+      "FullUrl": "/safi/bahr/sh306"
+    },
+    {
+      "Id": 139153,
+      "Title": " Бахши 307 - алъмо",
+      "FullUrl": "/safi/bahr/sh307"
+    },
+    {
+      "Id": 139154,
+      "Title": " Бахши 308 - алъмди алмънўиаҳ",
+      "FullUrl": "/safi/bahr/sh308"
+    },
+    {
+      "Id": 139155,
+      "Title": " Бахши 309 - алънқоء",
+      "FullUrl": "/safi/bahr/sh309"
+    },
+    {
+      "Id": 139156,
+      "Title": " Бахши 310 - аволими аллбс",
+      "FullUrl": "/safi/bahr/sh310"
+    },
+    {
+      "Id": 139157,
+      "Title": " Бахши 311 - алъайни алсобтаҳ",
+      "FullUrl": "/safi/bahr/sh311"
+    },
+    {
+      "Id": 139158,
+      "Title": " Бахши 312 - айни алшиӣ",
+      "FullUrl": "/safi/bahr/sh312"
+    },
+    {
+      "Id": 139159,
+      "Title": " Бахши 313 - айни алолаҳу айни Алъолам",
+      "FullUrl": "/safi/bahr/sh313"
+    },
+    {
+      "Id": 139160,
+      "Title": " Бахши 314 - айни алҳиўаҳ",
+      "FullUrl": "/safi/bahr/sh314"
+    },
+    {
+      "Id": 139161,
+      "Title": " Бахши 315 - алъид",
+      "FullUrl": "/safi/bahr/sh315"
+    },
+    {
+      "Id": 139162,
+      "Title": " Бахши 316 - боби Улуғин алғроб",
+      "FullUrl": "/safi/bahr/sh316"
+    },
+    {
+      "Id": 139163,
+      "Title": " Бахши 317 - алғшоўаҳ",
+      "FullUrl": "/safi/bahr/sh317"
+    },
+    {
+      "Id": 139164,
+      "Title": " Бахши 318 - алғно",
+      "FullUrl": "/safi/bahr/sh318"
+    },
+    {
+      "Id": 139165,
+      "Title": " Бахши 319 - алғўс",
+      "FullUrl": "/safi/bahr/sh319"
+    },
+    {
+      "Id": 139166,
+      "Title": " Бахши 320 - ғайби алҳўиаҳу ғайби алмтлқ",
+      "FullUrl": "/safi/bahr/sh320"
+    },
+    {
+      "Id": 139167,
+      "Title": " Бахши 321 - ғайби алмсўну ғайби алмкнўн",
+      "FullUrl": "/safi/bahr/sh321"
+    },
+    {
+      "Id": 139168,
+      "Title": " Бахши 322 - Улуғин",
+      "FullUrl": "/safi/bahr/sh322"
+    },
+    {
+      "Id": 139169,
+      "Title": " Бахши 323 - боби алФоءи алФтқ",
+      "FullUrl": "/safi/bahr/sh323"
+    },
+    {
+      "Id": 139170,
+      "Title": " Бахши 324 - алфутуҳ",
+      "FullUrl": "/safi/bahr/sh324"
+    },
+    {
+      "Id": 139171,
+      "Title": " Бахши 325 - алФтҳи алқриб",
+      "FullUrl": "/safi/bahr/sh325"
+    },
+    {
+      "Id": 139172,
+      "Title": " Бахши 326 - алФтҳи улмубин",
+      "FullUrl": "/safi/bahr/sh326"
+    },
+    {
+      "Id": 139173,
+      "Title": " Бахши 327 - алФтҳи алмтлқ",
+      "FullUrl": "/safi/bahr/sh327"
+    },
+    {
+      "Id": 139174,
+      "Title": " Бахши 328 - алФтраҳ",
+      "FullUrl": "/safi/bahr/sh328"
+    },
+    {
+      "Id": 139175,
+      "Title": " Бахши 329 - алФрқи алаввал",
+      "FullUrl": "/safi/bahr/sh329"
+    },
+    {
+      "Id": 139176,
+      "Title": " Бахши 330 - алФрқи ассонӣ",
+      "FullUrl": "/safi/bahr/sh330"
+    },
+    {
+      "Id": 139177,
+      "Title": " Бахши 331 - алФрқон",
+      "FullUrl": "/safi/bahr/sh331"
+    },
+    {
+      "Id": 139178,
+      "Title": " Бахши 332 - фарқи алҷмъ",
+      "FullUrl": "/safi/bahr/sh332"
+    },
+    {
+      "Id": 139179,
+      "Title": " Бахши 333 - фарқи алвасф",
+      "FullUrl": "/safi/bahr/sh333"
+    },
+    {
+      "Id": 139180,
+      "Title": " Бахши 334 - алФрқи байни алмтхлқу алмтҳққ",
+      "FullUrl": "/safi/bahr/sh334"
+    },
+    {
+      "Id": 139181,
+      "Title": " Бахши 335 - алФрқи байни алкмолу алнқсу алшрФу алхсаҳ",
+      "FullUrl": "/safi/bahr/sh335"
+    },
+    {
+      "Id": 139182,
+      "Title": " Бахши 336 - алФтўр",
+      "FullUrl": "/safi/bahr/sh336"
+    },
+    {
+      "Id": 139183,
+      "Title": " Бахши 337 - алФҳўониаҳ",
+      "FullUrl": "/safi/bahr/sh337"
+    },
+    {
+      "Id": 139184,
+      "Title": " Бахши 338 - боби алқоФи алқоблиаҳи алаввалӣ",
+      "FullUrl": "/safi/bahr/sh338"
+    },
+    {
+      "Id": 139185,
+      "Title": " Бахши 339 - қоблиаҳи алзҳўр",
+      "FullUrl": "/safi/bahr/sh339"
+    },
+    {
+      "Id": 139186,
+      "Title": " Бахши 340 - қоби қавсин",
+      "FullUrl": "/safi/bahr/sh340"
+    },
+    {
+      "Id": 139187,
+      "Title": " Бахши 341 - алқёми ллаҳ",
+      "FullUrl": "/safi/bahr/sh341"
+    },
+    {
+      "Id": 139188,
+      "Title": " Бахши 342 - алқёми биллоҳ",
+      "FullUrl": "/safi/bahr/sh342"
+    },
+    {
+      "Id": 139189,
+      "Title": " Бахши 343 - алқбз",
+      "FullUrl": "/safi/bahr/sh343"
+    },
+    {
+      "Id": 139190,
+      "Title": " Бахши 344 - алқдм",
+      "FullUrl": "/safi/bahr/sh344"
+    },
+    {
+      "Id": 139191,
+      "Title": " Бахши 345 - қадами алсдқ",
+      "FullUrl": "/safi/bahr/sh345"
+    },
+    {
+      "Id": 139192,
+      "Title": " Бахши 346 - алқрб",
+      "FullUrl": "/safi/bahr/sh346"
+    },
+    {
+      "Id": 139193,
+      "Title": " Бахши 347 - алқшр",
+      "FullUrl": "/safi/bahr/sh347"
+    },
+    {
+      "Id": 139194,
+      "Title": " Бахши 348 - алқтб",
+      "FullUrl": "/safi/bahr/sh348"
+    },
+    {
+      "Id": 139195,
+      "Title": " Бахши 349 - алқлб",
+      "FullUrl": "/safi/bahr/sh349"
+    },
+    {
+      "Id": 139196,
+      "Title": " Бахши 350 - алқўомъ",
+      "FullUrl": "/safi/bahr/sh350"
+    },
+    {
+      "Id": 139197,
+      "Title": " Бахши 351 - боби алкоФи алкитоби улмубин",
+      "FullUrl": "/safi/bahr/sh351"
+    },
+    {
+      "Id": 139198,
+      "Title": " Бахши 352 - алкул",
+      "FullUrl": "/safi/bahr/sh352"
+    },
+    {
+      "Id": 139199,
+      "Title": " Бахши 353 - алклмаҳ",
+      "FullUrl": "/safi/bahr/sh353"
+    },
+    {
+      "Id": 139200,
+      "Title": " Бахши 354 - калимаи алҳзраҳ",
+      "FullUrl": "/safi/bahr/sh354"
+    },
+    {
+      "Id": 139201,
+      "Title": " Бахши 355 - алкнзи алмхФӣ",
+      "FullUrl": "/safi/bahr/sh355"
+    },
+    {
+      "Id": 139202,
+      "Title": " Бахши 356 - алкнўд",
+      "FullUrl": "/safi/bahr/sh356"
+    },
+    {
+      "Id": 139203,
+      "Title": " Бахши 357 - куни алФтўри ғайри муштати ллшмл",
+      "FullUrl": "/safi/bahr/sh357"
+    },
+    {
+      "Id": 139204,
+      "Title": " Бахши 358 - кавкаби алсбҳ",
+      "FullUrl": "/safi/bahr/sh358"
+    },
+    {
+      "Id": 139205,
+      "Title": " Бахши 359 - алкимё",
+      "FullUrl": "/safi/bahr/sh359"
+    },
+    {
+      "Id": 139206,
+      "Title": " Бахши 360 - кимёءи алсъодаҳ",
+      "FullUrl": "/safi/bahr/sh360"
+    },
+    {
+      "Id": 139207,
+      "Title": " Бахши 361 - кимёءи алъўом",
+      "FullUrl": "/safi/bahr/sh361"
+    },
+    {
+      "Id": 139208,
+      "Title": " Бахши 362 - кимёءи алхўос",
+      "FullUrl": "/safi/bahr/sh362"
+    },
+    {
+      "Id": 139209,
+      "Title": " Бахши 363 - аллоӣмаҳ",
+      "FullUrl": "/safi/bahr/sh363"
+    },
+    {
+      "Id": 139210,
+      "Title": " Бахши 364 - аллб",
+      "FullUrl": "/safi/bahr/sh364"
+    },
+    {
+      "Id": 139211,
+      "Title": " Бахши 365 - лаби аллб",
+      "FullUrl": "/safi/bahr/sh365"
+    },
+    {
+      "Id": 139212,
+      "Title": " Бахши 366 - аллбс",
+      "FullUrl": "/safi/bahr/sh366"
+    },
+    {
+      "Id": 139213,
+      "Title": " Бахши 367 - аллсн",
+      "FullUrl": "/safi/bahr/sh367"
+    },
+    {
+      "Id": 139214,
+      "Title": " Бахши 368 - лисон алҳақ",
+      "FullUrl": "/safi/bahr/sh368"
+    },
+    {
+      "Id": 139215,
+      "Title": " Бахши 369 - аллтиФаҳ",
+      "FullUrl": "/safi/bahr/sh369"
+    },
+    {
+      "Id": 139216,
+      "Title": " Бахши 370 - аллтиФаҳи алонсониаҳ",
+      "FullUrl": "/safi/bahr/sh370"
+    },
+    {
+      "Id": 139217,
+      "Title": " Бахши 371 - аллўҳ",
+      "FullUrl": "/safi/bahr/sh371"
+    },
+    {
+      "Id": 139218,
+      "Title": " Бахши 372 - аллўоиҳ",
+      "FullUrl": "/safi/bahr/sh372"
+    },
+    {
+      "Id": 139219,
+      "Title": " Бахши 373 - аллўомъ",
+      "FullUrl": "/safi/bahr/sh373"
+    },
+    {
+      "Id": 139220,
+      "Title": " Бахши 374 - лайлаи алқдр",
+      "FullUrl": "/safi/bahr/sh374"
+    },
+    {
+      "Id": 139221,
+      "Title": " Бахши 375 - боби алмими алмоску алммўск ба волммўски лоҷлаҳ",
+      "FullUrl": "/safi/bahr/sh375"
+    },
+    {
+      "Id": 139222,
+      "Title": " Бахши 376 - моءи алқудс",
+      "FullUrl": "/safi/bahr/sh376"
+    },
+    {
+      "Id": 139223,
+      "Title": " Бахши 377 - алмбдӣит",
+      "FullUrl": "/safi/bahr/sh377"
+    },
+    {
+      "Id": 139224,
+      "Title": " Бахши 378 - мабодии алнҳоёт",
+      "FullUrl": "/safi/bahr/sh378"
+    },
+    {
+      "Id": 139225,
+      "Title": " Бахши 379 - мабнии алтсўФ",
+      "FullUrl": "/safi/bahr/sh379"
+    },
+    {
+      "Id": 139226,
+      "Title": " Бахши 380 - алмтҳққи алмтлқ",
+      "FullUrl": "/safi/bahr/sh380"
+    },
+    {
+      "Id": 139227,
+      "Title": " Бахши 381 - алмтҳққи болҳқу алхлқ",
+      "FullUrl": "/safi/bahr/sh381"
+    },
+    {
+      "Id": 139228,
+      "Title": " Бахши 382 - алмҷзўб",
+      "FullUrl": "/safi/bahr/sh382"
+    },
+    {
+      "Id": 139229,
+      "Title": " Бахши 383 - алмҷолии алкулӣау алмтолъу алмнсот",
+      "FullUrl": "/safi/bahr/sh383"
+    },
+    {
+      "Id": 139230,
+      "Title": " Бахши 384 - муҷаллои алосмоءи алФълиаҳ",
+      "FullUrl": "/safi/bahr/sh384"
+    },
+    {
+      "Id": 139231,
+      "Title": " Бахши 385 - маҷмаъи албҳрин",
+      "FullUrl": "/safi/bahr/sh385"
+    },
+    {
+      "Id": 139232,
+      "Title": " Бахши 386 - маҷмаъи алоҳўоء",
+      "FullUrl": "/safi/bahr/sh386"
+    },
+    {
+      "Id": 139233,
+      "Title": " Бахши 387 - маҷмаъи алоздод",
+      "FullUrl": "/safi/bahr/sh387"
+    },
+    {
+      "Id": 139234,
+      "Title": " Бахши 388 - муҳаббати аласлӣ",
+      "FullUrl": "/safi/bahr/sh388"
+    },
+    {
+      "Id": 139235,
+      "Title": " Бахши 389 - алмҳФўз",
+      "FullUrl": "/safi/bahr/sh389"
+    },
+    {
+      "Id": 139236,
+      "Title": " Бахши 390 - мҳўорбоби аззоҳир",
+      "FullUrl": "/safi/bahr/sh390"
+    },
+    {
+      "Id": 139237,
+      "Title": " Бахши 391 - мҳўорбоби алсроӣр",
+      "FullUrl": "/safi/bahr/sh391"
+    },
+    {
+      "Id": 139238,
+      "Title": " Бахши 392 - маҷмаъи алҷмъ",
+      "FullUrl": "/safi/bahr/sh392"
+    },
+    {
+      "Id": 139239,
+      "Title": " Бахши 393 - мҳўолъбўдиаҳу маҳви айни алъбд",
+      "FullUrl": "/safi/bahr/sh393"
+    },
+    {
+      "Id": 139240,
+      "Title": " Бахши 394 - алмҳқ",
+      "FullUrl": "/safi/bahr/sh394"
+    },
+    {
+      "Id": 139241,
+      "Title": " Бахши 395 - алмҳозраҳ",
+      "FullUrl": "/safi/bahr/sh395"
+    },
+    {
+      "Id": 139242,
+      "Title": " Бахши 396 - алмҳозот",
+      "FullUrl": "/safi/bahr/sh396"
+    },
+    {
+      "Id": 139243,
+      "Title": " Бахши 397 - алмҳодсаҳ",
+      "FullUrl": "/safi/bahr/sh397"
+    },
+    {
+      "Id": 139244,
+      "Title": " Бахши 398 - алмхдъ",
+      "FullUrl": "/safi/bahr/sh398"
+    },
+    {
+      "Id": 139245,
+      "Title": " Бахши 399 - алмдди алўҷўдӣ",
+      "FullUrl": "/safi/bahr/sh399"
+    },
+    {
+      "Id": 139246,
+      "Title": " Бахши 400 - алмротби алкулӣа",
+      "FullUrl": "/safi/bahr/sh400"
+    },
+    {
+      "Id": 139247,
+      "Title": " Бахши 401 - мроти алкўн",
+      "FullUrl": "/safi/bahr/sh401"
+    },
+    {
+      "Id": 139248,
+      "Title": " Бахши 402 - мроти алҳзраҳ",
+      "FullUrl": "/safi/bahr/sh402"
+    },
+    {
+      "Id": 139249,
+      "Title": " Бахши 403 - мроти алҳзртин",
+      "FullUrl": "/safi/bahr/sh403"
+    },
+    {
+      "Id": 139250,
+      "Title": " Бахши 404 - алмсомраҳ",
+      "FullUrl": "/safi/bahr/sh404"
+    },
+    {
+      "Id": 139251,
+      "Title": " Бахши 405 - масолики ҷавомеъи алосниаҳ",
+      "FullUrl": "/safi/bahr/sh405"
+    },
+    {
+      "Id": 139252,
+      "Title": " Бахши 406 - мстўии алосми алаъзам",
+      "FullUrl": "/safi/bahr/sh406"
+    },
+    {
+      "Id": 139253,
+      "Title": " Бахши 407 - мустанади алмърФаҳ",
+      "FullUrl": "/safi/bahr/sh407"
+    },
+    {
+      "Id": 139254,
+      "Title": " Бахши 408 - алмстҳлк",
+      "FullUrl": "/safi/bahr/sh408"
+    },
+    {
+      "Id": 139255,
+      "Title": " Бахши 409 - алмсӣлаҳи алғомзаҳ",
+      "FullUrl": "/safi/bahr/sh409"
+    },
+    {
+      "Id": 139256,
+      "Title": " Бахши 410 - алмстриҳ",
+      "FullUrl": "/safi/bahr/sh410"
+    },
+    {
+      "Id": 139257,
+      "Title": " Бахши 411 - мшорқи алсбҳ",
+      "FullUrl": "/safi/bahr/sh411"
+    },
+    {
+      "Id": 139258,
+      "Title": " Бахши 412 - мшорқи шамси алҳқиқаҳ",
+      "FullUrl": "/safi/bahr/sh412"
+    },
+    {
+      "Id": 139259,
+      "Title": " Бахши 413 - мушаррафи алзмоир",
+      "FullUrl": "/safi/bahr/sh413"
+    },
+    {
+      "Id": 139260,
+      "Title": " Бахши 414 - алмзоҳоаҳи байни алшӣўну алҳқоиқ",
+      "FullUrl": "/safi/bahr/sh414"
+    },
+    {
+      "Id": 139261,
+      "Title": " Бахши 415 - алмзоҳоаҳи байни алҳзроти волокўон",
+      "FullUrl": "/safi/bahr/sh415"
+    },
+    {
+      "Id": 139262,
+      "Title": " Бахши 416 - алмтолъаҳ",
+      "FullUrl": "/safi/bahr/sh416"
+    },
+    {
+      "Id": 139263,
+      "Title": " Бахши 417 - алмтлъ",
+      "FullUrl": "/safi/bahr/sh417"
+    },
+    {
+      "Id": 139264,
+      "Title": " Бахши 418 - мъолми эъломи алсФот",
+      "FullUrl": "/safi/bahr/sh418"
+    },
+    {
+      "Id": 139265,
+      "Title": " Бахши 419 - алмълми алаввалу муаллими алмалик",
+      "FullUrl": "/safi/bahr/sh419"
+    },
+    {
+      "Id": 139266,
+      "Title": " Бахши 420 - мағриби алшмс",
+      "FullUrl": "/safi/bahr/sh420"
+    },
+    {
+      "Id": 139267,
+      "Title": " Бахши 421 - мифтоҳи сролқдр",
+      "FullUrl": "/safi/bahr/sh421"
+    },
+    {
+      "Id": 139268,
+      "Title": " Бахши 422 - алмФтоҳи алаввал",
+      "FullUrl": "/safi/bahr/sh422"
+    },
+    {
+      "Id": 139269,
+      "Title": " Бахши 423 - мФрҷи алоҳзону мФрҷи алкрўб",
+      "FullUrl": "/safi/bahr/sh423"
+    },
+    {
+      "Id": 139270,
+      "Title": " Бахши 424 - алмФиз",
+      "FullUrl": "/safi/bahr/sh424"
+    },
+    {
+      "Id": 139271,
+      "Title": " Бахши 425 - алмқом",
+      "FullUrl": "/safi/bahr/sh425"
+    },
+    {
+      "Id": 139272,
+      "Title": " Бахши 426 - мақоми алтнзли алрбонӣ",
+      "FullUrl": "/safi/bahr/sh426"
+    },
+    {
+      "Id": 139273,
+      "Title": " Бахши 427 - алмконаҳ",
+      "FullUrl": "/safi/bahr/sh427"
+    },
+    {
+      "Id": 139274,
+      "Title": " Бахши 428 - алмкр",
+      "FullUrl": "/safi/bahr/sh428"
+    },
+    {
+      "Id": 139275,
+      "Title": " Бахши 429 - алмалику алмлкўт",
+      "FullUrl": "/safi/bahr/sh429"
+    },
+    {
+      "Id": 139276,
+      "Title": " Бахши 430 - молики алмалик",
+      "FullUrl": "/safi/bahr/sh430"
+    },
+    {
+      "Id": 139277,
+      "Title": " Бахши 431 - ммдолҳмм",
+      "FullUrl": "/safi/bahr/sh431"
+    },
+    {
+      "Id": 139278,
+      "Title": " Бахши 432 - алмносФаҳ",
+      "FullUrl": "/safi/bahr/sh432"
+    },
+    {
+      "Id": 139279,
+      "Title": " Бахши 433 - алмнҳҷи алаввал",
+      "FullUrl": "/safi/bahr/sh433"
+    },
+    {
+      "Id": 139280,
+      "Title": " Бахши 434 - мунқатиъи алўҳдоӣӣ",
+      "FullUrl": "/safi/bahr/sh434"
+    },
+    {
+      "Id": 139281,
+      "Title": " Бахши 435 - мунтаҳии алмърФаҳ",
+      "FullUrl": "/safi/bahr/sh435"
+    },
+    {
+      "Id": 139282,
+      "Title": " Бахши 436 - алмносбаҳи алзотиаҳ",
+      "FullUrl": "/safi/bahr/sh436"
+    },
+    {
+      "Id": 139283,
+      "Title": " Бахши 437 - алмҳимўн",
+      "FullUrl": "/safi/bahr/sh437"
+    },
+    {
+      "Id": 139284,
+      "Title": " Бахши 438 - аламут",
+      "FullUrl": "/safi/bahr/sh438"
+    },
+    {
+      "Id": 139285,
+      "Title": " Бахши 439 - алмизон",
+      "FullUrl": "/safi/bahr/sh439"
+    },
+    {
+      "Id": 139286,
+      "Title": " Бахши 440 - ҳикояти иброҳӣми хоси алайҳи алрҳмаҳ",
+      "FullUrl": "/safi/bahr/sh440"
+    },
+    {
+      "Id": 139287,
+      "Title": " Бахши 441 - боби алнўни алнбўаҳ",
+      "FullUrl": "/safi/bahr/sh441"
+    },
+    {
+      "Id": 139288,
+      "Title": " Бахши 442 - алнҷбоء",
+      "FullUrl": "/safi/bahr/sh442"
+    },
+    {
+      "Id": 139289,
+      "Title": " Бахши 443 - алнФс",
+      "FullUrl": "/safi/bahr/sh443"
+    },
+    {
+      "Id": 139290,
+      "Title": " Бахши 444 - алнФси алрҳмонӣ",
+      "FullUrl": "/safi/bahr/sh444"
+    },
+    {
+      "Id": 139291,
+      "Title": " Бахши 445 - алнФсу марои табҳоу шӣўнотҳоу ъломотҳоу дақоиқи ҳолотҳо",
+      "FullUrl": "/safi/bahr/sh445"
+    },
+    {
+      "Id": 139292,
+      "Title": " Бахши 446 - алнФси аломораҳу рӣўсҳо",
+      "FullUrl": "/safi/bahr/sh446"
+    },
+    {
+      "Id": 139293,
+      "Title": " Бахши 447 - тадқиқи фии алнФс",
+      "FullUrl": "/safi/bahr/sh447"
+    },
+    {
+      "Id": 139294,
+      "Title": " Бахши 448 - аломати алнФси болФсод",
+      "FullUrl": "/safi/bahr/sh448"
+    },
+    {
+      "Id": 139295,
+      "Title": " Бахши 449 - алтнбиаҳ",
+      "FullUrl": "/safi/bahr/sh449"
+    },
+    {
+      "Id": 139296,
+      "Title": " Бахши 450 - алломаи тарки алшҳўаҳи ллмҷоҳд",
+      "FullUrl": "/safi/bahr/sh450"
+    },
+    {
+      "Id": 139297,
+      "Title": " Бахши 451 - алломаи тарки алғзби ллмҷоҳд",
+      "FullUrl": "/safi/bahr/sh451"
+    },
+    {
+      "Id": 139298,
+      "Title": " Бахши 452 - алломаи дафъи алткбр",
+      "FullUrl": "/safi/bahr/sh452"
+    },
+    {
+      "Id": 139299,
+      "Title": " Бахши 453 - алломаи тарки алҳсд",
+      "FullUrl": "/safi/bahr/sh453"
+    },
+    {
+      "Id": 139300,
+      "Title": " Бахши 454 - алломаи тарки алҳрси ллмҷоҳд",
+      "FullUrl": "/safi/bahr/sh454"
+    },
+    {
+      "Id": 139301,
+      "Title": " Бахши 455 - алломаи дафъи албхли ллмҷоҳд",
+      "FullUrl": "/safi/bahr/sh455"
+    },
+    {
+      "Id": 139302,
+      "Title": " Бахши 456 - алломаи дафъи алрёءи ллмҷоҳд",
+      "FullUrl": "/safi/bahr/sh456"
+    },
+    {
+      "Id": 139303,
+      "Title": " Бахши 457 - алломаи ахрии лдФъи алрёء",
+      "FullUrl": "/safi/bahr/sh457"
+    },
+    {
+      "Id": 139304,
+      "Title": " Бахши 458 - аломати ахрии лдФъи алрёء",
+      "FullUrl": "/safi/bahr/sh458"
+    },
+    {
+      "Id": 139305,
+      "Title": " Бахши 459 - каломи охир",
+      "FullUrl": "/safi/bahr/sh459"
+    },
+    {
+      "Id": 139306,
+      "Title": " Бахши 460 - алнФси алмтмӣнаҳ ва авсофҳо",
+      "FullUrl": "/safi/bahr/sh460"
+    },
+    {
+      "Id": 139307,
+      "Title": " Бахши 461 - алъФаҳ",
+      "FullUrl": "/safi/bahr/sh461"
+    },
+    {
+      "Id": 139308,
+      "Title": " Бахши 462 - алҳлм",
+      "FullUrl": "/safi/bahr/sh462"
+    },
+    {
+      "Id": 139309,
+      "Title": " Бахши 463 - алқноъаҳ",
+      "FullUrl": "/safi/bahr/sh463"
+    },
+    {
+      "Id": 139310,
+      "Title": " Бахши 464 - алшФқаҳ",
+      "FullUrl": "/safi/bahr/sh464"
+    },
+    {
+      "Id": 139311,
+      "Title": " Бахши 465 - алтўозъ",
+      "FullUrl": "/safi/bahr/sh465"
+    },
+    {
+      "Id": 139312,
+      "Title": " Бахши 466 - алҷўд",
+      "FullUrl": "/safi/bahr/sh466"
+    },
+    {
+      "Id": 139313,
+      "Title": " Бахши 467 - алохлос",
+      "FullUrl": "/safi/bahr/sh467"
+    },
+    {
+      "Id": 139314,
+      "Title": " Бахши 468 - маротиби алнФс",
+      "FullUrl": "/safi/bahr/sh468"
+    },
+    {
+      "Id": 139315,
+      "Title": " Бахши 469 - алнФси алқудсӣ",
+      "FullUrl": "/safi/bahr/sh469"
+    },
+    {
+      "Id": 139316,
+      "Title": " Бахши 470 - алнФси алрҳмонӣ",
+      "FullUrl": "/safi/bahr/sh470"
+    },
+    {
+      "Id": 139317,
+      "Title": " Бахши 471 - иршод",
+      "FullUrl": "/safi/bahr/sh471"
+    },
+    {
+      "Id": 139318,
+      "Title": " Бахши 472 - алнқбоء",
+      "FullUrl": "/safi/bahr/sh472"
+    },
+    {
+      "Id": 139319,
+      "Title": " Бахши 473 - алнкоҳи алсории фии ҷамеъи алзрорӣ",
+      "FullUrl": "/safi/bahr/sh473"
+    },
+    {
+      "Id": 139320,
+      "Title": " Бахши 474 - нҳоиаҳи алосФор",
+      "FullUrl": "/safi/bahr/sh474"
+    },
+    {
+      "Id": 139321,
+      "Title": " Бахши 475 - нҳоиаҳи алсФролоўл",
+      "FullUrl": "/safi/bahr/sh475"
+    },
+    {
+      "Id": 139322,
+      "Title": " Бахши 476 - нҳоиаҳи алсФри ассонӣ",
+      "FullUrl": "/safi/bahr/sh476"
+    },
+    {
+      "Id": 139323,
+      "Title": " Бахши 477 - нҳоиаҳи алсФри алсолс",
+      "FullUrl": "/safi/bahr/sh477"
+    },
+    {
+      "Id": 139324,
+      "Title": " Бахши 478 - нҳоиаҳи алсФри алробъ",
+      "FullUrl": "/safi/bahr/sh478"
+    },
+    {
+      "Id": 139325,
+      "Title": " Бахши 479 - алнўол",
+      "FullUrl": "/safi/bahr/sh479"
+    },
+    {
+      "Id": 139326,
+      "Title": " Бахши 480 - алнўр",
+      "FullUrl": "/safi/bahr/sh480"
+    },
+    {
+      "Id": 139327,
+      "Title": " Бахши 481 - нўролонўор",
+      "FullUrl": "/safi/bahr/sh481"
+    },
+    {
+      "Id": 139328,
+      "Title": " Бахши 482 - ҳарфи алўоў",
+      "FullUrl": "/safi/bahr/sh482"
+    },
+    {
+      "Id": 139329,
+      "Title": " Бахши 483 - алўоҳдиаҳ",
+      "FullUrl": "/safi/bahr/sh483"
+    },
+    {
+      "Id": 139330,
+      "Title": " Бахши 484 - алўордот",
+      "FullUrl": "/safi/bahr/sh484"
+    },
+    {
+      "Id": 139331,
+      "Title": " Бахши 485 - алўоқъаҳ",
+      "FullUrl": "/safi/bahr/sh485"
+    },
+    {
+      "Id": 139332,
+      "Title": " Бахши 486 - воситаи алФизу алмдд",
+      "FullUrl": "/safi/bahr/sh486"
+    },
+    {
+      "Id": 139333,
+      "Title": " Бахши 487 - алўтр",
+      "FullUrl": "/safi/bahr/sh487"
+    },
+    {
+      "Id": 139334,
+      "Title": " Бахши 488 - алўҷўд",
+      "FullUrl": "/safi/bahr/sh488"
+    },
+    {
+      "Id": 139335,
+      "Title": " Бахши 489 - вҷҳолоъноиаҳ",
+      "FullUrl": "/safi/bahr/sh489"
+    },
+    {
+      "Id": 139336,
+      "Title": " Бахши 490 - вҷҳои алотлоқи волтқиид",
+      "FullUrl": "/safi/bahr/sh490"
+    },
+    {
+      "Id": 139337,
+      "Title": " Бахши 491 - ваҷҳ алҳақ",
+      "FullUrl": "/safi/bahr/sh491"
+    },
+    {
+      "Id": 139338,
+      "Title": " Бахши 492 - виҷҳаи ҷамеъи алъобдин",
+      "FullUrl": "/safi/bahr/sh492"
+    },
+    {
+      "Id": 139339,
+      "Title": " Бахши 493 - зикри алқлб",
+      "FullUrl": "/safi/bahr/sh493"
+    },
+    {
+      "Id": 139340,
+      "Title": " Бахши 494 - вуруди алФкри алии алқлб",
+      "FullUrl": "/safi/bahr/sh494"
+    },
+    {
+      "Id": 139341,
+      "Title": " Бахши 495 - алўрқоء",
+      "FullUrl": "/safi/bahr/sh495"
+    },
+    {
+      "Id": 139342,
+      "Title": " Бахши 496 - вроءи аллбс",
+      "FullUrl": "/safi/bahr/sh496"
+    },
+    {
+      "Id": 139343,
+      "Title": " Бахши 497 - алвасфи алзии ллҳқ",
+      "FullUrl": "/safi/bahr/sh497"
+    },
+    {
+      "Id": 139344,
+      "Title": " Бахши 498 - алвасфи алзии ллхлқ",
+      "FullUrl": "/safi/bahr/sh498"
+    },
+    {
+      "Id": 139345,
+      "Title": " Бахши 499 - алўсл",
+      "FullUrl": "/safi/bahr/sh499"
+    },
+    {
+      "Id": 139346,
+      "Title": " Бахши 500 - васли алФсл",
+      "FullUrl": "/safi/bahr/sh500"
+    },
+    {
+      "Id": 139347,
+      "Title": " Бахши 501 - васли алўсл",
+      "FullUrl": "/safi/bahr/sh501"
+    },
+    {
+      "Id": 139348,
+      "Title": " Бахши 502 - алўФоءи болъҳд",
+      "FullUrl": "/safi/bahr/sh502"
+    },
+    {
+      "Id": 139349,
+      "Title": " Бахши 503 - алўФоءи бҳФзи аҳди алтсрФ",
+      "FullUrl": "/safi/bahr/sh503"
+    },
+    {
+      "Id": 139350,
+      "Title": " Бахши 504 - алўқт",
+      "FullUrl": "/safi/bahr/sh504"
+    },
+    {
+      "Id": 139351,
+      "Title": " Бахши 505 - алўқФиаҳ",
+      "FullUrl": "/safi/bahr/sh505"
+    },
+    {
+      "Id": 139352,
+      "Title": " Бахши 506 - алўқўФи алсодқ",
+      "FullUrl": "/safi/bahr/sh506"
+    },
+    {
+      "Id": 139353,
+      "Title": " Бахши 507 - алўлӣ",
+      "FullUrl": "/safi/bahr/sh507"
+    },
+    {
+      "Id": 139354,
+      "Title": " Бахши 508 - алўлоиаҳ",
+      "FullUrl": "/safi/bahr/sh508"
+    },
+    {
+      "Id": 139355,
+      "Title": " Бахши 509 - алўлоиаҳи алсғрӣ",
+      "FullUrl": "/safi/bahr/sh509"
+    },
+    {
+      "Id": 139356,
+      "Title": " Бахши 510 - алўлоиаҳи алкбрӣ",
+      "FullUrl": "/safi/bahr/sh510"
+    },
+    {
+      "Id": 139357,
+      "Title": " Бахши 511 - алўлоиаҳи алълё",
+      "FullUrl": "/safi/bahr/sh511"
+    },
+    {
+      "Id": 139358,
+      "Title": " Бахши 512 - ҳарфи алҳоء",
+      "FullUrl": "/safi/bahr/sh512"
+    },
+    {
+      "Id": 139359,
+      "Title": " Бахши 513 - алҳў",
+      "FullUrl": "/safi/bahr/sh513"
+    },
+    {
+      "Id": 139360,
+      "Title": " Бахши 514 - алҳбо",
+      "FullUrl": "/safi/bahr/sh514"
+    },
+    {
+      "Id": 139361,
+      "Title": " Бахши 515 - ҳамаи алоФоқаҳу ҳамаи алонФаҳу ҳамааи алғолиаҳ",
+      "FullUrl": "/safi/bahr/sh515"
+    },
+    {
+      "Id": 139362,
+      "Title": " Бахши 516 - алҳўоу алҳўоҷс",
+      "FullUrl": "/safi/bahr/sh516"
+    },
+    {
+      "Id": 139363,
+      "Title": " Бахши 517 - алҳўоҷм",
+      "FullUrl": "/safi/bahr/sh517"
+    },
+    {
+      "Id": 139364,
+      "Title": " Бахши 518 - алҳиўлӣ",
+      "FullUrl": "/safi/bahr/sh518"
+    },
+    {
+      "Id": 139365,
+      "Title": " Бахши 519 - ҳарфи алёءи ёқӯтаи алҳмроء",
+      "FullUrl": "/safi/bahr/sh519"
+    },
+    {
+      "Id": 139366,
+      "Title": " Бахши 520 - алидон",
+      "FullUrl": "/safi/bahr/sh520"
+    },
+    {
+      "Id": 139367,
+      "Title": " Бахши 521 - явми алҷмъаҳ",
+      "FullUrl": "/safi/bahr/sh521"
+    },
+    {
+      "Id": 139368,
+      "Title": " Бахши 522 - хотимаи алкитоб",
+      "FullUrl": "/safi/bahr/sh522"
+    }
+  ]
+}

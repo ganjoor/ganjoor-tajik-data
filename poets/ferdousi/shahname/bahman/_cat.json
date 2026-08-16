@@ -1,0 +1,35 @@
+{
+  "Id": 63,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии баҳмани Исфандиёри сад ва дувоздаҳ сол буд",
+  "FullUrl": "/ferdousi/shahname/bahman",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1614,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/bahman/sh1"
+    },
+    {
+      "Id": 1615,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/bahman/sh2"
+    },
+    {
+      "Id": 1616,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/bahman/sh3"
+    },
+    {
+      "Id": 1617,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/bahman/sh4"
+    },
+    {
+      "Id": 1618,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/bahman/sh5"
+    }
+  ]
+}

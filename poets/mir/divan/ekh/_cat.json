@@ -1,0 +1,20 @@
+{
+  "Id": 3122,
+  "PoetId": 186,
+  "ParentId": 3117,
+  "TajikTitle": " ахўонёт",
+  "FullUrl": "/mir/divan/ekh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 138349,
+      "Title": " Саволи мирдомод аз шайхи баҳоӣ",
+      "FullUrl": "/mir/divan/ekh/sh1"
+    },
+    {
+      "Id": 138350,
+      "Title": " Ҳакими ркноу мирдомод",
+      "FullUrl": "/mir/divan/ekh/sh2"
+    }
+  ]
+}

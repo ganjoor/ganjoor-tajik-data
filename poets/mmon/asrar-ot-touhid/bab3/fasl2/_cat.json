@@ -1,0 +1,30 @@
+{
+  "Id": 2326,
+  "PoetId": 96,
+  "ParentId": 2324,
+  "TajikTitle": " Фасли дувум - дар ҳолати вафоти шайх",
+  "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89181,
+      "Title": " Бахши 1",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl2/sh1"
+    },
+    {
+      "Id": 89182,
+      "Title": " Бахши 2",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl2/sh2"
+    },
+    {
+      "Id": 89183,
+      "Title": " Бахши 3",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl2/sh3"
+    },
+    {
+      "Id": 89184,
+      "Title": " Бахши 4",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl2/sh4"
+    }
+  ]
+}

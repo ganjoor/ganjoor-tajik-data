@@ -1,0 +1,25 @@
+{
+  "Id": 770,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши бист ва якум",
+  "FullUrl": "/attar/elahiname/ebkhsh21",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33511,
+      "Title": " Алмқолаҳи илҳодӣу алъшрўн",
+      "FullUrl": "/attar/elahiname/ebkhsh21/sh1"
+    },
+    {
+      "Id": 33512,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh21/sh2"
+    },
+    {
+      "Id": 33513,
+      "Title": " ( 1 ) ҳикояти амири Балху ошиқ шудани духтар ӯ",
+      "FullUrl": "/attar/elahiname/ebkhsh21/sh3"
+    }
+  ]
+}

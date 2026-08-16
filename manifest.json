@@ -1,0 +1,993 @@
+{
+  "SchemaVersion": 1,
+  "GeneratedAtUtc": "2026-08-16T12:58:55.2930672Z",
+  "PoetsCount": 195,
+  "PoemsCount": 127057,
+  "IdIndexShardSize": 2000,
+  "MainDataRepo": "https://github.com/ganjoor/ganjoor-data",
+  "UrlTemplates": {
+    "Poet": "poets/{poetSlug}/poet.json",
+    "Category": "poets/{poetSlug}/{catPath}/_cat.json",
+    "Poem": "poets/{poetSlug}/{catPath}/{poemSlug}.json",
+    "PoetIdIndex": "index/poets-by-id.json",
+    "CatIdIndexShard": "index/cats-by-id/{bucket}.json",
+    "PoemIdIndexShard": "index/poems-by-id/{bucket}.json"
+  },
+  "Poets": [
+    {
+      "Id": 2,
+      "Nickname": " ҳофиз",
+      "FullUrl": "/hafez"
+    },
+    {
+      "Id": 3,
+      "Nickname": " хайём",
+      "FullUrl": "/khayyam"
+    },
+    {
+      "Id": 4,
+      "Nickname": " Фирдавсӣ",
+      "FullUrl": "/ferdousi"
+    },
+    {
+      "Id": 5,
+      "Nickname": " мавлоно",
+      "FullUrl": "/moulavi"
+    },
+    {
+      "Id": 6,
+      "Nickname": " Низомӣ",
+      "FullUrl": "/nezami"
+    },
+    {
+      "Id": 7,
+      "Nickname": " саъдӣ",
+      "FullUrl": "/saadi"
+    },
+    {
+      "Id": 8,
+      "Nickname": " Парвини эътисомӣ",
+      "FullUrl": "/parvin"
+    },
+    {
+      "Id": 9,
+      "Nickname": " аттор",
+      "FullUrl": "/attar"
+    },
+    {
+      "Id": 10,
+      "Nickname": " сенае",
+      "FullUrl": "/sanaee"
+    },
+    {
+      "Id": 11,
+      "Nickname": " Ваҳшии бофқӣ",
+      "FullUrl": "/vahshi"
+    },
+    {
+      "Id": 12,
+      "Nickname": " рӯдакӣ",
+      "FullUrl": "/roodaki"
+    },
+    {
+      "Id": 13,
+      "Nickname": " Носирхусрав",
+      "FullUrl": "/naserkhosro"
+    },
+    {
+      "Id": 14,
+      "Nickname": " манӯчеҳрӣ",
+      "FullUrl": "/manoochehri"
+    },
+    {
+      "Id": 15,
+      "Nickname": " Фаррухии систонӣ",
+      "FullUrl": "/farrokhi"
+    },
+    {
+      "Id": 16,
+      "Nickname": " хоқонӣ",
+      "FullUrl": "/khaghani"
+    },
+    {
+      "Id": 17,
+      "Nickname": " Масъӯди саъди салмон",
+      "FullUrl": "/masood"
+    },
+    {
+      "Id": 18,
+      "Nickname": " анварӣ",
+      "FullUrl": "/anvari"
+    },
+    {
+      "Id": 19,
+      "Nickname": " Авҳадӣ",
+      "FullUrl": "/ouhadi"
+    },
+    {
+      "Id": 20,
+      "Nickname": " Хоҷуии кирмонӣ",
+      "FullUrl": "/khajoo"
+    },
+    {
+      "Id": 21,
+      "Nickname": " ироқӣ",
+      "FullUrl": "/eraghi"
+    },
+    {
+      "Id": 22,
+      "Nickname": " Соиби табризӣ",
+      "FullUrl": "/saeb"
+    },
+    {
+      "Id": 23,
+      "Nickname": " Шайхи Маҳмӯди шабистарӣ",
+      "FullUrl": "/shabestari"
+    },
+    {
+      "Id": 24,
+      "Nickname": " ҷомӣ",
+      "FullUrl": "/jami"
+    },
+    {
+      "Id": 25,
+      "Nickname": " Ҳотифи исфаҳонӣ",
+      "FullUrl": "/hatef"
+    },
+    {
+      "Id": 26,
+      "Nickname": " Абӯсаиди абўолхир",
+      "FullUrl": "/abusaeed"
+    },
+    {
+      "Id": 27,
+      "Nickname": " Малики ушшуарои баҳор",
+      "FullUrl": "/bahar"
+    },
+    {
+      "Id": 28,
+      "Nickname": " боботоҳир",
+      "FullUrl": "/babataher"
+    },
+    {
+      "Id": 29,
+      "Nickname": " Муҳташами кошонӣ",
+      "FullUrl": "/mohtasham"
+    },
+    {
+      "Id": 30,
+      "Nickname": " Шайхи баҳоӣ",
+      "FullUrl": "/bahaee"
+    },
+    {
+      "Id": 31,
+      "Nickname": " Сайфи фарғонӣ",
+      "FullUrl": "/seyf"
+    },
+    {
+      "Id": 32,
+      "Nickname": " Фурӯғии бастомӣ",
+      "FullUrl": "/forooghi"
+    },
+    {
+      "Id": 33,
+      "Nickname": " Убайди зоконӣ",
+      "FullUrl": "/obeyd"
+    },
+    {
+      "Id": 34,
+      "Nickname": " Амирхсрўи Деҳлавӣ",
+      "FullUrl": "/khosro"
+    },
+    {
+      "Id": 35,
+      "Nickname": " шаҳриёр",
+      "FullUrl": "/shahriar"
+    },
+    {
+      "Id": 36,
+      "Nickname": " ршҳаҳ",
+      "FullUrl": "/rashhe"
+    },
+    {
+      "Id": 37,
+      "Nickname": " Ъбдолўосъи ҷабалӣ",
+      "FullUrl": "/jabali"
+    },
+    {
+      "Id": 38,
+      "Nickname": " Фахриддини асъади гургоне",
+      "FullUrl": "/asad"
+    },
+    {
+      "Id": 39,
+      "Nickname": " Файзи кошонӣ",
+      "FullUrl": "/feyz"
+    },
+    {
+      "Id": 40,
+      "Nickname": " Салмони совуҷӣ",
+      "FullUrl": "/salman"
+    },
+    {
+      "Id": 41,
+      "Nickname": " Раҳеи муъайирӣ",
+      "FullUrl": "/rahi"
+    },
+    {
+      "Id": 42,
+      "Nickname": " Иқболи Лоҳурӣ",
+      "FullUrl": "/iqbal"
+    },
+    {
+      "Id": 43,
+      "Nickname": " Бедили Деҳлавӣ",
+      "FullUrl": "/bidel"
+    },
+    {
+      "Id": 44,
+      "Nickname": " Қоонӣ",
+      "FullUrl": "/ghaani"
+    },
+    {
+      "Id": 45,
+      "Nickname": " ксоиӣ",
+      "FullUrl": "/kesayee"
+    },
+    {
+      "Id": 46,
+      "Nickname": " урфӣ",
+      "FullUrl": "/orfi"
+    },
+    {
+      "Id": 47,
+      "Nickname": " Разии аддӣни ортимонӣ",
+      "FullUrl": "/razi"
+    },
+    {
+      "Id": 48,
+      "Nickname": " Халили аллоҳи халилӣ",
+      "FullUrl": "/khalili"
+    },
+    {
+      "Id": 49,
+      "Nickname": " Насруллоҳи муншӣ",
+      "FullUrl": "/monshi"
+    },
+    {
+      "Id": 50,
+      "Nickname": " Ҳилолии Ҷағатойӣ",
+      "FullUrl": "/helali"
+    },
+    {
+      "Id": 51,
+      "Nickname": " Шоҳи неъмати аллоҳ вале",
+      "FullUrl": "/shahnematollah"
+    },
+    {
+      "Id": 52,
+      "Nickname": " Асадии Тӯсӣ",
+      "FullUrl": "/asadi"
+    },
+    {
+      "Id": 53,
+      "Nickname": " ҳҷўирӣ",
+      "FullUrl": "/hojviri"
+    },
+    {
+      "Id": 54,
+      "Nickname": " Маҳастии Ганҷавӣ",
+      "FullUrl": "/mahsati"
+    },
+    {
+      "Id": 55,
+      "Nickname": " Шотири аббоси сабӯҳӣ",
+      "FullUrl": "/shater"
+    },
+    {
+      "Id": 56,
+      "Nickname": " БобооФзли кошонӣ",
+      "FullUrl": "/babaafzal"
+    },
+    {
+      "Id": 57,
+      "Nickname": " Ибни ҳисоми хусфӣ",
+      "FullUrl": "/ebnehesam"
+    },
+    {
+      "Id": 58,
+      "Nickname": " втўот",
+      "FullUrl": "/vatvat"
+    },
+    {
+      "Id": 59,
+      "Nickname": " Аммони сомонӣ",
+      "FullUrl": "/omman"
+    },
+    {
+      "Id": 60,
+      "Nickname": " мебадӣ",
+      "FullUrl": "/meybodi"
+    },
+    {
+      "Id": 61,
+      "Nickname": " Фоиз",
+      "FullUrl": "/fayez"
+    },
+    {
+      "Id": 62,
+      "Nickname": " унсурӣ",
+      "FullUrl": "/onsori"
+    },
+    {
+      "Id": 63,
+      "Nickname": " Азрақии ҳрўӣ",
+      "FullUrl": "/azraghi"
+    },
+    {
+      "Id": 64,
+      "Nickname": " Амири мъзӣ",
+      "FullUrl": "/amir"
+    },
+    {
+      "Id": 65,
+      "Nickname": " Ҳакими нзорӣ",
+      "FullUrl": "/nezari"
+    },
+    {
+      "Id": 66,
+      "Nickname": " Съдолдини вроўинӣ",
+      "FullUrl": "/varavini"
+    },
+    {
+      "Id": 67,
+      "Nickname": " Камоли аддӣни Исмоил",
+      "FullUrl": "/kamal"
+    },
+    {
+      "Id": 68,
+      "Nickname": " Орифи қазвӣнӣ",
+      "FullUrl": "/aref"
+    },
+    {
+      "Id": 69,
+      "Nickname": " Заҳири фориёбӣ",
+      "FullUrl": "/zahir"
+    },
+    {
+      "Id": 70,
+      "Nickname": " Абдуқодири гӣлонӣ",
+      "FullUrl": "/gilani"
+    },
+    {
+      "Id": 71,
+      "Nickname": " Қудсии машҳадӣ",
+      "FullUrl": "/ghodsi"
+    },
+    {
+      "Id": 72,
+      "Nickname": " Хоҷаи Абдуллоҳи Ансорӣ",
+      "FullUrl": "/abdullah"
+    },
+    {
+      "Id": 73,
+      "Nickname": " Камоли Хуҷандӣ",
+      "FullUrl": "/khojandi"
+    },
+    {
+      "Id": 74,
+      "Nickname": " Сомити бурӯҷирдӣ",
+      "FullUrl": "/samet"
+    },
+    {
+      "Id": 75,
+      "Nickname": " Ҳамам табризӣ",
+      "FullUrl": "/homam"
+    },
+    {
+      "Id": 76,
+      "Nickname": " Ҳазини Лоҳиҷӣ",
+      "FullUrl": "/hazin"
+    },
+    {
+      "Id": 77,
+      "Nickname": " Ғубори ҳамадонӣ",
+      "FullUrl": "/ghobar"
+    },
+    {
+      "Id": 78,
+      "Nickname": " Шамси мағрибӣ",
+      "FullUrl": "/maghrebi"
+    },
+    {
+      "Id": 79,
+      "Nickname": " Нири табризӣ",
+      "FullUrl": "/nayyer"
+    },
+    {
+      "Id": 80,
+      "Nickname": " Ҳакими сабзиворӣ",
+      "FullUrl": "/asrar"
+    },
+    {
+      "Id": 81,
+      "Nickname": " Ваҳдати Кирмоншоҳӣ",
+      "FullUrl": "/vahdat"
+    },
+    {
+      "Id": 82,
+      "Nickname": " Унсурулмаолӣ",
+      "FullUrl": "/keikavus"
+    },
+    {
+      "Id": 83,
+      "Nickname": " шоҳидӣ",
+      "FullUrl": "/shahedi"
+    },
+    {
+      "Id": 84,
+      "Nickname": " Низомии арӯзӣ",
+      "FullUrl": "/aroozi"
+    },
+    {
+      "Id": 85,
+      "Nickname": " Ҷалоли ъзд",
+      "FullUrl": "/jalal"
+    },
+    {
+      "Id": 86,
+      "Nickname": " Қассоби кошонӣ",
+      "FullUrl": "/ghassab"
+    },
+    {
+      "Id": 87,
+      "Nickname": " Ғрўии исфаҳонӣ",
+      "FullUrl": "/moftagher"
+    },
+    {
+      "Id": 88,
+      "Nickname": " Эраҷи мирзо",
+      "FullUrl": "/iraj"
+    },
+    {
+      "Id": 89,
+      "Nickname": " Ҳусайни хоразмӣ",
+      "FullUrl": "/hoseyn"
+    },
+    {
+      "Id": 90,
+      "Nickname": " Муллои Масеҳ",
+      "FullUrl": "/masih"
+    },
+    {
+      "Id": 91,
+      "Nickname": " Султони валад",
+      "FullUrl": "/valad"
+    },
+    {
+      "Id": 92,
+      "Nickname": " АФсролмлўки омилӣ",
+      "FullUrl": "/afsar"
+    },
+    {
+      "Id": 93,
+      "Nickname": " Рзоқлии хони ҳидоят",
+      "FullUrl": "/rhedayat"
+    },
+    {
+      "Id": 94,
+      "Nickname": " Айни алқазти ҳамадонӣ",
+      "FullUrl": "/eynolghozat"
+    },
+    {
+      "Id": 95,
+      "Nickname": " Ибодии мрўзӣ",
+      "FullUrl": "/abbadi"
+    },
+    {
+      "Id": 96,
+      "Nickname": " Муҳамади бен мунаввар",
+      "FullUrl": "/mmon"
+    },
+    {
+      "Id": 97,
+      "Nickname": " Асирии Лоҳиҷӣ",
+      "FullUrl": "/asiri"
+    },
+    {
+      "Id": 98,
+      "Nickname": " Қоими мақоми Фароҳонӣ",
+      "FullUrl": "/ghaemmagham"
+    },
+    {
+      "Id": 99,
+      "Nickname": " Амири ҳусайнии ҳрўӣ",
+      "FullUrl": "/hoseyni"
+    },
+    {
+      "Id": 100,
+      "Nickname": " кулем",
+      "FullUrl": "/kalim"
+    },
+    {
+      "Id": 101,
+      "Nickname": " Абӯалии усмонӣ",
+      "FullUrl": "/osmani"
+    },
+    {
+      "Id": 102,
+      "Nickname": " Наҷми аддӣни розӣ",
+      "FullUrl": "/daye"
+    },
+    {
+      "Id": 103,
+      "Nickname": " Амири шоҳӣ",
+      "FullUrl": "/shahi"
+    },
+    {
+      "Id": 104,
+      "Nickname": " Холиди Нақшбандӣ",
+      "FullUrl": "/khaled"
+    },
+    {
+      "Id": 105,
+      "Nickname": " Султони боҳў",
+      "FullUrl": "/bahoo"
+    },
+    {
+      "Id": 106,
+      "Nickname": " Ибни ямин",
+      "FullUrl": "/ebneyamin"
+    },
+    {
+      "Id": 107,
+      "Nickname": " Ҷамоли аддӣни Абдурразоқ",
+      "FullUrl": "/jamal"
+    },
+    {
+      "Id": 108,
+      "Nickname": " Сафои исфаҳонӣ",
+      "FullUrl": "/safa"
+    },
+    {
+      "Id": 109,
+      "Nickname": " Усмони Мухторӣ",
+      "FullUrl": "/mokhtari"
+    },
+    {
+      "Id": 110,
+      "Nickname": " АбўолФрҷи рунӣ",
+      "FullUrl": "/rooni"
+    },
+    {
+      "Id": 111,
+      "Nickname": " Навъе хбўшонӣ",
+      "FullUrl": "/nouee"
+    },
+    {
+      "Id": 112,
+      "Nickname": " дақиқӣ",
+      "FullUrl": "/daghighi"
+    },
+    {
+      "Id": 113,
+      "Nickname": " Муҳӣти қумӣ",
+      "FullUrl": "/mohit"
+    },
+    {
+      "Id": 114,
+      "Nickname": " Абулҳасани Фароҳонӣ",
+      "FullUrl": "/abolhasan"
+    },
+    {
+      "Id": 115,
+      "Nickname": " бобоФғонӣ",
+      "FullUrl": "/faghani"
+    },
+    {
+      "Id": 116,
+      "Nickname": " Имомии ҳрўӣ",
+      "FullUrl": "/emami"
+    },
+    {
+      "Id": 117,
+      "Nickname": " Аўҳдолдини кирмонӣ",
+      "FullUrl": "/ouhad"
+    },
+    {
+      "Id": 118,
+      "Nickname": " Хаёлии Бухорое",
+      "FullUrl": "/khiali"
+    },
+    {
+      "Id": 119,
+      "Nickname": " Ошуфтаи широзӣ",
+      "FullUrl": "/ashofte"
+    },
+    {
+      "Id": 120,
+      "Nickname": " Салими теҳронӣ",
+      "FullUrl": "/salim"
+    },
+    {
+      "Id": 121,
+      "Nickname": " Ҷӯёии табризӣ",
+      "FullUrl": "/jooya"
+    },
+    {
+      "Id": 122,
+      "Nickname": " Аҳлии широзӣ",
+      "FullUrl": "/ahli"
+    },
+    {
+      "Id": 123,
+      "Nickname": " Ғолиби Деҳлавӣ",
+      "FullUrl": "/ghaleb"
+    },
+    {
+      "Id": 124,
+      "Nickname": " Айюқӣ",
+      "FullUrl": "/ayyooghi"
+    },
+    {
+      "Id": 125,
+      "Nickname": " ъсҷдӣ",
+      "FullUrl": "/asjadi"
+    },
+    {
+      "Id": 126,
+      "Nickname": " Сарояндаи Фромрзномаҳ",
+      "FullUrl": "/nashenas"
+    },
+    {
+      "Id": 127,
+      "Nickname": " эйронишон",
+      "FullUrl": "/iranshan"
+    },
+    {
+      "Id": 128,
+      "Nickname": " съидо",
+      "FullUrl": "/saeeda"
+    },
+    {
+      "Id": 129,
+      "Nickname": " Қосими анвор",
+      "FullUrl": "/ghasem"
+    },
+    {
+      "Id": 130,
+      "Nickname": " Асири шаҳристонӣ",
+      "FullUrl": "/shahrestani"
+    },
+    {
+      "Id": 131,
+      "Nickname": " Ҳайдари широзӣ",
+      "FullUrl": "/heydar"
+    },
+    {
+      "Id": 132,
+      "Nickname": " Муллои Аҳмади нароқӣ",
+      "FullUrl": "/naraghi"
+    },
+    {
+      "Id": 133,
+      "Nickname": " Салимии ҷрўнӣ",
+      "FullUrl": "/jarooni"
+    },
+    {
+      "Id": 134,
+      "Nickname": " Фаррухии яздӣ",
+      "FullUrl": "/yazdi"
+    },
+    {
+      "Id": 135,
+      "Nickname": " Саҳоби исфаҳонӣ",
+      "FullUrl": "/sahab"
+    },
+    {
+      "Id": 136,
+      "Nickname": " Ъмъқи бухорӣ",
+      "FullUrl": "/amagh"
+    },
+    {
+      "Id": 137,
+      "Nickname": " Ҷаҳони малики хотун",
+      "FullUrl": "/jahan"
+    },
+    {
+      "Id": 138,
+      "Nickname": " Табиби исфаҳонӣ",
+      "FullUrl": "/tabib"
+    },
+    {
+      "Id": 139,
+      "Nickname": " Мирзои оқохони кирмонӣ",
+      "FullUrl": "/aghakhan"
+    },
+    {
+      "Id": 140,
+      "Nickname": " Мҷиролдини билқонӣ",
+      "FullUrl": "/beylaghani"
+    },
+    {
+      "Id": 141,
+      "Nickname": " Фалакии ширвонӣ",
+      "FullUrl": "/falaki"
+    },
+    {
+      "Id": 142,
+      "Nickname": " Қатарони табризӣ",
+      "FullUrl": "/ghatran"
+    },
+    {
+      "Id": 143,
+      "Nickname": " Асири ахсиктӣ",
+      "FullUrl": "/akhsikati"
+    },
+    {
+      "Id": 144,
+      "Nickname": " Сайиди ҳасани ғазнавӣ",
+      "FullUrl": "/hasan"
+    },
+    {
+      "Id": 145,
+      "Nickname": " фузулӣ",
+      "FullUrl": "/fozooli"
+    },
+    {
+      "Id": 146,
+      "Nickname": " насимӣ",
+      "FullUrl": "/nasimi"
+    },
+    {
+      "Id": 147,
+      "Nickname": " Адиби алмамолик",
+      "FullUrl": "/adib"
+    },
+    {
+      "Id": 148,
+      "Nickname": " Озари бигдилӣ",
+      "FullUrl": "/azar"
+    },
+    {
+      "Id": 149,
+      "Nickname": " Нишоти исфаҳонӣ",
+      "FullUrl": "/neshat"
+    },
+    {
+      "Id": 150,
+      "Nickname": " Туғрули аҳрорӣ",
+      "FullUrl": "/toghrol"
+    },
+    {
+      "Id": 151,
+      "Nickname": " Амирълишири навое",
+      "FullUrl": "/fani"
+    },
+    {
+      "Id": 152,
+      "Nickname": " Маҷд ҳамгар",
+      "FullUrl": "/hamgar"
+    },
+    {
+      "Id": 153,
+      "Nickname": " Мирзодаи ишқӣ",
+      "FullUrl": "/eshghi"
+    },
+    {
+      "Id": 154,
+      "Nickname": " Муштоқи исфаҳонӣ",
+      "FullUrl": "/moshtagh"
+    },
+    {
+      "Id": 155,
+      "Nickname": " Илҳомии Кирмоншоҳӣ",
+      "FullUrl": "/elhami"
+    },
+    {
+      "Id": 156,
+      "Nickname": " Адиби собир",
+      "FullUrl": "/saber"
+    },
+    {
+      "Id": 157,
+      "Nickname": " Назирии Найшобӯрӣ",
+      "FullUrl": "/naziri"
+    },
+    {
+      "Id": 158,
+      "Nickname": " Воъизи қазвӣнӣ",
+      "FullUrl": "/vaez"
+    },
+    {
+      "Id": 159,
+      "Nickname": " Муҳамади кўсҷ",
+      "FullUrl": "/koosaj"
+    },
+    {
+      "Id": 160,
+      "Nickname": " Ғаззолӣ",
+      "FullUrl": "/ghazzali"
+    },
+    {
+      "Id": 161,
+      "Nickname": " Хоҷаи нсиролдини тӯсӣ",
+      "FullUrl": "/khajenasir"
+    },
+    {
+      "Id": 162,
+      "Nickname": " Ҳмидолдини балхӣ",
+      "FullUrl": "/hamid"
+    },
+    {
+      "Id": 163,
+      "Nickname": " Яғмои ҷндқӣ",
+      "FullUrl": "/yaghma"
+    },
+    {
+      "Id": 164,
+      "Nickname": " Афсари кирмонӣ",
+      "FullUrl": "/kermani"
+    },
+    {
+      "Id": 165,
+      "Nickname": " Вҳидолзмони қазвӣнӣ",
+      "FullUrl": "/vahid"
+    },
+    {
+      "Id": 166,
+      "Nickname": " Сироҷи қамарӣ",
+      "FullUrl": "/ghomri"
+    },
+    {
+      "Id": 167,
+      "Nickname": " Рафиқи исфаҳонӣ",
+      "FullUrl": "/rafigh"
+    },
+    {
+      "Id": 168,
+      "Nickname": " Сафойии ҷндқӣ",
+      "FullUrl": "/safayee"
+    },
+    {
+      "Id": 169,
+      "Nickname": " Низоми қорӣ",
+      "FullUrl": "/ghari"
+    },
+    {
+      "Id": 170,
+      "Nickname": " Мирзои ҳабиби хуросонӣ",
+      "FullUrl": "/habib"
+    },
+    {
+      "Id": 171,
+      "Nickname": " кӯҳӣ",
+      "FullUrl": "/koohi"
+    },
+    {
+      "Id": 172,
+      "Nickname": " Файёзи Лоҳиҷӣ",
+      "FullUrl": "/fayyaz"
+    },
+    {
+      "Id": 173,
+      "Nickname": " Баланди иқбол",
+      "FullUrl": "/bolandeghbal"
+    },
+    {
+      "Id": 174,
+      "Nickname": " Собири ҳамадонӣ",
+      "FullUrl": "/hamedani"
+    },
+    {
+      "Id": 175,
+      "Nickname": " Вафоеи Маҳободӣ",
+      "FullUrl": "/mahabadi"
+    },
+    {
+      "Id": 176,
+      "Nickname": " Вафоеи шӯштарӣ",
+      "FullUrl": "/shooshtari"
+    },
+    {
+      "Id": 177,
+      "Nickname": " Сӯзании самарқандӣ",
+      "FullUrl": "/soozani"
+    },
+    {
+      "Id": 178,
+      "Nickname": " Ҷайҳуни яздӣ",
+      "FullUrl": "/jeyhoon"
+    },
+    {
+      "Id": 179,
+      "Nickname": " Қавомии розӣ",
+      "FullUrl": "/ghavami"
+    },
+    {
+      "Id": 180,
+      "Nickname": " лбибӣ",
+      "FullUrl": "/labibi"
+    },
+    {
+      "Id": 181,
+      "Nickname": " Сидои Насафӣ",
+      "FullUrl": "/nasafi"
+    },
+    {
+      "Id": 182,
+      "Nickname": " Сағири исфаҳонӣ",
+      "FullUrl": "/saghir"
+    },
+    {
+      "Id": 183,
+      "Nickname": " майлӣ",
+      "FullUrl": "/meyli"
+    },
+    {
+      "Id": 184,
+      "Nickname": " Тғрои машҳадӣ",
+      "FullUrl": "/toghra"
+    },
+    {
+      "Id": 185,
+      "Nickname": " Фасеҳии ҳрўӣ",
+      "FullUrl": "/fasihi"
+    },
+    {
+      "Id": 186,
+      "Nickname": " мирдомод",
+      "FullUrl": "/mir"
+    },
+    {
+      "Id": 187,
+      "Nickname": " Сафии ълишоаҳ",
+      "FullUrl": "/safi"
+    },
+    {
+      "Id": 188,
+      "Nickname": " Сӯфии Муҳамади ҳрўӣ",
+      "FullUrl": "/soofi"
+    },
+    {
+      "Id": 189,
+      "Nickname": " Туркии широзӣ",
+      "FullUrl": "/torki"
+    },
+    {
+      "Id": 190,
+      "Nickname": " Ҳоҷиби широзӣ",
+      "FullUrl": "/hajeb"
+    },
+    {
+      "Id": 191,
+      "Nickname": " нўрълишоаҳ",
+      "FullUrl": "/noorali"
+    },
+    {
+      "Id": 192,
+      "Nickname": " Заҳӣрии самарқандӣ",
+      "FullUrl": "/zahiri"
+    },
+    {
+      "Id": 193,
+      "Nickname": " Бҳоءи валад",
+      "FullUrl": "/baha"
+    },
+    {
+      "Id": 194,
+      "Nickname": " Абулфазли Байҳақӣ",
+      "FullUrl": "/beyhaghi"
+    },
+    {
+      "Id": 195,
+      "Nickname": " Амири позўорӣ",
+      "FullUrl": "/pazevari"
+    },
+    {
+      "Id": 196,
+      "Nickname": " Ибни имод",
+      "FullUrl": "/ebneemad"
+    }
+  ]
+}

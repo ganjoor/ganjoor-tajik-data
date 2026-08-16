@@ -1,0 +1,30 @@
+{
+  "Id": 2729,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " Сурӯдҳои ватанӣ",
+  "FullUrl": "/adib/divan/sorood",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118418,
+      "Title": " Шумораи 1 - сурӯди миллӣ",
+      "FullUrl": "/adib/divan/sorood/sh1"
+    },
+    {
+      "Id": 118419,
+      "Title": " Шумораи 2 - сурӯди ғам",
+      "FullUrl": "/adib/divan/sorood/sh2"
+    },
+    {
+      "Id": 118420,
+      "Title": " Шумораи 3 - сурӯди шодӣ",
+      "FullUrl": "/adib/divan/sorood/sh3"
+    },
+    {
+      "Id": 118421,
+      "Title": " Шумораи 4 - сурӯди ватанӣ",
+      "FullUrl": "/adib/divan/sorood/sh4"
+    }
+  ]
+}

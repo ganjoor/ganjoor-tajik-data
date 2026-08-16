@@ -1,0 +1,65 @@
+{
+  "Id": 2230,
+  "PoetId": 84,
+  "ParentId": 2226,
+  "TajikTitle": " Мақолати сеюм : дар илми нуҷуму ғзорти мунаҷҷим дар он илм",
+  "FullUrl": "/aroozi/4maghale/nojoom",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 85287,
+      "Title": " Бахши 1 - муқаддама",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh1"
+    },
+    {
+      "Id": 85288,
+      "Title": " Бахши 2 - ҳикояти як - ёқӯби исҳоқи кундӣ",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh2"
+    },
+    {
+      "Id": 85289,
+      "Title": " Бахши 3 - ҳикояти ду - Абӯрайҳону султони Маҳмӯд",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh3"
+    },
+    {
+      "Id": 85290,
+      "Title": " Бахши 4 - ҳикояти се - пишбинии Фолгў дарбора Абӯрайҳон",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh4"
+    },
+    {
+      "Id": 85291,
+      "Title": " Бахши 5 - ҳикояти чаҳор - ъаҷузаи Низомии арӯзӣ",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh5"
+    },
+    {
+      "Id": 85292,
+      "Title": " Бахши 6 - ҳикояти панҷ - ҷунуни Довӯдӣ",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh6"
+    },
+    {
+      "Id": 85293,
+      "Title": " Бахши 7 - ҳикояти шаш - ҳакими Мӯсилӣу хоҷаи низоми алмалик",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh7"
+    },
+    {
+      "Id": 85294,
+      "Title": " Бахши 8 - ҳикояти ҳафт - пеши бинии эмоми умри хайёмӣ дарбора оромгоҳаш",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh8"
+    },
+    {
+      "Id": 85295,
+      "Title": " Бахши 9 - ҳикояти ҳашт - бе эътиқодии хайём ба аҳкоми нуҷум",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh9"
+    },
+    {
+      "Id": 85296,
+      "Title": " Бахши 10 - ҳикоят на - Муҳамади бен маликшоҳу коҳини ғазнавӣ",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh10"
+    },
+    {
+      "Id": 85297,
+      "Title": " Бахши 11 - ҳикояти даҳ - пеши бинии Низомии арӯзӣу подоши он",
+      "FullUrl": "/aroozi/4maghale/nojoom/sh11"
+    }
+  ]
+}

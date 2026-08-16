@@ -1,0 +1,55 @@
+{
+  "Id": 2356,
+  "PoetId": 23,
+  "ParentId": 283,
+  "TajikTitle": " Ҳақи алиқини фии муъаррифаи раби Алъоламин",
+  "FullUrl": "/shabestari/hagholyaghin",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89672,
+      "Title": " Бисмии аллоҳи арраҳмони арраҳим ва ба нстъин",
+      "FullUrl": "/shabestari/hagholyaghin/sh1"
+    },
+    {
+      "Id": 89673,
+      "Title": " Боби аввал дар зуҳӯри зоти ҳазрати ҳақи таъолӣу тақаддус , ки мақом маърифатаст муштамил бар ҳақоиқ",
+      "FullUrl": "/shabestari/hagholyaghin/sh2"
+    },
+    {
+      "Id": 89674,
+      "Title": " Боби дувум дар зуҳӯри сифоти ҳақи таъолӣу баёни мақоми илм",
+      "FullUrl": "/shabestari/hagholyaghin/sh3"
+    },
+    {
+      "Id": 89675,
+      "Title": " Боби сеюм дар мазоҳиру маротиби ону баёни мбдоء",
+      "FullUrl": "/shabestari/hagholyaghin/sh4"
+    },
+    {
+      "Id": 89676,
+      "Title": " Боби чаҳорум дар вуҷуби ваҳдат",
+      "FullUrl": "/shabestari/hagholyaghin/sh5"
+    },
+    {
+      "Id": 89677,
+      "Title": " Боби панҷум дар баёни мумкини алўҷўду касрат",
+      "FullUrl": "/shabestari/hagholyaghin/sh6"
+    },
+    {
+      "Id": 89678,
+      "Title": " Боби шашум дар тааюни ҳаракату таҷаддуди тааюнот",
+      "FullUrl": "/shabestari/hagholyaghin/sh7"
+    },
+    {
+      "Id": 89679,
+      "Title": " Боби ҳафтум дар ҳикмати таклифу ҷабру қадару сулӯк",
+      "FullUrl": "/shabestari/hagholyaghin/sh8"
+    },
+    {
+      "Id": 89680,
+      "Title": " Боби ҳаштум дар баёни маъоду баёни ҳашару ҳақиқати фаноу бақо",
+      "FullUrl": "/shabestari/hagholyaghin/sh9"
+    }
+  ]
+}

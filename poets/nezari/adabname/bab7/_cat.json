@@ -1,0 +1,20 @@
+{
+  "Id": 2905,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби ҳафтум - дар ҳсоду ақрону муонидони даргоҳ",
+  "FullUrl": "/nezari/adabname/bab7",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126515,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab7/sh1"
+    },
+    {
+      "Id": 126516,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab7/sh2"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Id": 2226,
+  "PoetId": 84,
+  "ParentId": 2225,
+  "TajikTitle": " чҳормқолаҳ",
+  "FullUrl": "/aroozi/4maghale",
+  "ChildCats": [
+    {
+      "Id": 2227,
+      "Title": " дебоча",
+      "FullUrl": "/aroozi/4maghale/dibache4m"
+    },
+    {
+      "Id": 2228,
+      "Title": " Мақолати аввал : дар моҳияти дабирӣу кайфияти дабири комилу ончии таъаллуқ бад-ӣн дорад",
+      "FullUrl": "/aroozi/4maghale/dabiri"
+    },
+    {
+      "Id": 2229,
+      "Title": " Мақолати дувум : дар моҳияти илми шеъру салоҳияти шоир",
+      "FullUrl": "/aroozi/4maghale/sher"
+    },
+    {
+      "Id": 2230,
+      "Title": " Мақолати сеюм : дар илми нуҷуму ғзорти мунаҷҷим дар он илм",
+      "FullUrl": "/aroozi/4maghale/nojoom"
+    },
+    {
+      "Id": 2231,
+      "Title": " Мақолати чаҳорум : дар илми тибу ҳидояти табиб",
+      "FullUrl": "/aroozi/4maghale/teb"
+    }
+  ],
+  "Poems": []
+}

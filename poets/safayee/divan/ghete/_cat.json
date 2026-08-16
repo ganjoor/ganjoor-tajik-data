@@ -1,0 +1,485 @@
+{
+  "Id": 2964,
+  "PoetId": 168,
+  "ParentId": 2956,
+  "TajikTitle": " Қатаъоту модаи таърих ҳо",
+  "FullUrl": "/safayee/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 129712,
+      "Title": " 1 - таърихи вилодати мирзои иброҳӣми сФоӣии фарзанди шоир",
+      "FullUrl": "/safayee/divan/ghete/sh1"
+    },
+    {
+      "Id": 129713,
+      "Title": " 2 - таърихи риҳлати марҳӯмаи муршиди зани мирзои Исмоили ҳунар",
+      "FullUrl": "/safayee/divan/ghete/sh2"
+    },
+    {
+      "Id": 129714,
+      "Title": " 3 - таърихи вилодати алии нақии фарзанди мирзои Меҳдии ҳунари фарзанди Исмоили ҳунар",
+      "FullUrl": "/safayee/divan/ghete/sh3"
+    },
+    {
+      "Id": 129715,
+      "Title": " 4 - таърихи вафоти марҳӯмаи мағфураи хуши зиндагонии модари иброҳӣми хони домғонӣ",
+      "FullUrl": "/safayee/divan/ghete/sh4"
+    },
+    {
+      "Id": 129716,
+      "Title": " 5 - таърихи вилодат духтар мероз фатҳи аллоҳи кайвон",
+      "FullUrl": "/safayee/divan/ghete/sh5"
+    },
+    {
+      "Id": 129717,
+      "Title": " 6 - таърихи сури пурсарвари ҳоҷии мирзои Меҳдӣ",
+      "FullUrl": "/safayee/divan/ghete/sh6"
+    },
+    {
+      "Id": 129718,
+      "Title": " 7 - марди Сайиди шуҷоъ ва ҳарки шунид",
+      "FullUrl": "/safayee/divan/ghete/sh7"
+    },
+    {
+      "Id": 129719,
+      "Title": " 8 - шуд зи оби Меҳдии ободи оби ҳайвони шармсор",
+      "FullUrl": "/safayee/divan/ghete/sh8"
+    },
+    {
+      "Id": 129720,
+      "Title": " 9 - чу Усмони ин асри мирзоълӣ",
+      "FullUrl": "/safayee/divan/ghete/sh9"
+    },
+    {
+      "Id": 129721,
+      "Title": " 10 - пешвои аҳли ботил чун дигар ашбоаҳи хеш",
+      "FullUrl": "/safayee/divan/ghete/sh10"
+    },
+    {
+      "Id": 129722,
+      "Title": " 11 - сегӣ ба сӯй сқр шуд ки поки сохт замин ро",
+      "FullUrl": "/safayee/divan/ghete/sh11"
+    },
+    {
+      "Id": 129723,
+      "Title": " 12 - солуси марзи ҷай ба сқр рафту зини сафар",
+      "FullUrl": "/safayee/divan/ghete/sh12"
+    },
+    {
+      "Id": 129724,
+      "Title": " 13 - таърихи вафоти мейри сафии ҷрмқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh13"
+    },
+    {
+      "Id": 129725,
+      "Title": " 14 - таърихи вуруди оқои Сайиди ҳошими гӣлонӣ ба ҷндқ",
+      "FullUrl": "/safayee/divan/ghete/sh14"
+    },
+    {
+      "Id": 129726,
+      "Title": " 15 - таърихи вафоти охунди мломҳмди ҳасани баҳром",
+      "FullUrl": "/safayee/divan/ghete/sh15"
+    },
+    {
+      "Id": 129727,
+      "Title": " 16 - таърихи марги момочаҳу машшотаи ҷндқ дар як рӯз",
+      "FullUrl": "/safayee/divan/ghete/sh16"
+    },
+    {
+      "Id": 129728,
+      "Title": " 17 - таърихи таваллуди духтари Сайиди Аҳмад",
+      "FullUrl": "/safayee/divan/ghete/sh17"
+    },
+    {
+      "Id": 129729,
+      "Title": " 18 - таърихи вафоти солеҳаи бегами зуввора Эй",
+      "FullUrl": "/safayee/divan/ghete/sh18"
+    },
+    {
+      "Id": 129730,
+      "Title": " 19 - таърихи баннои болохонаҳу бурҷи баҳҷат",
+      "FullUrl": "/safayee/divan/ghete/sh19"
+    },
+    {
+      "Id": 129731,
+      "Title": " 20 - таърихи вафоти пери ҷавони бахти марҳӯми мбрўри мирзои абдулҳусайни тоби сроаҳ",
+      "FullUrl": "/safayee/divan/ghete/sh20"
+    },
+    {
+      "Id": 129732,
+      "Title": " 22 - таърихи таваллуди асадуллоҳи мунтахаби алсодот",
+      "FullUrl": "/safayee/divan/ghete/sh21"
+    },
+    {
+      "Id": 129733,
+      "Title": " 23 - миннати эзадро ки боз аз меъдаи ин марзу бум",
+      "FullUrl": "/safayee/divan/ghete/sh22"
+    },
+    {
+      "Id": 129734,
+      "Title": " 24 - таърихи анҷоми ҳавзи ҳоҷии Муҳамад дар хур",
+      "FullUrl": "/safayee/divan/ghete/sh23"
+    },
+    {
+      "Id": 129735,
+      "Title": " 25 - таърихи мавқуфаҳои яғмо ки сФоӣии сохтау яғмои қитъаи шеърро сурӯда аст",
+      "FullUrl": "/safayee/divan/ghete/sh24"
+    },
+    {
+      "Id": 129736,
+      "Title": " 26 - ба дастури шҳзодаҳи зи амъои малик",
+      "FullUrl": "/safayee/divan/ghete/sh25"
+    },
+    {
+      "Id": 129737,
+      "Title": " 27 - шахси шиқоқ ва шайтанат шуд ба ҷаҳаннам аз ҷаҳон",
+      "FullUrl": "/safayee/divan/ghete/sh26"
+    },
+    {
+      "Id": 129738,
+      "Title": " 28 - шукри ллаҳ ки дар қаламрави дайн",
+      "FullUrl": "/safayee/divan/ghete/sh27"
+    },
+    {
+      "Id": 129739,
+      "Title": " 29 - таърихи вафоти оқои зини алъобдин саманоне",
+      "FullUrl": "/safayee/divan/ghete/sh28"
+    },
+    {
+      "Id": 129740,
+      "Title": " 30 - таърихи вафоти Абулҳасани яғмои падари шоир",
+      "FullUrl": "/safayee/divan/ghete/sh29"
+    },
+    {
+      "Id": 129741,
+      "Title": " 31 - таърихи таваллуди ховари султони духтари шоир",
+      "FullUrl": "/safayee/divan/ghete/sh30"
+    },
+    {
+      "Id": 129742,
+      "Title": " 32 - таърихи вилодати Абулҳасани яке аз фарзандони шоир",
+      "FullUrl": "/safayee/divan/ghete/sh31"
+    },
+    {
+      "Id": 129743,
+      "Title": " 33 - таърихи фӯти нури ҷаҳони мулаққаб ба « ориза » яке аз ҳамсарони шоир",
+      "FullUrl": "/safayee/divan/ghete/sh32"
+    },
+    {
+      "Id": 129744,
+      "Title": " 34 - таърихи вилодати сулаймони хурӣ",
+      "FullUrl": "/safayee/divan/ghete/sh33"
+    },
+    {
+      "Id": 129745,
+      "Title": " 35 - таърихи вилодати мирзои абдулҳусайни кайвони набераи шоир",
+      "FullUrl": "/safayee/divan/ghete/sh34"
+    },
+    {
+      "Id": 129746,
+      "Title": " 36 - таърихи вилодати иззати духтари шоир",
+      "FullUrl": "/safayee/divan/ghete/sh35"
+    },
+    {
+      "Id": 129747,
+      "Title": " 37 - дӯш дар воқеаи султони замони фахри змн",
+      "FullUrl": "/safayee/divan/ghete/sh36"
+    },
+    {
+      "Id": 129748,
+      "Title": " 38 - таърихи вилодати мирзои фатҳи аллоҳи кайвони наводаи шоир",
+      "FullUrl": "/safayee/divan/ghete/sh37"
+    },
+    {
+      "Id": 129749,
+      "Title": " 39 - таърихи вилодати духтари ҳоҷии Муҳамади хурӣ",
+      "FullUrl": "/safayee/divan/ghete/sh38"
+    },
+    {
+      "Id": 129750,
+      "Title": " 40 - таърихи вилодати духтари дастон",
+      "FullUrl": "/safayee/divan/ghete/sh39"
+    },
+    {
+      "Id": 129751,
+      "Title": " 41 - таърихи вилодати Маҳмӯди яке аз писарони шоир",
+      "FullUrl": "/safayee/divan/ghete/sh40"
+    },
+    {
+      "Id": 129752,
+      "Title": " 42 - таърихи вафоти оқои мирзои халил",
+      "FullUrl": "/safayee/divan/ghete/sh41"
+    },
+    {
+      "Id": 129753,
+      "Title": " 43 - таърихи вафоти марҳӯми Мустафо",
+      "FullUrl": "/safayee/divan/ghete/sh42"
+    },
+    {
+      "Id": 129754,
+      "Title": " 44 - таърихи вафоти мирзои Абулҳасан",
+      "FullUrl": "/safayee/divan/ghete/sh43"
+    },
+    {
+      "Id": 129755,
+      "Title": " 45 - таърихи вафоти мирзои абдулҳусайни ҷндқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh44"
+    },
+    {
+      "Id": 129756,
+      "Title": " 46 - таърихи вафоти се Тифли омана дар чанд рӯзи фосила",
+      "FullUrl": "/safayee/divan/ghete/sh45"
+    },
+    {
+      "Id": 129757,
+      "Title": " 47 - мавлуди Абулқосими писари оқои Сайиди Муҳаммадбоқир",
+      "FullUrl": "/safayee/divan/ghete/sh46"
+    },
+    {
+      "Id": 129758,
+      "Title": " 48 - таърихи таъмири майдони фаррухӣ ба иҳтимоми мардум",
+      "FullUrl": "/safayee/divan/ghete/sh47"
+    },
+    {
+      "Id": 129759,
+      "Title": " 49 - таърихи вилодатсора хотуни духтари шоир",
+      "FullUrl": "/safayee/divan/ghete/sh48"
+    },
+    {
+      "Id": 129760,
+      "Title": " 50 - таърихи риҳлати мҳмдшоаҳи қоҷор",
+      "FullUrl": "/safayee/divan/ghete/sh49"
+    },
+    {
+      "Id": 129761,
+      "Title": " 51 - таърихи вақфу насби тоҷи маҳди улё дар ҳарами эмоми ризо дар Машҳад",
+      "FullUrl": "/safayee/divan/ghete/sh50"
+    },
+    {
+      "Id": 129762,
+      "Title": " 52 - ваа ваа аз дар бурид фаррухи фол",
+      "FullUrl": "/safayee/divan/ghete/sh51"
+    },
+    {
+      "Id": 129763,
+      "Title": " 53 - шитофти қозики лаънатӣ ба сӯии дарак",
+      "FullUrl": "/safayee/divan/ghete/sh52"
+    },
+    {
+      "Id": 129764,
+      "Title": " 54 - таърихи риҳлати млобошӣ",
+      "FullUrl": "/safayee/divan/ghete/sh53"
+    },
+    {
+      "Id": 129765,
+      "Title": " 55 - таърихи вафоти марҳӯми мбрўрФозли огоҳи мирзои ҳабиби аллоҳи тоби аллоҳи сроаҳ",
+      "FullUrl": "/safayee/divan/ghete/sh54"
+    },
+    {
+      "Id": 129766,
+      "Title": " 56 - таърихи вафоти Сайиди шуҷоъи ҷндқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh55"
+    },
+    {
+      "Id": 129767,
+      "Title": " 57 - таърихи итмоми дукони саббоғии вФоӣии фарзанди шоир - ۱۳۰۸қ",
+      "FullUrl": "/safayee/divan/ghete/sh56"
+    },
+    {
+      "Id": 129768,
+      "Title": " 58 - қозӣ . . . Мард ва ин хабар ро",
+      "FullUrl": "/safayee/divan/ghete/sh57"
+    },
+    {
+      "Id": 129769,
+      "Title": " 59 - таърихи вилодати рубоб , яке аз духтарони шоир",
+      "FullUrl": "/safayee/divan/ghete/sh58"
+    },
+    {
+      "Id": 129770,
+      "Title": " 60 - таърих даргузашт мирзои аббоси муставфии мутахаллис ба Ирами бародари зода ӣ яғмои ҷндқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh59"
+    },
+    {
+      "Id": 129771,
+      "Title": " 61 - таърихи вафоти мирзои иброҳӣми ҷндқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh60"
+    },
+    {
+      "Id": 129772,
+      "Title": " 62 - таърихи вафоти ёрҷонӣу дармони дардҳои наоне ман ҳмхўобаҳи меҳрбонами Нитсаон",
+      "FullUrl": "/safayee/divan/ghete/sh61"
+    },
+    {
+      "Id": 129773,
+      "Title": " 63 - таърихи итмоми Осиёи ҳмзӣўии хур",
+      "FullUrl": "/safayee/divan/ghete/sh62"
+    },
+    {
+      "Id": 129774,
+      "Title": " 64 - муфтии шифтӣ шқӣ шуд ба ҷаҳаннам аз ҷаҳон",
+      "FullUrl": "/safayee/divan/ghete/sh63"
+    },
+    {
+      "Id": 129775,
+      "Title": " 65 - чун хони шиками гандаи гандидаи даҳан",
+      "FullUrl": "/safayee/divan/ghete/sh64"
+    },
+    {
+      "Id": 129776,
+      "Title": " 66 - таърихи вафоти амири шамшери хони омирӣ",
+      "FullUrl": "/safayee/divan/ghete/sh65"
+    },
+    {
+      "Id": 129777,
+      "Title": " 67 - таърихи вафоти мирзои зини алъобдин ҷндқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh66"
+    },
+    {
+      "Id": 129778,
+      "Title": " 68 - мавлуди писари мирзои абдулҳусайн",
+      "FullUrl": "/safayee/divan/ghete/sh67"
+    },
+    {
+      "Id": 129779,
+      "Title": " 69 - мавлуди духтари оқомҳмд",
+      "FullUrl": "/safayee/divan/ghete/sh68"
+    },
+    {
+      "Id": 129780,
+      "Title": " 70 - таърихи вилодати муллои Абулҳасани писари охунди марҳӯм",
+      "FullUrl": "/safayee/divan/ghete/sh69"
+    },
+    {
+      "Id": 129781,
+      "Title": " 71 - таърихи вафоти мирзои Сайиди Муҳамади ҷндқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh70"
+    },
+    {
+      "Id": 129782,
+      "Title": " 72 - мавлуди духтари мирзои саййидмуҳаммад",
+      "FullUrl": "/safayee/divan/ghete/sh71"
+    },
+    {
+      "Id": 129783,
+      "Title": " 73 - таърихи ҳалоки Мустафо ъам зодаи шоир",
+      "FullUrl": "/safayee/divan/ghete/sh72"
+    },
+    {
+      "Id": 129784,
+      "Title": " 74 - таърихи итмоми хонаи вбнои Сайиди ҳошими гӣлонӣ дар ҷндқ",
+      "FullUrl": "/safayee/divan/ghete/sh73"
+    },
+    {
+      "Id": 129785,
+      "Title": " 75 - таърихи марги Сайиди Муҳсин",
+      "FullUrl": "/safayee/divan/ghete/sh74"
+    },
+    {
+      "Id": 129786,
+      "Title": " 76 - таърихи вафоти наврӯзи алии хони музайяноне",
+      "FullUrl": "/safayee/divan/ghete/sh75"
+    },
+    {
+      "Id": 129787,
+      "Title": " 77 - дар ҳаҷви мирзои оқо",
+      "FullUrl": "/safayee/divan/ghete/sh76"
+    },
+    {
+      "Id": 129788,
+      "Title": " 78 - ҷаъфари Обода Эй шуд сӯии нирон ва нест",
+      "FullUrl": "/safayee/divan/ghete/sh77"
+    },
+    {
+      "Id": 129789,
+      "Title": " 79 - таърихи вафоти осиёбони ҷндқ",
+      "FullUrl": "/safayee/divan/ghete/sh78"
+    },
+    {
+      "Id": 129790,
+      "Title": " 80 - таърихи вафоти охўндмлоқрбонълии ҷндқӣ",
+      "FullUrl": "/safayee/divan/ghete/sh79"
+    },
+    {
+      "Id": 129791,
+      "Title": " 81 - миннати эзадро ки холии гашту пок",
+      "FullUrl": "/safayee/divan/ghete/sh80"
+    },
+    {
+      "Id": 129792,
+      "Title": " 82 - дар дӯзахи ҷовдон муқӣм афтодӣ",
+      "FullUrl": "/safayee/divan/ghete/sh81"
+    },
+    {
+      "Id": 129793,
+      "Title": " 83 - таърихи таваллуди Муҳамади ҷаъфари соғари фарзанди ҳунар",
+      "FullUrl": "/safayee/divan/ghete/sh82"
+    },
+    {
+      "Id": 129794,
+      "Title": " 84 - таърихи таваллуди куброи духтари ховари духтари зодаи шоир",
+      "FullUrl": "/safayee/divan/ghete/sh83"
+    },
+    {
+      "Id": 129795,
+      "Title": " 85 - таърихи таъмири бурҷи сафои эмоми қулии хон дар симнон",
+      "FullUrl": "/safayee/divan/ghete/sh84"
+    },
+    {
+      "Id": 129796,
+      "Title": " 86 - таърихи риҳлати фатҳъалии шоҳ",
+      "FullUrl": "/safayee/divan/ghete/sh85"
+    },
+    {
+      "Id": 129797,
+      "Title": " 87 - таърихи вилодати раҳмаи аллоҳи яке аз писарони шоир",
+      "FullUrl": "/safayee/divan/ghete/sh86"
+    },
+    {
+      "Id": 129798,
+      "Title": " 88 - Сайиди сафии зи рай ба сқр чун ниҳод рӯй",
+      "FullUrl": "/safayee/divan/ghete/sh87"
+    },
+    {
+      "Id": 129799,
+      "Title": " 89 - таърихи вафоти мирзои Муҳамади хони сипаҳсолор",
+      "FullUrl": "/safayee/divan/ghete/sh88"
+    },
+    {
+      "Id": 129800,
+      "Title": " 90 - таърихи вилодати абдукарими яке аз писарони шоир",
+      "FullUrl": "/safayee/divan/ghete/sh89"
+    },
+    {
+      "Id": 129801,
+      "Title": " 91 - таърихи вилодати ҳусайнқулии фармони набераи яғмо",
+      "FullUrl": "/safayee/divan/ghete/sh90"
+    },
+    {
+      "Id": 129802,
+      "Title": " 92 - таърихи дигар дар ҳамин мавзӯ",
+      "FullUrl": "/safayee/divan/ghete/sh91"
+    },
+    {
+      "Id": 129803,
+      "Title": " 93 - таърихи вилодати духтари дастон",
+      "FullUrl": "/safayee/divan/ghete/sh92"
+    },
+    {
+      "Id": 129804,
+      "Title": " 94 - таърихи фӯти Муҳамади алии хатари писари кучаки яғмоу бародари сФоӣӣ ( ۱۳۰۲қ )",
+      "FullUrl": "/safayee/divan/ghete/sh93"
+    },
+    {
+      "Id": 129805,
+      "Title": " 95 - модаи таърихи фӯти ҳоҷии млоҷлоли кошӣ",
+      "FullUrl": "/safayee/divan/ghete/sh94"
+    },
+    {
+      "Id": 129806,
+      "Title": " 96 - таърихи мариммати куллӣ оби анбори ҷндқ ( ۱۳۱۲қ )",
+      "FullUrl": "/safayee/divan/ghete/sh95"
+    }
+  ]
+}

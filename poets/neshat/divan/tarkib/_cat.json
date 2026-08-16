@@ -1,0 +1,20 @@
+{
+  "Id": 2751,
+  "PoetId": 149,
+  "ParentId": 2748,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/neshat/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 119492,
+      "Title": " Шумораи 1",
+      "FullUrl": "/neshat/divan/tarkib/sh1"
+    },
+    {
+      "Id": 119493,
+      "Title": " Шумораи 2",
+      "FullUrl": "/neshat/divan/tarkib/sh2"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "Id": 97,
+  "PoetId": 5,
+  "TajikTitle": " мавлоно",
+  "FullUrl": "/moulavi",
+  "ChildCats": [
+    {
+      "Id": 98,
+      "Title": " Девони шамс",
+      "FullUrl": "/moulavi/shams"
+    },
+    {
+      "Id": 103,
+      "Title": " Маснавии маънавӣ",
+      "FullUrl": "/moulavi/masnavi"
+    },
+    {
+      "Id": 1873,
+      "Title": " Фӣаи мо фӣа",
+      "FullUrl": "/moulavi/fhmfh"
+    },
+    {
+      "Id": 1874,
+      "Title": " Маҷолиси сабъа",
+      "FullUrl": "/moulavi/7m"
+    }
+  ],
+  "Poems": []
+}

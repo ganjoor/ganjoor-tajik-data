@@ -1,0 +1,95 @@
+{
+  "Id": 53,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Достони хоқони чин",
+  "FullUrl": "/ferdousi/shahname/khaghan",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1505,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh1"
+    },
+    {
+      "Id": 87995,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh2"
+    },
+    {
+      "Id": 87996,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh3"
+    },
+    {
+      "Id": 87997,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh4"
+    },
+    {
+      "Id": 87998,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh5"
+    },
+    {
+      "Id": 87999,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh6"
+    },
+    {
+      "Id": 88000,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh7"
+    },
+    {
+      "Id": 88001,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh8"
+    },
+    {
+      "Id": 88002,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh9"
+    },
+    {
+      "Id": 88003,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh10"
+    },
+    {
+      "Id": 88004,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh11"
+    },
+    {
+      "Id": 88005,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh12"
+    },
+    {
+      "Id": 88006,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh13"
+    },
+    {
+      "Id": 88007,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh14"
+    },
+    {
+      "Id": 88008,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh15"
+    },
+    {
+      "Id": 88009,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh16"
+    },
+    {
+      "Id": 88010,
+      "Title": " Бахши 17",
+      "FullUrl": "/ferdousi/shahname/khaghan/sh17"
+    }
+  ]
+}

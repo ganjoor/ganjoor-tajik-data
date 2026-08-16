@@ -1,0 +1,35 @@
+{
+  "Id": 2761,
+  "PoetId": 150,
+  "ParentId": 2759,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/toghrol/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 119983,
+      "Title": " Шумораи 1 - қасидаи бузургон",
+      "FullUrl": "/toghrol/divan/ghaside/sh1"
+    },
+    {
+      "Id": 119984,
+      "Title": " Шумораи 2 - насиби қасида",
+      "FullUrl": "/toghrol/divan/ghaside/sh2"
+    },
+    {
+      "Id": 119985,
+      "Title": " Шумораи 3 - дар мадҳи гулшанӣ",
+      "FullUrl": "/toghrol/divan/ghaside/sh3"
+    },
+    {
+      "Id": 119986,
+      "Title": " Шумораи 4",
+      "FullUrl": "/toghrol/divan/ghaside/sh4"
+    },
+    {
+      "Id": 119987,
+      "Title": " Шумораи 5 - Фроқномаҳ",
+      "FullUrl": "/toghrol/divan/ghaside/sh5"
+    }
+  ]
+}

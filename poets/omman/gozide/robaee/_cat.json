@@ -1,0 +1,35 @@
+{
+  "Id": 3096,
+  "PoetId": 59,
+  "ParentId": 3093,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/omman/gozide/robaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 136536,
+      "Title": " Шумораи 1",
+      "FullUrl": "/omman/gozide/robaee/sh1"
+    },
+    {
+      "Id": 136537,
+      "Title": " Шумораи 2",
+      "FullUrl": "/omman/gozide/robaee/sh2"
+    },
+    {
+      "Id": 136538,
+      "Title": " Шумораи 3",
+      "FullUrl": "/omman/gozide/robaee/sh3"
+    },
+    {
+      "Id": 136539,
+      "Title": " Шумораи 4",
+      "FullUrl": "/omman/gozide/robaee/sh4"
+    },
+    {
+      "Id": 136540,
+      "Title": " Шумораи 5",
+      "FullUrl": "/omman/gozide/robaee/sh5"
+    }
+  ]
+}

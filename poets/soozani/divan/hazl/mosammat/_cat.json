@@ -1,0 +1,25 @@
+{
+  "Id": 3037,
+  "PoetId": 177,
+  "ParentId": 3033,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/soozani/divan/hazl/mosammat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 132412,
+      "Title": " Шумораи 1",
+      "FullUrl": "/soozani/divan/hazl/mosammat/sh1"
+    },
+    {
+      "Id": 132413,
+      "Title": " Шумораи 2 - шоири содаи суханам",
+      "FullUrl": "/soozani/divan/hazl/mosammat/sh2"
+    },
+    {
+      "Id": 132414,
+      "Title": " Шумораи 3 - Аҳмади локи лолкӣ",
+      "FullUrl": "/soozani/divan/hazl/mosammat/sh3"
+    }
+  ]
+}

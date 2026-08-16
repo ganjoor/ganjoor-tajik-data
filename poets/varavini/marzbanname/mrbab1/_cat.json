@@ -1,0 +1,70 @@
+{
+  "Id": 2050,
+  "PoetId": 66,
+  "ParentId": 2049,
+  "TajikTitle": " Боби аввал",
+  "FullUrl": "/varavini/marzbanname/mrbab1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 71240,
+      "Title": " Бахши 1 - дар таърифи китобу зикри возеъу баёни асбоби вазъи марзбони нома",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh1"
+    },
+    {
+      "Id": 71241,
+      "Title": " Бахши 2 - мФоўзаҳи малики зода бо дастур",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh2"
+    },
+    {
+      "Id": 71242,
+      "Title": " Бахши 3 - ҳикояти ҳнбўӣ бо заҳҳок",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh3"
+    },
+    {
+      "Id": 71243,
+      "Title": " Бахши 4 - хитоби дастур бо малики зода",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh4"
+    },
+    {
+      "Id": 71244,
+      "Title": " Бахши 5 - хитоби малики зода бо дастур",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh5"
+    },
+    {
+      "Id": 71245,
+      "Title": " Бахши 6 - достон хара намоҳ бо баҳроми гӯр",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh6"
+    },
+    {
+      "Id": 71246,
+      "Title": " Бахши 7 - достони гурги хунёгари дӯст бо шубон",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh7"
+    },
+    {
+      "Id": 71247,
+      "Title": " Бахши 8 - хитоби дастур бо малики зода",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh8"
+    },
+    {
+      "Id": 71248,
+      "Title": " Бахши 9 - хитоби малики зода бо дастур",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh9"
+    },
+    {
+      "Id": 71249,
+      "Title": " Бахши 10 - хитоби дастур бо малики зода",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh10"
+    },
+    {
+      "Id": 71250,
+      "Title": " Бахши 11 - хитоби малики зода бо дастур",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh11"
+    },
+    {
+      "Id": 71251,
+      "Title": " Бахши 12 - достони шголи харсавор",
+      "FullUrl": "/varavini/marzbanname/mrbab1/sh12"
+    }
+  ]
+}

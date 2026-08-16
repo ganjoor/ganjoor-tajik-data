@@ -1,0 +1,20 @@
+{
+  "Id": 2904,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби шашум - дар фурсати нигоҳи доштану ҳоҷат хостан",
+  "FullUrl": "/nezari/adabname/bab6",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126512,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab6/sh1"
+    },
+    {
+      "Id": 126513,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab6/sh2"
+    }
+  ]
+}

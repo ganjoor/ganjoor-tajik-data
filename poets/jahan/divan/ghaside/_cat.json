@@ -1,0 +1,30 @@
+{
+  "Id": 2646,
+  "PoetId": 137,
+  "ParentId": 2645,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/jahan/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 112443,
+      "Title": " Шумораи 1 - фии алтўҳид",
+      "FullUrl": "/jahan/divan/ghaside/sh1"
+    },
+    {
+      "Id": 112444,
+      "Title": " Шумораи 2 - фии наът алнабӣ слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/jahan/divan/ghaside/sh2"
+    },
+    {
+      "Id": 112445,
+      "Title": " Шумораи 3 - ситоиши Аҳмади бҳодрхон",
+      "FullUrl": "/jahan/divan/ghaside/sh3"
+    },
+    {
+      "Id": 112446,
+      "Title": " Шумораи 4 - ситоиши шоҳи шуҷоъ",
+      "FullUrl": "/jahan/divan/ghaside/sh4"
+    }
+  ]
+}

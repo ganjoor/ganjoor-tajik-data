@@ -1,0 +1,24 @@
+{
+  "Id": 2215,
+  "PoetId": 81,
+  "TajikTitle": " Ваҳдати Кирмоншоҳӣ",
+  "FullUrl": "/vahdat",
+  "ChildCats": [
+    {
+      "Id": 2216,
+      "Title": " ғазалиёт",
+      "FullUrl": "/vahdat/ghazalvk"
+    },
+    {
+      "Id": 2217,
+      "Title": " рубоиёт",
+      "FullUrl": "/vahdat/robaeevk"
+    },
+    {
+      "Id": 2218,
+      "Title": " Дубайтӣ ҳо",
+      "FullUrl": "/vahdat/2beytivk"
+    }
+  ],
+  "Poems": []
+}

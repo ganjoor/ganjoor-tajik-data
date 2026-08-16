@@ -1,0 +1,40 @@
+{
+  "Id": 1964,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 59 - сӯраи алҳшр - маданӣа",
+  "FullUrl": "/meybodi/kashfol-asrar/s059",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67730,
+      "Title": " 1 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s059/sh1"
+    },
+    {
+      "Id": 67731,
+      "Title": " 1 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s059/sh2"
+    },
+    {
+      "Id": 67732,
+      "Title": " 1 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s059/sh3"
+    },
+    {
+      "Id": 67733,
+      "Title": " 2 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s059/sh4"
+    },
+    {
+      "Id": 67734,
+      "Title": " 2 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s059/sh5"
+    },
+    {
+      "Id": 67735,
+      "Title": " 2 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s059/sh6"
+    }
+  ]
+}

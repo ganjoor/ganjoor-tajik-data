@@ -1,0 +1,25 @@
+{
+  "Id": 2362,
+  "PoetId": 98,
+  "ParentId": 2361,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/ghaemmagham/divan",
+  "ChildCats": [
+    {
+      "Id": 2363,
+      "Title": " Қасоиду қатаъот",
+      "FullUrl": "/ghaemmagham/divan/ghasghet"
+    },
+    {
+      "Id": 2364,
+      "Title": " рубоиёт",
+      "FullUrl": "/ghaemmagham/divan/robaee"
+    },
+    {
+      "Id": 2365,
+      "Title": " Ашъори арабӣ",
+      "FullUrl": "/ghaemmagham/divan/arabi"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,315 @@
+{
+  "Id": 2881,
+  "PoetId": 163,
+  "ParentId": 2879,
+  "TajikTitle": " Ғазалиёти нотамом",
+  "FullUrl": "/yaghma/divan/natamam",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125775,
+      "Title": " Шумораи 1",
+      "FullUrl": "/yaghma/divan/natamam/sh1"
+    },
+    {
+      "Id": 125776,
+      "Title": " Шумораи 2",
+      "FullUrl": "/yaghma/divan/natamam/sh2"
+    },
+    {
+      "Id": 125777,
+      "Title": " Шумораи 3",
+      "FullUrl": "/yaghma/divan/natamam/sh3"
+    },
+    {
+      "Id": 125778,
+      "Title": " Шумораи 4",
+      "FullUrl": "/yaghma/divan/natamam/sh4"
+    },
+    {
+      "Id": 125779,
+      "Title": " Шумораи 5",
+      "FullUrl": "/yaghma/divan/natamam/sh5"
+    },
+    {
+      "Id": 125780,
+      "Title": " Шумораи 6",
+      "FullUrl": "/yaghma/divan/natamam/sh6"
+    },
+    {
+      "Id": 125781,
+      "Title": " Шумораи 7",
+      "FullUrl": "/yaghma/divan/natamam/sh7"
+    },
+    {
+      "Id": 125782,
+      "Title": " Шумораи 8",
+      "FullUrl": "/yaghma/divan/natamam/sh8"
+    },
+    {
+      "Id": 125783,
+      "Title": " Шумораи 9",
+      "FullUrl": "/yaghma/divan/natamam/sh9"
+    },
+    {
+      "Id": 125784,
+      "Title": " Шумораи 10",
+      "FullUrl": "/yaghma/divan/natamam/sh10"
+    },
+    {
+      "Id": 125785,
+      "Title": " Шумораи 11",
+      "FullUrl": "/yaghma/divan/natamam/sh11"
+    },
+    {
+      "Id": 125786,
+      "Title": " Шумораи 12",
+      "FullUrl": "/yaghma/divan/natamam/sh12"
+    },
+    {
+      "Id": 125787,
+      "Title": " Шумораи 13",
+      "FullUrl": "/yaghma/divan/natamam/sh13"
+    },
+    {
+      "Id": 125788,
+      "Title": " Шумораи 14",
+      "FullUrl": "/yaghma/divan/natamam/sh14"
+    },
+    {
+      "Id": 125789,
+      "Title": " Шумораи 15",
+      "FullUrl": "/yaghma/divan/natamam/sh15"
+    },
+    {
+      "Id": 125790,
+      "Title": " Шумораи 16",
+      "FullUrl": "/yaghma/divan/natamam/sh16"
+    },
+    {
+      "Id": 125791,
+      "Title": " Шумораи 17",
+      "FullUrl": "/yaghma/divan/natamam/sh17"
+    },
+    {
+      "Id": 125792,
+      "Title": " Шумораи 18",
+      "FullUrl": "/yaghma/divan/natamam/sh18"
+    },
+    {
+      "Id": 125793,
+      "Title": " Шумораи 19",
+      "FullUrl": "/yaghma/divan/natamam/sh19"
+    },
+    {
+      "Id": 125794,
+      "Title": " Шумораи 20",
+      "FullUrl": "/yaghma/divan/natamam/sh20"
+    },
+    {
+      "Id": 125795,
+      "Title": " Шумораи 21",
+      "FullUrl": "/yaghma/divan/natamam/sh21"
+    },
+    {
+      "Id": 125796,
+      "Title": " Шумораи 22",
+      "FullUrl": "/yaghma/divan/natamam/sh22"
+    },
+    {
+      "Id": 125797,
+      "Title": " Шумораи 23",
+      "FullUrl": "/yaghma/divan/natamam/sh23"
+    },
+    {
+      "Id": 125798,
+      "Title": " Шумораи 24",
+      "FullUrl": "/yaghma/divan/natamam/sh24"
+    },
+    {
+      "Id": 125799,
+      "Title": " Шумораи 25",
+      "FullUrl": "/yaghma/divan/natamam/sh25"
+    },
+    {
+      "Id": 125800,
+      "Title": " Шумораи 26",
+      "FullUrl": "/yaghma/divan/natamam/sh26"
+    },
+    {
+      "Id": 125801,
+      "Title": " Шумораи 27",
+      "FullUrl": "/yaghma/divan/natamam/sh27"
+    },
+    {
+      "Id": 125802,
+      "Title": " Шумораи 28",
+      "FullUrl": "/yaghma/divan/natamam/sh28"
+    },
+    {
+      "Id": 125803,
+      "Title": " Шумораи 29",
+      "FullUrl": "/yaghma/divan/natamam/sh29"
+    },
+    {
+      "Id": 125804,
+      "Title": " Шумораи 30",
+      "FullUrl": "/yaghma/divan/natamam/sh30"
+    },
+    {
+      "Id": 125805,
+      "Title": " Шумораи 31",
+      "FullUrl": "/yaghma/divan/natamam/sh31"
+    },
+    {
+      "Id": 125806,
+      "Title": " Шумораи 32",
+      "FullUrl": "/yaghma/divan/natamam/sh32"
+    },
+    {
+      "Id": 125807,
+      "Title": " Шумораи 33",
+      "FullUrl": "/yaghma/divan/natamam/sh33"
+    },
+    {
+      "Id": 125808,
+      "Title": " Шумораи 34",
+      "FullUrl": "/yaghma/divan/natamam/sh34"
+    },
+    {
+      "Id": 125809,
+      "Title": " Шумораи 35",
+      "FullUrl": "/yaghma/divan/natamam/sh35"
+    },
+    {
+      "Id": 125810,
+      "Title": " Шумораи 36",
+      "FullUrl": "/yaghma/divan/natamam/sh36"
+    },
+    {
+      "Id": 125811,
+      "Title": " Шумораи 37",
+      "FullUrl": "/yaghma/divan/natamam/sh37"
+    },
+    {
+      "Id": 125812,
+      "Title": " Шумораи 38",
+      "FullUrl": "/yaghma/divan/natamam/sh38"
+    },
+    {
+      "Id": 125813,
+      "Title": " Шумораи 39",
+      "FullUrl": "/yaghma/divan/natamam/sh39"
+    },
+    {
+      "Id": 125814,
+      "Title": " Шумораи 40",
+      "FullUrl": "/yaghma/divan/natamam/sh40"
+    },
+    {
+      "Id": 126536,
+      "Title": " Шумораи 41",
+      "FullUrl": "/yaghma/divan/natamam/sh41"
+    },
+    {
+      "Id": 126537,
+      "Title": " Шумораи 42",
+      "FullUrl": "/yaghma/divan/natamam/sh42"
+    },
+    {
+      "Id": 126538,
+      "Title": " Шумораи 43",
+      "FullUrl": "/yaghma/divan/natamam/sh43"
+    },
+    {
+      "Id": 126539,
+      "Title": " Шумораи 44",
+      "FullUrl": "/yaghma/divan/natamam/sh44"
+    },
+    {
+      "Id": 126540,
+      "Title": " Шумораи 45",
+      "FullUrl": "/yaghma/divan/natamam/sh45"
+    },
+    {
+      "Id": 126541,
+      "Title": " Шумораи 46",
+      "FullUrl": "/yaghma/divan/natamam/sh46"
+    },
+    {
+      "Id": 126542,
+      "Title": " Шумораи 47",
+      "FullUrl": "/yaghma/divan/natamam/sh47"
+    },
+    {
+      "Id": 126543,
+      "Title": " Шумораи 48",
+      "FullUrl": "/yaghma/divan/natamam/sh48"
+    },
+    {
+      "Id": 126544,
+      "Title": " Шумораи 49",
+      "FullUrl": "/yaghma/divan/natamam/sh49"
+    },
+    {
+      "Id": 126545,
+      "Title": " Шумораи 50",
+      "FullUrl": "/yaghma/divan/natamam/sh50"
+    },
+    {
+      "Id": 126546,
+      "Title": " Шумораи 51",
+      "FullUrl": "/yaghma/divan/natamam/sh51"
+    },
+    {
+      "Id": 126547,
+      "Title": " Шумораи 52",
+      "FullUrl": "/yaghma/divan/natamam/sh52"
+    },
+    {
+      "Id": 126548,
+      "Title": " Шумораи 53",
+      "FullUrl": "/yaghma/divan/natamam/sh53"
+    },
+    {
+      "Id": 126549,
+      "Title": " Шумораи 54",
+      "FullUrl": "/yaghma/divan/natamam/sh54"
+    },
+    {
+      "Id": 126550,
+      "Title": " Шумораи 55",
+      "FullUrl": "/yaghma/divan/natamam/sh55"
+    },
+    {
+      "Id": 126551,
+      "Title": " Шумораи 56",
+      "FullUrl": "/yaghma/divan/natamam/sh56"
+    },
+    {
+      "Id": 126552,
+      "Title": " Шумораи 57",
+      "FullUrl": "/yaghma/divan/natamam/sh57"
+    },
+    {
+      "Id": 126553,
+      "Title": " Шумораи 58",
+      "FullUrl": "/yaghma/divan/natamam/sh58"
+    },
+    {
+      "Id": 126554,
+      "Title": " Шумораи 59",
+      "FullUrl": "/yaghma/divan/natamam/sh59"
+    },
+    {
+      "Id": 126555,
+      "Title": " Шумораи 60",
+      "FullUrl": "/yaghma/divan/natamam/sh60"
+    },
+    {
+      "Id": 126556,
+      "Title": " Шумораи 61",
+      "FullUrl": "/yaghma/divan/natamam/sh61"
+    }
+  ]
+}

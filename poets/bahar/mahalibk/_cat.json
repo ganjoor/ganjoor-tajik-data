@@ -1,0 +1,55 @@
+{
+  "Id": 1850,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " Ашъори маҳаллӣ",
+  "FullUrl": "/bahar/mahalibk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 52123,
+      "Title": " Шумораи 1 - биҳишти худо",
+      "FullUrl": "/bahar/mahalibk/sh1"
+    },
+    {
+      "Id": 52124,
+      "Title": " Шумораи 2 - ғазал",
+      "FullUrl": "/bahar/mahalibk/sh2"
+    },
+    {
+      "Id": 52125,
+      "Title": " Шумораи 3 - ғазал",
+      "FullUrl": "/bahar/mahalibk/sh3"
+    },
+    {
+      "Id": 52126,
+      "Title": " Шумораи 4 - ғазал",
+      "FullUrl": "/bahar/mahalibk/sh4"
+    },
+    {
+      "Id": 52127,
+      "Title": " Шумораи 5 - ғазал",
+      "FullUrl": "/bahar/mahalibk/sh5"
+    },
+    {
+      "Id": 52128,
+      "Title": " Шумораи 6 - аз як ғазал",
+      "FullUrl": "/bahar/mahalibk/sh6"
+    },
+    {
+      "Id": 52129,
+      "Title": " Шумораи 7 - қитъа",
+      "FullUrl": "/bahar/mahalibk/sh7"
+    },
+    {
+      "Id": 52130,
+      "Title": " Шумораи 8 - ғазал",
+      "FullUrl": "/bahar/mahalibk/sh8"
+    },
+    {
+      "Id": 52131,
+      "Title": " Шумораи 9 - ғазал",
+      "FullUrl": "/bahar/mahalibk/sh9"
+    }
+  ]
+}

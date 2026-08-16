@@ -1,0 +1,25 @@
+{
+  "Id": 3078,
+  "PoetId": 182,
+  "ParentId": 3075,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/saghir/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 135362,
+      "Title": " Шумораи 1",
+      "FullUrl": "/saghir/divan/tarjee/sh1"
+    },
+    {
+      "Id": 135363,
+      "Title": " Шумораи 2",
+      "FullUrl": "/saghir/divan/tarjee/sh2"
+    },
+    {
+      "Id": 135364,
+      "Title": " Шумораи 3",
+      "FullUrl": "/saghir/divan/tarjee/sh3"
+    }
+  ]
+}

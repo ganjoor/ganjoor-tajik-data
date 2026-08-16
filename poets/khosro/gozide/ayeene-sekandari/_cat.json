@@ -1,0 +1,35 @@
+{
+  "Id": 362,
+  "PoetId": 34,
+  "ParentId": 355,
+  "TajikTitle": " Ойӣнаи Сикандарӣ",
+  "FullUrl": "/khosro/gozide/ayeene-sekandari",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 24283,
+      "Title": " Бахши 1 - соқии нома",
+      "FullUrl": "/khosro/gozide/ayeene-sekandari/sh1"
+    },
+    {
+      "Id": 24284,
+      "Title": " Бахши 2 - дар мадҳи шамси алслотини ълоءи алднёу аддӣн",
+      "FullUrl": "/khosro/gozide/ayeene-sekandari/sh2"
+    },
+    {
+      "Id": 24285,
+      "Title": " Бахши 3",
+      "FullUrl": "/khosro/gozide/ayeene-sekandari/sh3"
+    },
+    {
+      "Id": 24286,
+      "Title": " Бахши 4 - оғози Искандари нома",
+      "FullUrl": "/khosro/gozide/ayeene-sekandari/sh4"
+    },
+    {
+      "Id": 24287,
+      "Title": " Бахши 5",
+      "FullUrl": "/khosro/gozide/ayeene-sekandari/sh5"
+    }
+  ]
+}

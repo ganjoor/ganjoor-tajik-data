@@ -1,0 +1,15 @@
+{
+  "Id": 2224,
+  "PoetId": 83,
+  "ParentId": 2222,
+  "TajikTitle": " Так байт ҳо",
+  "FullUrl": "/shahedi/divan-farsi/nghstk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 85145,
+      "Title": " Шумораи 1",
+      "FullUrl": "/shahedi/divan-farsi/nghstk/sh1"
+    }
+  ]
+}

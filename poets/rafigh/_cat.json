@@ -1,0 +1,14 @@
+{
+  "Id": 2949,
+  "PoetId": 167,
+  "TajikTitle": " Рафиқи исфаҳонӣ",
+  "FullUrl": "/rafigh",
+  "ChildCats": [
+    {
+      "Id": 2950,
+      "Title": " Девони ашъор",
+      "FullUrl": "/rafigh/divan"
+    }
+  ],
+  "Poems": []
+}

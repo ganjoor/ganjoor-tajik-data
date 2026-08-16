@@ -1,0 +1,40 @@
+{
+  "Id": 180,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Баёни водии маърифат",
+  "FullUrl": "/attar/manteghotteyr/vadi-marefat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12018,
+      "Title": " Баёни водии маърифат",
+      "FullUrl": "/attar/manteghotteyr/vadi-marefat/sh1"
+    },
+    {
+      "Id": 12019,
+      "Title": " Ҳикояти мардӣ ки дар кӯҳи чин санг шуд",
+      "FullUrl": "/attar/manteghotteyr/vadi-marefat/sh2"
+    },
+    {
+      "Id": 12020,
+      "Title": " Ҳикояти ошиқӣ ки хуфта буду маъшӯқ бар ӯ айб гирифт",
+      "FullUrl": "/attar/manteghotteyr/vadi-marefat/sh3"
+    },
+    {
+      "Id": 12021,
+      "Title": " Ҳикояти посбонии ошиқ ки ҳеҷ наме хуфт",
+      "FullUrl": "/attar/manteghotteyr/vadi-marefat/sh4"
+    },
+    {
+      "Id": 12022,
+      "Title": " Гуфтори аббоса дарбора ишқу маърифат",
+      "FullUrl": "/attar/manteghotteyr/vadi-marefat/sh5"
+    },
+    {
+      "Id": 12023,
+      "Title": " Ҳикояти Маҳмӯду девона вайрона нишин",
+      "FullUrl": "/attar/manteghotteyr/vadi-marefat/sh6"
+    }
+  ]
+}

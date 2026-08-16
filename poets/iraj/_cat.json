@@ -1,0 +1,54 @@
+{
+  "Id": 2271,
+  "PoetId": 88,
+  "TajikTitle": " Эраҷи мирзо",
+  "FullUrl": "/iraj",
+  "ChildCats": [
+    {
+      "Id": 2272,
+      "Title": " Қасида ҳо",
+      "FullUrl": "/iraj/ghaside"
+    },
+    {
+      "Id": 2273,
+      "Title": " Ғазал ҳо",
+      "FullUrl": "/iraj/ghazal"
+    },
+    {
+      "Id": 2274,
+      "Title": " Маснавӣ ҳо",
+      "FullUrl": "/iraj/masnavi"
+    },
+    {
+      "Id": 2277,
+      "Title": " Қитъа ҳо",
+      "FullUrl": "/iraj/ghete"
+    },
+    {
+      "Id": 2278,
+      "Title": " Рубоӣ ҳо",
+      "FullUrl": "/iraj/robaee"
+    },
+    {
+      "Id": 2279,
+      "Title": " Мураббаъи таркиб",
+      "FullUrl": "/iraj/morabba"
+    },
+    {
+      "Id": 2280,
+      "Title": " Қолабҳои нав",
+      "FullUrl": "/iraj/no"
+    },
+    {
+      "Id": 2281,
+      "Title": " Абёти пароканда",
+      "FullUrl": "/iraj/abiat-prakndh"
+    },
+    {
+      "Id": 2282,
+      "Title": " Ашъори дигар",
+      "FullUrl": "/iraj/digar"
+    }
+  ],
+  "Poems": []
+}

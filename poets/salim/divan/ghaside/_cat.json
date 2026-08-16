@@ -1,0 +1,125 @@
+{
+  "Id": 2531,
+  "PoetId": 120,
+  "ParentId": 2529,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/salim/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 101706,
+      "Title": " Шумораи 1 - дар мадҳи ҳазрати амӣралмуъминӣни алӣ",
+      "FullUrl": "/salim/divan/ghaside/sh1"
+    },
+    {
+      "Id": 101707,
+      "Title": " Шумораи 2 - дар мадҳи ҳазрати амӣралмуъминӣни алӣ ( ъ )",
+      "FullUrl": "/salim/divan/ghaside/sh2"
+    },
+    {
+      "Id": 101708,
+      "Title": " Шумораи 3 - аизо дар мадҳи ҳазрати амӣралмуъминӣни алӣ ( ъ )",
+      "FullUrl": "/salim/divan/ghaside/sh3"
+    },
+    {
+      "Id": 101709,
+      "Title": " Шумораи 4 - дар мадҳи ҳазрати амӣралмуъминӣни алӣ ( ъ )",
+      "FullUrl": "/salim/divan/ghaside/sh4"
+    },
+    {
+      "Id": 101710,
+      "Title": " Шумораи 5 - аизо дар мадҳи ҳазрати амӣралмуъминӣни алӣ ( ъ )",
+      "FullUrl": "/salim/divan/ghaside/sh5"
+    },
+    {
+      "Id": 101711,
+      "Title": " Шумораи 6 - дар мадҳи ҳазрати эмоми ризо ( ъ )",
+      "FullUrl": "/salim/divan/ghaside/sh6"
+    },
+    {
+      "Id": 101712,
+      "Title": " Шумораи 7 - дар мадҳи эмоми алии бен Мӯсои алрзо ( ъ )",
+      "FullUrl": "/salim/divan/ghaside/sh7"
+    },
+    {
+      "Id": 101713,
+      "Title": " Шумораи 8 - дар мадҳи ҳазрати эмоми ризо ( ъ )",
+      "FullUrl": "/salim/divan/ghaside/sh8"
+    },
+    {
+      "Id": 101714,
+      "Title": " Шумораи 9 - дар мадҳи эмоми Меҳдӣ ( аҷ )",
+      "FullUrl": "/salim/divan/ghaside/sh9"
+    },
+    {
+      "Id": 101715,
+      "Title": " Шумораи 10 - дар ситоиши шоҳи аббос",
+      "FullUrl": "/salim/divan/ghaside/sh10"
+    },
+    {
+      "Id": 101716,
+      "Title": " Шумораи 11 - дар мадҳи исломи хон",
+      "FullUrl": "/salim/divan/ghaside/sh11"
+    },
+    {
+      "Id": 101717,
+      "Title": " Шумораи 12 - дар мадҳи исломи хон",
+      "FullUrl": "/salim/divan/ghaside/sh12"
+    },
+    {
+      "Id": 101718,
+      "Title": " Шумораи 13 - дар мадҳи исломи хон",
+      "FullUrl": "/salim/divan/ghaside/sh13"
+    },
+    {
+      "Id": 101719,
+      "Title": " Шумораи 14 - дар мадҳи исломи хон",
+      "FullUrl": "/salim/divan/ghaside/sh14"
+    },
+    {
+      "Id": 101720,
+      "Title": " Шумораи 15 - дар мадҳи исломи хону тавсифи қаср ӯ",
+      "FullUrl": "/salim/divan/ghaside/sh15"
+    },
+    {
+      "Id": 101721,
+      "Title": " Шумораи 16 - аизо дар мадҳи хони мушорунилайҳ",
+      "FullUrl": "/salim/divan/ghaside/sh16"
+    },
+    {
+      "Id": 101722,
+      "Title": " Шумораи 17 - таърифи қасри хони мазкӯру ситоиш ӯ",
+      "FullUrl": "/salim/divan/ghaside/sh17"
+    },
+    {
+      "Id": 101723,
+      "Title": " Шумораи 18 - аизо дар мадҳи хони мазкӯр",
+      "FullUrl": "/salim/divan/ghaside/sh18"
+    },
+    {
+      "Id": 101724,
+      "Title": " Шумораи 19 - аизо дар мадҳи хони мазкӯр",
+      "FullUrl": "/salim/divan/ghaside/sh19"
+    },
+    {
+      "Id": 101725,
+      "Title": " Шумораи 20 - аизо дар мадҳи хони мазбӯр",
+      "FullUrl": "/salim/divan/ghaside/sh20"
+    },
+    {
+      "Id": 101726,
+      "Title": " Шумораи 21 - дар ситоиши Юсуфи хон",
+      "FullUrl": "/salim/divan/ghaside/sh21"
+    },
+    {
+      "Id": 101727,
+      "Title": " Шумораи 22 - аизо дар мадҳи Юсуфи хон",
+      "FullUrl": "/salim/divan/ghaside/sh22"
+    },
+    {
+      "Id": 101728,
+      "Title": " Шумораи 23 - дар мадҳи шоҳи сафӣ",
+      "FullUrl": "/salim/divan/ghaside/sh23"
+    }
+  ]
+}

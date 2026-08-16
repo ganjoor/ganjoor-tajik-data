@@ -1,0 +1,85 @@
+{
+  "Id": 3194,
+  "PoetId": 78,
+  "ParentId": 2197,
+  "TajikTitle": " Фҳлўёт",
+  "FullUrl": "/maghrebi/fahlavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 142530,
+      "Title": " Шумораи 1",
+      "FullUrl": "/maghrebi/fahlavi/sh1"
+    },
+    {
+      "Id": 142531,
+      "Title": " Шумораи 2",
+      "FullUrl": "/maghrebi/fahlavi/sh2"
+    },
+    {
+      "Id": 142532,
+      "Title": " Шумораи 3",
+      "FullUrl": "/maghrebi/fahlavi/sh3"
+    },
+    {
+      "Id": 142533,
+      "Title": " Шумораи 4",
+      "FullUrl": "/maghrebi/fahlavi/sh4"
+    },
+    {
+      "Id": 142534,
+      "Title": " Шумораи 5",
+      "FullUrl": "/maghrebi/fahlavi/sh5"
+    },
+    {
+      "Id": 142535,
+      "Title": " Шумораи 6",
+      "FullUrl": "/maghrebi/fahlavi/sh6"
+    },
+    {
+      "Id": 142536,
+      "Title": " Шумораи 7",
+      "FullUrl": "/maghrebi/fahlavi/sh7"
+    },
+    {
+      "Id": 142537,
+      "Title": " Шумораи 8",
+      "FullUrl": "/maghrebi/fahlavi/sh8"
+    },
+    {
+      "Id": 142538,
+      "Title": " Шумораи 9",
+      "FullUrl": "/maghrebi/fahlavi/sh9"
+    },
+    {
+      "Id": 142539,
+      "Title": " Шумораи 10",
+      "FullUrl": "/maghrebi/fahlavi/sh10"
+    },
+    {
+      "Id": 142540,
+      "Title": " Шумораи 11",
+      "FullUrl": "/maghrebi/fahlavi/sh11"
+    },
+    {
+      "Id": 142541,
+      "Title": " Шумораи 12",
+      "FullUrl": "/maghrebi/fahlavi/sh12"
+    },
+    {
+      "Id": 142542,
+      "Title": " Шумораи 13",
+      "FullUrl": "/maghrebi/fahlavi/sh13"
+    },
+    {
+      "Id": 142543,
+      "Title": " Шумораи 14",
+      "FullUrl": "/maghrebi/fahlavi/sh14"
+    },
+    {
+      "Id": 142544,
+      "Title": " ғазал",
+      "FullUrl": "/maghrebi/fahlavi/sh15"
+    }
+  ]
+}

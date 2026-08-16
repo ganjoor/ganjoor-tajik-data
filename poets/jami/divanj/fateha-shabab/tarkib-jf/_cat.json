@@ -1,0 +1,30 @@
+{
+  "Id": 2130,
+  "PoetId": 24,
+  "ParentId": 2125,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/jami/divanj/fateha-shabab/tarkib-jf",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 79612,
+      "Title": " Шумораи 1 - манзум шуд ин вақти тавваҷуҳ ба Мадина",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarkib-jf/sh1"
+    },
+    {
+      "Id": 79613,
+      "Title": " Шумораи 2 - дар марсияи ҳазрати махдуми макрам",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarkib-jf/sh2"
+    },
+    {
+      "Id": 79614,
+      "Title": " Шумораи 3 - дар марсия бародараст ин",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarkib-jf/sh3"
+    },
+    {
+      "Id": 79615,
+      "Title": " Шумораи 4 - воқеъ шуда дар марсия фарзанд аст",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarkib-jf/sh4"
+    }
+  ]
+}

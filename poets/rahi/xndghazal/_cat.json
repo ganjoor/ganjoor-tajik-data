@@ -1,0 +1,35 @@
+{
+  "Id": 1330,
+  "PoetId": 41,
+  "ParentId": 1325,
+  "TajikTitle": " Чанд тағаззул",
+  "FullUrl": "/rahi/xndghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 39548,
+      "Title": " Бунафшаи сухангӯӣ",
+      "FullUrl": "/rahi/xndghazal/sh1"
+    },
+    {
+      "Id": 39549,
+      "Title": " Сояи гесу",
+      "FullUrl": "/rahi/xndghazal/sh2"
+    },
+    {
+      "Id": 39550,
+      "Title": " Моҳи қадаҳи нӯш",
+      "FullUrl": "/rahi/xndghazal/sh3"
+    },
+    {
+      "Id": 39551,
+      "Title": " Бодаи фуруш",
+      "FullUrl": "/rahi/xndghazal/sh4"
+    },
+    {
+      "Id": 68318,
+      "Title": " Ваъдаи хилоф",
+      "FullUrl": "/rahi/xndghazal/sh5"
+    }
+  ]
+}

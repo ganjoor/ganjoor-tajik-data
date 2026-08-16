@@ -1,0 +1,4445 @@
+{
+  "Id": 250,
+  "PoetId": 19,
+  "ParentId": 249,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/ouhadi/divano/ghazalo",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 16955,
+      "Title": " Ғазали шумораи 1",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh1"
+    },
+    {
+      "Id": 16956,
+      "Title": " Ғазали шумораи 2",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh2"
+    },
+    {
+      "Id": 16957,
+      "Title": " Ғазали шумораи 3",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh3"
+    },
+    {
+      "Id": 16958,
+      "Title": " Ғазали шумораи 4",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh4"
+    },
+    {
+      "Id": 16959,
+      "Title": " Ғазали шумораи 5",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh5"
+    },
+    {
+      "Id": 16960,
+      "Title": " Ғазали шумораи 6",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh6"
+    },
+    {
+      "Id": 16961,
+      "Title": " Ғазали шумораи 7",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh7"
+    },
+    {
+      "Id": 16962,
+      "Title": " Ғазали шумораи 8",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh8"
+    },
+    {
+      "Id": 16963,
+      "Title": " Ғазали шумораи 9",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh9"
+    },
+    {
+      "Id": 16964,
+      "Title": " Ғазали шумораи 10",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh10"
+    },
+    {
+      "Id": 16965,
+      "Title": " Ғазали шумораи 11",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh11"
+    },
+    {
+      "Id": 16966,
+      "Title": " Ғазали шумораи 12",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh12"
+    },
+    {
+      "Id": 16967,
+      "Title": " Ғазали шумораи 13",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh13"
+    },
+    {
+      "Id": 16968,
+      "Title": " Ғазали шумораи 14",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh14"
+    },
+    {
+      "Id": 16969,
+      "Title": " Ғазали шумораи 15",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh15"
+    },
+    {
+      "Id": 16970,
+      "Title": " Ғазали шумораи 16",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh16"
+    },
+    {
+      "Id": 16971,
+      "Title": " Ғазали шумораи 17",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh17"
+    },
+    {
+      "Id": 16972,
+      "Title": " Ғазали шумораи 18",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh18"
+    },
+    {
+      "Id": 16973,
+      "Title": " Ғазали шумораи 19",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh19"
+    },
+    {
+      "Id": 16974,
+      "Title": " Ғазали шумораи 20",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh20"
+    },
+    {
+      "Id": 16975,
+      "Title": " Ғазали шумораи 21",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh21"
+    },
+    {
+      "Id": 16976,
+      "Title": " Ғазали шумораи 22",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh22"
+    },
+    {
+      "Id": 16977,
+      "Title": " Ғазали шумораи 23",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh23"
+    },
+    {
+      "Id": 16978,
+      "Title": " Ғазали шумораи 24",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh24"
+    },
+    {
+      "Id": 16979,
+      "Title": " Ғазали шумораи 25",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh25"
+    },
+    {
+      "Id": 16980,
+      "Title": " Ғазали шумораи 26",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh26"
+    },
+    {
+      "Id": 16981,
+      "Title": " Ғазали шумораи 27",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh27"
+    },
+    {
+      "Id": 16982,
+      "Title": " Ғазали шумораи 28",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh28"
+    },
+    {
+      "Id": 16983,
+      "Title": " Ғазали шумораи 29",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh29"
+    },
+    {
+      "Id": 16984,
+      "Title": " Ғазали шумораи 30",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh30"
+    },
+    {
+      "Id": 16985,
+      "Title": " Ғазали шумораи 31",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh31"
+    },
+    {
+      "Id": 16986,
+      "Title": " Ғазали шумораи 32",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh32"
+    },
+    {
+      "Id": 16987,
+      "Title": " Ғазали шумораи 33",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh33"
+    },
+    {
+      "Id": 16988,
+      "Title": " Ғазали шумораи 34",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh34"
+    },
+    {
+      "Id": 16989,
+      "Title": " Ғазали шумораи 35",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh35"
+    },
+    {
+      "Id": 16990,
+      "Title": " Ғазали шумораи 36",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh36"
+    },
+    {
+      "Id": 16991,
+      "Title": " Ғазали шумораи 37",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh37"
+    },
+    {
+      "Id": 16992,
+      "Title": " Ғазали шумораи 38",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh38"
+    },
+    {
+      "Id": 16993,
+      "Title": " Ғазали шумораи 39",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh39"
+    },
+    {
+      "Id": 16994,
+      "Title": " Ғазали шумораи 40",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh40"
+    },
+    {
+      "Id": 16995,
+      "Title": " Ғазали шумораи 41",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh41"
+    },
+    {
+      "Id": 16996,
+      "Title": " Ғазали шумораи 42",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh42"
+    },
+    {
+      "Id": 16997,
+      "Title": " Ғазали шумораи 43",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh43"
+    },
+    {
+      "Id": 16998,
+      "Title": " Ғазали шумораи 44",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh44"
+    },
+    {
+      "Id": 16999,
+      "Title": " Ғазали шумораи 45",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh45"
+    },
+    {
+      "Id": 17000,
+      "Title": " Ғазали шумораи 46",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh46"
+    },
+    {
+      "Id": 17001,
+      "Title": " Ғазали шумораи 47",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh47"
+    },
+    {
+      "Id": 17002,
+      "Title": " Ғазали шумораи 48",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh48"
+    },
+    {
+      "Id": 17003,
+      "Title": " Ғазали шумораи 49",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh49"
+    },
+    {
+      "Id": 17004,
+      "Title": " Ғазали шумораи 50",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh50"
+    },
+    {
+      "Id": 17005,
+      "Title": " Ғазали шумораи 51",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh51"
+    },
+    {
+      "Id": 17006,
+      "Title": " Ғазали шумораи 52",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh52"
+    },
+    {
+      "Id": 17007,
+      "Title": " Ғазали шумораи 53",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh53"
+    },
+    {
+      "Id": 17008,
+      "Title": " Ғазали шумораи 54",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh54"
+    },
+    {
+      "Id": 17009,
+      "Title": " Ғазали шумораи 55",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh55"
+    },
+    {
+      "Id": 17010,
+      "Title": " Ғазали шумораи 56",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh56"
+    },
+    {
+      "Id": 17011,
+      "Title": " Ғазали шумораи 57",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh57"
+    },
+    {
+      "Id": 17012,
+      "Title": " Ғазали шумораи 58",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh58"
+    },
+    {
+      "Id": 17013,
+      "Title": " Ғазали шумораи 59",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh59"
+    },
+    {
+      "Id": 17014,
+      "Title": " Ғазали шумораи 60",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh60"
+    },
+    {
+      "Id": 17015,
+      "Title": " Ғазали шумораи 61",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh61"
+    },
+    {
+      "Id": 17016,
+      "Title": " Ғазали шумораи 62",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh62"
+    },
+    {
+      "Id": 17017,
+      "Title": " Ғазали шумораи 63",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh63"
+    },
+    {
+      "Id": 17018,
+      "Title": " Ғазали шумораи 64",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh64"
+    },
+    {
+      "Id": 17019,
+      "Title": " Ғазали шумораи 65",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh65"
+    },
+    {
+      "Id": 17020,
+      "Title": " Ғазали шумораи 66",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh66"
+    },
+    {
+      "Id": 17021,
+      "Title": " Ғазали шумораи 67",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh67"
+    },
+    {
+      "Id": 17022,
+      "Title": " Ғазали шумораи 68",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh68"
+    },
+    {
+      "Id": 17023,
+      "Title": " Ғазали шумораи 69",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh69"
+    },
+    {
+      "Id": 17024,
+      "Title": " Ғазали шумораи 70",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh70"
+    },
+    {
+      "Id": 17025,
+      "Title": " Ғазали шумораи 71",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh71"
+    },
+    {
+      "Id": 17026,
+      "Title": " Ғазали шумораи 72",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh72"
+    },
+    {
+      "Id": 17027,
+      "Title": " Ғазали шумораи 73",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh73"
+    },
+    {
+      "Id": 17028,
+      "Title": " Ғазали шумораи 74",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh74"
+    },
+    {
+      "Id": 17029,
+      "Title": " Ғазали шумораи 75",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh75"
+    },
+    {
+      "Id": 17030,
+      "Title": " Ғазали шумораи 76",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh76"
+    },
+    {
+      "Id": 17031,
+      "Title": " Ғазали шумораи 77",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh77"
+    },
+    {
+      "Id": 17032,
+      "Title": " Ғазали шумораи 78",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh78"
+    },
+    {
+      "Id": 17033,
+      "Title": " Ғазали шумораи 79",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh79"
+    },
+    {
+      "Id": 17034,
+      "Title": " Ғазали шумораи 80",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh80"
+    },
+    {
+      "Id": 17035,
+      "Title": " Ғазали шумораи 81",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh81"
+    },
+    {
+      "Id": 17036,
+      "Title": " Ғазали шумораи 82",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh82"
+    },
+    {
+      "Id": 17037,
+      "Title": " Ғазали шумораи 83",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh83"
+    },
+    {
+      "Id": 17038,
+      "Title": " Ғазали шумораи 84",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh84"
+    },
+    {
+      "Id": 17039,
+      "Title": " Ғазали шумораи 85",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh85"
+    },
+    {
+      "Id": 17040,
+      "Title": " Ғазали шумораи 86",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh86"
+    },
+    {
+      "Id": 17041,
+      "Title": " Ғазали шумораи 87",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh87"
+    },
+    {
+      "Id": 17042,
+      "Title": " Ғазали шумораи 88",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh88"
+    },
+    {
+      "Id": 17043,
+      "Title": " Ғазали шумораи 89",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh89"
+    },
+    {
+      "Id": 17044,
+      "Title": " Ғазали шумораи 90",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh90"
+    },
+    {
+      "Id": 17045,
+      "Title": " Ғазали шумораи 91",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh91"
+    },
+    {
+      "Id": 17046,
+      "Title": " Ғазали шумораи 92",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh92"
+    },
+    {
+      "Id": 17047,
+      "Title": " Ғазали шумораи 93",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh93"
+    },
+    {
+      "Id": 17048,
+      "Title": " Ғазали шумораи 94",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh94"
+    },
+    {
+      "Id": 17049,
+      "Title": " Ғазали шумораи 95",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh95"
+    },
+    {
+      "Id": 17050,
+      "Title": " Ғазали шумораи 96",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh96"
+    },
+    {
+      "Id": 17051,
+      "Title": " Ғазали шумораи 97",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh97"
+    },
+    {
+      "Id": 17052,
+      "Title": " Ғазали шумораи 98",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh98"
+    },
+    {
+      "Id": 17053,
+      "Title": " Ғазали шумораи 99",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh99"
+    },
+    {
+      "Id": 17054,
+      "Title": " Ғазали шумораи 100",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh100"
+    },
+    {
+      "Id": 17055,
+      "Title": " Ғазали шумораи 101",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh101"
+    },
+    {
+      "Id": 17056,
+      "Title": " Ғазали шумораи 102",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh102"
+    },
+    {
+      "Id": 17057,
+      "Title": " Ғазали шумораи 103",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh103"
+    },
+    {
+      "Id": 17058,
+      "Title": " Ғазали шумораи 104",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh104"
+    },
+    {
+      "Id": 17059,
+      "Title": " Ғазали шумораи 105",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh105"
+    },
+    {
+      "Id": 17060,
+      "Title": " Ғазали шумораи 106",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh106"
+    },
+    {
+      "Id": 17061,
+      "Title": " Ғазали шумораи 107",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh107"
+    },
+    {
+      "Id": 17062,
+      "Title": " Ғазали шумораи 108",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh108"
+    },
+    {
+      "Id": 17063,
+      "Title": " Ғазали шумораи 109",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh109"
+    },
+    {
+      "Id": 17064,
+      "Title": " Ғазали шумораи 110",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh110"
+    },
+    {
+      "Id": 17065,
+      "Title": " Ғазали шумораи 111",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh111"
+    },
+    {
+      "Id": 17066,
+      "Title": " Ғазали шумораи 112",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh112"
+    },
+    {
+      "Id": 17067,
+      "Title": " Ғазали шумораи 113",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh113"
+    },
+    {
+      "Id": 17068,
+      "Title": " Ғазали шумораи 114",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh114"
+    },
+    {
+      "Id": 17069,
+      "Title": " Ғазали шумораи 115",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh115"
+    },
+    {
+      "Id": 17070,
+      "Title": " Ғазали шумораи 116",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh116"
+    },
+    {
+      "Id": 17071,
+      "Title": " Ғазали шумораи 117",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh117"
+    },
+    {
+      "Id": 17072,
+      "Title": " Ғазали шумораи 118",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh118"
+    },
+    {
+      "Id": 17073,
+      "Title": " Ғазали шумораи 119",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh119"
+    },
+    {
+      "Id": 17074,
+      "Title": " Ғазали шумораи 120",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh120"
+    },
+    {
+      "Id": 17075,
+      "Title": " Ғазали шумораи 121",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh121"
+    },
+    {
+      "Id": 17076,
+      "Title": " Ғазали шумораи 122",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh122"
+    },
+    {
+      "Id": 17077,
+      "Title": " Ғазали шумораи 123",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh123"
+    },
+    {
+      "Id": 17078,
+      "Title": " Ғазали шумораи 124",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh124"
+    },
+    {
+      "Id": 17079,
+      "Title": " Ғазали шумораи 125",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh125"
+    },
+    {
+      "Id": 17080,
+      "Title": " Ғазали шумораи 126",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh126"
+    },
+    {
+      "Id": 17081,
+      "Title": " Ғазали шумораи 127",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh127"
+    },
+    {
+      "Id": 17082,
+      "Title": " Ғазали шумораи 128",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh128"
+    },
+    {
+      "Id": 17083,
+      "Title": " Ғазали шумораи 129",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh129"
+    },
+    {
+      "Id": 17084,
+      "Title": " Ғазали шумораи 130",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh130"
+    },
+    {
+      "Id": 17085,
+      "Title": " Ғазали шумораи 131",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh131"
+    },
+    {
+      "Id": 17086,
+      "Title": " Ғазали шумораи 132",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh132"
+    },
+    {
+      "Id": 17087,
+      "Title": " Ғазали шумораи 133",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh133"
+    },
+    {
+      "Id": 17088,
+      "Title": " Ғазали шумораи 134",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh134"
+    },
+    {
+      "Id": 17089,
+      "Title": " Ғазали шумораи 135",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh135"
+    },
+    {
+      "Id": 17090,
+      "Title": " Ғазали шумораи 136",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh136"
+    },
+    {
+      "Id": 17091,
+      "Title": " Ғазали шумораи 137",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh137"
+    },
+    {
+      "Id": 17092,
+      "Title": " Ғазали шумораи 138",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh138"
+    },
+    {
+      "Id": 17093,
+      "Title": " Ғазали шумораи 139",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh139"
+    },
+    {
+      "Id": 17094,
+      "Title": " Ғазали шумораи 140",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh140"
+    },
+    {
+      "Id": 17095,
+      "Title": " Ғазали шумораи 141",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh141"
+    },
+    {
+      "Id": 17096,
+      "Title": " Ғазали шумораи 142",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh142"
+    },
+    {
+      "Id": 17097,
+      "Title": " Ғазали шумораи 143",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh143"
+    },
+    {
+      "Id": 17098,
+      "Title": " Ғазали шумораи 144",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh144"
+    },
+    {
+      "Id": 17099,
+      "Title": " Ғазали шумораи 145",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh145"
+    },
+    {
+      "Id": 17100,
+      "Title": " Ғазали шумораи 146",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh146"
+    },
+    {
+      "Id": 17101,
+      "Title": " Ғазали шумораи 147",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh147"
+    },
+    {
+      "Id": 17102,
+      "Title": " Ғазали шумораи 148",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh148"
+    },
+    {
+      "Id": 17103,
+      "Title": " Ғазали шумораи 149",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh149"
+    },
+    {
+      "Id": 17104,
+      "Title": " Ғазали шумораи 150",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh150"
+    },
+    {
+      "Id": 17105,
+      "Title": " Ғазали шумораи 151",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh151"
+    },
+    {
+      "Id": 17106,
+      "Title": " Ғазали шумораи 152",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh152"
+    },
+    {
+      "Id": 17107,
+      "Title": " Ғазали шумораи 153",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh153"
+    },
+    {
+      "Id": 17108,
+      "Title": " Ғазали шумораи 154",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh154"
+    },
+    {
+      "Id": 17109,
+      "Title": " Ғазали шумораи 155",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh155"
+    },
+    {
+      "Id": 17110,
+      "Title": " Ғазали шумораи 156",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh156"
+    },
+    {
+      "Id": 17111,
+      "Title": " Ғазали шумораи 157",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh157"
+    },
+    {
+      "Id": 17112,
+      "Title": " Ғазали шумораи 158",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh158"
+    },
+    {
+      "Id": 17113,
+      "Title": " Ғазали шумораи 159",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh159"
+    },
+    {
+      "Id": 17114,
+      "Title": " Ғазали шумораи 160",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh160"
+    },
+    {
+      "Id": 17115,
+      "Title": " Ғазали шумораи 161",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh161"
+    },
+    {
+      "Id": 17116,
+      "Title": " Ғазали шумораи 162",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh162"
+    },
+    {
+      "Id": 17117,
+      "Title": " Ғазали шумораи 163",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh163"
+    },
+    {
+      "Id": 17118,
+      "Title": " Ғазали шумораи 164",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh164"
+    },
+    {
+      "Id": 17119,
+      "Title": " Ғазали шумораи 165",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh165"
+    },
+    {
+      "Id": 17120,
+      "Title": " Ғазали шумораи 166",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh166"
+    },
+    {
+      "Id": 17121,
+      "Title": " Ғазали шумораи 167",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh167"
+    },
+    {
+      "Id": 17122,
+      "Title": " Ғазали шумораи 168",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh168"
+    },
+    {
+      "Id": 17123,
+      "Title": " Ғазали шумораи 169",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh169"
+    },
+    {
+      "Id": 17124,
+      "Title": " Ғазали шумораи 170",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh170"
+    },
+    {
+      "Id": 17125,
+      "Title": " Ғазали шумораи 171",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh171"
+    },
+    {
+      "Id": 17126,
+      "Title": " Ғазали шумораи 172",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh172"
+    },
+    {
+      "Id": 17127,
+      "Title": " Ғазали шумораи 173",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh173"
+    },
+    {
+      "Id": 17128,
+      "Title": " Ғазали шумораи 174",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh174"
+    },
+    {
+      "Id": 17129,
+      "Title": " Ғазали шумораи 175",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh175"
+    },
+    {
+      "Id": 17130,
+      "Title": " Ғазали шумораи 176",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh176"
+    },
+    {
+      "Id": 17131,
+      "Title": " Ғазали шумораи 177",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh177"
+    },
+    {
+      "Id": 17132,
+      "Title": " Ғазали шумораи 178",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh178"
+    },
+    {
+      "Id": 17133,
+      "Title": " Ғазали шумораи 179",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh179"
+    },
+    {
+      "Id": 17134,
+      "Title": " Ғазали шумораи 180",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh180"
+    },
+    {
+      "Id": 17135,
+      "Title": " Ғазали шумораи 181",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh181"
+    },
+    {
+      "Id": 17136,
+      "Title": " Ғазали шумораи 182",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh182"
+    },
+    {
+      "Id": 17137,
+      "Title": " Ғазали шумораи 183",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh183"
+    },
+    {
+      "Id": 17138,
+      "Title": " Ғазали шумораи 184",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh184"
+    },
+    {
+      "Id": 17139,
+      "Title": " Ғазали шумораи 185",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh185"
+    },
+    {
+      "Id": 17140,
+      "Title": " Ғазали шумораи 186",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh186"
+    },
+    {
+      "Id": 17141,
+      "Title": " Ғазали шумораи 187",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh187"
+    },
+    {
+      "Id": 17142,
+      "Title": " Ғазали шумораи 188",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh188"
+    },
+    {
+      "Id": 17143,
+      "Title": " Ғазали шумораи 189",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh189"
+    },
+    {
+      "Id": 17144,
+      "Title": " Ғазали шумораи 190",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh190"
+    },
+    {
+      "Id": 17145,
+      "Title": " Ғазали шумораи 191",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh191"
+    },
+    {
+      "Id": 17146,
+      "Title": " Ғазали шумораи 192",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh192"
+    },
+    {
+      "Id": 17147,
+      "Title": " Ғазали шумораи 193",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh193"
+    },
+    {
+      "Id": 17148,
+      "Title": " Ғазали шумораи 194",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh194"
+    },
+    {
+      "Id": 17149,
+      "Title": " Ғазали шумораи 195",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh195"
+    },
+    {
+      "Id": 17150,
+      "Title": " Ғазали шумораи 196",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh196"
+    },
+    {
+      "Id": 17151,
+      "Title": " Ғазали шумораи 197",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh197"
+    },
+    {
+      "Id": 17152,
+      "Title": " Ғазали шумораи 198",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh198"
+    },
+    {
+      "Id": 17153,
+      "Title": " Ғазали шумораи 199",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh199"
+    },
+    {
+      "Id": 17154,
+      "Title": " Ғазали шумораи 200",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh200"
+    },
+    {
+      "Id": 17155,
+      "Title": " Ғазали шумораи 201",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh201"
+    },
+    {
+      "Id": 17156,
+      "Title": " Ғазали шумораи 202",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh202"
+    },
+    {
+      "Id": 17157,
+      "Title": " Ғазали шумораи 203",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh203"
+    },
+    {
+      "Id": 17158,
+      "Title": " Ғазали шумораи 204",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh204"
+    },
+    {
+      "Id": 17159,
+      "Title": " Ғазали шумораи 205",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh205"
+    },
+    {
+      "Id": 17160,
+      "Title": " Ғазали шумораи 206",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh206"
+    },
+    {
+      "Id": 17161,
+      "Title": " Ғазали шумораи 207",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh207"
+    },
+    {
+      "Id": 17162,
+      "Title": " Ғазали шумораи 208",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh208"
+    },
+    {
+      "Id": 17163,
+      "Title": " Ғазали шумораи 209",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh209"
+    },
+    {
+      "Id": 17164,
+      "Title": " Ғазали шумораи 210",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh210"
+    },
+    {
+      "Id": 17165,
+      "Title": " Ғазали шумораи 211",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh211"
+    },
+    {
+      "Id": 17166,
+      "Title": " Ғазали шумораи 212",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh212"
+    },
+    {
+      "Id": 17167,
+      "Title": " Ғазали шумораи 213",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh213"
+    },
+    {
+      "Id": 17168,
+      "Title": " Ғазали шумораи 214",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh214"
+    },
+    {
+      "Id": 17169,
+      "Title": " Ғазали шумораи 215",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh215"
+    },
+    {
+      "Id": 17170,
+      "Title": " Ғазали шумораи 216",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh216"
+    },
+    {
+      "Id": 17171,
+      "Title": " Ғазали шумораи 217",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh217"
+    },
+    {
+      "Id": 17172,
+      "Title": " Ғазали шумораи 218",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh218"
+    },
+    {
+      "Id": 17173,
+      "Title": " Ғазали шумораи 219",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh219"
+    },
+    {
+      "Id": 17174,
+      "Title": " Ғазали шумораи 220",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh220"
+    },
+    {
+      "Id": 17175,
+      "Title": " Ғазали шумораи 221",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh221"
+    },
+    {
+      "Id": 17176,
+      "Title": " Ғазали шумораи 222",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh222"
+    },
+    {
+      "Id": 17177,
+      "Title": " Ғазали шумораи 223",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh223"
+    },
+    {
+      "Id": 17178,
+      "Title": " Ғазали шумораи 224",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh224"
+    },
+    {
+      "Id": 17179,
+      "Title": " Ғазали шумораи 225",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh225"
+    },
+    {
+      "Id": 17180,
+      "Title": " Ғазали шумораи 226",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh226"
+    },
+    {
+      "Id": 17181,
+      "Title": " Ғазали шумораи 227",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh227"
+    },
+    {
+      "Id": 17182,
+      "Title": " Ғазали шумораи 228",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh228"
+    },
+    {
+      "Id": 17183,
+      "Title": " Ғазали шумораи 229",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh229"
+    },
+    {
+      "Id": 17184,
+      "Title": " Ғазали шумораи 230",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh230"
+    },
+    {
+      "Id": 17185,
+      "Title": " Ғазали шумораи 231",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh231"
+    },
+    {
+      "Id": 17186,
+      "Title": " Ғазали шумораи 232",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh232"
+    },
+    {
+      "Id": 17187,
+      "Title": " Ғазали шумораи 233",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh233"
+    },
+    {
+      "Id": 17188,
+      "Title": " Ғазали шумораи 234",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh234"
+    },
+    {
+      "Id": 17189,
+      "Title": " Ғазали шумораи 235",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh235"
+    },
+    {
+      "Id": 17190,
+      "Title": " Ғазали шумораи 236",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh236"
+    },
+    {
+      "Id": 17191,
+      "Title": " Ғазали шумораи 237",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh237"
+    },
+    {
+      "Id": 17192,
+      "Title": " Ғазали шумораи 238",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh238"
+    },
+    {
+      "Id": 17193,
+      "Title": " Ғазали шумораи 239",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh239"
+    },
+    {
+      "Id": 17194,
+      "Title": " Ғазали шумораи 240",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh240"
+    },
+    {
+      "Id": 17195,
+      "Title": " Ғазали шумораи 241",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh241"
+    },
+    {
+      "Id": 17196,
+      "Title": " Ғазали шумораи 242",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh242"
+    },
+    {
+      "Id": 17197,
+      "Title": " Ғазали шумораи 243",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh243"
+    },
+    {
+      "Id": 17198,
+      "Title": " Ғазали шумораи 244",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh244"
+    },
+    {
+      "Id": 17199,
+      "Title": " Ғазали шумораи 245",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh245"
+    },
+    {
+      "Id": 17200,
+      "Title": " Ғазали шумораи 246",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh246"
+    },
+    {
+      "Id": 17201,
+      "Title": " Ғазали шумораи 247",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh247"
+    },
+    {
+      "Id": 17202,
+      "Title": " Ғазали шумораи 248",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh248"
+    },
+    {
+      "Id": 17203,
+      "Title": " Ғазали шумораи 249",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh249"
+    },
+    {
+      "Id": 17204,
+      "Title": " Ғазали шумораи 250",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh250"
+    },
+    {
+      "Id": 17205,
+      "Title": " Ғазали шумораи 251",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh251"
+    },
+    {
+      "Id": 17206,
+      "Title": " Ғазали шумораи 252",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh252"
+    },
+    {
+      "Id": 17207,
+      "Title": " Ғазали шумораи 253",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh253"
+    },
+    {
+      "Id": 17208,
+      "Title": " Ғазали шумораи 254",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh254"
+    },
+    {
+      "Id": 17209,
+      "Title": " Ғазали шумораи 255",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh255"
+    },
+    {
+      "Id": 17210,
+      "Title": " Ғазали шумораи 256",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh256"
+    },
+    {
+      "Id": 17211,
+      "Title": " Ғазали шумораи 257",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh257"
+    },
+    {
+      "Id": 17212,
+      "Title": " Ғазали шумораи 258",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh258"
+    },
+    {
+      "Id": 17213,
+      "Title": " Ғазали шумораи 259",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh259"
+    },
+    {
+      "Id": 17214,
+      "Title": " Ғазали шумораи 260",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh260"
+    },
+    {
+      "Id": 17215,
+      "Title": " Ғазали шумораи 261",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh261"
+    },
+    {
+      "Id": 17216,
+      "Title": " Ғазали шумораи 262",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh262"
+    },
+    {
+      "Id": 17217,
+      "Title": " Ғазали шумораи 263",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh263"
+    },
+    {
+      "Id": 17218,
+      "Title": " Ғазали шумораи 264",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh264"
+    },
+    {
+      "Id": 17219,
+      "Title": " Ғазали шумораи 265",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh265"
+    },
+    {
+      "Id": 17220,
+      "Title": " Ғазали шумораи 266",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh266"
+    },
+    {
+      "Id": 17221,
+      "Title": " Ғазали шумораи 267",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh267"
+    },
+    {
+      "Id": 17222,
+      "Title": " Ғазали шумораи 268",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh268"
+    },
+    {
+      "Id": 17223,
+      "Title": " Ғазали шумораи 269",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh269"
+    },
+    {
+      "Id": 17224,
+      "Title": " Ғазали шумораи 270",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh270"
+    },
+    {
+      "Id": 17225,
+      "Title": " Ғазали шумораи 271",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh271"
+    },
+    {
+      "Id": 17226,
+      "Title": " Ғазали шумораи 272",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh272"
+    },
+    {
+      "Id": 17227,
+      "Title": " Ғазали шумораи 273",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh273"
+    },
+    {
+      "Id": 17228,
+      "Title": " Ғазали шумораи 274",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh274"
+    },
+    {
+      "Id": 17229,
+      "Title": " Ғазали шумораи 275",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh275"
+    },
+    {
+      "Id": 17230,
+      "Title": " Ғазали шумораи 276",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh276"
+    },
+    {
+      "Id": 17231,
+      "Title": " Ғазали шумораи 277",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh277"
+    },
+    {
+      "Id": 17232,
+      "Title": " Ғазали шумораи 278",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh278"
+    },
+    {
+      "Id": 17233,
+      "Title": " Ғазали шумораи 279",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh279"
+    },
+    {
+      "Id": 17234,
+      "Title": " Ғазали шумораи 280",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh280"
+    },
+    {
+      "Id": 17235,
+      "Title": " Ғазали шумораи 281",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh281"
+    },
+    {
+      "Id": 17236,
+      "Title": " Ғазали шумораи 282",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh282"
+    },
+    {
+      "Id": 17237,
+      "Title": " Ғазали шумораи 283",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh283"
+    },
+    {
+      "Id": 17238,
+      "Title": " Ғазали шумораи 284",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh284"
+    },
+    {
+      "Id": 17239,
+      "Title": " Ғазали шумораи 285",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh285"
+    },
+    {
+      "Id": 17240,
+      "Title": " Ғазали шумораи 286",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh286"
+    },
+    {
+      "Id": 17241,
+      "Title": " Ғазали шумораи 287",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh287"
+    },
+    {
+      "Id": 17242,
+      "Title": " Ғазали шумораи 288",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh288"
+    },
+    {
+      "Id": 17243,
+      "Title": " Ғазали шумораи 289",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh289"
+    },
+    {
+      "Id": 17244,
+      "Title": " Ғазали шумораи 290",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh290"
+    },
+    {
+      "Id": 17245,
+      "Title": " Ғазали шумораи 291",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh291"
+    },
+    {
+      "Id": 17246,
+      "Title": " Ғазали шумораи 292",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh292"
+    },
+    {
+      "Id": 17247,
+      "Title": " Ғазали шумораи 293",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh293"
+    },
+    {
+      "Id": 17248,
+      "Title": " Ғазали шумораи 294",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh294"
+    },
+    {
+      "Id": 17249,
+      "Title": " Ғазали шумораи 295",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh295"
+    },
+    {
+      "Id": 17250,
+      "Title": " Ғазали шумораи 296",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh296"
+    },
+    {
+      "Id": 17251,
+      "Title": " Ғазали шумораи 297",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh297"
+    },
+    {
+      "Id": 17252,
+      "Title": " Ғазали шумораи 298",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh298"
+    },
+    {
+      "Id": 17253,
+      "Title": " Ғазали шумораи 299",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh299"
+    },
+    {
+      "Id": 17254,
+      "Title": " Ғазали шумораи 300",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh300"
+    },
+    {
+      "Id": 17255,
+      "Title": " Ғазали шумораи 301",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh301"
+    },
+    {
+      "Id": 17256,
+      "Title": " Ғазали шумораи 302",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh302"
+    },
+    {
+      "Id": 17257,
+      "Title": " Ғазали шумораи 303",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh303"
+    },
+    {
+      "Id": 17258,
+      "Title": " Ғазали шумораи 304",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh304"
+    },
+    {
+      "Id": 17259,
+      "Title": " Ғазали шумораи 305",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh305"
+    },
+    {
+      "Id": 17260,
+      "Title": " Ғазали шумораи 306",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh306"
+    },
+    {
+      "Id": 17261,
+      "Title": " Ғазали шумораи 307",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh307"
+    },
+    {
+      "Id": 17262,
+      "Title": " Ғазали шумораи 308",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh308"
+    },
+    {
+      "Id": 17263,
+      "Title": " Ғазали шумораи 309",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh309"
+    },
+    {
+      "Id": 17264,
+      "Title": " Ғазали шумораи 310",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh310"
+    },
+    {
+      "Id": 17265,
+      "Title": " Ғазали шумораи 311",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh311"
+    },
+    {
+      "Id": 17266,
+      "Title": " Ғазали шумораи 312",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh312"
+    },
+    {
+      "Id": 17267,
+      "Title": " Ғазали шумораи 313",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh313"
+    },
+    {
+      "Id": 17268,
+      "Title": " Ғазали шумораи 314",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh314"
+    },
+    {
+      "Id": 17269,
+      "Title": " Ғазали шумораи 315",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh315"
+    },
+    {
+      "Id": 17270,
+      "Title": " Ғазали шумораи 316",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh316"
+    },
+    {
+      "Id": 17271,
+      "Title": " Ғазали шумораи 317",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh317"
+    },
+    {
+      "Id": 17272,
+      "Title": " Ғазали шумораи 318",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh318"
+    },
+    {
+      "Id": 17273,
+      "Title": " Ғазали шумораи 319",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh319"
+    },
+    {
+      "Id": 17274,
+      "Title": " Ғазали шумораи 320",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh320"
+    },
+    {
+      "Id": 17275,
+      "Title": " Ғазали шумораи 321",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh321"
+    },
+    {
+      "Id": 17276,
+      "Title": " Ғазали шумораи 322",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh322"
+    },
+    {
+      "Id": 17277,
+      "Title": " Ғазали шумораи 323",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh323"
+    },
+    {
+      "Id": 17278,
+      "Title": " Ғазали шумораи 324",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh324"
+    },
+    {
+      "Id": 17279,
+      "Title": " Ғазали шумораи 325",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh325"
+    },
+    {
+      "Id": 17280,
+      "Title": " Ғазали шумораи 326",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh326"
+    },
+    {
+      "Id": 17281,
+      "Title": " Ғазали шумораи 327",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh327"
+    },
+    {
+      "Id": 17282,
+      "Title": " Ғазали шумораи 328",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh328"
+    },
+    {
+      "Id": 17283,
+      "Title": " Ғазали шумораи 329",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh329"
+    },
+    {
+      "Id": 17284,
+      "Title": " Ғазали шумораи 330",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh330"
+    },
+    {
+      "Id": 17285,
+      "Title": " Ғазали шумораи 331",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh331"
+    },
+    {
+      "Id": 17286,
+      "Title": " Ғазали шумораи 332",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh332"
+    },
+    {
+      "Id": 17287,
+      "Title": " Ғазали шумораи 333",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh333"
+    },
+    {
+      "Id": 17288,
+      "Title": " Ғазали шумораи 334",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh334"
+    },
+    {
+      "Id": 17289,
+      "Title": " Ғазали шумораи 335",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh335"
+    },
+    {
+      "Id": 17290,
+      "Title": " Ғазали шумораи 336",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh336"
+    },
+    {
+      "Id": 17291,
+      "Title": " Ғазали шумораи 337",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh337"
+    },
+    {
+      "Id": 17292,
+      "Title": " Ғазали шумораи 338",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh338"
+    },
+    {
+      "Id": 17293,
+      "Title": " Ғазали шумораи 339",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh339"
+    },
+    {
+      "Id": 17294,
+      "Title": " Ғазали шумораи 340",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh340"
+    },
+    {
+      "Id": 17295,
+      "Title": " Ғазали шумораи 341",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh341"
+    },
+    {
+      "Id": 17296,
+      "Title": " Ғазали шумораи 342",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh342"
+    },
+    {
+      "Id": 17297,
+      "Title": " Ғазали шумораи 343",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh343"
+    },
+    {
+      "Id": 17298,
+      "Title": " Ғазали шумораи 344",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh344"
+    },
+    {
+      "Id": 17299,
+      "Title": " Ғазали шумораи 345",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh345"
+    },
+    {
+      "Id": 17300,
+      "Title": " Ғазали шумораи 346",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh346"
+    },
+    {
+      "Id": 17301,
+      "Title": " Ғазали шумораи 347",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh347"
+    },
+    {
+      "Id": 17302,
+      "Title": " Ғазали шумораи 348",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh348"
+    },
+    {
+      "Id": 17303,
+      "Title": " Ғазали шумораи 349",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh349"
+    },
+    {
+      "Id": 17304,
+      "Title": " Ғазали шумораи 350",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh350"
+    },
+    {
+      "Id": 17305,
+      "Title": " Ғазали шумораи 351",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh351"
+    },
+    {
+      "Id": 17306,
+      "Title": " Ғазали шумораи 352",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh352"
+    },
+    {
+      "Id": 17307,
+      "Title": " Ғазали шумораи 353",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh353"
+    },
+    {
+      "Id": 17308,
+      "Title": " Ғазали шумораи 354",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh354"
+    },
+    {
+      "Id": 17309,
+      "Title": " Ғазали шумораи 355",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh355"
+    },
+    {
+      "Id": 17310,
+      "Title": " Ғазали шумораи 356",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh356"
+    },
+    {
+      "Id": 17311,
+      "Title": " Ғазали шумораи 357",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh357"
+    },
+    {
+      "Id": 17312,
+      "Title": " Ғазали шумораи 358",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh358"
+    },
+    {
+      "Id": 17313,
+      "Title": " Ғазали шумораи 359",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh359"
+    },
+    {
+      "Id": 17314,
+      "Title": " Ғазали шумораи 360",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh360"
+    },
+    {
+      "Id": 17315,
+      "Title": " Ғазали шумораи 361",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh361"
+    },
+    {
+      "Id": 17316,
+      "Title": " Ғазали шумораи 362",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh362"
+    },
+    {
+      "Id": 17317,
+      "Title": " Ғазали шумораи 363",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh363"
+    },
+    {
+      "Id": 17318,
+      "Title": " Ғазали шумораи 364",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh364"
+    },
+    {
+      "Id": 17319,
+      "Title": " Ғазали шумораи 365",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh365"
+    },
+    {
+      "Id": 17320,
+      "Title": " Ғазали шумораи 366",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh366"
+    },
+    {
+      "Id": 17321,
+      "Title": " Ғазали шумораи 367",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh367"
+    },
+    {
+      "Id": 17322,
+      "Title": " Ғазали шумораи 368",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh368"
+    },
+    {
+      "Id": 17323,
+      "Title": " Ғазали шумораи 369",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh369"
+    },
+    {
+      "Id": 17324,
+      "Title": " Ғазали шумораи 370",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh370"
+    },
+    {
+      "Id": 17325,
+      "Title": " Ғазали шумораи 371",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh371"
+    },
+    {
+      "Id": 17326,
+      "Title": " Ғазали шумораи 372",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh372"
+    },
+    {
+      "Id": 17327,
+      "Title": " Ғазали шумораи 373",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh373"
+    },
+    {
+      "Id": 17328,
+      "Title": " Ғазали шумораи 374",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh374"
+    },
+    {
+      "Id": 17329,
+      "Title": " Ғазали шумораи 375",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh375"
+    },
+    {
+      "Id": 17330,
+      "Title": " Ғазали шумораи 376",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh376"
+    },
+    {
+      "Id": 17331,
+      "Title": " Ғазали шумораи 377",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh377"
+    },
+    {
+      "Id": 17332,
+      "Title": " Ғазали шумораи 378",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh378"
+    },
+    {
+      "Id": 17333,
+      "Title": " Ғазали шумораи 379",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh379"
+    },
+    {
+      "Id": 17334,
+      "Title": " Ғазали шумораи 380",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh380"
+    },
+    {
+      "Id": 17335,
+      "Title": " Ғазали шумораи 381",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh381"
+    },
+    {
+      "Id": 17336,
+      "Title": " Ғазали шумораи 382",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh382"
+    },
+    {
+      "Id": 17337,
+      "Title": " Ғазали шумораи 383",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh383"
+    },
+    {
+      "Id": 17338,
+      "Title": " Ғазали шумораи 384",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh384"
+    },
+    {
+      "Id": 17339,
+      "Title": " Ғазали шумораи 385",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh385"
+    },
+    {
+      "Id": 17340,
+      "Title": " Ғазали шумораи 386",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh386"
+    },
+    {
+      "Id": 17341,
+      "Title": " Ғазали шумораи 387",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh387"
+    },
+    {
+      "Id": 17342,
+      "Title": " Ғазали шумораи 388",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh388"
+    },
+    {
+      "Id": 17343,
+      "Title": " Ғазали шумораи 389",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh389"
+    },
+    {
+      "Id": 17344,
+      "Title": " Ғазали шумораи 390",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh390"
+    },
+    {
+      "Id": 17345,
+      "Title": " Ғазали шумораи 391",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh391"
+    },
+    {
+      "Id": 17346,
+      "Title": " Ғазали шумораи 392",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh392"
+    },
+    {
+      "Id": 17347,
+      "Title": " Ғазали шумораи 393",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh393"
+    },
+    {
+      "Id": 17348,
+      "Title": " Ғазали шумораи 394",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh394"
+    },
+    {
+      "Id": 17349,
+      "Title": " Ғазали шумораи 395",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh395"
+    },
+    {
+      "Id": 17350,
+      "Title": " Ғазали шумораи 396",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh396"
+    },
+    {
+      "Id": 17351,
+      "Title": " Ғазали шумораи 397",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh397"
+    },
+    {
+      "Id": 17352,
+      "Title": " Ғазали шумораи 398",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh398"
+    },
+    {
+      "Id": 17353,
+      "Title": " Ғазали шумораи 399",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh399"
+    },
+    {
+      "Id": 17354,
+      "Title": " Ғазали шумораи 400",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh400"
+    },
+    {
+      "Id": 17355,
+      "Title": " Ғазали шумораи 401",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh401"
+    },
+    {
+      "Id": 17356,
+      "Title": " Ғазали шумораи 402",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh402"
+    },
+    {
+      "Id": 17357,
+      "Title": " Ғазали шумораи 403",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh403"
+    },
+    {
+      "Id": 17358,
+      "Title": " Ғазали шумораи 404",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh404"
+    },
+    {
+      "Id": 17359,
+      "Title": " Ғазали шумораи 405",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh405"
+    },
+    {
+      "Id": 17360,
+      "Title": " Ғазали шумораи 406",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh406"
+    },
+    {
+      "Id": 17361,
+      "Title": " Ғазали шумораи 407",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh407"
+    },
+    {
+      "Id": 17362,
+      "Title": " Ғазали шумораи 408",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh408"
+    },
+    {
+      "Id": 17363,
+      "Title": " Ғазали шумораи 409",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh409"
+    },
+    {
+      "Id": 17364,
+      "Title": " Ғазали шумораи 410",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh410"
+    },
+    {
+      "Id": 17365,
+      "Title": " Ғазали шумораи 411",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh411"
+    },
+    {
+      "Id": 17366,
+      "Title": " Ғазали шумораи 412",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh412"
+    },
+    {
+      "Id": 17367,
+      "Title": " Ғазали шумораи 413",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh413"
+    },
+    {
+      "Id": 17368,
+      "Title": " Ғазали шумораи 414",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh414"
+    },
+    {
+      "Id": 17369,
+      "Title": " Ғазали шумораи 415",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh415"
+    },
+    {
+      "Id": 17370,
+      "Title": " Ғазали шумораи 416",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh416"
+    },
+    {
+      "Id": 17371,
+      "Title": " Ғазали шумораи 417",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh417"
+    },
+    {
+      "Id": 17372,
+      "Title": " Ғазали шумораи 418",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh418"
+    },
+    {
+      "Id": 17373,
+      "Title": " Ғазали шумораи 419",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh419"
+    },
+    {
+      "Id": 17374,
+      "Title": " Ғазали шумораи 420",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh420"
+    },
+    {
+      "Id": 17375,
+      "Title": " Ғазали шумораи 421",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh421"
+    },
+    {
+      "Id": 17376,
+      "Title": " Ғазали шумораи 422",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh422"
+    },
+    {
+      "Id": 17377,
+      "Title": " Ғазали шумораи 423",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh423"
+    },
+    {
+      "Id": 17378,
+      "Title": " Ғазали шумораи 424",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh424"
+    },
+    {
+      "Id": 17379,
+      "Title": " Ғазали шумораи 425",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh425"
+    },
+    {
+      "Id": 17380,
+      "Title": " Ғазали шумораи 426",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh426"
+    },
+    {
+      "Id": 17381,
+      "Title": " Ғазали шумораи 427",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh427"
+    },
+    {
+      "Id": 17382,
+      "Title": " Ғазали шумораи 428",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh428"
+    },
+    {
+      "Id": 17383,
+      "Title": " Ғазали шумораи 429",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh429"
+    },
+    {
+      "Id": 17384,
+      "Title": " Ғазали шумораи 430",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh430"
+    },
+    {
+      "Id": 17385,
+      "Title": " Ғазали шумораи 431",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh431"
+    },
+    {
+      "Id": 17386,
+      "Title": " Ғазали шумораи 432",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh432"
+    },
+    {
+      "Id": 17387,
+      "Title": " Ғазали шумораи 433",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh433"
+    },
+    {
+      "Id": 17388,
+      "Title": " Ғазали шумораи 434",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh434"
+    },
+    {
+      "Id": 17389,
+      "Title": " Ғазали шумораи 435",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh435"
+    },
+    {
+      "Id": 17390,
+      "Title": " Ғазали шумораи 436",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh436"
+    },
+    {
+      "Id": 17391,
+      "Title": " Ғазали шумораи 437",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh437"
+    },
+    {
+      "Id": 17392,
+      "Title": " Ғазали шумораи 438",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh438"
+    },
+    {
+      "Id": 17393,
+      "Title": " Ғазали шумораи 439",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh439"
+    },
+    {
+      "Id": 17394,
+      "Title": " Ғазали шумораи 440",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh440"
+    },
+    {
+      "Id": 17395,
+      "Title": " Ғазали шумораи 441",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh441"
+    },
+    {
+      "Id": 17396,
+      "Title": " Ғазали шумораи 442",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh442"
+    },
+    {
+      "Id": 17397,
+      "Title": " Ғазали шумораи 443",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh443"
+    },
+    {
+      "Id": 17398,
+      "Title": " Ғазали шумораи 444",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh444"
+    },
+    {
+      "Id": 17399,
+      "Title": " Ғазали шумораи 445",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh445"
+    },
+    {
+      "Id": 17400,
+      "Title": " Ғазали шумораи 446",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh446"
+    },
+    {
+      "Id": 17401,
+      "Title": " Ғазали шумораи 447",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh447"
+    },
+    {
+      "Id": 17402,
+      "Title": " Ғазали шумораи 448",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh448"
+    },
+    {
+      "Id": 17403,
+      "Title": " Ғазали шумораи 449",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh449"
+    },
+    {
+      "Id": 17404,
+      "Title": " Ғазали шумораи 450",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh450"
+    },
+    {
+      "Id": 17405,
+      "Title": " Ғазали шумораи 451",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh451"
+    },
+    {
+      "Id": 17406,
+      "Title": " Ғазали шумораи 452",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh452"
+    },
+    {
+      "Id": 17407,
+      "Title": " Ғазали шумораи 453",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh453"
+    },
+    {
+      "Id": 17408,
+      "Title": " Ғазали шумораи 454",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh454"
+    },
+    {
+      "Id": 17409,
+      "Title": " Ғазали шумораи 455",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh455"
+    },
+    {
+      "Id": 17410,
+      "Title": " Ғазали шумораи 456",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh456"
+    },
+    {
+      "Id": 17411,
+      "Title": " Ғазали шумораи 457",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh457"
+    },
+    {
+      "Id": 17412,
+      "Title": " Ғазали шумораи 458",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh458"
+    },
+    {
+      "Id": 17413,
+      "Title": " Ғазали шумораи 459",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh459"
+    },
+    {
+      "Id": 17414,
+      "Title": " Ғазали шумораи 460",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh460"
+    },
+    {
+      "Id": 17415,
+      "Title": " Ғазали шумораи 461",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh461"
+    },
+    {
+      "Id": 17416,
+      "Title": " Ғазали шумораи 462",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh462"
+    },
+    {
+      "Id": 17417,
+      "Title": " Ғазали шумораи 463",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh463"
+    },
+    {
+      "Id": 17418,
+      "Title": " Ғазали шумораи 464",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh464"
+    },
+    {
+      "Id": 17419,
+      "Title": " Ғазали шумораи 465",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh465"
+    },
+    {
+      "Id": 17420,
+      "Title": " Ғазали шумораи 466",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh466"
+    },
+    {
+      "Id": 17421,
+      "Title": " Ғазали шумораи 467",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh467"
+    },
+    {
+      "Id": 17422,
+      "Title": " Ғазали шумораи 468",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh468"
+    },
+    {
+      "Id": 17423,
+      "Title": " Ғазали шумораи 469",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh469"
+    },
+    {
+      "Id": 17424,
+      "Title": " Ғазали шумораи 470",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh470"
+    },
+    {
+      "Id": 17425,
+      "Title": " Ғазали шумораи 471",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh471"
+    },
+    {
+      "Id": 17426,
+      "Title": " Ғазали шумораи 472",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh472"
+    },
+    {
+      "Id": 17427,
+      "Title": " Ғазали шумораи 473",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh473"
+    },
+    {
+      "Id": 17428,
+      "Title": " Ғазали шумораи 474",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh474"
+    },
+    {
+      "Id": 17429,
+      "Title": " Ғазали шумораи 475",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh475"
+    },
+    {
+      "Id": 17430,
+      "Title": " Ғазали шумораи 476",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh476"
+    },
+    {
+      "Id": 17431,
+      "Title": " Ғазали шумораи 477",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh477"
+    },
+    {
+      "Id": 17432,
+      "Title": " Ғазали шумораи 478",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh478"
+    },
+    {
+      "Id": 17433,
+      "Title": " Ғазали шумораи 479",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh479"
+    },
+    {
+      "Id": 17434,
+      "Title": " Ғазали шумораи 480",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh480"
+    },
+    {
+      "Id": 17435,
+      "Title": " Ғазали шумораи 481",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh481"
+    },
+    {
+      "Id": 17436,
+      "Title": " Ғазали шумораи 482",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh482"
+    },
+    {
+      "Id": 17437,
+      "Title": " Ғазали шумораи 483",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh483"
+    },
+    {
+      "Id": 17438,
+      "Title": " Ғазали шумораи 484",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh484"
+    },
+    {
+      "Id": 17439,
+      "Title": " Ғазали шумораи 485",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh485"
+    },
+    {
+      "Id": 17440,
+      "Title": " Ғазали шумораи 486",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh486"
+    },
+    {
+      "Id": 17441,
+      "Title": " Ғазали шумораи 487",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh487"
+    },
+    {
+      "Id": 17442,
+      "Title": " Ғазали шумораи 488",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh488"
+    },
+    {
+      "Id": 17443,
+      "Title": " Ғазали шумораи 489",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh489"
+    },
+    {
+      "Id": 17444,
+      "Title": " Ғазали шумораи 490",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh490"
+    },
+    {
+      "Id": 17445,
+      "Title": " Ғазали шумораи 491",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh491"
+    },
+    {
+      "Id": 17446,
+      "Title": " Ғазали шумораи 492",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh492"
+    },
+    {
+      "Id": 17447,
+      "Title": " Ғазали шумораи 493",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh493"
+    },
+    {
+      "Id": 17448,
+      "Title": " Ғазали шумораи 494",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh494"
+    },
+    {
+      "Id": 17449,
+      "Title": " Ғазали шумораи 495",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh495"
+    },
+    {
+      "Id": 17450,
+      "Title": " Ғазали шумораи 496",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh496"
+    },
+    {
+      "Id": 17451,
+      "Title": " Ғазали шумораи 497",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh497"
+    },
+    {
+      "Id": 17452,
+      "Title": " Ғазали шумораи 498",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh498"
+    },
+    {
+      "Id": 17453,
+      "Title": " Ғазали шумораи 499",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh499"
+    },
+    {
+      "Id": 17454,
+      "Title": " Ғазали шумораи 500",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh500"
+    },
+    {
+      "Id": 17455,
+      "Title": " Ғазали шумораи 501",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh501"
+    },
+    {
+      "Id": 17456,
+      "Title": " Ғазали шумораи 502",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh502"
+    },
+    {
+      "Id": 17457,
+      "Title": " Ғазали шумораи 503",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh503"
+    },
+    {
+      "Id": 17458,
+      "Title": " Ғазали шумораи 504",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh504"
+    },
+    {
+      "Id": 17459,
+      "Title": " Ғазали шумораи 505",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh505"
+    },
+    {
+      "Id": 17460,
+      "Title": " Ғазали шумораи 506",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh506"
+    },
+    {
+      "Id": 17461,
+      "Title": " Ғазали шумораи 507",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh507"
+    },
+    {
+      "Id": 17462,
+      "Title": " Ғазали шумораи 508",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh508"
+    },
+    {
+      "Id": 17463,
+      "Title": " Ғазали шумораи 509",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh509"
+    },
+    {
+      "Id": 17464,
+      "Title": " Ғазали шумораи 510",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh510"
+    },
+    {
+      "Id": 17465,
+      "Title": " Ғазали шумораи 511",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh511"
+    },
+    {
+      "Id": 17466,
+      "Title": " Ғазали шумораи 512",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh512"
+    },
+    {
+      "Id": 17467,
+      "Title": " Ғазали шумораи 513",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh513"
+    },
+    {
+      "Id": 17468,
+      "Title": " Ғазали шумораи 514",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh514"
+    },
+    {
+      "Id": 17469,
+      "Title": " Ғазали шумораи 515",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh515"
+    },
+    {
+      "Id": 17470,
+      "Title": " Ғазали шумораи 516",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh516"
+    },
+    {
+      "Id": 17471,
+      "Title": " Ғазали шумораи 517",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh517"
+    },
+    {
+      "Id": 17472,
+      "Title": " Ғазали шумораи 518",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh518"
+    },
+    {
+      "Id": 17473,
+      "Title": " Ғазали шумораи 519",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh519"
+    },
+    {
+      "Id": 17474,
+      "Title": " Ғазали шумораи 520",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh520"
+    },
+    {
+      "Id": 17475,
+      "Title": " Ғазали шумораи 521",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh521"
+    },
+    {
+      "Id": 17476,
+      "Title": " Ғазали шумораи 522",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh522"
+    },
+    {
+      "Id": 17477,
+      "Title": " Ғазали шумораи 523",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh523"
+    },
+    {
+      "Id": 17478,
+      "Title": " Ғазали шумораи 524",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh524"
+    },
+    {
+      "Id": 17479,
+      "Title": " Ғазали шумораи 525",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh525"
+    },
+    {
+      "Id": 17480,
+      "Title": " Ғазали шумораи 526",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh526"
+    },
+    {
+      "Id": 17481,
+      "Title": " Ғазали шумораи 527",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh527"
+    },
+    {
+      "Id": 17482,
+      "Title": " Ғазали шумораи 528",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh528"
+    },
+    {
+      "Id": 17483,
+      "Title": " Ғазали шумораи 529",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh529"
+    },
+    {
+      "Id": 17484,
+      "Title": " Ғазали шумораи 530",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh530"
+    },
+    {
+      "Id": 17485,
+      "Title": " Ғазали шумораи 531",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh531"
+    },
+    {
+      "Id": 17486,
+      "Title": " Ғазали шумораи 532",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh532"
+    },
+    {
+      "Id": 17487,
+      "Title": " Ғазали шумораи 533",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh533"
+    },
+    {
+      "Id": 17488,
+      "Title": " Ғазали шумораи 534",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh534"
+    },
+    {
+      "Id": 17489,
+      "Title": " Ғазали шумораи 535",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh535"
+    },
+    {
+      "Id": 17490,
+      "Title": " Ғазали шумораи 536",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh536"
+    },
+    {
+      "Id": 17491,
+      "Title": " Ғазали шумораи 537",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh537"
+    },
+    {
+      "Id": 17492,
+      "Title": " Ғазали шумораи 538",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh538"
+    },
+    {
+      "Id": 17493,
+      "Title": " Ғазали шумораи 539",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh539"
+    },
+    {
+      "Id": 17494,
+      "Title": " Ғазали шумораи 540",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh540"
+    },
+    {
+      "Id": 17495,
+      "Title": " Ғазали шумораи 541",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh541"
+    },
+    {
+      "Id": 17496,
+      "Title": " Ғазали шумораи 542",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh542"
+    },
+    {
+      "Id": 17497,
+      "Title": " Ғазали шумораи 543",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh543"
+    },
+    {
+      "Id": 17498,
+      "Title": " Ғазали шумораи 544",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh544"
+    },
+    {
+      "Id": 17499,
+      "Title": " Ғазали шумораи 545",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh545"
+    },
+    {
+      "Id": 17500,
+      "Title": " Ғазали шумораи 546",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh546"
+    },
+    {
+      "Id": 17501,
+      "Title": " Ғазали шумораи 547",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh547"
+    },
+    {
+      "Id": 17502,
+      "Title": " Ғазали шумораи 548",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh548"
+    },
+    {
+      "Id": 17503,
+      "Title": " Ғазали шумораи 549",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh549"
+    },
+    {
+      "Id": 17504,
+      "Title": " Ғазали шумораи 550",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh550"
+    },
+    {
+      "Id": 17505,
+      "Title": " Ғазали шумораи 551",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh551"
+    },
+    {
+      "Id": 17506,
+      "Title": " Ғазали шумораи 552",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh552"
+    },
+    {
+      "Id": 17507,
+      "Title": " Ғазали шумораи 553",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh553"
+    },
+    {
+      "Id": 17508,
+      "Title": " Ғазали шумораи 554",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh554"
+    },
+    {
+      "Id": 17509,
+      "Title": " Ғазали шумораи 555",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh555"
+    },
+    {
+      "Id": 17510,
+      "Title": " Ғазали шумораи 556",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh556"
+    },
+    {
+      "Id": 17511,
+      "Title": " Ғазали шумораи 557",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh557"
+    },
+    {
+      "Id": 17512,
+      "Title": " Ғазали шумораи 558",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh558"
+    },
+    {
+      "Id": 17513,
+      "Title": " Ғазали шумораи 559",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh559"
+    },
+    {
+      "Id": 17514,
+      "Title": " Ғазали шумораи 560",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh560"
+    },
+    {
+      "Id": 17515,
+      "Title": " Ғазали шумораи 561",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh561"
+    },
+    {
+      "Id": 17516,
+      "Title": " Ғазали шумораи 562",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh562"
+    },
+    {
+      "Id": 17517,
+      "Title": " Ғазали шумораи 563",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh563"
+    },
+    {
+      "Id": 17518,
+      "Title": " Ғазали шумораи 564",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh564"
+    },
+    {
+      "Id": 17519,
+      "Title": " Ғазали шумораи 565",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh565"
+    },
+    {
+      "Id": 17520,
+      "Title": " Ғазали шумораи 566",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh566"
+    },
+    {
+      "Id": 17521,
+      "Title": " Ғазали шумораи 567",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh567"
+    },
+    {
+      "Id": 17522,
+      "Title": " Ғазали шумораи 568",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh568"
+    },
+    {
+      "Id": 17523,
+      "Title": " Ғазали шумораи 569",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh569"
+    },
+    {
+      "Id": 17524,
+      "Title": " Ғазали шумораи 570",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh570"
+    },
+    {
+      "Id": 17525,
+      "Title": " Ғазали шумораи 571",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh571"
+    },
+    {
+      "Id": 17526,
+      "Title": " Ғазали шумораи 572",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh572"
+    },
+    {
+      "Id": 17527,
+      "Title": " Ғазали шумораи 573",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh573"
+    },
+    {
+      "Id": 17528,
+      "Title": " Ғазали шумораи 574",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh574"
+    },
+    {
+      "Id": 17529,
+      "Title": " Ғазали шумораи 575",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh575"
+    },
+    {
+      "Id": 17530,
+      "Title": " Ғазали шумораи 576",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh576"
+    },
+    {
+      "Id": 17531,
+      "Title": " Ғазали шумораи 577",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh577"
+    },
+    {
+      "Id": 17532,
+      "Title": " Ғазали шумораи 578",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh578"
+    },
+    {
+      "Id": 17533,
+      "Title": " Ғазали шумораи 579",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh579"
+    },
+    {
+      "Id": 17534,
+      "Title": " Ғазали шумораи 580",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh580"
+    },
+    {
+      "Id": 17535,
+      "Title": " Ғазали шумораи 581",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh581"
+    },
+    {
+      "Id": 17536,
+      "Title": " Ғазали шумораи 582",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh582"
+    },
+    {
+      "Id": 17537,
+      "Title": " Ғазали шумораи 583",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh583"
+    },
+    {
+      "Id": 17538,
+      "Title": " Ғазали шумораи 584",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh584"
+    },
+    {
+      "Id": 17539,
+      "Title": " Ғазали шумораи 585",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh585"
+    },
+    {
+      "Id": 17540,
+      "Title": " Ғазали шумораи 586",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh586"
+    },
+    {
+      "Id": 17541,
+      "Title": " Ғазали шумораи 587",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh587"
+    },
+    {
+      "Id": 17542,
+      "Title": " Ғазали шумораи 588",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh588"
+    },
+    {
+      "Id": 17543,
+      "Title": " Ғазали шумораи 589",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh589"
+    },
+    {
+      "Id": 17544,
+      "Title": " Ғазали шумораи 590",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh590"
+    },
+    {
+      "Id": 17545,
+      "Title": " Ғазали шумораи 591",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh591"
+    },
+    {
+      "Id": 17546,
+      "Title": " Ғазали шумораи 592",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh592"
+    },
+    {
+      "Id": 17547,
+      "Title": " Ғазали шумораи 593",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh593"
+    },
+    {
+      "Id": 17548,
+      "Title": " Ғазали шумораи 594",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh594"
+    },
+    {
+      "Id": 17549,
+      "Title": " Ғазали шумораи 595",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh595"
+    },
+    {
+      "Id": 17550,
+      "Title": " Ғазали шумораи 596",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh596"
+    },
+    {
+      "Id": 17551,
+      "Title": " Ғазали шумораи 597",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh597"
+    },
+    {
+      "Id": 17552,
+      "Title": " Ғазали шумораи 598",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh598"
+    },
+    {
+      "Id": 17553,
+      "Title": " Ғазали шумораи 599",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh599"
+    },
+    {
+      "Id": 17554,
+      "Title": " Ғазали шумораи 600",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh600"
+    },
+    {
+      "Id": 17555,
+      "Title": " Ғазали шумораи 601",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh601"
+    },
+    {
+      "Id": 17556,
+      "Title": " Ғазали шумораи 602",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh602"
+    },
+    {
+      "Id": 17557,
+      "Title": " Ғазали шумораи 603",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh603"
+    },
+    {
+      "Id": 17558,
+      "Title": " Ғазали шумораи 604",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh604"
+    },
+    {
+      "Id": 17559,
+      "Title": " Ғазали шумораи 605",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh605"
+    },
+    {
+      "Id": 17560,
+      "Title": " Ғазали шумораи 606",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh606"
+    },
+    {
+      "Id": 17561,
+      "Title": " Ғазали шумораи 607",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh607"
+    },
+    {
+      "Id": 17562,
+      "Title": " Ғазали шумораи 608",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh608"
+    },
+    {
+      "Id": 17563,
+      "Title": " Ғазали шумораи 609",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh609"
+    },
+    {
+      "Id": 17564,
+      "Title": " Ғазали шумораи 610",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh610"
+    },
+    {
+      "Id": 17565,
+      "Title": " Ғазали шумораи 611",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh611"
+    },
+    {
+      "Id": 17566,
+      "Title": " Ғазали шумораи 612",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh612"
+    },
+    {
+      "Id": 17567,
+      "Title": " Ғазали шумораи 613",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh613"
+    },
+    {
+      "Id": 17568,
+      "Title": " Ғазали шумораи 614",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh614"
+    },
+    {
+      "Id": 17569,
+      "Title": " Ғазали шумораи 615",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh615"
+    },
+    {
+      "Id": 17570,
+      "Title": " Ғазали шумораи 616",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh616"
+    },
+    {
+      "Id": 17571,
+      "Title": " Ғазали шумораи 617",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh617"
+    },
+    {
+      "Id": 17572,
+      "Title": " Ғазали шумораи 618",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh618"
+    },
+    {
+      "Id": 17573,
+      "Title": " Ғазали шумораи 619",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh619"
+    },
+    {
+      "Id": 17574,
+      "Title": " Ғазали шумораи 620",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh620"
+    },
+    {
+      "Id": 17575,
+      "Title": " Ғазали шумораи 621",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh621"
+    },
+    {
+      "Id": 17576,
+      "Title": " Ғазали шумораи 622",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh622"
+    },
+    {
+      "Id": 17577,
+      "Title": " Ғазали шумораи 623",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh623"
+    },
+    {
+      "Id": 17578,
+      "Title": " Ғазали шумораи 624",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh624"
+    },
+    {
+      "Id": 17579,
+      "Title": " Ғазали шумораи 625",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh625"
+    },
+    {
+      "Id": 17580,
+      "Title": " Ғазали шумораи 626",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh626"
+    },
+    {
+      "Id": 17581,
+      "Title": " Ғазали шумораи 627",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh627"
+    },
+    {
+      "Id": 17582,
+      "Title": " Ғазали шумораи 628",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh628"
+    },
+    {
+      "Id": 17583,
+      "Title": " Ғазали шумораи 629",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh629"
+    },
+    {
+      "Id": 17584,
+      "Title": " Ғазали шумораи 630",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh630"
+    },
+    {
+      "Id": 17585,
+      "Title": " Ғазали шумораи 631",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh631"
+    },
+    {
+      "Id": 17586,
+      "Title": " Ғазали шумораи 632",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh632"
+    },
+    {
+      "Id": 17587,
+      "Title": " Ғазали шумораи 633",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh633"
+    },
+    {
+      "Id": 17588,
+      "Title": " Ғазали шумораи 634",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh634"
+    },
+    {
+      "Id": 17589,
+      "Title": " Ғазали шумораи 635",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh635"
+    },
+    {
+      "Id": 17590,
+      "Title": " Ғазали шумораи 636",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh636"
+    },
+    {
+      "Id": 17591,
+      "Title": " Ғазали шумораи 637",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh637"
+    },
+    {
+      "Id": 17592,
+      "Title": " Ғазали шумораи 638",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh638"
+    },
+    {
+      "Id": 17593,
+      "Title": " Ғазали шумораи 639",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh639"
+    },
+    {
+      "Id": 17594,
+      "Title": " Ғазали шумораи 640",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh640"
+    },
+    {
+      "Id": 17595,
+      "Title": " Ғазали шумораи 641",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh641"
+    },
+    {
+      "Id": 17596,
+      "Title": " Ғазали шумораи 642",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh642"
+    },
+    {
+      "Id": 17597,
+      "Title": " Ғазали шумораи 643",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh643"
+    },
+    {
+      "Id": 17598,
+      "Title": " Ғазали шумораи 644",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh644"
+    },
+    {
+      "Id": 17599,
+      "Title": " Ғазали шумораи 645",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh645"
+    },
+    {
+      "Id": 17600,
+      "Title": " Ғазали шумораи 646",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh646"
+    },
+    {
+      "Id": 17601,
+      "Title": " Ғазали шумораи 647",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh647"
+    },
+    {
+      "Id": 17602,
+      "Title": " Ғазали шумораи 648",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh648"
+    },
+    {
+      "Id": 17603,
+      "Title": " Ғазали шумораи 649",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh649"
+    },
+    {
+      "Id": 17604,
+      "Title": " Ғазали шумораи 650",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh650"
+    },
+    {
+      "Id": 17605,
+      "Title": " Ғазали шумораи 651",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh651"
+    },
+    {
+      "Id": 17606,
+      "Title": " Ғазали шумораи 652",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh652"
+    },
+    {
+      "Id": 17607,
+      "Title": " Ғазали шумораи 653",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh653"
+    },
+    {
+      "Id": 17608,
+      "Title": " Ғазали шумораи 654",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh654"
+    },
+    {
+      "Id": 17609,
+      "Title": " Ғазали шумораи 655",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh655"
+    },
+    {
+      "Id": 17610,
+      "Title": " Ғазали шумораи 656",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh656"
+    },
+    {
+      "Id": 17611,
+      "Title": " Ғазали шумораи 657",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh657"
+    },
+    {
+      "Id": 17612,
+      "Title": " Ғазали шумораи 658",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh658"
+    },
+    {
+      "Id": 17613,
+      "Title": " Ғазали шумораи 659",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh659"
+    },
+    {
+      "Id": 17614,
+      "Title": " Ғазали шумораи 660",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh660"
+    },
+    {
+      "Id": 17615,
+      "Title": " Ғазали шумораи 661",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh661"
+    },
+    {
+      "Id": 17616,
+      "Title": " Ғазали шумораи 662",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh662"
+    },
+    {
+      "Id": 17617,
+      "Title": " Ғазали шумораи 663",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh663"
+    },
+    {
+      "Id": 17618,
+      "Title": " Ғазали шумораи 664",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh664"
+    },
+    {
+      "Id": 17619,
+      "Title": " Ғазали шумораи 665",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh665"
+    },
+    {
+      "Id": 17620,
+      "Title": " Ғазали шумораи 666",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh666"
+    },
+    {
+      "Id": 17621,
+      "Title": " Ғазали шумораи 667",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh667"
+    },
+    {
+      "Id": 17622,
+      "Title": " Ғазали шумораи 668",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh668"
+    },
+    {
+      "Id": 17623,
+      "Title": " Ғазали шумораи 669",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh669"
+    },
+    {
+      "Id": 17624,
+      "Title": " Ғазали шумораи 670",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh670"
+    },
+    {
+      "Id": 17625,
+      "Title": " Ғазали шумораи 671",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh671"
+    },
+    {
+      "Id": 17626,
+      "Title": " Ғазали шумораи 672",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh672"
+    },
+    {
+      "Id": 17627,
+      "Title": " Ғазали шумораи 673",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh673"
+    },
+    {
+      "Id": 17628,
+      "Title": " Ғазали шумораи 674",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh674"
+    },
+    {
+      "Id": 17629,
+      "Title": " Ғазали шумораи 675",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh675"
+    },
+    {
+      "Id": 17630,
+      "Title": " Ғазали шумораи 676",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh676"
+    },
+    {
+      "Id": 17631,
+      "Title": " Ғазали шумораи 677",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh677"
+    },
+    {
+      "Id": 17632,
+      "Title": " Ғазали шумораи 678",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh678"
+    },
+    {
+      "Id": 17633,
+      "Title": " Ғазали шумораи 679",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh679"
+    },
+    {
+      "Id": 17634,
+      "Title": " Ғазали шумораи 680",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh680"
+    },
+    {
+      "Id": 17635,
+      "Title": " Ғазали шумораи 681",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh681"
+    },
+    {
+      "Id": 17636,
+      "Title": " Ғазали шумораи 682",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh682"
+    },
+    {
+      "Id": 17637,
+      "Title": " Ғазали шумораи 683",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh683"
+    },
+    {
+      "Id": 17638,
+      "Title": " Ғазали шумораи 684",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh684"
+    },
+    {
+      "Id": 17639,
+      "Title": " Ғазали шумораи 685",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh685"
+    },
+    {
+      "Id": 17640,
+      "Title": " Ғазали шумораи 686",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh686"
+    },
+    {
+      "Id": 17641,
+      "Title": " Ғазали шумораи 687",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh687"
+    },
+    {
+      "Id": 17642,
+      "Title": " Ғазали шумораи 688",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh688"
+    },
+    {
+      "Id": 17643,
+      "Title": " Ғазали шумораи 689",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh689"
+    },
+    {
+      "Id": 17644,
+      "Title": " Ғазали шумораи 690",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh690"
+    },
+    {
+      "Id": 17645,
+      "Title": " Ғазали шумораи 691",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh691"
+    },
+    {
+      "Id": 17646,
+      "Title": " Ғазали шумораи 692",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh692"
+    },
+    {
+      "Id": 17647,
+      "Title": " Ғазали шумораи 693",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh693"
+    },
+    {
+      "Id": 17648,
+      "Title": " Ғазали шумораи 694",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh694"
+    },
+    {
+      "Id": 17649,
+      "Title": " Ғазали шумораи 695",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh695"
+    },
+    {
+      "Id": 17650,
+      "Title": " Ғазали шумораи 696",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh696"
+    },
+    {
+      "Id": 17651,
+      "Title": " Ғазали шумораи 697",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh697"
+    },
+    {
+      "Id": 17652,
+      "Title": " Ғазали шумораи 698",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh698"
+    },
+    {
+      "Id": 17653,
+      "Title": " Ғазали шумораи 699",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh699"
+    },
+    {
+      "Id": 17654,
+      "Title": " Ғазали шумораи 700",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh700"
+    },
+    {
+      "Id": 17655,
+      "Title": " Ғазали шумораи 701",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh701"
+    },
+    {
+      "Id": 17656,
+      "Title": " Ғазали шумораи 702",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh702"
+    },
+    {
+      "Id": 17657,
+      "Title": " Ғазали шумораи 703",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh703"
+    },
+    {
+      "Id": 17658,
+      "Title": " Ғазали шумораи 704",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh704"
+    },
+    {
+      "Id": 17659,
+      "Title": " Ғазали шумораи 705",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh705"
+    },
+    {
+      "Id": 17660,
+      "Title": " Ғазали шумораи 706",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh706"
+    },
+    {
+      "Id": 17661,
+      "Title": " Ғазали шумораи 707",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh707"
+    },
+    {
+      "Id": 17662,
+      "Title": " Ғазали шумораи 708",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh708"
+    },
+    {
+      "Id": 17663,
+      "Title": " Ғазали шумораи 709",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh709"
+    },
+    {
+      "Id": 17664,
+      "Title": " Ғазали шумораи 710",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh710"
+    },
+    {
+      "Id": 17665,
+      "Title": " Ғазали шумораи 711",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh711"
+    },
+    {
+      "Id": 17666,
+      "Title": " Ғазали шумораи 712",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh712"
+    },
+    {
+      "Id": 17667,
+      "Title": " Ғазали шумораи 713",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh713"
+    },
+    {
+      "Id": 17668,
+      "Title": " Ғазали шумораи 714",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh714"
+    },
+    {
+      "Id": 17669,
+      "Title": " Ғазали шумораи 715",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh715"
+    },
+    {
+      "Id": 17670,
+      "Title": " Ғазали шумораи 716",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh716"
+    },
+    {
+      "Id": 17671,
+      "Title": " Ғазали шумораи 717",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh717"
+    },
+    {
+      "Id": 17672,
+      "Title": " Ғазали шумораи 718",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh718"
+    },
+    {
+      "Id": 17673,
+      "Title": " Ғазали шумораи 719",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh719"
+    },
+    {
+      "Id": 17674,
+      "Title": " Ғазали шумораи 720",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh720"
+    },
+    {
+      "Id": 17675,
+      "Title": " Ғазали шумораи 721",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh721"
+    },
+    {
+      "Id": 17676,
+      "Title": " Ғазали шумораи 722",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh722"
+    },
+    {
+      "Id": 17677,
+      "Title": " Ғазали шумораи 723",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh723"
+    },
+    {
+      "Id": 17678,
+      "Title": " Ғазали шумораи 724",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh724"
+    },
+    {
+      "Id": 17679,
+      "Title": " Ғазали шумораи 725",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh725"
+    },
+    {
+      "Id": 17680,
+      "Title": " Ғазали шумораи 726",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh726"
+    },
+    {
+      "Id": 17681,
+      "Title": " Ғазали шумораи 727",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh727"
+    },
+    {
+      "Id": 17682,
+      "Title": " Ғазали шумораи 728",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh728"
+    },
+    {
+      "Id": 17683,
+      "Title": " Ғазали шумораи 729",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh729"
+    },
+    {
+      "Id": 17684,
+      "Title": " Ғазали шумораи 730",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh730"
+    },
+    {
+      "Id": 17685,
+      "Title": " Ғазали шумораи 731",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh731"
+    },
+    {
+      "Id": 17686,
+      "Title": " Ғазали шумораи 732",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh732"
+    },
+    {
+      "Id": 17687,
+      "Title": " Ғазали шумораи 733",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh733"
+    },
+    {
+      "Id": 17688,
+      "Title": " Ғазали шумораи 734",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh734"
+    },
+    {
+      "Id": 17689,
+      "Title": " Ғазали шумораи 735",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh735"
+    },
+    {
+      "Id": 17690,
+      "Title": " Ғазали шумораи 736",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh736"
+    },
+    {
+      "Id": 17691,
+      "Title": " Ғазали шумораи 737",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh737"
+    },
+    {
+      "Id": 17692,
+      "Title": " Ғазали шумораи 738",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh738"
+    },
+    {
+      "Id": 17693,
+      "Title": " Ғазали шумораи 739",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh739"
+    },
+    {
+      "Id": 17694,
+      "Title": " Ғазали шумораи 740",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh740"
+    },
+    {
+      "Id": 17695,
+      "Title": " Ғазали шумораи 741",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh741"
+    },
+    {
+      "Id": 17696,
+      "Title": " Ғазали шумораи 742",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh742"
+    },
+    {
+      "Id": 17697,
+      "Title": " Ғазали шумораи 743",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh743"
+    },
+    {
+      "Id": 17698,
+      "Title": " Ғазали шумораи 744",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh744"
+    },
+    {
+      "Id": 17699,
+      "Title": " Ғазали шумораи 745",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh745"
+    },
+    {
+      "Id": 17700,
+      "Title": " Ғазали шумораи 746",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh746"
+    },
+    {
+      "Id": 17701,
+      "Title": " Ғазали шумораи 747",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh747"
+    },
+    {
+      "Id": 17702,
+      "Title": " Ғазали шумораи 748",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh748"
+    },
+    {
+      "Id": 17703,
+      "Title": " Ғазали шумораи 749",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh749"
+    },
+    {
+      "Id": 17704,
+      "Title": " Ғазали шумораи 750",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh750"
+    },
+    {
+      "Id": 17705,
+      "Title": " Ғазали шумораи 751",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh751"
+    },
+    {
+      "Id": 17706,
+      "Title": " Ғазали шумораи 752",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh752"
+    },
+    {
+      "Id": 17707,
+      "Title": " Ғазали шумораи 753",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh753"
+    },
+    {
+      "Id": 17708,
+      "Title": " Ғазали шумораи 754",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh754"
+    },
+    {
+      "Id": 17709,
+      "Title": " Ғазали шумораи 755",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh755"
+    },
+    {
+      "Id": 17710,
+      "Title": " Ғазали шумораи 756",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh756"
+    },
+    {
+      "Id": 17711,
+      "Title": " Ғазали шумораи 757",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh757"
+    },
+    {
+      "Id": 17712,
+      "Title": " Ғазали шумораи 758",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh758"
+    },
+    {
+      "Id": 17713,
+      "Title": " Ғазали шумораи 759",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh759"
+    },
+    {
+      "Id": 17714,
+      "Title": " Ғазали шумораи 760",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh760"
+    },
+    {
+      "Id": 17715,
+      "Title": " Ғазали шумораи 761",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh761"
+    },
+    {
+      "Id": 17716,
+      "Title": " Ғазали шумораи 762",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh762"
+    },
+    {
+      "Id": 17717,
+      "Title": " Ғазали шумораи 763",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh763"
+    },
+    {
+      "Id": 17718,
+      "Title": " Ғазали шумораи 764",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh764"
+    },
+    {
+      "Id": 17719,
+      "Title": " Ғазали шумораи 765",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh765"
+    },
+    {
+      "Id": 17720,
+      "Title": " Ғазали шумораи 766",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh766"
+    },
+    {
+      "Id": 17721,
+      "Title": " Ғазали шумораи 767",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh767"
+    },
+    {
+      "Id": 17722,
+      "Title": " Ғазали шумораи 768",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh768"
+    },
+    {
+      "Id": 17723,
+      "Title": " Ғазали шумораи 769",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh769"
+    },
+    {
+      "Id": 17724,
+      "Title": " Ғазали шумораи 770",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh770"
+    },
+    {
+      "Id": 17725,
+      "Title": " Ғазали шумораи 771",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh771"
+    },
+    {
+      "Id": 17726,
+      "Title": " Ғазали шумораи 772",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh772"
+    },
+    {
+      "Id": 17727,
+      "Title": " Ғазали шумораи 773",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh773"
+    },
+    {
+      "Id": 17728,
+      "Title": " Ғазали шумораи 774",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh774"
+    },
+    {
+      "Id": 17729,
+      "Title": " Ғазали шумораи 775",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh775"
+    },
+    {
+      "Id": 17730,
+      "Title": " Ғазали шумораи 776",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh776"
+    },
+    {
+      "Id": 17731,
+      "Title": " Ғазали шумораи 777",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh777"
+    },
+    {
+      "Id": 17732,
+      "Title": " Ғазали шумораи 778",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh778"
+    },
+    {
+      "Id": 17733,
+      "Title": " Ғазали шумораи 779",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh779"
+    },
+    {
+      "Id": 17734,
+      "Title": " Ғазали шумораи 780",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh780"
+    },
+    {
+      "Id": 17735,
+      "Title": " Ғазали шумораи 781",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh781"
+    },
+    {
+      "Id": 17736,
+      "Title": " Ғазали шумораи 782",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh782"
+    },
+    {
+      "Id": 17737,
+      "Title": " Ғазали шумораи 783",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh783"
+    },
+    {
+      "Id": 17738,
+      "Title": " Ғазали шумораи 784",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh784"
+    },
+    {
+      "Id": 17739,
+      "Title": " Ғазали шумораи 785",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh785"
+    },
+    {
+      "Id": 17740,
+      "Title": " Ғазали шумораи 786",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh786"
+    },
+    {
+      "Id": 17741,
+      "Title": " Ғазали шумораи 787",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh787"
+    },
+    {
+      "Id": 17742,
+      "Title": " Ғазали шумораи 788",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh788"
+    },
+    {
+      "Id": 17743,
+      "Title": " Ғазали шумораи 789",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh789"
+    },
+    {
+      "Id": 17744,
+      "Title": " Ғазали шумораи 790",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh790"
+    },
+    {
+      "Id": 17745,
+      "Title": " Ғазали шумораи 791",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh791"
+    },
+    {
+      "Id": 17746,
+      "Title": " Ғазали шумораи 792",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh792"
+    },
+    {
+      "Id": 17747,
+      "Title": " Ғазали шумораи 793",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh793"
+    },
+    {
+      "Id": 17748,
+      "Title": " Ғазали шумораи 794",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh794"
+    },
+    {
+      "Id": 17749,
+      "Title": " Ғазали шумораи 795",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh795"
+    },
+    {
+      "Id": 17750,
+      "Title": " Ғазали шумораи 796",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh796"
+    },
+    {
+      "Id": 17751,
+      "Title": " Ғазали шумораи 797",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh797"
+    },
+    {
+      "Id": 17752,
+      "Title": " Ғазали шумораи 798",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh798"
+    },
+    {
+      "Id": 17753,
+      "Title": " Ғазали шумораи 799",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh799"
+    },
+    {
+      "Id": 17754,
+      "Title": " Ғазали шумораи 800",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh800"
+    },
+    {
+      "Id": 17755,
+      "Title": " Ғазали шумораи 801",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh801"
+    },
+    {
+      "Id": 17756,
+      "Title": " Ғазали шумораи 802",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh802"
+    },
+    {
+      "Id": 17757,
+      "Title": " Ғазали шумораи 803",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh803"
+    },
+    {
+      "Id": 17758,
+      "Title": " Ғазали шумораи 804",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh804"
+    },
+    {
+      "Id": 17759,
+      "Title": " Ғазали шумораи 805",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh805"
+    },
+    {
+      "Id": 17760,
+      "Title": " Ғазали шумораи 806",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh806"
+    },
+    {
+      "Id": 17761,
+      "Title": " Ғазали шумораи 807",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh807"
+    },
+    {
+      "Id": 17762,
+      "Title": " Ғазали шумораи 808",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh808"
+    },
+    {
+      "Id": 17763,
+      "Title": " Ғазали шумораи 809",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh809"
+    },
+    {
+      "Id": 17764,
+      "Title": " Ғазали шумораи 810",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh810"
+    },
+    {
+      "Id": 17765,
+      "Title": " Ғазали шумораи 811",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh811"
+    },
+    {
+      "Id": 17766,
+      "Title": " Ғазали шумораи 812",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh812"
+    },
+    {
+      "Id": 17767,
+      "Title": " Ғазали шумораи 813",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh813"
+    },
+    {
+      "Id": 17768,
+      "Title": " Ғазали шумораи 814",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh814"
+    },
+    {
+      "Id": 17769,
+      "Title": " Ғазали шумораи 815",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh815"
+    },
+    {
+      "Id": 17770,
+      "Title": " Ғазали шумораи 816",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh816"
+    },
+    {
+      "Id": 17771,
+      "Title": " Ғазали шумораи 817",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh817"
+    },
+    {
+      "Id": 17772,
+      "Title": " Ғазали шумораи 818",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh818"
+    },
+    {
+      "Id": 17773,
+      "Title": " Ғазали шумораи 819",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh819"
+    },
+    {
+      "Id": 17774,
+      "Title": " Ғазали шумораи 820",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh820"
+    },
+    {
+      "Id": 17775,
+      "Title": " Ғазали шумораи 821",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh821"
+    },
+    {
+      "Id": 17776,
+      "Title": " Ғазали шумораи 822",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh822"
+    },
+    {
+      "Id": 17777,
+      "Title": " Ғазали шумораи 823",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh823"
+    },
+    {
+      "Id": 17778,
+      "Title": " Ғазали шумораи 824",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh824"
+    },
+    {
+      "Id": 17779,
+      "Title": " Ғазали шумораи 825",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh825"
+    },
+    {
+      "Id": 17780,
+      "Title": " Ғазали шумораи 826",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh826"
+    },
+    {
+      "Id": 17781,
+      "Title": " Ғазали шумораи 827",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh827"
+    },
+    {
+      "Id": 17782,
+      "Title": " Ғазали шумораи 828",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh828"
+    },
+    {
+      "Id": 17783,
+      "Title": " Ғазали шумораи 829",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh829"
+    },
+    {
+      "Id": 17784,
+      "Title": " Ғазали шумораи 830",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh830"
+    },
+    {
+      "Id": 17785,
+      "Title": " Ғазали шумораи 831",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh831"
+    },
+    {
+      "Id": 17786,
+      "Title": " Ғазали шумораи 832",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh832"
+    },
+    {
+      "Id": 17787,
+      "Title": " Ғазали шумораи 833",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh833"
+    },
+    {
+      "Id": 17788,
+      "Title": " Ғазали шумораи 834",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh834"
+    },
+    {
+      "Id": 17789,
+      "Title": " Ғазали шумораи 835",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh835"
+    },
+    {
+      "Id": 17790,
+      "Title": " Ғазали шумораи 836",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh836"
+    },
+    {
+      "Id": 17791,
+      "Title": " Ғазали шумораи 837",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh837"
+    },
+    {
+      "Id": 17792,
+      "Title": " Ғазали шумораи 838",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh838"
+    },
+    {
+      "Id": 17793,
+      "Title": " Ғазали шумораи 839",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh839"
+    },
+    {
+      "Id": 17794,
+      "Title": " Ғазали шумораи 840",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh840"
+    },
+    {
+      "Id": 17795,
+      "Title": " Ғазали шумораи 841",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh841"
+    },
+    {
+      "Id": 17796,
+      "Title": " Ғазали шумораи 842",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh842"
+    },
+    {
+      "Id": 17797,
+      "Title": " Ғазали шумораи 843",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh843"
+    },
+    {
+      "Id": 17798,
+      "Title": " Ғазали шумораи 844",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh844"
+    },
+    {
+      "Id": 17799,
+      "Title": " Ғазали шумораи 845",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh845"
+    },
+    {
+      "Id": 17800,
+      "Title": " Ғазали шумораи 846",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh846"
+    },
+    {
+      "Id": 17801,
+      "Title": " Ғазали шумораи 847",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh847"
+    },
+    {
+      "Id": 17802,
+      "Title": " Ғазали шумораи 848",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh848"
+    },
+    {
+      "Id": 17803,
+      "Title": " Ғазали шумораи 849",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh849"
+    },
+    {
+      "Id": 17804,
+      "Title": " Ғазали шумораи 850",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh850"
+    },
+    {
+      "Id": 17805,
+      "Title": " Ғазали шумораи 851",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh851"
+    },
+    {
+      "Id": 17806,
+      "Title": " Ғазали шумораи 852",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh852"
+    },
+    {
+      "Id": 17807,
+      "Title": " Ғазали шумораи 853",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh853"
+    },
+    {
+      "Id": 17808,
+      "Title": " Ғазали шумораи 854",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh854"
+    },
+    {
+      "Id": 17809,
+      "Title": " Ғазали шумораи 855",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh855"
+    },
+    {
+      "Id": 17810,
+      "Title": " Ғазали шумораи 856",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh856"
+    },
+    {
+      "Id": 17811,
+      "Title": " Ғазали шумораи 857",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh857"
+    },
+    {
+      "Id": 17812,
+      "Title": " Ғазали шумораи 858",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh858"
+    },
+    {
+      "Id": 17813,
+      "Title": " Ғазали шумораи 859",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh859"
+    },
+    {
+      "Id": 17814,
+      "Title": " Ғазали шумораи 860",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh860"
+    },
+    {
+      "Id": 17815,
+      "Title": " Ғазали шумораи 861",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh861"
+    },
+    {
+      "Id": 17816,
+      "Title": " Ғазали шумораи 862",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh862"
+    },
+    {
+      "Id": 17817,
+      "Title": " Ғазали шумораи 863",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh863"
+    },
+    {
+      "Id": 17818,
+      "Title": " Ғазали шумораи 864",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh864"
+    },
+    {
+      "Id": 17819,
+      "Title": " Ғазали шумораи 865",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh865"
+    },
+    {
+      "Id": 17820,
+      "Title": " Ғазали шумораи 866",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh866"
+    },
+    {
+      "Id": 17821,
+      "Title": " Ғазали шумораи 867",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh867"
+    },
+    {
+      "Id": 17822,
+      "Title": " Ғазали шумораи 868",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh868"
+    },
+    {
+      "Id": 17823,
+      "Title": " Ғазали шумораи 869",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh869"
+    },
+    {
+      "Id": 17824,
+      "Title": " Ғазали шумораи 870",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh870"
+    },
+    {
+      "Id": 17825,
+      "Title": " Ғазали шумораи 871",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh871"
+    },
+    {
+      "Id": 17826,
+      "Title": " Ғазали шумораи 872",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh872"
+    },
+    {
+      "Id": 17827,
+      "Title": " Ғазали шумораи 873",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh873"
+    },
+    {
+      "Id": 17828,
+      "Title": " Ғазали шумораи 874",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh874"
+    },
+    {
+      "Id": 17829,
+      "Title": " Ғазали шумораи 875",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh875"
+    },
+    {
+      "Id": 17830,
+      "Title": " Ғазали шумораи 876",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh876"
+    },
+    {
+      "Id": 17831,
+      "Title": " Ғазали шумораи 877",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh877"
+    },
+    {
+      "Id": 17832,
+      "Title": " Ғазали шумораи 878",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh878"
+    },
+    {
+      "Id": 17833,
+      "Title": " Ғазали шумораи 879",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh879"
+    },
+    {
+      "Id": 17834,
+      "Title": " Ғазали шумораи 880",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh880"
+    },
+    {
+      "Id": 17835,
+      "Title": " Ғазали шумораи 881",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh881"
+    },
+    {
+      "Id": 17836,
+      "Title": " Ғазали шумораи 882",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh882"
+    },
+    {
+      "Id": 17837,
+      "Title": " Ғазали шумораи 883",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh883"
+    },
+    {
+      "Id": 17838,
+      "Title": " Ғазали шумораи 884",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh884"
+    },
+    {
+      "Id": 17839,
+      "Title": " Ғазали шумораи 885",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh885"
+    },
+    {
+      "Id": 31454,
+      "Title": " Ғазали шумораи 886",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh886"
+    },
+    {
+      "Id": 31455,
+      "Title": " Ғазали шумораи 887",
+      "FullUrl": "/ouhadi/divano/ghazalo/sh887"
+    }
+  ]
+}

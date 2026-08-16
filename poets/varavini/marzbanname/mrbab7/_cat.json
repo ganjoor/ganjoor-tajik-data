@@ -1,0 +1,50 @@
+{
+  "Id": 2056,
+  "PoetId": 66,
+  "ParentId": 2049,
+  "TajikTitle": " Боби ҳафтум",
+  "FullUrl": "/varavini/marzbanname/mrbab7",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 71290,
+      "Title": " Дар шеру шоҳи пелон",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh1"
+    },
+    {
+      "Id": 71291,
+      "Title": " Достони девона бо хусрав",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh2"
+    },
+    {
+      "Id": 71292,
+      "Title": " Достони подшоҳ бо мунаҷҷим",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh3"
+    },
+    {
+      "Id": 71293,
+      "Title": " Достони савори нахчири гир",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh4"
+    },
+    {
+      "Id": 71294,
+      "Title": " Достони шутур бо штрбон",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh5"
+    },
+    {
+      "Id": 71295,
+      "Title": " Достони мӯши хояи дузд бо кадхудоӣ",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh6"
+    },
+    {
+      "Id": 71296,
+      "Title": " Ҷавоби навиштани номаи шер ва лашкар кашӣдан пел ва дар ақаб рафтани ҷанг ро",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh7"
+    },
+    {
+      "Id": 71297,
+      "Title": " Масофи пелу шер ва нусрат ёфтан шер бар пел",
+      "FullUrl": "/varavini/marzbanname/mrbab7/sh8"
+    }
+  ]
+}

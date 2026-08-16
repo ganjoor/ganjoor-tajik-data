@@ -1,0 +1,35 @@
+{
+  "Id": 1768,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби алтўбаҳ ва мо итълқи баҳо",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab16",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49951,
+      "Title": " Бахши 1 - боби алтўбаҳ ва мо итълқи баҳо",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab16/sh1"
+    },
+    {
+      "Id": 49952,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab16/sh2"
+    },
+    {
+      "Id": 49953,
+      "Title": " Бахши 3 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab16/sh3"
+    },
+    {
+      "Id": 49954,
+      "Title": " Бахши 4 - кашфи алҳҷоби алхомси фии алслўаҳ",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab16/sh4"
+    },
+    {
+      "Id": 49955,
+      "Title": " Бахши 5 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab16/sh5"
+    }
+  ]
+}

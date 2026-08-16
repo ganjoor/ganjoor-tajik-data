@@ -1,0 +1,39 @@
+{
+  "Id": 1710,
+  "PoetId": 50,
+  "TajikTitle": " Ҳилолии Ҷағатойӣ",
+  "FullUrl": "/helali",
+  "ChildCats": [
+    {
+      "Id": 1711,
+      "Title": " ғазалиёт",
+      "FullUrl": "/helali/ghazalh"
+    },
+    {
+      "Id": 1712,
+      "Title": " қасоид",
+      "FullUrl": "/helali/ghasideh"
+    },
+    {
+      "Id": 1713,
+      "Title": " қатаъот",
+      "FullUrl": "/helali/gheteh"
+    },
+    {
+      "Id": 1714,
+      "Title": " рубоиёт",
+      "FullUrl": "/helali/robaeeh"
+    },
+    {
+      "Id": 1715,
+      "Title": " Шоҳу дарвеш",
+      "FullUrl": "/helali/shahodarvish"
+    },
+    {
+      "Id": 3196,
+      "Title": " Сифоти алъошқин",
+      "FullUrl": "/helali/sefat"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,50 @@
+{
+  "Id": 2603,
+  "PoetId": 129,
+  "ParentId": 2598,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/ghasem/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 108837,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghasem/divan/masnavi/sh1"
+    },
+    {
+      "Id": 108838,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghasem/divan/masnavi/sh2"
+    },
+    {
+      "Id": 108839,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ghasem/divan/masnavi/sh3"
+    },
+    {
+      "Id": 108840,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghasem/divan/masnavi/sh4"
+    },
+    {
+      "Id": 108841,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghasem/divan/masnavi/sh5"
+    },
+    {
+      "Id": 108842,
+      "Title": " Шумораи 6",
+      "FullUrl": "/ghasem/divan/masnavi/sh6"
+    },
+    {
+      "Id": 108843,
+      "Title": " Шумораи 7",
+      "FullUrl": "/ghasem/divan/masnavi/sh7"
+    },
+    {
+      "Id": 108844,
+      "Title": " Шумораи 8 - баёни воқеа дидани амири Темур",
+      "FullUrl": "/ghasem/divan/masnavi/sh8"
+    }
+  ]
+}

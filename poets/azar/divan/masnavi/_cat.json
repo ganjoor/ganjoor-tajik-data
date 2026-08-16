@@ -1,0 +1,90 @@
+{
+  "Id": 2745,
+  "PoetId": 148,
+  "ParentId": 2739,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/azar/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 119108,
+      "Title": " Шумораи 1 - соқии нома",
+      "FullUrl": "/azar/divan/masnavi/sh1"
+    },
+    {
+      "Id": 119109,
+      "Title": " Шумораи 2 - мғнии нома",
+      "FullUrl": "/azar/divan/masnavi/sh2"
+    },
+    {
+      "Id": 119110,
+      "Title": " Шумораи 3",
+      "FullUrl": "/azar/divan/masnavi/sh3"
+    },
+    {
+      "Id": 119111,
+      "Title": " Шумораи 4",
+      "FullUrl": "/azar/divan/masnavi/sh4"
+    },
+    {
+      "Id": 119112,
+      "Title": " Шумораи 5 - дар наъту манқибати ҳазрати хатмии мартабати слии аллоҳи алайҳу ?ала",
+      "FullUrl": "/azar/divan/masnavi/sh5"
+    },
+    {
+      "Id": 119113,
+      "Title": " Шумораи 6 - дар кайфияти миъроҷ рафтан он ҷаноби афзали алтҳиаҳу алсно",
+      "FullUrl": "/azar/divan/masnavi/sh6"
+    },
+    {
+      "Id": 119114,
+      "Title": " Шумораи 7",
+      "FullUrl": "/azar/divan/masnavi/sh7"
+    },
+    {
+      "Id": 119115,
+      "Title": " Шумораи 8",
+      "FullUrl": "/azar/divan/masnavi/sh8"
+    },
+    {
+      "Id": 119116,
+      "Title": " Шумораи 9",
+      "FullUrl": "/azar/divan/masnavi/sh9"
+    },
+    {
+      "Id": 119117,
+      "Title": " Шумораи 10",
+      "FullUrl": "/azar/divan/masnavi/sh10"
+    },
+    {
+      "Id": 119118,
+      "Title": " Шумораи 11",
+      "FullUrl": "/azar/divan/masnavi/sh11"
+    },
+    {
+      "Id": 119119,
+      "Title": " Шумораи 12",
+      "FullUrl": "/azar/divan/masnavi/sh12"
+    },
+    {
+      "Id": 119120,
+      "Title": " Шумораи 13",
+      "FullUrl": "/azar/divan/masnavi/sh13"
+    },
+    {
+      "Id": 119121,
+      "Title": " Шумораи 14 - дар талаби куллиёти ҷомии алайҳи алрҳмаҳ",
+      "FullUrl": "/azar/divan/masnavi/sh14"
+    },
+    {
+      "Id": 119122,
+      "Title": " Шумораи 15 - таърихи вафоти рашиди бку ҷаҳонгири хони Афшор",
+      "FullUrl": "/azar/divan/masnavi/sh15"
+    },
+    {
+      "Id": 119123,
+      "Title": " Шумораи 16 - таърихи фӯти тақӣ",
+      "FullUrl": "/azar/divan/masnavi/sh16"
+    }
+  ]
+}

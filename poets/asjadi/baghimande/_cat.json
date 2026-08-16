@@ -1,0 +1,485 @@
+{
+  "Id": 2577,
+  "PoetId": 125,
+  "ParentId": 2576,
+  "TajikTitle": " Ашъори боқӣмонда",
+  "FullUrl": "/asjadi/baghimande",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 106335,
+      "Title": " Шумораи 1 - аз мадоеҳ",
+      "FullUrl": "/asjadi/baghimande/sh1"
+    },
+    {
+      "Id": 106336,
+      "Title": " Шумораи 2 - аз тағаззулот",
+      "FullUrl": "/asjadi/baghimande/sh2"
+    },
+    {
+      "Id": 106337,
+      "Title": " Шумораи 3 - аз қатаъот",
+      "FullUrl": "/asjadi/baghimande/sh3"
+    },
+    {
+      "Id": 106338,
+      "Title": " Шумораи 4 - офтоб",
+      "FullUrl": "/asjadi/baghimande/sh4"
+    },
+    {
+      "Id": 106339,
+      "Title": " Шумораи 5 - хаду лабу дандони маъшӯқ",
+      "FullUrl": "/asjadi/baghimande/sh5"
+    },
+    {
+      "Id": 106340,
+      "Title": " Шумораи 6 - дар сахоӣ мамдуҳ гуяд",
+      "FullUrl": "/asjadi/baghimande/sh6"
+    },
+    {
+      "Id": 106341,
+      "Title": " Шумораи 7 - таърифи шамъ",
+      "FullUrl": "/asjadi/baghimande/sh7"
+    },
+    {
+      "Id": 106342,
+      "Title": " Шумораи 8 - дар сифати ҷӯади мамдуҳ",
+      "FullUrl": "/asjadi/baghimande/sh8"
+    },
+    {
+      "Id": 106343,
+      "Title": " Шумораи 9 - вела",
+      "FullUrl": "/asjadi/baghimande/sh9"
+    },
+    {
+      "Id": 106344,
+      "Title": " Шумораи 10 - тағаззул",
+      "FullUrl": "/asjadi/baghimande/sh10"
+    },
+    {
+      "Id": 106345,
+      "Title": " Шумораи 11 - қитъа",
+      "FullUrl": "/asjadi/baghimande/sh11"
+    },
+    {
+      "Id": 106346,
+      "Title": " Шумораи 12 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh12"
+    },
+    {
+      "Id": 106347,
+      "Title": " Шумораи 13 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh13"
+    },
+    {
+      "Id": 106348,
+      "Title": " Шумораи 14 - ғамзаи ёр",
+      "FullUrl": "/asjadi/baghimande/sh14"
+    },
+    {
+      "Id": 106349,
+      "Title": " Шумораи 15 - вела",
+      "FullUrl": "/asjadi/baghimande/sh15"
+    },
+    {
+      "Id": 106350,
+      "Title": " Шумораи 16 - аз қасида Эй",
+      "FullUrl": "/asjadi/baghimande/sh16"
+    },
+    {
+      "Id": 106351,
+      "Title": " Шумораи 17 - аз тағаззулот",
+      "FullUrl": "/asjadi/baghimande/sh17"
+    },
+    {
+      "Id": 106352,
+      "Title": " Шумораи 18 - вела",
+      "FullUrl": "/asjadi/baghimande/sh18"
+    },
+    {
+      "Id": 106353,
+      "Title": " Шумораи 19 - аз қатаъот",
+      "FullUrl": "/asjadi/baghimande/sh19"
+    },
+    {
+      "Id": 106354,
+      "Title": " Шумораи 20 - вела",
+      "FullUrl": "/asjadi/baghimande/sh20"
+    },
+    {
+      "Id": 106355,
+      "Title": " Шумораи 21 - қасидаи фатҳи сўмноту мадҳи ямини аддавлаи Маҳмӯди ғазнавӣ",
+      "FullUrl": "/asjadi/baghimande/sh21"
+    },
+    {
+      "Id": 106356,
+      "Title": " Шумораи 22 - қитъа дар панду андарз",
+      "FullUrl": "/asjadi/baghimande/sh22"
+    },
+    {
+      "Id": 106357,
+      "Title": " Шумораи 23 - тағаззул",
+      "FullUrl": "/asjadi/baghimande/sh23"
+    },
+    {
+      "Id": 106358,
+      "Title": " Шумораи 24 - аз қасида Эй",
+      "FullUrl": "/asjadi/baghimande/sh24"
+    },
+    {
+      "Id": 106359,
+      "Title": " Шумораи 25 - ойӣна рӯй дӯст",
+      "FullUrl": "/asjadi/baghimande/sh25"
+    },
+    {
+      "Id": 106360,
+      "Title": " Шумораи 26 - дар даври ту",
+      "FullUrl": "/asjadi/baghimande/sh26"
+    },
+    {
+      "Id": 106361,
+      "Title": " Шумораи 27 - ваъдаи дӯст",
+      "FullUrl": "/asjadi/baghimande/sh27"
+    },
+    {
+      "Id": 106362,
+      "Title": " Шумораи 28 - корвони умр",
+      "FullUrl": "/asjadi/baghimande/sh28"
+    },
+    {
+      "Id": 106363,
+      "Title": " Шумораи 29 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh29"
+    },
+    {
+      "Id": 106364,
+      "Title": " Шумораи 30 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh30"
+    },
+    {
+      "Id": 106365,
+      "Title": " Шумораи 31 - дар бора маъшӯқ гуфта",
+      "FullUrl": "/asjadi/baghimande/sh31"
+    },
+    {
+      "Id": 106366,
+      "Title": " Шумораи 32 - дар тавсифи мамдуҳ",
+      "FullUrl": "/asjadi/baghimande/sh32"
+    },
+    {
+      "Id": 106367,
+      "Title": " Шумораи 33 - аз қитъа Эй",
+      "FullUrl": "/asjadi/baghimande/sh33"
+    },
+    {
+      "Id": 106368,
+      "Title": " Шумораи 34 - вела",
+      "FullUrl": "/asjadi/baghimande/sh34"
+    },
+    {
+      "Id": 106369,
+      "Title": " Шумораи 35 - қасида дар шикоят аз рӯзгору ёди аҳбоб",
+      "FullUrl": "/asjadi/baghimande/sh35"
+    },
+    {
+      "Id": 106370,
+      "Title": " Шумораи 36 - дар тавсифи баҳору мадҳи Сайиди Абунаср",
+      "FullUrl": "/asjadi/baghimande/sh36"
+    },
+    {
+      "Id": 106371,
+      "Title": " Шумораи 37 - дар ҳсонти қалъау бора",
+      "FullUrl": "/asjadi/baghimande/sh37"
+    },
+    {
+      "Id": 106372,
+      "Title": " Шумораи 38 - васфи кӯҳ",
+      "FullUrl": "/asjadi/baghimande/sh38"
+    },
+    {
+      "Id": 106373,
+      "Title": " Шумораи 39 - аз чакома Эй",
+      "FullUrl": "/asjadi/baghimande/sh39"
+    },
+    {
+      "Id": 106374,
+      "Title": " Шумораи 40 - дар васфи қалъа",
+      "FullUrl": "/asjadi/baghimande/sh40"
+    },
+    {
+      "Id": 106375,
+      "Title": " Шумораи 41 - фақри шоир",
+      "FullUrl": "/asjadi/baghimande/sh41"
+    },
+    {
+      "Id": 106376,
+      "Title": " Шумораи 42 - мадҳи султони Маҳмӯд",
+      "FullUrl": "/asjadi/baghimande/sh42"
+    },
+    {
+      "Id": 106377,
+      "Title": " Шумораи 43 - дар сахтӣ роҳ гуяд",
+      "FullUrl": "/asjadi/baghimande/sh43"
+    },
+    {
+      "Id": 106378,
+      "Title": " Шумораи 44 - вела",
+      "FullUrl": "/asjadi/baghimande/sh44"
+    },
+    {
+      "Id": 106379,
+      "Title": " Шумораи 45 - аз қитъаи ҳҷоӣиаҳ",
+      "FullUrl": "/asjadi/baghimande/sh45"
+    },
+    {
+      "Id": 106380,
+      "Title": " Шумораи 46 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh46"
+    },
+    {
+      "Id": 106381,
+      "Title": " Шумораи 47 - чакомае шево дар санъати ткрир",
+      "FullUrl": "/asjadi/baghimande/sh47"
+    },
+    {
+      "Id": 106382,
+      "Title": " Шумораи 48 - дар санои мамдуҳ",
+      "FullUrl": "/asjadi/baghimande/sh48"
+    },
+    {
+      "Id": 106383,
+      "Title": " Шумораи 49 - чашми ниёз",
+      "FullUrl": "/asjadi/baghimande/sh49"
+    },
+    {
+      "Id": 106384,
+      "Title": " Шумораи 50 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh50"
+    },
+    {
+      "Id": 106385,
+      "Title": " Шумораи 51 - шаквоиия",
+      "FullUrl": "/asjadi/baghimande/sh51"
+    },
+    {
+      "Id": 106386,
+      "Title": " Шумораи 52 - аз қитъа Эй",
+      "FullUrl": "/asjadi/baghimande/sh52"
+    },
+    {
+      "Id": 106387,
+      "Title": " Шумораи 53 - аз қитъа Эй",
+      "FullUrl": "/asjadi/baghimande/sh53"
+    },
+    {
+      "Id": 106388,
+      "Title": " Шумораи 54 - вела",
+      "FullUrl": "/asjadi/baghimande/sh54"
+    },
+    {
+      "Id": 106389,
+      "Title": " Шумораи 55 - вела",
+      "FullUrl": "/asjadi/baghimande/sh55"
+    },
+    {
+      "Id": 106390,
+      "Title": " Шумораи 56 - қитъа",
+      "FullUrl": "/asjadi/baghimande/sh56"
+    },
+    {
+      "Id": 106391,
+      "Title": " Шумораи 57 - қитъа",
+      "FullUrl": "/asjadi/baghimande/sh57"
+    },
+    {
+      "Id": 106392,
+      "Title": " Шумораи 58 - қитъа",
+      "FullUrl": "/asjadi/baghimande/sh58"
+    },
+    {
+      "Id": 106393,
+      "Title": " Шумораи 59 - дар ташбеҳ харбуза гуфта ва ба ҳилолу бадар дар ду ҳолат васф карда аст",
+      "FullUrl": "/asjadi/baghimande/sh59"
+    },
+    {
+      "Id": 106394,
+      "Title": " Шумораи 60 - шикори хеш",
+      "FullUrl": "/asjadi/baghimande/sh60"
+    },
+    {
+      "Id": 106395,
+      "Title": " Шумораи 61 - дар мноът хеш гуяд",
+      "FullUrl": "/asjadi/baghimande/sh61"
+    },
+    {
+      "Id": 106396,
+      "Title": " Шумораи 62 - аз қитъа Эй",
+      "FullUrl": "/asjadi/baghimande/sh62"
+    },
+    {
+      "Id": 106397,
+      "Title": " Шумораи 63 - дар тавсифи анҷӣр",
+      "FullUrl": "/asjadi/baghimande/sh63"
+    },
+    {
+      "Id": 106398,
+      "Title": " Шумораи 64 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh64"
+    },
+    {
+      "Id": 106399,
+      "Title": " Шумораи 65 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh65"
+    },
+    {
+      "Id": 106400,
+      "Title": " Шумораи 66 - ғазал",
+      "FullUrl": "/asjadi/baghimande/sh66"
+    },
+    {
+      "Id": 106401,
+      "Title": " Шумораи 67 - дар васфи оташу мадҳи султони Маҳмӯд",
+      "FullUrl": "/asjadi/baghimande/sh67"
+    },
+    {
+      "Id": 106402,
+      "Title": " Шумораи 68 - видоъ",
+      "FullUrl": "/asjadi/baghimande/sh68"
+    },
+    {
+      "Id": 106403,
+      "Title": " Шумораи 69 - дар масоиби перӣ",
+      "FullUrl": "/asjadi/baghimande/sh69"
+    },
+    {
+      "Id": 106404,
+      "Title": " Шумораи 70 - дар авсофи зишт",
+      "FullUrl": "/asjadi/baghimande/sh70"
+    },
+    {
+      "Id": 106405,
+      "Title": " Шумораи 71 - фақри шоир",
+      "FullUrl": "/asjadi/baghimande/sh71"
+    },
+    {
+      "Id": 106406,
+      "Title": " Шумораи 72 - дар тағаззул",
+      "FullUrl": "/asjadi/baghimande/sh72"
+    },
+    {
+      "Id": 106407,
+      "Title": " Шумораи 73 - ин байт бисёр шево низ аз ғазалӣ аст",
+      "FullUrl": "/asjadi/baghimande/sh73"
+    },
+    {
+      "Id": 106408,
+      "Title": " Шумораи 74 - вела",
+      "FullUrl": "/asjadi/baghimande/sh74"
+    },
+    {
+      "Id": 106409,
+      "Title": " Шумораи 75 - дар мадеҳа гуяд",
+      "FullUrl": "/asjadi/baghimande/sh75"
+    },
+    {
+      "Id": 106410,
+      "Title": " Шумораи 76 - аз чакома Эй",
+      "FullUrl": "/asjadi/baghimande/sh76"
+    },
+    {
+      "Id": 106411,
+      "Title": " Шумораи 77 - қасидаи фатҳи хоразм",
+      "FullUrl": "/asjadi/baghimande/sh77"
+    },
+    {
+      "Id": 106412,
+      "Title": " Шумораи 78 - тағаззул",
+      "FullUrl": "/asjadi/baghimande/sh78"
+    },
+    {
+      "Id": 106413,
+      "Title": " Шумораи 79 - вела",
+      "FullUrl": "/asjadi/baghimande/sh79"
+    },
+    {
+      "Id": 106414,
+      "Title": " Шумораи 80 - таманнои шоир",
+      "FullUrl": "/asjadi/baghimande/sh80"
+    },
+    {
+      "Id": 106415,
+      "Title": " Шумораи 81 - дар талаб истиғфор гуяд",
+      "FullUrl": "/asjadi/baghimande/sh81"
+    },
+    {
+      "Id": 106416,
+      "Title": " Шумораи 82 - вела",
+      "FullUrl": "/asjadi/baghimande/sh82"
+    },
+    {
+      "Id": 106417,
+      "Title": " Шумораи 83 - вела",
+      "FullUrl": "/asjadi/baghimande/sh83"
+    },
+    {
+      "Id": 106418,
+      "Title": " Шумораи 84 - вела",
+      "FullUrl": "/asjadi/baghimande/sh84"
+    },
+    {
+      "Id": 106419,
+      "Title": " Шумораи 85 - вела",
+      "FullUrl": "/asjadi/baghimande/sh85"
+    },
+    {
+      "Id": 106420,
+      "Title": " Шумораи 86 - вела",
+      "FullUrl": "/asjadi/baghimande/sh86"
+    },
+    {
+      "Id": 106421,
+      "Title": " Шумораи 87 - дар ҳаҷви қриъи алдҳр аз шуъарои муосир худ гуяд",
+      "FullUrl": "/asjadi/baghimande/sh87"
+    },
+    {
+      "Id": 106422,
+      "Title": " Шумораи 88 - аз қитъа Эй",
+      "FullUrl": "/asjadi/baghimande/sh88"
+    },
+    {
+      "Id": 106423,
+      "Title": " Шумораи 89 - аз қасида Эй",
+      "FullUrl": "/asjadi/baghimande/sh89"
+    },
+    {
+      "Id": 106424,
+      "Title": " Шумораи 90 - рубоӣ",
+      "FullUrl": "/asjadi/baghimande/sh90"
+    },
+    {
+      "Id": 106425,
+      "Title": " Шумораи 91 - қитъа",
+      "FullUrl": "/asjadi/baghimande/sh91"
+    },
+    {
+      "Id": 106426,
+      "Title": " Шумораи 92 - вела",
+      "FullUrl": "/asjadi/baghimande/sh92"
+    },
+    {
+      "Id": 106427,
+      "Title": " Шумораи 93 - қитъа",
+      "FullUrl": "/asjadi/baghimande/sh93"
+    },
+    {
+      "Id": 106428,
+      "Title": " Шумораи 94 - маснавӣот",
+      "FullUrl": "/asjadi/baghimande/sh94"
+    },
+    {
+      "Id": 106429,
+      "Title": " Шумораи 95 - қитъаи ҳзлиаҳ",
+      "FullUrl": "/asjadi/baghimande/sh95"
+    }
+  ]
+}

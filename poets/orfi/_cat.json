@@ -1,0 +1,34 @@
+{
+  "Id": 1678,
+  "PoetId": 46,
+  "TajikTitle": " урфӣ",
+  "FullUrl": "/orfi",
+  "ChildCats": [
+    {
+      "Id": 1679,
+      "Title": " ғазалиёт",
+      "FullUrl": "/orfi/ghazalor"
+    },
+    {
+      "Id": 1680,
+      "Title": " Қасида ҳо",
+      "FullUrl": "/orfi/ghasideha"
+    },
+    {
+      "Id": 1732,
+      "Title": " рубоӣҳо",
+      "FullUrl": "/orfi/robaeeor"
+    },
+    {
+      "Id": 2158,
+      "Title": " қатаъот",
+      "FullUrl": "/orfi/ghete-or"
+    },
+    {
+      "Id": 2159,
+      "Title": " маснавӣот",
+      "FullUrl": "/orfi/masnavi-or"
+    }
+  ],
+  "Poems": []
+}

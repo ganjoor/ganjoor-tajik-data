@@ -1,0 +1,20 @@
+{
+  "Id": 2908,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби даҳум - дар одати наздикони ҳазрату арбоби рисолат",
+  "FullUrl": "/nezari/adabname/bab10",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126524,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab10/sh1"
+    },
+    {
+      "Id": 126525,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab10/sh2"
+    }
+  ]
+}

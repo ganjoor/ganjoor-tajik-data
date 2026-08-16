@@ -1,0 +1,415 @@
+{
+  "Id": 2071,
+  "PoetId": 69,
+  "ParentId": 2070,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/zahir/ghasidez",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 73387,
+      "Title": " Шумораи 1",
+      "FullUrl": "/zahir/ghasidez/sh1"
+    },
+    {
+      "Id": 73388,
+      "Title": " Шумораи 2",
+      "FullUrl": "/zahir/ghasidez/sh2"
+    },
+    {
+      "Id": 73389,
+      "Title": " Шумораи 3",
+      "FullUrl": "/zahir/ghasidez/sh3"
+    },
+    {
+      "Id": 73390,
+      "Title": " Шумораи 4",
+      "FullUrl": "/zahir/ghasidez/sh4"
+    },
+    {
+      "Id": 73391,
+      "Title": " Шумораи 5",
+      "FullUrl": "/zahir/ghasidez/sh5"
+    },
+    {
+      "Id": 73392,
+      "Title": " Шумораи 6",
+      "FullUrl": "/zahir/ghasidez/sh6"
+    },
+    {
+      "Id": 73393,
+      "Title": " Шумораи 7",
+      "FullUrl": "/zahir/ghasidez/sh7"
+    },
+    {
+      "Id": 73394,
+      "Title": " Шумораи 8",
+      "FullUrl": "/zahir/ghasidez/sh8"
+    },
+    {
+      "Id": 73395,
+      "Title": " Шумораи 9",
+      "FullUrl": "/zahir/ghasidez/sh9"
+    },
+    {
+      "Id": 73396,
+      "Title": " Шумораи 10",
+      "FullUrl": "/zahir/ghasidez/sh10"
+    },
+    {
+      "Id": 73397,
+      "Title": " Шумораи 11",
+      "FullUrl": "/zahir/ghasidez/sh11"
+    },
+    {
+      "Id": 73398,
+      "Title": " Шумораи 12",
+      "FullUrl": "/zahir/ghasidez/sh12"
+    },
+    {
+      "Id": 73399,
+      "Title": " Шумораи 13",
+      "FullUrl": "/zahir/ghasidez/sh13"
+    },
+    {
+      "Id": 73400,
+      "Title": " Шумораи 14",
+      "FullUrl": "/zahir/ghasidez/sh14"
+    },
+    {
+      "Id": 73401,
+      "Title": " Шумораи 15",
+      "FullUrl": "/zahir/ghasidez/sh15"
+    },
+    {
+      "Id": 73402,
+      "Title": " Шумораи 16",
+      "FullUrl": "/zahir/ghasidez/sh16"
+    },
+    {
+      "Id": 73403,
+      "Title": " Шумораи 17",
+      "FullUrl": "/zahir/ghasidez/sh17"
+    },
+    {
+      "Id": 73404,
+      "Title": " Шумораи 18",
+      "FullUrl": "/zahir/ghasidez/sh18"
+    },
+    {
+      "Id": 73405,
+      "Title": " Шумораи 19",
+      "FullUrl": "/zahir/ghasidez/sh19"
+    },
+    {
+      "Id": 73406,
+      "Title": " Шумораи 20",
+      "FullUrl": "/zahir/ghasidez/sh20"
+    },
+    {
+      "Id": 73407,
+      "Title": " Шумораи 21",
+      "FullUrl": "/zahir/ghasidez/sh21"
+    },
+    {
+      "Id": 73408,
+      "Title": " Шумораи 22",
+      "FullUrl": "/zahir/ghasidez/sh22"
+    },
+    {
+      "Id": 73409,
+      "Title": " Шумораи 23",
+      "FullUrl": "/zahir/ghasidez/sh23"
+    },
+    {
+      "Id": 73410,
+      "Title": " Шумораи 24",
+      "FullUrl": "/zahir/ghasidez/sh24"
+    },
+    {
+      "Id": 73411,
+      "Title": " Шумораи 25",
+      "FullUrl": "/zahir/ghasidez/sh25"
+    },
+    {
+      "Id": 73412,
+      "Title": " Шумораи 26",
+      "FullUrl": "/zahir/ghasidez/sh26"
+    },
+    {
+      "Id": 73413,
+      "Title": " Шумораи 27",
+      "FullUrl": "/zahir/ghasidez/sh27"
+    },
+    {
+      "Id": 73414,
+      "Title": " Шумораи 28",
+      "FullUrl": "/zahir/ghasidez/sh28"
+    },
+    {
+      "Id": 73415,
+      "Title": " Шумораи 29",
+      "FullUrl": "/zahir/ghasidez/sh29"
+    },
+    {
+      "Id": 73416,
+      "Title": " Шумораи 30",
+      "FullUrl": "/zahir/ghasidez/sh30"
+    },
+    {
+      "Id": 73417,
+      "Title": " Шумораи 31",
+      "FullUrl": "/zahir/ghasidez/sh31"
+    },
+    {
+      "Id": 73418,
+      "Title": " Шумораи 32",
+      "FullUrl": "/zahir/ghasidez/sh32"
+    },
+    {
+      "Id": 73419,
+      "Title": " Шумораи 33",
+      "FullUrl": "/zahir/ghasidez/sh33"
+    },
+    {
+      "Id": 73420,
+      "Title": " Шумораи 34",
+      "FullUrl": "/zahir/ghasidez/sh34"
+    },
+    {
+      "Id": 73421,
+      "Title": " Шумораи 35",
+      "FullUrl": "/zahir/ghasidez/sh35"
+    },
+    {
+      "Id": 73422,
+      "Title": " Шумораи 36",
+      "FullUrl": "/zahir/ghasidez/sh36"
+    },
+    {
+      "Id": 73423,
+      "Title": " Шумораи 37",
+      "FullUrl": "/zahir/ghasidez/sh37"
+    },
+    {
+      "Id": 73424,
+      "Title": " Шумораи 38",
+      "FullUrl": "/zahir/ghasidez/sh38"
+    },
+    {
+      "Id": 73425,
+      "Title": " Шумораи 39",
+      "FullUrl": "/zahir/ghasidez/sh39"
+    },
+    {
+      "Id": 73426,
+      "Title": " Шумораи 40",
+      "FullUrl": "/zahir/ghasidez/sh40"
+    },
+    {
+      "Id": 73427,
+      "Title": " Шумораи 41",
+      "FullUrl": "/zahir/ghasidez/sh41"
+    },
+    {
+      "Id": 73428,
+      "Title": " Шумораи 42",
+      "FullUrl": "/zahir/ghasidez/sh42"
+    },
+    {
+      "Id": 73429,
+      "Title": " Шумораи 43",
+      "FullUrl": "/zahir/ghasidez/sh43"
+    },
+    {
+      "Id": 73430,
+      "Title": " Шумораи 44",
+      "FullUrl": "/zahir/ghasidez/sh44"
+    },
+    {
+      "Id": 73431,
+      "Title": " Шумораи 45",
+      "FullUrl": "/zahir/ghasidez/sh45"
+    },
+    {
+      "Id": 73432,
+      "Title": " Шумораи 46",
+      "FullUrl": "/zahir/ghasidez/sh46"
+    },
+    {
+      "Id": 73433,
+      "Title": " Шумораи 47",
+      "FullUrl": "/zahir/ghasidez/sh47"
+    },
+    {
+      "Id": 73434,
+      "Title": " Шумораи 48",
+      "FullUrl": "/zahir/ghasidez/sh48"
+    },
+    {
+      "Id": 73435,
+      "Title": " Шумораи 49",
+      "FullUrl": "/zahir/ghasidez/sh49"
+    },
+    {
+      "Id": 73436,
+      "Title": " Шумораи 50",
+      "FullUrl": "/zahir/ghasidez/sh50"
+    },
+    {
+      "Id": 73437,
+      "Title": " Шумораи 51",
+      "FullUrl": "/zahir/ghasidez/sh51"
+    },
+    {
+      "Id": 73438,
+      "Title": " Шумораи 52",
+      "FullUrl": "/zahir/ghasidez/sh52"
+    },
+    {
+      "Id": 73439,
+      "Title": " Шумораи 53",
+      "FullUrl": "/zahir/ghasidez/sh53"
+    },
+    {
+      "Id": 73440,
+      "Title": " Шумораи 54",
+      "FullUrl": "/zahir/ghasidez/sh54"
+    },
+    {
+      "Id": 73441,
+      "Title": " Шумораи 55",
+      "FullUrl": "/zahir/ghasidez/sh55"
+    },
+    {
+      "Id": 73442,
+      "Title": " Шумораи 56",
+      "FullUrl": "/zahir/ghasidez/sh56"
+    },
+    {
+      "Id": 73443,
+      "Title": " Шумораи 57",
+      "FullUrl": "/zahir/ghasidez/sh57"
+    },
+    {
+      "Id": 73444,
+      "Title": " Шумораи 58",
+      "FullUrl": "/zahir/ghasidez/sh58"
+    },
+    {
+      "Id": 73445,
+      "Title": " Шумораи 59",
+      "FullUrl": "/zahir/ghasidez/sh59"
+    },
+    {
+      "Id": 73446,
+      "Title": " Шумораи 60",
+      "FullUrl": "/zahir/ghasidez/sh60"
+    },
+    {
+      "Id": 73447,
+      "Title": " Шумораи 61",
+      "FullUrl": "/zahir/ghasidez/sh61"
+    },
+    {
+      "Id": 73448,
+      "Title": " Шумораи 62",
+      "FullUrl": "/zahir/ghasidez/sh62"
+    },
+    {
+      "Id": 73449,
+      "Title": " Шумораи 63",
+      "FullUrl": "/zahir/ghasidez/sh63"
+    },
+    {
+      "Id": 73450,
+      "Title": " Шумораи 64",
+      "FullUrl": "/zahir/ghasidez/sh64"
+    },
+    {
+      "Id": 73451,
+      "Title": " Шумораи 65",
+      "FullUrl": "/zahir/ghasidez/sh65"
+    },
+    {
+      "Id": 73452,
+      "Title": " Шумораи 66",
+      "FullUrl": "/zahir/ghasidez/sh66"
+    },
+    {
+      "Id": 73453,
+      "Title": " Шумораи 67",
+      "FullUrl": "/zahir/ghasidez/sh67"
+    },
+    {
+      "Id": 73454,
+      "Title": " Шумораи 68",
+      "FullUrl": "/zahir/ghasidez/sh68"
+    },
+    {
+      "Id": 73455,
+      "Title": " Шумораи 69",
+      "FullUrl": "/zahir/ghasidez/sh69"
+    },
+    {
+      "Id": 73456,
+      "Title": " Шумораи 70",
+      "FullUrl": "/zahir/ghasidez/sh70"
+    },
+    {
+      "Id": 73457,
+      "Title": " Шумораи 71",
+      "FullUrl": "/zahir/ghasidez/sh71"
+    },
+    {
+      "Id": 73458,
+      "Title": " Шумораи 72",
+      "FullUrl": "/zahir/ghasidez/sh72"
+    },
+    {
+      "Id": 73459,
+      "Title": " Шумораи 73",
+      "FullUrl": "/zahir/ghasidez/sh73"
+    },
+    {
+      "Id": 73460,
+      "Title": " Шумораи 74",
+      "FullUrl": "/zahir/ghasidez/sh74"
+    },
+    {
+      "Id": 73461,
+      "Title": " Шумораи 75",
+      "FullUrl": "/zahir/ghasidez/sh75"
+    },
+    {
+      "Id": 73462,
+      "Title": " Шумораи 76",
+      "FullUrl": "/zahir/ghasidez/sh76"
+    },
+    {
+      "Id": 73463,
+      "Title": " Шумораи 77",
+      "FullUrl": "/zahir/ghasidez/sh77"
+    },
+    {
+      "Id": 73464,
+      "Title": " Шумораи 78",
+      "FullUrl": "/zahir/ghasidez/sh78"
+    },
+    {
+      "Id": 73465,
+      "Title": " Шумораи 79",
+      "FullUrl": "/zahir/ghasidez/sh79"
+    },
+    {
+      "Id": 73466,
+      "Title": " Шумораи 80",
+      "FullUrl": "/zahir/ghasidez/sh80"
+    },
+    {
+      "Id": 73467,
+      "Title": " Шумораи 81",
+      "FullUrl": "/zahir/ghasidez/sh81"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "Id": 2162,
+  "PoetId": 17,
+  "ParentId": 2160,
+  "TajikTitle": " Моҳҳои форсӣ",
+  "FullUrl": "/masood/towsifat/maah-farsi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 81549,
+      "Title": " Шумораи 1 - фарвардини моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh1"
+    },
+    {
+      "Id": 81550,
+      "Title": " Шумораи 2 - ардии биҳишти моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh2"
+    },
+    {
+      "Id": 81551,
+      "Title": " Шумораи 3 - хурдоди моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh3"
+    },
+    {
+      "Id": 81552,
+      "Title": " Шумораи 4 - тирмоҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh4"
+    },
+    {
+      "Id": 81553,
+      "Title": " Шумораи 5 - мурдоди моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh5"
+    },
+    {
+      "Id": 81554,
+      "Title": " Шумораи 6 - шаҳривари моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh6"
+    },
+    {
+      "Id": 81555,
+      "Title": " Шумораи 7 - меҳри моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh7"
+    },
+    {
+      "Id": 81556,
+      "Title": " Шумораи 8 - обони моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh8"
+    },
+    {
+      "Id": 81557,
+      "Title": " Шумораи 9 - озари моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh9"
+    },
+    {
+      "Id": 81558,
+      "Title": " Шумораи 10 - даии моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh10"
+    },
+    {
+      "Id": 81559,
+      "Title": " Шумораи 11 - баҳмани моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh11"
+    },
+    {
+      "Id": 81560,
+      "Title": " Шумораи 12 - сипандормази моҳ",
+      "FullUrl": "/masood/towsifat/maah-farsi/sh12"
+    }
+  ]
+}

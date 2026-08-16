@@ -1,0 +1,40 @@
+{
+  "Id": 2325,
+  "PoetId": 96,
+  "ParentId": 2324,
+  "TajikTitle": " Фасли аввал - дар васиятҳои вай дар вақти вафоти вай",
+  "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89174,
+      "Title": " Шумораи 1",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl1/sh1"
+    },
+    {
+      "Id": 89175,
+      "Title": " Шумораи 2",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl1/sh2"
+    },
+    {
+      "Id": 89176,
+      "Title": " Шумораи 3",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl1/sh3"
+    },
+    {
+      "Id": 89177,
+      "Title": " Шумораи 4",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl1/sh4"
+    },
+    {
+      "Id": 89178,
+      "Title": " Шумораи 5",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl1/sh5"
+    },
+    {
+      "Id": 89179,
+      "Title": " Шумораи 6",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3/fasl1/sh6"
+    }
+  ]
+}

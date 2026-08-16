@@ -1,0 +1,150 @@
+{
+  "Id": 128,
+  "PoetId": 7,
+  "ParentId": 123,
+  "TajikTitle": " Боби чаҳорум дар тавозуъ",
+  "FullUrl": "/saadi/boostan/bab4",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10311,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/saadi/boostan/bab4/sh1"
+    },
+    {
+      "Id": 10312,
+      "Title": " Бахши 2 - ҳикоят дар ин маънӣ",
+      "FullUrl": "/saadi/boostan/bab4/sh2"
+    },
+    {
+      "Id": 10313,
+      "Title": " Бахши 3 - ҳикоят дар маънии назари мардон дар худ ба ҳақорат",
+      "FullUrl": "/saadi/boostan/bab4/sh3"
+    },
+    {
+      "Id": 10314,
+      "Title": " Бахши 4 - ҳикояти боязиди бастомӣ",
+      "FullUrl": "/saadi/boostan/bab4/sh4"
+    },
+    {
+      "Id": 10315,
+      "Title": " Бахши 5 - ҳикояти исо ( ъ )у обиду нопорсо",
+      "FullUrl": "/saadi/boostan/bab4/sh5"
+    },
+    {
+      "Id": 10316,
+      "Title": " Бахши 6 - ҳикояти донишманд",
+      "FullUrl": "/saadi/boostan/bab4/sh6"
+    },
+    {
+      "Id": 10317,
+      "Title": " Бахши 7 - ҳикояти тавба кардани малики зодаи ганҷа",
+      "FullUrl": "/saadi/boostan/bab4/sh7"
+    },
+    {
+      "Id": 10318,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab4/sh8"
+    },
+    {
+      "Id": 10319,
+      "Title": " Бахши 9 - ҳикоят дар маънии тавозуъи никмрдон",
+      "FullUrl": "/saadi/boostan/bab4/sh9"
+    },
+    {
+      "Id": 10320,
+      "Title": " Бахши 10 - ҳикоят дар маънии иззати нафаси мардон",
+      "FullUrl": "/saadi/boostan/bab4/sh10"
+    },
+    {
+      "Id": 10321,
+      "Title": " Бахши 11 - ҳикояти хоҷаи некӯкору бандаи нофармон",
+      "FullUrl": "/saadi/boostan/bab4/sh11"
+    },
+    {
+      "Id": 10322,
+      "Title": " Бахши 12 - ҳикояти маърӯфи крхӣу мусофири ранҷур",
+      "FullUrl": "/saadi/boostan/bab4/sh12"
+    },
+    {
+      "Id": 10323,
+      "Title": " Бахши 13 - ҳикоят дар маънии сафоҳати ноаҳлон",
+      "FullUrl": "/saadi/boostan/bab4/sh13"
+    },
+    {
+      "Id": 10324,
+      "Title": " Бахши 14 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab4/sh14"
+    },
+    {
+      "Id": 10325,
+      "Title": " Бахши 15 - ҳикоят дар маҳрӯмии хештани байнон",
+      "FullUrl": "/saadi/boostan/bab4/sh15"
+    },
+    {
+      "Id": 10326,
+      "Title": " Бахши 16 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab4/sh16"
+    },
+    {
+      "Id": 10327,
+      "Title": " Бахши 17 - ҳикоят дар маънии тавозуъу ниёзмандӣ",
+      "FullUrl": "/saadi/boostan/bab4/sh17"
+    },
+    {
+      "Id": 10328,
+      "Title": " Бахши 18 - ҳикояти ҳотами асм",
+      "FullUrl": "/saadi/boostan/bab4/sh18"
+    },
+    {
+      "Id": 10329,
+      "Title": " Бахши 19 - ҳикояти зоҳиди табризӣ",
+      "FullUrl": "/saadi/boostan/bab4/sh19"
+    },
+    {
+      "Id": 10330,
+      "Title": " Бахши 20 - ҳикоят дар маънии эҳтимол аз душман аз баҳри дӯст",
+      "FullUrl": "/saadi/boostan/bab4/sh20"
+    },
+    {
+      "Id": 10331,
+      "Title": " Бахши 21 - ҳикояти луқмони ҳаким",
+      "FullUrl": "/saadi/boostan/bab4/sh21"
+    },
+    {
+      "Id": 10332,
+      "Title": " Бахши 22 - ҳикояти ҷунайду сират ӯ дар тавозуъ",
+      "FullUrl": "/saadi/boostan/bab4/sh22"
+    },
+    {
+      "Id": 10333,
+      "Title": " Бахши 23 - ҳикояти зоҳиду барбати зан",
+      "FullUrl": "/saadi/boostan/bab4/sh23"
+    },
+    {
+      "Id": 10334,
+      "Title": " Бахши 24 - ҳикояти сабри мардон бар ҷафо",
+      "FullUrl": "/saadi/boostan/bab4/sh24"
+    },
+    {
+      "Id": 10335,
+      "Title": " Бахши 25 - ҳикояти амӣралмуъминӣни алӣ ( ъ )у сирати пок ӯ",
+      "FullUrl": "/saadi/boostan/bab4/sh25"
+    },
+    {
+      "Id": 10336,
+      "Title": " Бахши 26 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab4/sh26"
+    },
+    {
+      "Id": 10337,
+      "Title": " Бахши 27 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab4/sh27"
+    },
+    {
+      "Id": 10338,
+      "Title": " Бахши 28 - ҳикояти зўолнўни мисрӣ",
+      "FullUrl": "/saadi/boostan/bab4/sh28"
+    }
+  ]
+}

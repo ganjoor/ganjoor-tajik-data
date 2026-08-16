@@ -1,0 +1,20 @@
+{
+  "Id": 2604,
+  "PoetId": 129,
+  "ParentId": 2598,
+  "TajikTitle": " муламмаъот",
+  "FullUrl": "/ghasem/divan/molamma",
+  "ChildCats": [
+    {
+      "Id": 2605,
+      "Title": " Муламмаъоти гӣлакӣ",
+      "FullUrl": "/ghasem/divan/molamma/gilaki"
+    },
+    {
+      "Id": 2606,
+      "Title": " Муламмаъоти туркӣ",
+      "FullUrl": "/ghasem/divan/molamma/torki"
+    }
+  ],
+  "Poems": []
+}

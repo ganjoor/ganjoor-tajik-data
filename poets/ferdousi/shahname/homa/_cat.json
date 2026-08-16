@@ -1,0 +1,45 @@
+{
+  "Id": 64,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳӣ эй чҳрзоди сӣ ва ду сол буд",
+  "FullUrl": "/ferdousi/shahname/homa",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1619,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/homa/sh1"
+    },
+    {
+      "Id": 1620,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/homa/sh2"
+    },
+    {
+      "Id": 1621,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/homa/sh3"
+    },
+    {
+      "Id": 1622,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/homa/sh4"
+    },
+    {
+      "Id": 1623,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/homa/sh5"
+    },
+    {
+      "Id": 1624,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/homa/sh6"
+    },
+    {
+      "Id": 1625,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/homa/sh7"
+    }
+  ]
+}

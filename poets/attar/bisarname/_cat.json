@@ -1,0 +1,45 @@
+{
+  "Id": 860,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " би‏срномаҳ",
+  "FullUrl": "/attar/bisarname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 36369,
+      "Title": " Бахши 1",
+      "FullUrl": "/attar/bisarname/sh1"
+    },
+    {
+      "Id": 36370,
+      "Title": " Бахши 2",
+      "FullUrl": "/attar/bisarname/sh2"
+    },
+    {
+      "Id": 36371,
+      "Title": " Бахши 3",
+      "FullUrl": "/attar/bisarname/sh3"
+    },
+    {
+      "Id": 36372,
+      "Title": " Бахши 4",
+      "FullUrl": "/attar/bisarname/sh4"
+    },
+    {
+      "Id": 36373,
+      "Title": " Бахши 5",
+      "FullUrl": "/attar/bisarname/sh5"
+    },
+    {
+      "Id": 36374,
+      "Title": " Бахши 6",
+      "FullUrl": "/attar/bisarname/sh6"
+    },
+    {
+      "Id": 36375,
+      "Title": " Бахши 7",
+      "FullUrl": "/attar/bisarname/sh7"
+    }
+  ]
+}

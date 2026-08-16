@@ -1,0 +1,50 @@
+{
+  "Id": 2357,
+  "PoetId": 23,
+  "ParentId": 283,
+  "TajikTitle": " Мроти алмҳққин",
+  "FullUrl": "/shabestari/merat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89682,
+      "Title": " Бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/shabestari/merat/sh1"
+    },
+    {
+      "Id": 89683,
+      "Title": " Боби аввал дар баёни нафаси табиӣу наботӣу ҳайвонӣу инсонӣу қўт​ҳои эшону ходимони эшон",
+      "FullUrl": "/shabestari/merat/sh2"
+    },
+    {
+      "Id": 89684,
+      "Title": " Боби дувум дар судӯри мавҷӯдот",
+      "FullUrl": "/shabestari/merat/sh3"
+    },
+    {
+      "Id": 89685,
+      "Title": " Боби сеюм дар баёни воҷибу мумкину мумтанеъ",
+      "FullUrl": "/shabestari/merat/sh4"
+    },
+    {
+      "Id": 89686,
+      "Title": " Боби чаҳорум дар баёни онкии ҳикмат дар офариниш чаҳ буд",
+      "FullUrl": "/shabestari/merat/sh5"
+    },
+    {
+      "Id": 89687,
+      "Title": " Боби панҷум дар мабдау маъод",
+      "FullUrl": "/shabestari/merat/sh6"
+    },
+    {
+      "Id": 89688,
+      "Title": " Боби шашум дар баробар кардани офоқ бо анфус яъне баробар кардани тани одам бо олам",
+      "FullUrl": "/shabestari/merat/sh7"
+    },
+    {
+      "Id": 89689,
+      "Title": " Боби ҳафтум дар татбиқи офоқу анфус",
+      "FullUrl": "/shabestari/merat/sh8"
+    }
+  ]
+}

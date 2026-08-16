@@ -1,0 +1,25 @@
+{
+  "Id": 50,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии Кайхусрави шаст сол буд",
+  "FullUrl": "/ferdousi/shahname/kkhosro",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1502,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/kkhosro/sh1"
+    },
+    {
+      "Id": 87954,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/kkhosro/sh2"
+    },
+    {
+      "Id": 87955,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/kkhosro/sh3"
+    }
+  ]
+}

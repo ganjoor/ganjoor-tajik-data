@@ -1,0 +1,50 @@
+{
+  "Id": 2993,
+  "PoetId": 173,
+  "ParentId": 2992,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/bolandeghbal/divan",
+  "ChildCats": [
+    {
+      "Id": 2994,
+      "Title": " ғазалиёт",
+      "FullUrl": "/bolandeghbal/divan/ghazal"
+    },
+    {
+      "Id": 2995,
+      "Title": " қасоид",
+      "FullUrl": "/bolandeghbal/divan/ghaside"
+    },
+    {
+      "Id": 2996,
+      "Title": " тарҷеъот",
+      "FullUrl": "/bolandeghbal/divan/tarjee"
+    },
+    {
+      "Id": 2997,
+      "Title": " таркибот",
+      "FullUrl": "/bolandeghbal/divan/tarkib"
+    },
+    {
+      "Id": 2998,
+      "Title": " маснавӣот",
+      "FullUrl": "/bolandeghbal/divan/masnavi"
+    },
+    {
+      "Id": 3003,
+      "Title": " қатаъот",
+      "FullUrl": "/bolandeghbal/divan/ghete"
+    },
+    {
+      "Id": 3004,
+      "Title": " Модаи таърих",
+      "FullUrl": "/bolandeghbal/divan/tarikh"
+    },
+    {
+      "Id": 3005,
+      "Title": " мутафарриқот",
+      "FullUrl": "/bolandeghbal/divan/mtfrghat"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 2764,
+  "PoetId": 150,
+  "ParentId": 2759,
+  "TajikTitle": " Ашъори дигар",
+  "FullUrl": "/toghrol/divan/digar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 120003,
+      "Title": " Шумораи 1",
+      "FullUrl": "/toghrol/divan/digar/sh1"
+    },
+    {
+      "Id": 120004,
+      "Title": " Шумораи 2",
+      "FullUrl": "/toghrol/divan/digar/sh2"
+    },
+    {
+      "Id": 120005,
+      "Title": " Шумораи 3 - ба исмати аллоҳи хон аз барои духтари руз",
+      "FullUrl": "/toghrol/divan/digar/sh3"
+    },
+    {
+      "Id": 120006,
+      "Title": " Шумораи 4",
+      "FullUrl": "/toghrol/divan/digar/sh4"
+    }
+  ]
+}

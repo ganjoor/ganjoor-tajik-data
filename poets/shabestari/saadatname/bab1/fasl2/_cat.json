@@ -1,0 +1,90 @@
+{
+  "Id": 2336,
+  "PoetId": 23,
+  "ParentId": 2334,
+  "TajikTitle": " Фасли дувум",
+  "FullUrl": "/shabestari/saadatname/bab1/fasl2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89536,
+      "Title": " Бахши 1 - алФсли ассонии фии тавҳидаи таъолии илми алиқин",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh1"
+    },
+    {
+      "Id": 89537,
+      "Title": " Бахши 2 - айни алиқин",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh2"
+    },
+    {
+      "Id": 89538,
+      "Title": " Бахши 3 - ҳақи алиқин",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh3"
+    },
+    {
+      "Id": 89539,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh4"
+    },
+    {
+      "Id": 89540,
+      "Title": " Бахши 5 - таҳқиқ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh5"
+    },
+    {
+      "Id": 89541,
+      "Title": " Бахши 6 - фии судӯри алксраҳи ани алўҳдаҳ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh6"
+    },
+    {
+      "Id": 89542,
+      "Title": " Бахши 7 - алтмсил",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh7"
+    },
+    {
+      "Id": 89543,
+      "Title": " Бахши 8 - васфи улҳол",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh8"
+    },
+    {
+      "Id": 89544,
+      "Title": " Бахши 9 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh9"
+    },
+    {
+      "Id": 89545,
+      "Title": " Бахши 10 - алтмсил",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh10"
+    },
+    {
+      "Id": 89546,
+      "Title": " Бахши 11 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh11"
+    },
+    {
+      "Id": 89547,
+      "Title": " Бахши 12 - алзлоли улмубини алФрқаҳи алаввалӣ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh12"
+    },
+    {
+      "Id": 89548,
+      "Title": " Бахши 13 - алФрқаҳи ассонӣа",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh13"
+    },
+    {
+      "Id": 89549,
+      "Title": " Бахши 14 - алмншأ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh14"
+    },
+    {
+      "Id": 89550,
+      "Title": " Бахши 15 - алФрқаҳи алсолсаҳ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh15"
+    },
+    {
+      "Id": 89551,
+      "Title": " Бахши 16 - алмншأ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl2/sh16"
+    }
+  ]
+}

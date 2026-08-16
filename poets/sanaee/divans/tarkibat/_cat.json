@@ -1,0 +1,30 @@
+{
+  "Id": 194,
+  "PoetId": 10,
+  "ParentId": 189,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/sanaee/divans/tarkibat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12729,
+      "Title": " Шумораи 1 - таркиби банди мўшҳ дар мадҳи хоҷаи эмоми Муҳамади бен Муҳамад",
+      "FullUrl": "/sanaee/divans/tarkibat/sh1"
+    },
+    {
+      "Id": 12730,
+      "Title": " Шумораи 2 - таркиби банд дар мадҳи аироншоаҳ",
+      "FullUrl": "/sanaee/divans/tarkibat/sh2"
+    },
+    {
+      "Id": 12731,
+      "Title": " Шумораи 3 - таркиби банд дар мадҳи макин аддӣн",
+      "FullUrl": "/sanaee/divans/tarkibat/sh3"
+    },
+    {
+      "Id": 12732,
+      "Title": " Шумораи 4 - дар мадҳи ъмодолдини сайф алҳақ абўолмФохри мҳмдбни Мансур",
+      "FullUrl": "/sanaee/divans/tarkibat/sh4"
+    }
+  ]
+}

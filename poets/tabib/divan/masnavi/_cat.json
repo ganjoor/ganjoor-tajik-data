@@ -1,0 +1,20 @@
+{
+  "Id": 2657,
+  "PoetId": 138,
+  "ParentId": 2652,
+  "TajikTitle": " маснавӣ",
+  "FullUrl": "/tabib/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 114485,
+      "Title": " Қиссаи султони Маҳмӯди ғазнавӣ бо ғуломаш",
+      "FullUrl": "/tabib/divan/masnavi/sh1"
+    },
+    {
+      "Id": 114486,
+      "Title": " Соқии нома",
+      "FullUrl": "/tabib/divan/masnavi/sh2"
+    }
+  ]
+}

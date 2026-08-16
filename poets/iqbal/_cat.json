@@ -1,0 +1,44 @@
+{
+  "Id": 1357,
+  "PoetId": 42,
+  "TajikTitle": " Иқболи Лоҳурӣ",
+  "FullUrl": "/iqbal",
+  "ChildCats": [
+    {
+      "Id": 1358,
+      "Title": " Асрори худӣ",
+      "FullUrl": "/iqbal/asrar-khodi"
+    },
+    {
+      "Id": 1359,
+      "Title": " Румузи бихўдӣ",
+      "FullUrl": "/iqbal/romooz-bikhodi"
+    },
+    {
+      "Id": 1360,
+      "Title": " Паёми машриқ",
+      "FullUrl": "/iqbal/payam-mashregh"
+    },
+    {
+      "Id": 1362,
+      "Title": " Збўри аҷам",
+      "FullUrl": "/iqbal/zaboor-ajam"
+    },
+    {
+      "Id": 1363,
+      "Title": " ҷоўидномаҳ",
+      "FullUrl": "/iqbal/javidname"
+    },
+    {
+      "Id": 1364,
+      "Title": " Пас чаҳ бояд кард ?",
+      "FullUrl": "/iqbal/pas-che-bayad-kard"
+    },
+    {
+      "Id": 1365,
+      "Title": " Армағони ҳиҷоз",
+      "FullUrl": "/iqbal/armaghan-hejaz"
+    }
+  ],
+  "Poems": []
+}

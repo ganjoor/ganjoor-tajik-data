@@ -1,0 +1,65 @@
+{
+  "Id": 2533,
+  "PoetId": 120,
+  "ParentId": 2529,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/salim/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 101780,
+      "Title": " Шумораи 1 - дар таърифи Кашмӣру тавсифи роҳи он",
+      "FullUrl": "/salim/divan/masnavi/sh1"
+    },
+    {
+      "Id": 101781,
+      "Title": " Шумораи 2 - маснавӣ дар боби нобасомонии авзоъи замон",
+      "FullUrl": "/salim/divan/masnavi/sh2"
+    },
+    {
+      "Id": 101782,
+      "Title": " Шумораи 3 - ҳикояти мардӣ ки об дар шер ме кард",
+      "FullUrl": "/salim/divan/masnavi/sh3"
+    },
+    {
+      "Id": 101783,
+      "Title": " Шумораи 4 - дар қаҳти сол",
+      "FullUrl": "/salim/divan/masnavi/sh4"
+    },
+    {
+      "Id": 101784,
+      "Title": " Шумораи 5 - ҷангҳо ҷӯ",
+      "FullUrl": "/salim/divan/masnavi/sh5"
+    },
+    {
+      "Id": 101785,
+      "Title": " Шумораи 6 - васфу зми фарс",
+      "FullUrl": "/salim/divan/masnavi/sh6"
+    },
+    {
+      "Id": 101786,
+      "Title": " Шумораи 7 - тсўирпрдозии хаёлӣ аз мардии шкмбораҳ ба унвони тамҳидӣ барои мадҳи исломи хону тавсифи суфраи нъм ӯ",
+      "FullUrl": "/salim/divan/masnavi/sh7"
+    },
+    {
+      "Id": 101787,
+      "Title": " Шумораи 8 - қазоу қадар",
+      "FullUrl": "/salim/divan/masnavi/sh8"
+    },
+    {
+      "Id": 101788,
+      "Title": " Шумораи 9 - достони ҳотами тоӣ",
+      "FullUrl": "/salim/divan/masnavi/sh9"
+    },
+    {
+      "Id": 101789,
+      "Title": " Шумораи 10 - рӯй магардон зи карам",
+      "FullUrl": "/salim/divan/masnavi/sh10"
+    },
+    {
+      "Id": 101790,
+      "Title": " Шумораи 11 - дар таърифи хар харидани содаи лавҳ",
+      "FullUrl": "/salim/divan/masnavi/sh11"
+    }
+  ]
+}

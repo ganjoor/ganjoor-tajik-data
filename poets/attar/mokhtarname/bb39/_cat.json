@@ -1,0 +1,65 @@
+{
+  "Id": 840,
+  "PoetId": 9,
+  "ParentId": 748,
+  "TajikTitle": " Боби сӣу нуҳум : дар сифати миёну қади маъшӯқ",
+  "FullUrl": "/attar/mokhtarname/bb39",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 35666,
+      "Title": " Шумораи 1",
+      "FullUrl": "/attar/mokhtarname/bb39/sh1"
+    },
+    {
+      "Id": 35667,
+      "Title": " Шумораи 2",
+      "FullUrl": "/attar/mokhtarname/bb39/sh2"
+    },
+    {
+      "Id": 35668,
+      "Title": " Шумораи 3",
+      "FullUrl": "/attar/mokhtarname/bb39/sh3"
+    },
+    {
+      "Id": 35669,
+      "Title": " Шумораи 4",
+      "FullUrl": "/attar/mokhtarname/bb39/sh4"
+    },
+    {
+      "Id": 35670,
+      "Title": " Шумораи 5",
+      "FullUrl": "/attar/mokhtarname/bb39/sh5"
+    },
+    {
+      "Id": 35671,
+      "Title": " Шумораи 6",
+      "FullUrl": "/attar/mokhtarname/bb39/sh6"
+    },
+    {
+      "Id": 35672,
+      "Title": " Шумораи 7",
+      "FullUrl": "/attar/mokhtarname/bb39/sh7"
+    },
+    {
+      "Id": 35673,
+      "Title": " Шумораи 8",
+      "FullUrl": "/attar/mokhtarname/bb39/sh8"
+    },
+    {
+      "Id": 35674,
+      "Title": " Шумораи 9",
+      "FullUrl": "/attar/mokhtarname/bb39/sh9"
+    },
+    {
+      "Id": 35675,
+      "Title": " Шумораи 10",
+      "FullUrl": "/attar/mokhtarname/bb39/sh10"
+    },
+    {
+      "Id": 35676,
+      "Title": " Шумораи 11",
+      "FullUrl": "/attar/mokhtarname/bb39/sh11"
+    }
+  ]
+}

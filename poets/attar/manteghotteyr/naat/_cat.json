@@ -1,0 +1,20 @@
+{
+  "Id": 158,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Дар наъти расӯл",
+  "FullUrl": "/attar/manteghotteyr/naat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11861,
+      "Title": " Дар наъти расӯли с",
+      "FullUrl": "/attar/manteghotteyr/naat/sh1"
+    },
+    {
+      "Id": 11862,
+      "Title": " Ҳикояти модарӣ ки фарзандаш дар об афтод",
+      "FullUrl": "/attar/manteghotteyr/naat/sh2"
+    }
+  ]
+}

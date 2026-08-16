@@ -1,0 +1,60 @@
+{
+  "Id": 3097,
+  "PoetId": 59,
+  "ParentId": 1901,
+  "TajikTitle": " Миъроҷи нома",
+  "FullUrl": "/omman/meraj",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 136542,
+      "Title": " Бахши 1 - тавҳид",
+      "FullUrl": "/omman/meraj/sh1"
+    },
+    {
+      "Id": 136543,
+      "Title": " Бахши 2 - миъроҷи расӯли акрам ( с )",
+      "FullUrl": "/omman/meraj/sh2"
+    },
+    {
+      "Id": 136544,
+      "Title": " Бахши 3 - дар фазилати мавлои муттақеони ҳазрати амӣралмуъминӣн ( ъ )",
+      "FullUrl": "/omman/meraj/sh3"
+    },
+    {
+      "Id": 136545,
+      "Title": " Бахши 4 - дар муноҷоти ҳазрати борӣ",
+      "FullUrl": "/omman/meraj/sh4"
+    },
+    {
+      "Id": 136546,
+      "Title": " Бахши 5 - дар ибодати ҳазрати Заҳро ( с )",
+      "FullUrl": "/omman/meraj/sh5"
+    },
+    {
+      "Id": 136547,
+      "Title": " Бахши 6 - хитоб ба аъиммаи тоҳирин алайҳими ассалом",
+      "FullUrl": "/omman/meraj/sh6"
+    },
+    {
+      "Id": 136548,
+      "Title": " Бахши 7 - тамсили аввал",
+      "FullUrl": "/omman/meraj/sh7"
+    },
+    {
+      "Id": 136549,
+      "Title": " Бахши 8 - тамсили дувум",
+      "FullUrl": "/omman/meraj/sh8"
+    },
+    {
+      "Id": 136550,
+      "Title": " Бахши 9 - тамсили сеюм",
+      "FullUrl": "/omman/meraj/sh9"
+    },
+    {
+      "Id": 136551,
+      "Title": " Бахши 10 - насиҳат",
+      "FullUrl": "/omman/meraj/sh10"
+    }
+  ]
+}

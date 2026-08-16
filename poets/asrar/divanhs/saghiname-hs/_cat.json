@@ -1,0 +1,40 @@
+{
+  "Id": 2213,
+  "PoetId": 80,
+  "ParentId": 2210,
+  "TajikTitle": " Соқии нома",
+  "FullUrl": "/asrar/divanhs/saghiname-hs",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84886,
+      "Title": " Шумораи 1 - соқии нома",
+      "FullUrl": "/asrar/divanhs/saghiname-hs/sh1"
+    },
+    {
+      "Id": 84887,
+      "Title": " Шумораи 2 - муноҷот",
+      "FullUrl": "/asrar/divanhs/saghiname-hs/sh2"
+    },
+    {
+      "Id": 84888,
+      "Title": " Шумораи 3 -у ?лаи фии адами вусӯли алмкотби фии баъзи алосФори ани баъзи алоқорб",
+      "FullUrl": "/asrar/divanhs/saghiname-hs/sh3"
+    },
+    {
+      "Id": 84889,
+      "Title": " Шумораи 4 -у ?лаи фии зми алднёи алдниаҳ",
+      "FullUrl": "/asrar/divanhs/saghiname-hs/sh4"
+    },
+    {
+      "Id": 84890,
+      "Title": " Шумораи 5 - ҳикоят",
+      "FullUrl": "/asrar/divanhs/saghiname-hs/sh5"
+    },
+    {
+      "Id": 84891,
+      "Title": " Шумораи 6 -у ?лаи аизо",
+      "FullUrl": "/asrar/divanhs/saghiname-hs/sh6"
+    }
+  ]
+}

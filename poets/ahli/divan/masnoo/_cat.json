@@ -1,0 +1,25 @@
+{
+  "Id": 2554,
+  "PoetId": 122,
+  "ParentId": 2544,
+  "TajikTitle": " Қасоиди маснӯъ",
+  "FullUrl": "/ahli/divan/masnoo",
+  "ChildCats": [
+    {
+      "Id": 2555,
+      "Title": " Қасидаи аввали баноми амири Алишер",
+      "FullUrl": "/ahli/divan/masnoo/gh1"
+    },
+    {
+      "Id": 2556,
+      "Title": " Қасидаи дувум дар мадҳи султони ёқӯб",
+      "FullUrl": "/ahli/divan/masnoo/gh2"
+    },
+    {
+      "Id": 2557,
+      "Title": " Қасидаи сеюм дар мадҳи шоҳи Исмоил",
+      "FullUrl": "/ahli/divan/masnoo/gh3"
+    }
+  ],
+  "Poems": []
+}

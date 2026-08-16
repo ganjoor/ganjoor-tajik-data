@@ -1,0 +1,20 @@
+{
+  "Id": 175,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҷавоби ҳудҳуд",
+  "FullUrl": "/attar/manteghotteyr/hodhod",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11901,
+      "Title": " Ҷавоби ҳудҳуд",
+      "FullUrl": "/attar/manteghotteyr/hodhod/sh1"
+    },
+    {
+      "Id": 11902,
+      "Title": " Ҳикояти шайхи самъон",
+      "FullUrl": "/attar/manteghotteyr/hodhod/sh2"
+    }
+  ]
+}

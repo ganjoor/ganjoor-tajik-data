@@ -1,0 +1,19 @@
+{
+  "Id": 3124,
+  "PoetId": 187,
+  "TajikTitle": " Сафии ълишоаҳ",
+  "FullUrl": "/safi",
+  "ChildCats": [
+    {
+      "Id": 3125,
+      "Title": " Девони ашъор",
+      "FullUrl": "/safi/divan"
+    },
+    {
+      "Id": 3132,
+      "Title": " бҳролҳқоиқ",
+      "FullUrl": "/safi/bahr"
+    }
+  ],
+  "Poems": []
+}

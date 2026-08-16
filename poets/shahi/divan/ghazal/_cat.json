@@ -1,0 +1,935 @@
+{
+  "Id": 2407,
+  "PoetId": 103,
+  "ParentId": 2406,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/shahi/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91922,
+      "Title": " Шумораи 1",
+      "FullUrl": "/shahi/divan/ghazal/sh1"
+    },
+    {
+      "Id": 91923,
+      "Title": " Шумораи 2 - истиқбол аз ҳофиз",
+      "FullUrl": "/shahi/divan/ghazal/sh2"
+    },
+    {
+      "Id": 91924,
+      "Title": " Шумораи 3",
+      "FullUrl": "/shahi/divan/ghazal/sh3"
+    },
+    {
+      "Id": 91925,
+      "Title": " Шумораи 4",
+      "FullUrl": "/shahi/divan/ghazal/sh4"
+    },
+    {
+      "Id": 91926,
+      "Title": " Шумораи 5",
+      "FullUrl": "/shahi/divan/ghazal/sh5"
+    },
+    {
+      "Id": 91927,
+      "Title": " Шумораи 6",
+      "FullUrl": "/shahi/divan/ghazal/sh6"
+    },
+    {
+      "Id": 91928,
+      "Title": " Шумораи 7",
+      "FullUrl": "/shahi/divan/ghazal/sh7"
+    },
+    {
+      "Id": 91929,
+      "Title": " Шумораи 8 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh8"
+    },
+    {
+      "Id": 91930,
+      "Title": " Шумораи 9",
+      "FullUrl": "/shahi/divan/ghazal/sh9"
+    },
+    {
+      "Id": 91931,
+      "Title": " Шумораи 10",
+      "FullUrl": "/shahi/divan/ghazal/sh10"
+    },
+    {
+      "Id": 91932,
+      "Title": " Шумораи 11",
+      "FullUrl": "/shahi/divan/ghazal/sh11"
+    },
+    {
+      "Id": 91933,
+      "Title": " Шумораи 12",
+      "FullUrl": "/shahi/divan/ghazal/sh12"
+    },
+    {
+      "Id": 91934,
+      "Title": " Шумораи 13",
+      "FullUrl": "/shahi/divan/ghazal/sh13"
+    },
+    {
+      "Id": 91935,
+      "Title": " Шумораи 14",
+      "FullUrl": "/shahi/divan/ghazal/sh14"
+    },
+    {
+      "Id": 91936,
+      "Title": " Шумораи 15",
+      "FullUrl": "/shahi/divan/ghazal/sh15"
+    },
+    {
+      "Id": 91937,
+      "Title": " Шумораи 16",
+      "FullUrl": "/shahi/divan/ghazal/sh16"
+    },
+    {
+      "Id": 91938,
+      "Title": " Шумораи 17",
+      "FullUrl": "/shahi/divan/ghazal/sh17"
+    },
+    {
+      "Id": 91939,
+      "Title": " Шумораи 18",
+      "FullUrl": "/shahi/divan/ghazal/sh18"
+    },
+    {
+      "Id": 91940,
+      "Title": " Шумораи 19",
+      "FullUrl": "/shahi/divan/ghazal/sh19"
+    },
+    {
+      "Id": 91941,
+      "Title": " Шумораи 20",
+      "FullUrl": "/shahi/divan/ghazal/sh20"
+    },
+    {
+      "Id": 91942,
+      "Title": " Шумораи 21 - истиқбол аз саъдӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh21"
+    },
+    {
+      "Id": 91943,
+      "Title": " Шумораи 22",
+      "FullUrl": "/shahi/divan/ghazal/sh22"
+    },
+    {
+      "Id": 91944,
+      "Title": " Шумораи 23",
+      "FullUrl": "/shahi/divan/ghazal/sh23"
+    },
+    {
+      "Id": 91945,
+      "Title": " Шумораи 24",
+      "FullUrl": "/shahi/divan/ghazal/sh24"
+    },
+    {
+      "Id": 91946,
+      "Title": " Шумораи 25",
+      "FullUrl": "/shahi/divan/ghazal/sh25"
+    },
+    {
+      "Id": 91947,
+      "Title": " Шумораи 26",
+      "FullUrl": "/shahi/divan/ghazal/sh26"
+    },
+    {
+      "Id": 91948,
+      "Title": " Шумораи 27",
+      "FullUrl": "/shahi/divan/ghazal/sh27"
+    },
+    {
+      "Id": 91949,
+      "Title": " Шумораи 28",
+      "FullUrl": "/shahi/divan/ghazal/sh28"
+    },
+    {
+      "Id": 91950,
+      "Title": " Шумораи 29 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh29"
+    },
+    {
+      "Id": 91951,
+      "Title": " Шумораи 30",
+      "FullUrl": "/shahi/divan/ghazal/sh30"
+    },
+    {
+      "Id": 91952,
+      "Title": " Шумораи 31",
+      "FullUrl": "/shahi/divan/ghazal/sh31"
+    },
+    {
+      "Id": 91953,
+      "Title": " Шумораи 32",
+      "FullUrl": "/shahi/divan/ghazal/sh32"
+    },
+    {
+      "Id": 91954,
+      "Title": " Шумораи 33",
+      "FullUrl": "/shahi/divan/ghazal/sh33"
+    },
+    {
+      "Id": 91955,
+      "Title": " Шумораи 34 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh34"
+    },
+    {
+      "Id": 91956,
+      "Title": " Шумораи 35",
+      "FullUrl": "/shahi/divan/ghazal/sh35"
+    },
+    {
+      "Id": 91957,
+      "Title": " Шумораи 36",
+      "FullUrl": "/shahi/divan/ghazal/sh36"
+    },
+    {
+      "Id": 91958,
+      "Title": " Шумораи 37",
+      "FullUrl": "/shahi/divan/ghazal/sh37"
+    },
+    {
+      "Id": 91959,
+      "Title": " Шумораи 38",
+      "FullUrl": "/shahi/divan/ghazal/sh38"
+    },
+    {
+      "Id": 91960,
+      "Title": " Шумораи 39",
+      "FullUrl": "/shahi/divan/ghazal/sh39"
+    },
+    {
+      "Id": 91961,
+      "Title": " Шумораи 40",
+      "FullUrl": "/shahi/divan/ghazal/sh40"
+    },
+    {
+      "Id": 91962,
+      "Title": " Шумораи 41",
+      "FullUrl": "/shahi/divan/ghazal/sh41"
+    },
+    {
+      "Id": 91963,
+      "Title": " Шумораи 42",
+      "FullUrl": "/shahi/divan/ghazal/sh42"
+    },
+    {
+      "Id": 91964,
+      "Title": " Шумораи 43",
+      "FullUrl": "/shahi/divan/ghazal/sh43"
+    },
+    {
+      "Id": 91965,
+      "Title": " Шумораи 44",
+      "FullUrl": "/shahi/divan/ghazal/sh44"
+    },
+    {
+      "Id": 91966,
+      "Title": " Шумораи 45",
+      "FullUrl": "/shahi/divan/ghazal/sh45"
+    },
+    {
+      "Id": 91967,
+      "Title": " Шумораи 46",
+      "FullUrl": "/shahi/divan/ghazal/sh46"
+    },
+    {
+      "Id": 91968,
+      "Title": " Шумораи 47",
+      "FullUrl": "/shahi/divan/ghazal/sh47"
+    },
+    {
+      "Id": 91969,
+      "Title": " Шумораи 48",
+      "FullUrl": "/shahi/divan/ghazal/sh48"
+    },
+    {
+      "Id": 91970,
+      "Title": " Шумораи 49",
+      "FullUrl": "/shahi/divan/ghazal/sh49"
+    },
+    {
+      "Id": 91971,
+      "Title": " Шумораи 50 - истиқбол аз қосими анвор",
+      "FullUrl": "/shahi/divan/ghazal/sh50"
+    },
+    {
+      "Id": 91972,
+      "Title": " Шумораи 51",
+      "FullUrl": "/shahi/divan/ghazal/sh51"
+    },
+    {
+      "Id": 91973,
+      "Title": " Шумораи 52",
+      "FullUrl": "/shahi/divan/ghazal/sh52"
+    },
+    {
+      "Id": 91974,
+      "Title": " Шумораи 53",
+      "FullUrl": "/shahi/divan/ghazal/sh53"
+    },
+    {
+      "Id": 91975,
+      "Title": " Шумораи 54",
+      "FullUrl": "/shahi/divan/ghazal/sh54"
+    },
+    {
+      "Id": 91976,
+      "Title": " Шумораи 55",
+      "FullUrl": "/shahi/divan/ghazal/sh55"
+    },
+    {
+      "Id": 91977,
+      "Title": " Шумораи 56",
+      "FullUrl": "/shahi/divan/ghazal/sh56"
+    },
+    {
+      "Id": 91978,
+      "Title": " Шумораи 57",
+      "FullUrl": "/shahi/divan/ghazal/sh57"
+    },
+    {
+      "Id": 91979,
+      "Title": " Шумораи 58",
+      "FullUrl": "/shahi/divan/ghazal/sh58"
+    },
+    {
+      "Id": 91980,
+      "Title": " Шумораи 59",
+      "FullUrl": "/shahi/divan/ghazal/sh59"
+    },
+    {
+      "Id": 91981,
+      "Title": " Шумораи 60",
+      "FullUrl": "/shahi/divan/ghazal/sh60"
+    },
+    {
+      "Id": 91982,
+      "Title": " Шумораи 61",
+      "FullUrl": "/shahi/divan/ghazal/sh61"
+    },
+    {
+      "Id": 91983,
+      "Title": " Шумораи 62 - истиқбол аз амири ҳумоюни Исфаройинӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh62"
+    },
+    {
+      "Id": 91984,
+      "Title": " Шумораи 63",
+      "FullUrl": "/shahi/divan/ghazal/sh63"
+    },
+    {
+      "Id": 91985,
+      "Title": " Шумораи 64",
+      "FullUrl": "/shahi/divan/ghazal/sh64"
+    },
+    {
+      "Id": 91986,
+      "Title": " Шумораи 65",
+      "FullUrl": "/shahi/divan/ghazal/sh65"
+    },
+    {
+      "Id": 91987,
+      "Title": " Шумораи 66",
+      "FullUrl": "/shahi/divan/ghazal/sh66"
+    },
+    {
+      "Id": 91988,
+      "Title": " Шумораи 67",
+      "FullUrl": "/shahi/divan/ghazal/sh67"
+    },
+    {
+      "Id": 91989,
+      "Title": " Шумораи 68",
+      "FullUrl": "/shahi/divan/ghazal/sh68"
+    },
+    {
+      "Id": 91990,
+      "Title": " Шумораи 69",
+      "FullUrl": "/shahi/divan/ghazal/sh69"
+    },
+    {
+      "Id": 91991,
+      "Title": " Шумораи 70",
+      "FullUrl": "/shahi/divan/ghazal/sh70"
+    },
+    {
+      "Id": 91992,
+      "Title": " Шумораи 71",
+      "FullUrl": "/shahi/divan/ghazal/sh71"
+    },
+    {
+      "Id": 91993,
+      "Title": " Шумораи 72",
+      "FullUrl": "/shahi/divan/ghazal/sh72"
+    },
+    {
+      "Id": 91994,
+      "Title": " Шумораи 73",
+      "FullUrl": "/shahi/divan/ghazal/sh73"
+    },
+    {
+      "Id": 91995,
+      "Title": " Шумораи 74",
+      "FullUrl": "/shahi/divan/ghazal/sh74"
+    },
+    {
+      "Id": 91996,
+      "Title": " Шумораи 75",
+      "FullUrl": "/shahi/divan/ghazal/sh75"
+    },
+    {
+      "Id": 91997,
+      "Title": " Шумораи 76",
+      "FullUrl": "/shahi/divan/ghazal/sh76"
+    },
+    {
+      "Id": 91998,
+      "Title": " Шумораи 77",
+      "FullUrl": "/shahi/divan/ghazal/sh77"
+    },
+    {
+      "Id": 91999,
+      "Title": " Шумораи 78",
+      "FullUrl": "/shahi/divan/ghazal/sh78"
+    },
+    {
+      "Id": 92000,
+      "Title": " Шумораи 79",
+      "FullUrl": "/shahi/divan/ghazal/sh79"
+    },
+    {
+      "Id": 92001,
+      "Title": " Шумораи 80",
+      "FullUrl": "/shahi/divan/ghazal/sh80"
+    },
+    {
+      "Id": 92002,
+      "Title": " Шумораи 81",
+      "FullUrl": "/shahi/divan/ghazal/sh81"
+    },
+    {
+      "Id": 92003,
+      "Title": " Шумораи 82",
+      "FullUrl": "/shahi/divan/ghazal/sh82"
+    },
+    {
+      "Id": 92004,
+      "Title": " Шумораи 83",
+      "FullUrl": "/shahi/divan/ghazal/sh83"
+    },
+    {
+      "Id": 92005,
+      "Title": " Шумораи 84",
+      "FullUrl": "/shahi/divan/ghazal/sh84"
+    },
+    {
+      "Id": 92006,
+      "Title": " Шумораи 85",
+      "FullUrl": "/shahi/divan/ghazal/sh85"
+    },
+    {
+      "Id": 92007,
+      "Title": " Шумораи 86",
+      "FullUrl": "/shahi/divan/ghazal/sh86"
+    },
+    {
+      "Id": 92008,
+      "Title": " Шумораи 87",
+      "FullUrl": "/shahi/divan/ghazal/sh87"
+    },
+    {
+      "Id": 92009,
+      "Title": " Шумораи 88 - истиқбол аз саъдӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh88"
+    },
+    {
+      "Id": 92010,
+      "Title": " Шумораи 89",
+      "FullUrl": "/shahi/divan/ghazal/sh89"
+    },
+    {
+      "Id": 92011,
+      "Title": " Шумораи 90",
+      "FullUrl": "/shahi/divan/ghazal/sh90"
+    },
+    {
+      "Id": 92012,
+      "Title": " Шумораи 91",
+      "FullUrl": "/shahi/divan/ghazal/sh91"
+    },
+    {
+      "Id": 92013,
+      "Title": " Шумораи 92",
+      "FullUrl": "/shahi/divan/ghazal/sh92"
+    },
+    {
+      "Id": 92014,
+      "Title": " Шумораи 93",
+      "FullUrl": "/shahi/divan/ghazal/sh93"
+    },
+    {
+      "Id": 92015,
+      "Title": " Шумораи 94",
+      "FullUrl": "/shahi/divan/ghazal/sh94"
+    },
+    {
+      "Id": 92016,
+      "Title": " Шумораи 95",
+      "FullUrl": "/shahi/divan/ghazal/sh95"
+    },
+    {
+      "Id": 92017,
+      "Title": " Шумораи 96",
+      "FullUrl": "/shahi/divan/ghazal/sh96"
+    },
+    {
+      "Id": 92018,
+      "Title": " Шумораи 97",
+      "FullUrl": "/shahi/divan/ghazal/sh97"
+    },
+    {
+      "Id": 92019,
+      "Title": " Шумораи 98",
+      "FullUrl": "/shahi/divan/ghazal/sh98"
+    },
+    {
+      "Id": 92020,
+      "Title": " Шумораи 99",
+      "FullUrl": "/shahi/divan/ghazal/sh99"
+    },
+    {
+      "Id": 92021,
+      "Title": " Шумораи 100",
+      "FullUrl": "/shahi/divan/ghazal/sh100"
+    },
+    {
+      "Id": 92022,
+      "Title": " Шумораи 101 - истиқбол аз саъдӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh101"
+    },
+    {
+      "Id": 92023,
+      "Title": " Шумораи 102 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh102"
+    },
+    {
+      "Id": 92024,
+      "Title": " Шумораи 103",
+      "FullUrl": "/shahi/divan/ghazal/sh103"
+    },
+    {
+      "Id": 92025,
+      "Title": " Шумораи 104",
+      "FullUrl": "/shahi/divan/ghazal/sh104"
+    },
+    {
+      "Id": 92026,
+      "Title": " Шумораи 105",
+      "FullUrl": "/shahi/divan/ghazal/sh105"
+    },
+    {
+      "Id": 92027,
+      "Title": " Шумораи 106",
+      "FullUrl": "/shahi/divan/ghazal/sh106"
+    },
+    {
+      "Id": 92028,
+      "Title": " Шумораи 107",
+      "FullUrl": "/shahi/divan/ghazal/sh107"
+    },
+    {
+      "Id": 92029,
+      "Title": " Шумораи 108",
+      "FullUrl": "/shahi/divan/ghazal/sh108"
+    },
+    {
+      "Id": 92030,
+      "Title": " Шумораи 109",
+      "FullUrl": "/shahi/divan/ghazal/sh109"
+    },
+    {
+      "Id": 92031,
+      "Title": " Шумораи 110",
+      "FullUrl": "/shahi/divan/ghazal/sh110"
+    },
+    {
+      "Id": 92032,
+      "Title": " Шумораи 111",
+      "FullUrl": "/shahi/divan/ghazal/sh111"
+    },
+    {
+      "Id": 92033,
+      "Title": " Шумораи 112",
+      "FullUrl": "/shahi/divan/ghazal/sh112"
+    },
+    {
+      "Id": 92034,
+      "Title": " Шумораи 113",
+      "FullUrl": "/shahi/divan/ghazal/sh113"
+    },
+    {
+      "Id": 92035,
+      "Title": " Шумораи 114 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh114"
+    },
+    {
+      "Id": 92036,
+      "Title": " Шумораи 115",
+      "FullUrl": "/shahi/divan/ghazal/sh115"
+    },
+    {
+      "Id": 92037,
+      "Title": " Шумораи 116",
+      "FullUrl": "/shahi/divan/ghazal/sh116"
+    },
+    {
+      "Id": 92038,
+      "Title": " Шумораи 117",
+      "FullUrl": "/shahi/divan/ghazal/sh117"
+    },
+    {
+      "Id": 92039,
+      "Title": " Шумораи 118",
+      "FullUrl": "/shahi/divan/ghazal/sh118"
+    },
+    {
+      "Id": 92040,
+      "Title": " Шумораи 119",
+      "FullUrl": "/shahi/divan/ghazal/sh119"
+    },
+    {
+      "Id": 92041,
+      "Title": " Шумораи 120",
+      "FullUrl": "/shahi/divan/ghazal/sh120"
+    },
+    {
+      "Id": 92042,
+      "Title": " Шумораи 121",
+      "FullUrl": "/shahi/divan/ghazal/sh121"
+    },
+    {
+      "Id": 92043,
+      "Title": " Шумораи 122",
+      "FullUrl": "/shahi/divan/ghazal/sh122"
+    },
+    {
+      "Id": 92044,
+      "Title": " Шумораи 123",
+      "FullUrl": "/shahi/divan/ghazal/sh123"
+    },
+    {
+      "Id": 92045,
+      "Title": " Шумораи 124",
+      "FullUrl": "/shahi/divan/ghazal/sh124"
+    },
+    {
+      "Id": 92046,
+      "Title": " Шумораи 125",
+      "FullUrl": "/shahi/divan/ghazal/sh125"
+    },
+    {
+      "Id": 92047,
+      "Title": " Шумораи 126 - истиқбол аз салмони совуҷӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh126"
+    },
+    {
+      "Id": 92048,
+      "Title": " Шумораи 127",
+      "FullUrl": "/shahi/divan/ghazal/sh127"
+    },
+    {
+      "Id": 92049,
+      "Title": " Шумораи 128",
+      "FullUrl": "/shahi/divan/ghazal/sh128"
+    },
+    {
+      "Id": 92050,
+      "Title": " Шумораи 129",
+      "FullUrl": "/shahi/divan/ghazal/sh129"
+    },
+    {
+      "Id": 92051,
+      "Title": " Шумораи 130",
+      "FullUrl": "/shahi/divan/ghazal/sh130"
+    },
+    {
+      "Id": 92052,
+      "Title": " Шумораи 131",
+      "FullUrl": "/shahi/divan/ghazal/sh131"
+    },
+    {
+      "Id": 92053,
+      "Title": " Шумораи 132",
+      "FullUrl": "/shahi/divan/ghazal/sh132"
+    },
+    {
+      "Id": 92054,
+      "Title": " Шумораи 133",
+      "FullUrl": "/shahi/divan/ghazal/sh133"
+    },
+    {
+      "Id": 92055,
+      "Title": " Шумораи 134",
+      "FullUrl": "/shahi/divan/ghazal/sh134"
+    },
+    {
+      "Id": 92056,
+      "Title": " Шумораи 135",
+      "FullUrl": "/shahi/divan/ghazal/sh135"
+    },
+    {
+      "Id": 92057,
+      "Title": " Шумораи 136",
+      "FullUrl": "/shahi/divan/ghazal/sh136"
+    },
+    {
+      "Id": 92058,
+      "Title": " Шумораи 137",
+      "FullUrl": "/shahi/divan/ghazal/sh137"
+    },
+    {
+      "Id": 92059,
+      "Title": " Шумораи 138",
+      "FullUrl": "/shahi/divan/ghazal/sh138"
+    },
+    {
+      "Id": 92060,
+      "Title": " Шумораи 139",
+      "FullUrl": "/shahi/divan/ghazal/sh139"
+    },
+    {
+      "Id": 92061,
+      "Title": " Шумораи 140",
+      "FullUrl": "/shahi/divan/ghazal/sh140"
+    },
+    {
+      "Id": 92062,
+      "Title": " Шумораи 141",
+      "FullUrl": "/shahi/divan/ghazal/sh141"
+    },
+    {
+      "Id": 92063,
+      "Title": " Шумораи 142",
+      "FullUrl": "/shahi/divan/ghazal/sh142"
+    },
+    {
+      "Id": 92064,
+      "Title": " Шумораи 143",
+      "FullUrl": "/shahi/divan/ghazal/sh143"
+    },
+    {
+      "Id": 92065,
+      "Title": " Шумораи 144",
+      "FullUrl": "/shahi/divan/ghazal/sh144"
+    },
+    {
+      "Id": 92066,
+      "Title": " Шумораи 145",
+      "FullUrl": "/shahi/divan/ghazal/sh145"
+    },
+    {
+      "Id": 92067,
+      "Title": " Шумораи 146",
+      "FullUrl": "/shahi/divan/ghazal/sh146"
+    },
+    {
+      "Id": 92068,
+      "Title": " Шумораи 147",
+      "FullUrl": "/shahi/divan/ghazal/sh147"
+    },
+    {
+      "Id": 92069,
+      "Title": " Шумораи 148",
+      "FullUrl": "/shahi/divan/ghazal/sh148"
+    },
+    {
+      "Id": 92070,
+      "Title": " Шумораи 149",
+      "FullUrl": "/shahi/divan/ghazal/sh149"
+    },
+    {
+      "Id": 92071,
+      "Title": " Шумораи 150",
+      "FullUrl": "/shahi/divan/ghazal/sh150"
+    },
+    {
+      "Id": 92072,
+      "Title": " Шумораи 151 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh151"
+    },
+    {
+      "Id": 92073,
+      "Title": " Шумораи 152",
+      "FullUrl": "/shahi/divan/ghazal/sh152"
+    },
+    {
+      "Id": 92074,
+      "Title": " Шумораи 153",
+      "FullUrl": "/shahi/divan/ghazal/sh153"
+    },
+    {
+      "Id": 92075,
+      "Title": " Шумораи 154",
+      "FullUrl": "/shahi/divan/ghazal/sh154"
+    },
+    {
+      "Id": 92076,
+      "Title": " Шумораи 155",
+      "FullUrl": "/shahi/divan/ghazal/sh155"
+    },
+    {
+      "Id": 92077,
+      "Title": " Шумораи 156",
+      "FullUrl": "/shahi/divan/ghazal/sh156"
+    },
+    {
+      "Id": 92078,
+      "Title": " Шумораи 157",
+      "FullUrl": "/shahi/divan/ghazal/sh157"
+    },
+    {
+      "Id": 92079,
+      "Title": " Шумораи 158 - истиқбол аз саъдӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh158"
+    },
+    {
+      "Id": 92080,
+      "Title": " Шумораи 159 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh159"
+    },
+    {
+      "Id": 92081,
+      "Title": " Шумораи 160",
+      "FullUrl": "/shahi/divan/ghazal/sh160"
+    },
+    {
+      "Id": 92082,
+      "Title": " Шумораи 161",
+      "FullUrl": "/shahi/divan/ghazal/sh161"
+    },
+    {
+      "Id": 92083,
+      "Title": " Шумораи 162",
+      "FullUrl": "/shahi/divan/ghazal/sh162"
+    },
+    {
+      "Id": 92084,
+      "Title": " Шумораи 163",
+      "FullUrl": "/shahi/divan/ghazal/sh163"
+    },
+    {
+      "Id": 92085,
+      "Title": " Шумораи 164",
+      "FullUrl": "/shahi/divan/ghazal/sh164"
+    },
+    {
+      "Id": 92086,
+      "Title": " Шумораи 165 - истиқбол аз саъдӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh165"
+    },
+    {
+      "Id": 92087,
+      "Title": " Шумораи 166 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh166"
+    },
+    {
+      "Id": 92088,
+      "Title": " Шумораи 167",
+      "FullUrl": "/shahi/divan/ghazal/sh167"
+    },
+    {
+      "Id": 92089,
+      "Title": " Шумораи 168",
+      "FullUrl": "/shahi/divan/ghazal/sh168"
+    },
+    {
+      "Id": 92090,
+      "Title": " Шумораи 169",
+      "FullUrl": "/shahi/divan/ghazal/sh169"
+    },
+    {
+      "Id": 92091,
+      "Title": " Шумораи 170",
+      "FullUrl": "/shahi/divan/ghazal/sh170"
+    },
+    {
+      "Id": 92092,
+      "Title": " Шумораи 171",
+      "FullUrl": "/shahi/divan/ghazal/sh171"
+    },
+    {
+      "Id": 92093,
+      "Title": " Шумораи 172",
+      "FullUrl": "/shahi/divan/ghazal/sh172"
+    },
+    {
+      "Id": 92094,
+      "Title": " Шумораи 173",
+      "FullUrl": "/shahi/divan/ghazal/sh173"
+    },
+    {
+      "Id": 92095,
+      "Title": " Шумораи 174",
+      "FullUrl": "/shahi/divan/ghazal/sh174"
+    },
+    {
+      "Id": 92096,
+      "Title": " Шумораи 175",
+      "FullUrl": "/shahi/divan/ghazal/sh175"
+    },
+    {
+      "Id": 92097,
+      "Title": " Шумораи 176",
+      "FullUrl": "/shahi/divan/ghazal/sh176"
+    },
+    {
+      "Id": 92098,
+      "Title": " Шумораи 177",
+      "FullUrl": "/shahi/divan/ghazal/sh177"
+    },
+    {
+      "Id": 92099,
+      "Title": " Шумораи 178",
+      "FullUrl": "/shahi/divan/ghazal/sh178"
+    },
+    {
+      "Id": 92100,
+      "Title": " Шумораи 179",
+      "FullUrl": "/shahi/divan/ghazal/sh179"
+    },
+    {
+      "Id": 92101,
+      "Title": " Шумораи 180",
+      "FullUrl": "/shahi/divan/ghazal/sh180"
+    },
+    {
+      "Id": 92102,
+      "Title": " Шумораи 181 - дар боби бори надодани бойсунқур ба вай дар маҷлисӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh181"
+    },
+    {
+      "Id": 92103,
+      "Title": " Шумораи 182 - истиқбол аз камоли Хуҷандӣ",
+      "FullUrl": "/shahi/divan/ghazal/sh182"
+    },
+    {
+      "Id": 92104,
+      "Title": " Шумораи 183",
+      "FullUrl": "/shahi/divan/ghazal/sh183"
+    },
+    {
+      "Id": 92105,
+      "Title": " Шумораи 184",
+      "FullUrl": "/shahi/divan/ghazal/sh184"
+    },
+    {
+      "Id": 92106,
+      "Title": " Шумораи 185",
+      "FullUrl": "/shahi/divan/ghazal/sh185"
+    }
+  ]
+}

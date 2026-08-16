@@ -1,0 +1,24 @@
+{
+  "Id": 248,
+  "PoetId": 19,
+  "TajikTitle": " Авҳадӣ",
+  "FullUrl": "/ouhadi",
+  "ChildCats": [
+    {
+      "Id": 249,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ouhadi/divano"
+    },
+    {
+      "Id": 255,
+      "Title": " Мантиқи алъшоқ",
+      "FullUrl": "/ouhadi/mantegholoshagh"
+    },
+    {
+      "Id": 256,
+      "Title": " Ҷоми ҷам",
+      "FullUrl": "/ouhadi/jaamejam"
+    }
+  ],
+  "Poems": []
+}

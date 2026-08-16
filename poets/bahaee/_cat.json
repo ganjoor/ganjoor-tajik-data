@@ -1,0 +1,39 @@
+{
+  "Id": 326,
+  "PoetId": 30,
+  "TajikTitle": " Шайхи баҳоӣ",
+  "FullUrl": "/bahaee",
+  "ChildCats": [
+    {
+      "Id": 327,
+      "Title": " Девони ашъор",
+      "FullUrl": "/bahaee/divan-baha"
+    },
+    {
+      "Id": 331,
+      "Title": " Нону ҳалво",
+      "FullUrl": "/bahaee/nan-halva"
+    },
+    {
+      "Id": 332,
+      "Title": " Шеру шукр",
+      "FullUrl": "/bahaee/shir-shekar"
+    },
+    {
+      "Id": 333,
+      "Title": " Нону панир",
+      "FullUrl": "/bahaee/nan-paneer"
+    },
+    {
+      "Id": 2123,
+      "Title": " Мӯшу гурба",
+      "FullUrl": "/bahaee/mg"
+    },
+    {
+      "Id": 2146,
+      "Title": " кашкул",
+      "FullUrl": "/bahaee/kashkool"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,45 @@
+{
+  "Id": 2411,
+  "PoetId": 103,
+  "ParentId": 2410,
+  "TajikTitle": " муфрадот",
+  "FullUrl": "/shahi/divan/molhaghat/mofradat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92137,
+      "Title": " Шумораи 1",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat/sh1"
+    },
+    {
+      "Id": 92138,
+      "Title": " Шумораи 2",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat/sh2"
+    },
+    {
+      "Id": 92139,
+      "Title": " Шумораи 3",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat/sh3"
+    },
+    {
+      "Id": 92140,
+      "Title": " Шумораи 4",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat/sh4"
+    },
+    {
+      "Id": 92141,
+      "Title": " Шумораи 5",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat/sh5"
+    },
+    {
+      "Id": 92142,
+      "Title": " Шумораи 6",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat/sh6"
+    },
+    {
+      "Id": 92143,
+      "Title": " Шумораи 7",
+      "FullUrl": "/shahi/divan/molhaghat/mofradat/sh7"
+    }
+  ]
+}

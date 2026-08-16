@@ -1,0 +1,25 @@
+{
+  "Id": 2844,
+  "PoetId": 158,
+  "ParentId": 2837,
+  "TajikTitle": " изофат",
+  "FullUrl": "/vaez/divan/ezafat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 124603,
+      "Title": " Дар панду мавъиза",
+      "FullUrl": "/vaez/divan/ezafat/sh1"
+    },
+    {
+      "Id": 124604,
+      "Title": " Дар офарини шоҳи сулаймони сафавӣ",
+      "FullUrl": "/vaez/divan/ezafat/sh2"
+    },
+    {
+      "Id": 124605,
+      "Title": " Марсияи шоҳи шуҳадои гавҳари дарёии имомати ҳазрати ҳусайни бен алӣ « ъ »",
+      "FullUrl": "/vaez/divan/ezafat/sh3"
+    }
+  ]
+}

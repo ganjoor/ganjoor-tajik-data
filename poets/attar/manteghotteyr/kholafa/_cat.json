@@ -1,0 +1,30 @@
+{
+  "Id": 159,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Фии фазоъили хулафо",
+  "FullUrl": "/attar/manteghotteyr/kholafa",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11863,
+      "Title": " Фии Фзилаҳи амӣралмуъминӣни Абубакри разии аллоҳи анҳу",
+      "FullUrl": "/attar/manteghotteyr/kholafa/sh1"
+    },
+    {
+      "Id": 11864,
+      "Title": " Фии Фзилаҳи амӣралмуъминӣни умри разии аллоҳи анҳу",
+      "FullUrl": "/attar/manteghotteyr/kholafa/sh2"
+    },
+    {
+      "Id": 11865,
+      "Title": " Фии Фзилаҳи амӣралмуъминӣни Усмони разии аллоҳи анҳу",
+      "FullUrl": "/attar/manteghotteyr/kholafa/sh3"
+    },
+    {
+      "Id": 11866,
+      "Title": " Фии Фзилҳомиролмؤмнини алии разии аллоҳи анҳу",
+      "FullUrl": "/attar/manteghotteyr/kholafa/sh4"
+    }
+  ]
+}

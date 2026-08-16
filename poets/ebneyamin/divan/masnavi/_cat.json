@@ -1,0 +1,60 @@
+{
+  "Id": 2430,
+  "PoetId": 106,
+  "ParentId": 2425,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/ebneyamin/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 93756,
+      "Title": " Шумораи 1 - корнома",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh1"
+    },
+    {
+      "Id": 93757,
+      "Title": " Шумораи 2 - ғазал",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh2"
+    },
+    {
+      "Id": 93758,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh3"
+    },
+    {
+      "Id": 93759,
+      "Title": " Шумораи 4 - чаҳор панди Нӯшервон",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh4"
+    },
+    {
+      "Id": 93760,
+      "Title": " Шумораи 5 - ҳикоят",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh5"
+    },
+    {
+      "Id": 93761,
+      "Title": " Шумораи 6 - фии алтўҳиду алмърФаҳ",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh6"
+    },
+    {
+      "Id": 93762,
+      "Title": " Шумораи 7 - анӯшервону мӯбадон",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh7"
+    },
+    {
+      "Id": 93763,
+      "Title": " Шумораи 8 - дар панду андарз",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh8"
+    },
+    {
+      "Id": 93764,
+      "Title": " Шумораи 9 - маснавии маҷлиси афрӯз",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh9"
+    },
+    {
+      "Id": 93765,
+      "Title": " Шумораи 10 - маснавии дигар",
+      "FullUrl": "/ebneyamin/divan/masnavi/sh10"
+    }
+  ]
+}

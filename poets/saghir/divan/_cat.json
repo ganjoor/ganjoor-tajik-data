@@ -1,0 +1,61 @@
+{
+  "Id": 3075,
+  "PoetId": 182,
+  "ParentId": 3074,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/saghir/divan",
+  "ChildCats": [
+    {
+      "Id": 3076,
+      "Title": " қасоид",
+      "FullUrl": "/saghir/divan/ghaside"
+    },
+    {
+      "Id": 3077,
+      "Title": " таркибот",
+      "FullUrl": "/saghir/divan/tarkib"
+    },
+    {
+      "Id": 3078,
+      "Title": " тарҷеъот",
+      "FullUrl": "/saghir/divan/tarjee"
+    },
+    {
+      "Id": 3079,
+      "Title": " ғазалиёт",
+      "FullUrl": "/saghir/divan/ghazal"
+    },
+    {
+      "Id": 3080,
+      "Title": " маснавӣот",
+      "FullUrl": "/saghir/divan/masnavi"
+    },
+    {
+      "Id": 3081,
+      "Title": " Модаи таърихҳоу қатаъоти муносибатӣ",
+      "FullUrl": "/saghir/divan/tarikh"
+    },
+    {
+      "Id": 3082,
+      "Title": " қатаъот",
+      "FullUrl": "/saghir/divan/ghete"
+    },
+    {
+      "Id": 3083,
+      "Title": " рубоиёт",
+      "FullUrl": "/saghir/divan/robaee"
+    },
+    {
+      "Id": 3084,
+      "Title": " муфрадот",
+      "FullUrl": "/saghir/divan/mofradat"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 136089,
+      "Title": " Баҳри тавили ғдириаҳ",
+      "FullUrl": "/saghir/divan/tavil"
+    }
+  ]
+}

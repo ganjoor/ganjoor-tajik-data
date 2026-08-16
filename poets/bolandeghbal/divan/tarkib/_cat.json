@@ -1,0 +1,50 @@
+{
+  "Id": 2997,
+  "PoetId": 173,
+  "ParentId": 2993,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/bolandeghbal/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131479,
+      "Title": " Шумораи 1",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh1"
+    },
+    {
+      "Id": 131480,
+      "Title": " Шумораи 2",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh2"
+    },
+    {
+      "Id": 131481,
+      "Title": " Шумораи 3",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh3"
+    },
+    {
+      "Id": 131482,
+      "Title": " Шумораи 4 - дроҳўол худ гуяд",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh4"
+    },
+    {
+      "Id": 131483,
+      "Title": " Шумораи 5",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh5"
+    },
+    {
+      "Id": 131484,
+      "Title": " Шумораи 6",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh6"
+    },
+    {
+      "Id": 131485,
+      "Title": " Шумораи 7 - дар васфи ҳоли афросйоби беги Фрошбошии мушири алмалик",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh7"
+    },
+    {
+      "Id": 131486,
+      "Title": " Шумораи 8 - тазмин бо ғазали хоҷаи шамси аддӣни Муҳамади ҳофизи широзӣ ( раҳмаи аллоҳи алайҳ )",
+      "FullUrl": "/bolandeghbal/divan/tarkib/sh8"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Id": 2977,
+  "PoetId": 170,
+  "TajikTitle": " Мирзои ҳабиби хуросонӣ",
+  "FullUrl": "/habib",
+  "ChildCats": [
+    {
+      "Id": 2978,
+      "Title": " Девони ашъор",
+      "FullUrl": "/habib/divan"
+    }
+  ],
+  "Poems": []
+}

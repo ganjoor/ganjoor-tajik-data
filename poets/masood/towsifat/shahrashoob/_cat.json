@@ -1,0 +1,470 @@
+{
+  "Id": 2161,
+  "PoetId": 17,
+  "ParentId": 2160,
+  "TajikTitle": " шаҳрошӯб",
+  "FullUrl": "/masood/towsifat/shahrashoob",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 81457,
+      "Title": " Шумораи 1 - ёри анбари фурушро гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh1"
+    },
+    {
+      "Id": 81458,
+      "Title": " Шумораи 2 - ёри тарсои бачаро ме гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh2"
+    },
+    {
+      "Id": 81459,
+      "Title": " Шумораи 3 - сифати ёр рнгриз кунад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh3"
+    },
+    {
+      "Id": 81460,
+      "Title": " Шумораи 4 - сифати дилбар раққос кунад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh4"
+    },
+    {
+      "Id": 81461,
+      "Title": " Шумораи 5 - дар ҳақи ёр миҳмон гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh5"
+    },
+    {
+      "Id": 81462,
+      "Title": " Шумораи 6 - дар ҳақи дилбар софӣ гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh6"
+    },
+    {
+      "Id": 81463,
+      "Title": " Шумораи 7 - сифати дилбари Фсод буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh7"
+    },
+    {
+      "Id": 81464,
+      "Title": " Шумораи 8 - сифати ёри ҷаъди зулф буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh8"
+    },
+    {
+      "Id": 81465,
+      "Title": " Шумораи 9 - сифати дилбар хбоз кунад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh9"
+    },
+    {
+      "Id": 81466,
+      "Title": " Шумораи 10 - сифати ёри пой кӯб кунад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh10"
+    },
+    {
+      "Id": 81467,
+      "Title": " Шумораи 11 - дар ҳақи дилбар нобӣно гуфт",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh11"
+    },
+    {
+      "Id": 81468,
+      "Title": " Шумораи 12 - сифати дилбар киштӣ гираст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh12"
+    },
+    {
+      "Id": 81469,
+      "Title": " Шумораи 13 - дар ҳақи ёр чоҳкн гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh13"
+    },
+    {
+      "Id": 81470,
+      "Title": " Шумораи 14 - дар ҳақи дилбар хбоз бигуфт",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh14"
+    },
+    {
+      "Id": 81471,
+      "Title": " Шумораи 15 - сифати ёр гунг ме гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh15"
+    },
+    {
+      "Id": 81472,
+      "Title": " Шумораи 16 - сифати ёри хуш овоз кунад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh16"
+    },
+    {
+      "Id": 81473,
+      "Title": " Шумораи 17 - дар ҳақи ёр раг зада гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh17"
+    },
+    {
+      "Id": 81474,
+      "Title": " Шумораи 18 - дар ҳақи дилбар наҳвӣ гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh18"
+    },
+    {
+      "Id": 81475,
+      "Title": " Шумораи 19 - дар ҳақи дилбар шоир гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh19"
+    },
+    {
+      "Id": 81476,
+      "Title": " Шумораи 20 - сифати дилбар соқӣ бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh20"
+    },
+    {
+      "Id": 81477,
+      "Title": " Шумораи 21 - сифати ёр бо хат ва хол аст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh21"
+    },
+    {
+      "Id": 81478,
+      "Title": " Шумораи 22 - сифати ёр лашкарӣ гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh22"
+    },
+    {
+      "Id": 81479,
+      "Title": " Шумораи 23 - сифати дилбари сӯфии мазҳаб",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh23"
+    },
+    {
+      "Id": 81480,
+      "Title": " Шумораи 24 - дар ҳақи дилбар нўхт гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh24"
+    },
+    {
+      "Id": 81481,
+      "Title": " Шумораи 25 - сифати ёр барзигар гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh25"
+    },
+    {
+      "Id": 81482,
+      "Title": " Шумораи 26 - сифати дилбари фирӯзаи фуруш",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh26"
+    },
+    {
+      "Id": 81483,
+      "Title": " Шумораи 27 - сифати дилбар заргар бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh27"
+    },
+    {
+      "Id": 81484,
+      "Title": " Шумораи 28 - сифати ёр нилгар гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh28"
+    },
+    {
+      "Id": 81485,
+      "Title": " Шумораи 29 - сифати дилбари фақиҳ буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh29"
+    },
+    {
+      "Id": 81486,
+      "Title": " Шумораи 30 - сифати ёр ҳандасӣ гуфт",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh30"
+    },
+    {
+      "Id": 81487,
+      "Title": " Шумораи 31 - дар ҳақи дилбар муаззин гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh31"
+    },
+    {
+      "Id": 81488,
+      "Title": " Шумораи 32 - сифати ёри хати бароварда",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh32"
+    },
+    {
+      "Id": 81489,
+      "Title": " Шумораи 33 - васфи дилдору дарди дида ӯ",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh33"
+    },
+    {
+      "Id": 81490,
+      "Title": " Шумораи 34 - ишқи ҳам кимиёгарӣ донад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh34"
+    },
+    {
+      "Id": 81491,
+      "Title": " Шумораи 35 - соябон карда дилбар аз пайкар",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh35"
+    },
+    {
+      "Id": 81492,
+      "Title": " Шумораи 36 - сифоти дилбар заррин камараст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh36"
+    },
+    {
+      "Id": 81493,
+      "Title": " Шумораи 37 - сифати дилбари дабистонӣ",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh37"
+    },
+    {
+      "Id": 81494,
+      "Title": " Шумораи 38 - сифати дилбари сайёд буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh38"
+    },
+    {
+      "Id": 81495,
+      "Title": " Шумораи 39 - сифати дилбар воъиз бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh39"
+    },
+    {
+      "Id": 81496,
+      "Title": " Шумораи 40 - дар ҳақи ҳоким шаҳрӣ бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh40"
+    },
+    {
+      "Id": 81497,
+      "Title": " Шумораи 41 - сифати ёр кабутарбоз аст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh41"
+    },
+    {
+      "Id": 81498,
+      "Title": " Шумораи 42 - сифати дилбар ное гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh42"
+    },
+    {
+      "Id": 81499,
+      "Title": " Шумораи 43 - сифати дилбар маъбар гуфт",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh43"
+    },
+    {
+      "Id": 81500,
+      "Title": " Шумораи 44 - сифати ёр дурудгар гуфта аст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh44"
+    },
+    {
+      "Id": 81501,
+      "Title": " Шумораи 45 - сифати дилбари чавгон боз аст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh45"
+    },
+    {
+      "Id": 81502,
+      "Title": " Шумораи 46 - сбли чашми хешро гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh46"
+    },
+    {
+      "Id": 81503,
+      "Title": " Шумораи 47 - дар ҳақи дилбар аҳвал гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh47"
+    },
+    {
+      "Id": 81504,
+      "Title": " Шумораи 48 - сифати ёр фалсафӣ гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh48"
+    },
+    {
+      "Id": 81505,
+      "Title": " Шумораи 49 - сифати дилбар тбол кунад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh49"
+    },
+    {
+      "Id": 81506,
+      "Title": " Шумораи 50 - дар ҳақи дилбари наққош буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh50"
+    },
+    {
+      "Id": 81507,
+      "Title": " Шумораи 51 - сифати ёр боғбон бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh51"
+    },
+    {
+      "Id": 81508,
+      "Title": " Шумораи 52 - сифати ёр лашкарӣ гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh52"
+    },
+    {
+      "Id": 81509,
+      "Title": " Шумораи 53 - сифати ёри хол дар чашм аст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh53"
+    },
+    {
+      "Id": 81510,
+      "Title": " Шумораи 54 - сифати дилбар хушру гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh54"
+    },
+    {
+      "Id": 81511,
+      "Title": " Шумораи 55 - сифати дилбари сайёд буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh55"
+    },
+    {
+      "Id": 81512,
+      "Title": " Шумораи 56 - гуфта дар ҳақи ёри бозаргон",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh56"
+    },
+    {
+      "Id": 81513,
+      "Title": " Шумораи 57 - сифати ёр заргараст ин шеър",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh57"
+    },
+    {
+      "Id": 81514,
+      "Title": " Шумораи 58 - сифати дилбар дебо бофаст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh58"
+    },
+    {
+      "Id": 81515,
+      "Title": " Шумораи 59 - сифати ёр ба ҳаҷи рафта буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh59"
+    },
+    {
+      "Id": 81516,
+      "Title": " Шумораи 60 - сифати ёри рӯзаи дор буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh60"
+    },
+    {
+      "Id": 81517,
+      "Title": " Шумораи 61 - дар ҳақи дилбар котиб гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh61"
+    },
+    {
+      "Id": 81518,
+      "Title": " Шумораи 62 - сифати ёр арақ карда буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh62"
+    },
+    {
+      "Id": 81519,
+      "Title": " Шумораи 63 - сифати ёри ғайри мусаллами хеш",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh63"
+    },
+    {
+      "Id": 81520,
+      "Title": " Шумораи 64 - сифати дилбар нўхт бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh64"
+    },
+    {
+      "Id": 81521,
+      "Title": " Шумораи 65 - сифати ёр раг зада гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh65"
+    },
+    {
+      "Id": 81522,
+      "Title": " Шумораи 66 - сифати ёри ақиқин дандон",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh66"
+    },
+    {
+      "Id": 81523,
+      "Title": " Шумораи 67 - сифати ёр тиргар бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh67"
+    },
+    {
+      "Id": 81524,
+      "Title": " Шумораи 68 - сифати дилбар саққо бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh68"
+    },
+    {
+      "Id": 81525,
+      "Title": " Шумораи 69 - сифати дилбар чангӣ гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh69"
+    },
+    {
+      "Id": 81526,
+      "Title": " Шумораи 70 - сифати дилбар оҳангар гуфт",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh70"
+    },
+    {
+      "Id": 81527,
+      "Title": " Шумораи 71 - дар ҳақи ёр мусофир гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh71"
+    },
+    {
+      "Id": 81528,
+      "Title": " Шумораи 72 - дили дилдор чу миғнотис аст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh72"
+    },
+    {
+      "Id": 81529,
+      "Title": " Шумораи 73 - сифати дилбар қозӣ бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh73"
+    },
+    {
+      "Id": 81530,
+      "Title": " Шумораи 74 - сифати ёр ҳандасӣ гуяд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh74"
+    },
+    {
+      "Id": 81531,
+      "Title": " Шумораи 75 - вела",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh75"
+    },
+    {
+      "Id": 81532,
+      "Title": " Шумораи 76 - сифати ёр қаландар бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh76"
+    },
+    {
+      "Id": 81533,
+      "Title": " Шумораи 77 - сифати дилбари хрбндаҳ буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh77"
+    },
+    {
+      "Id": 81534,
+      "Title": " Шумораи 78 - сифати дилбар гирён гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh78"
+    },
+    {
+      "Id": 81535,
+      "Title": " Шумораи 79 - сифати дилбар ҳоҷиб гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh79"
+    },
+    {
+      "Id": 81536,
+      "Title": " Шумораи 80 - сифати ёри зоҳиди обид",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh80"
+    },
+    {
+      "Id": 81537,
+      "Title": " Шумораи 81 - сифати дилбари қассоб буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh81"
+    },
+    {
+      "Id": 81538,
+      "Title": " Шумораи 82 - сифати дилбари аттор буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh82"
+    },
+    {
+      "Id": 81539,
+      "Title": " Шумораи 83 - сифати ёр боғбон гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh83"
+    },
+    {
+      "Id": 81540,
+      "Title": " Шумораи 84 - сифати ёр ошногар гуфт",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh84"
+    },
+    {
+      "Id": 81541,
+      "Title": " Шумораи 85 - сифати ёр барбатӣ гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh85"
+    },
+    {
+      "Id": 81542,
+      "Title": " Шумораи 86 - сифати ёри теғ зан гуфта",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh86"
+    },
+    {
+      "Id": 81543,
+      "Title": " Шумораи 87 - сифати дилбари табиб буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh87"
+    },
+    {
+      "Id": 81544,
+      "Title": " Шумораи 88 - сифати дилбар мунаҷҷим шуд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh88"
+    },
+    {
+      "Id": 81545,
+      "Title": " Шумораи 89 - сифати ёри фолгир буд",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh89"
+    },
+    {
+      "Id": 81546,
+      "Title": " Шумораи 90 - сифати дилбар дибобоФ аст",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh90"
+    },
+    {
+      "Id": 81547,
+      "Title": " Шумораи 91 - сифати дилбар тоҷир бошад",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh91"
+    },
+    {
+      "Id": 81548,
+      "Title": " Шумораи 92 - шукри шоҳӣ",
+      "FullUrl": "/masood/towsifat/shahrashoob/sh92"
+    }
+  ]
+}

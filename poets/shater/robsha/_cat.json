@@ -1,0 +1,90 @@
+{
+  "Id": 1824,
+  "PoetId": 55,
+  "ParentId": 1821,
+  "TajikTitle": " Дубайтӣ ҳо",
+  "FullUrl": "/shater/robsha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 50764,
+      "Title": " шаб",
+      "FullUrl": "/shater/robsha/sh1"
+    },
+    {
+      "Id": 50765,
+      "Title": " Фоли қаҳва",
+      "FullUrl": "/shater/robsha/sh2"
+    },
+    {
+      "Id": 50766,
+      "Title": " нола",
+      "FullUrl": "/shater/robsha/sh3"
+    },
+    {
+      "Id": 50767,
+      "Title": " ситамгар",
+      "FullUrl": "/shater/robsha/sh4"
+    },
+    {
+      "Id": 50768,
+      "Title": " Хӯни Сиёвуш",
+      "FullUrl": "/shater/robsha/sh5"
+    },
+    {
+      "Id": 50769,
+      "Title": " наққош",
+      "FullUrl": "/shater/robsha/sh6"
+    },
+    {
+      "Id": 50770,
+      "Title": " барзах",
+      "FullUrl": "/shater/robsha/sh7"
+    },
+    {
+      "Id": 50771,
+      "Title": " Дӯди сияҳ",
+      "FullUrl": "/shater/robsha/sh8"
+    },
+    {
+      "Id": 50772,
+      "Title": " гуҳар",
+      "FullUrl": "/shater/robsha/sh9"
+    },
+    {
+      "Id": 50773,
+      "Title": " бадар",
+      "FullUrl": "/shater/robsha/sh10"
+    },
+    {
+      "Id": 50774,
+      "Title": " оҳӯ",
+      "FullUrl": "/shater/robsha/sh11"
+    },
+    {
+      "Id": 50775,
+      "Title": " Мокӯ",
+      "FullUrl": "/shater/robsha/sh12"
+    },
+    {
+      "Id": 50776,
+      "Title": " Оқибат ба хайр",
+      "FullUrl": "/shater/robsha/sh13"
+    },
+    {
+      "Id": 50777,
+      "Title": " ашк",
+      "FullUrl": "/shater/robsha/sh14"
+    },
+    {
+      "Id": 50778,
+      "Title": " Сипедаи дам",
+      "FullUrl": "/shater/robsha/sh15"
+    },
+    {
+      "Id": 50779,
+      "Title": " Чашм тар",
+      "FullUrl": "/shater/robsha/sh16"
+    }
+  ]
+}

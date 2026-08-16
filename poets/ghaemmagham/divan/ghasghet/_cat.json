@@ -1,0 +1,240 @@
+{
+  "Id": 2363,
+  "PoetId": 98,
+  "ParentId": 2362,
+  "TajikTitle": " Қасоиду қатаъот",
+  "FullUrl": "/ghaemmagham/divan/ghasghet",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89768,
+      "Title": " Шумораи 1 - қасида Эйаст дар табрики вуруд вале аҳд аз тҳрон ба табриз",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh1"
+    },
+    {
+      "Id": 89769,
+      "Title": " Шумораи 2 - дар мадҳу андарз вале аҳд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh2"
+    },
+    {
+      "Id": 89770,
+      "Title": " Шумораи 3 - дар ҳаҷву накӯҳиши осифи аддавлау соири сардорони қушӯни пас аз шикасту фирор аз ҷанги рӯс",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh3"
+    },
+    {
+      "Id": 89771,
+      "Title": " Шумораи 4 - хитоб ба нойиби ассалтана",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh4"
+    },
+    {
+      "Id": 89772,
+      "Title": " Шумораи 5 - ҷавоби қитъаи наввоби Абдуллоҳи мирзои доро ки аз ҷониби нойиби ассалтанаи навишта",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh5"
+    },
+    {
+      "Id": 89773,
+      "Title": " Шумораи 6 - қасидааст дар фатҳи қалъаи хбўшони машҳур ба Қӯчон",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh6"
+    },
+    {
+      "Id": 89774,
+      "Title": " Шумораи 7 - хитоб ба вале аҳд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh7"
+    },
+    {
+      "Id": 89775,
+      "Title": " Шумораи 8 - дар таҳнияти яке аз футуҳот вале аҳд дар ҷанги рӯс",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh8"
+    },
+    {
+      "Id": 89776,
+      "Title": " Шумораи 9 - дар накӯҳиши ҳоҷии мирзои оқосӣ",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh9"
+    },
+    {
+      "Id": 89777,
+      "Title": " Шумораи 10 - андарз ба дӯстии мазоҳим",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh10"
+    },
+    {
+      "Id": 89778,
+      "Title": " Шумораи 11 - қитъа Эйаст ки қоими мақом аз ҷониб мирзозраҳ гуфта",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh11"
+    },
+    {
+      "Id": 89779,
+      "Title": " Шумораи 12 - дар васфи фарвардину ситоиш вале аҳд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh12"
+    },
+    {
+      "Id": 89780,
+      "Title": " Шумораи 13 - дар шиква аз волии Ироқ",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh13"
+    },
+    {
+      "Id": 89781,
+      "Title": " Шумораи 14 - дар ҳаҷви ҳоҷии ҳайдари алии хони широзии сандӯқи дору меҳрдор вале аҳди аббоси мирзо",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh14"
+    },
+    {
+      "Id": 89782,
+      "Title": " Шумораи 15 - аизоқтъаҳ Эйаст дар накӯҳишу шикоят аз ҳамӯ",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh15"
+    },
+    {
+      "Id": 89783,
+      "Title": " Шумораи 16 - қоими мақом аз қавли мирзо шаҳдӣ гуфта",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh16"
+    },
+    {
+      "Id": 89784,
+      "Title": " Шумораи 17 - дар накӯҳиши осифи аддавлау сардорони фирорӣ аз ҷанги Рӯсия",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh17"
+    },
+    {
+      "Id": 89785,
+      "Title": " Шумораи 18 - ин қасидаро қоими мақом дар шикасти Эрону истилои рӯс аз рӯй дил танагӣ гуфта аст",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh18"
+    },
+    {
+      "Id": 89786,
+      "Title": " Шумораи 19 - қитъа",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh19"
+    },
+    {
+      "Id": 89787,
+      "Title": " Шумораи 20 - қитъаи тақозоеи барра",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh20"
+    },
+    {
+      "Id": 89788,
+      "Title": " Шумораи 21 - ҷавоби қоими мақом аз қитъаи тқозоӣии барра",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh21"
+    },
+    {
+      "Id": 89789,
+      "Title": " Шумораи 22 - дар шикасти чӯпони аўғлӣу пирӯзӣ вале аҳд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh22"
+    },
+    {
+      "Id": 89790,
+      "Title": " Шумораи 23 - дар шикоят аз ҳокими Ироқ",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh23"
+    },
+    {
+      "Id": 89791,
+      "Title": " Шумораи 24 - нома манзумӣаст ки ба шоҳзодаи хонуми аёли худ  набишта",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh24"
+    },
+    {
+      "Id": 89792,
+      "Title": " Шумораи 25 - ба расми мутояба дар боби фаромарзи хизмати гузор вале аҳд фармоед",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh25"
+    },
+    {
+      "Id": 89793,
+      "Title": " Шумораи 26 - дар мавъиза ба нойиби ассалтанау но ба сомонии авзоъи Озарбойҷон",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh26"
+    },
+    {
+      "Id": 89794,
+      "Title": " Шумораи 27 - дар шикоят аз уммол табриз гуяд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh27"
+    },
+    {
+      "Id": 89795,
+      "Title": " Шумораи 28 - қитъа Эйаст ки аз қавли Абдурразоқи бики днблӣ ба яке аз уммоли  набишта",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh28"
+    },
+    {
+      "Id": 89796,
+      "Title": " Шумораи 29 - қасидаи шаквоиия аз фитнаи ҷўӣии абнои замон ва аз бахти бади худ",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh29"
+    },
+    {
+      "Id": 89797,
+      "Title": " Шумораи 30 - қоими мақоми ин қасидаро аз қавли пошохони Еревании фармӯда",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh30"
+    },
+    {
+      "Id": 89798,
+      "Title": " Шумораи 31 - қитъа Эйаст ҳангоми табъид дар хуросон",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh31"
+    },
+    {
+      "Id": 89799,
+      "Title": " Шумораи 32 - нома манзумӣаст ба яке аз уммол",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh32"
+    },
+    {
+      "Id": 89800,
+      "Title": " Шумораи 33 - дар мадҳи зилли алслтони алӣ шоҳ фармоед",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh33"
+    },
+    {
+      "Id": 89801,
+      "Title": " Шумораи 34 - дар ташвиқ вале аҳд барои рондани сипоҳи рӯс аз Эрон",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh34"
+    },
+    {
+      "Id": 89802,
+      "Title": " Шумораи 35 - қасида Эйаст дар шикоят аз ҳам ватанони нодон",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh35"
+    },
+    {
+      "Id": 89803,
+      "Title": " Шумораи 36 - қасида Эйаст дар накӯҳиши яке аз бузургон",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh36"
+    },
+    {
+      "Id": 89804,
+      "Title": " Шумораи 37 - дар замони маъзулӣ дар шикоят аз рӯзгори сурӯда",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh37"
+    },
+    {
+      "Id": 89805,
+      "Title": " Шумораи 38 - дар накӯҳиши шоирии бадеъ тахаллус гуяд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh38"
+    },
+    {
+      "Id": 89806,
+      "Title": " Шумораи 39 - қитъа",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh39"
+    },
+    {
+      "Id": 89807,
+      "Title": " Шумораи 40 - ин навъи шеърро мзмн қабеҳ гӯйанду ҷуз дар ҳазл наёяд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh40"
+    },
+    {
+      "Id": 89808,
+      "Title": " Шумораи 41 - қитъаи ист дар мавриди мураббои себ",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh41"
+    },
+    {
+      "Id": 89809,
+      "Title": " Шумораи 42 - дар соли шикасти чӯпон аўғлӣ гуфта ва бар рӯй тӯбҳоӣ ки аз лашкар усмонӣ гирифтанд ҳак карданд",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh42"
+    },
+    {
+      "Id": 89810,
+      "Title": " Шумораи 43",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh43"
+    },
+    {
+      "Id": 89811,
+      "Title": " Шумораи 44 - дар мадҳи мирзои ҳусайни валади мирзои Муҳамади алӣ Ашкбӯс гуфта",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh44"
+    },
+    {
+      "Id": 89812,
+      "Title": " Шумораи 45 - аз номаи қоими мақом ба фарзандаши Муҳамад",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh45"
+    },
+    {
+      "Id": 125614,
+      "Title": " Шумораи 46 - дубайтӣ",
+      "FullUrl": "/ghaemmagham/divan/ghasghet/sh46"
+    }
+  ]
+}

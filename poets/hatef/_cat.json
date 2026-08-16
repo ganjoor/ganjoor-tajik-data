@@ -1,0 +1,14 @@
+{
+  "Id": 294,
+  "PoetId": 25,
+  "TajikTitle": " Ҳотифи исфаҳонӣ",
+  "FullUrl": "/hatef",
+  "ChildCats": [
+    {
+      "Id": 295,
+      "Title": " Девони ашъор",
+      "FullUrl": "/hatef/divan-hatef"
+    }
+  ],
+  "Poems": []
+}

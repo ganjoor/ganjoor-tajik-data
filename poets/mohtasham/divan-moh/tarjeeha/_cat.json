@@ -1,0 +1,55 @@
+{
+  "Id": 319,
+  "PoetId": 29,
+  "ParentId": 318,
+  "TajikTitle": " Таркиби бандҳо",
+  "FullUrl": "/mohtasham/divan-moh/tarjeeha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 21679,
+      "Title": " Шумораи 1 : бози ин чаҳ шӯришаст ки дар халқ олам аст",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh1"
+    },
+    {
+      "Id": 21680,
+      "Title": " Шумораи 2 - дувоздаҳ банд дар марсияи шоҳаншоҳи мғФўри шоҳи Таҳмосби сафавии анороллаҳи барраона",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh2"
+    },
+    {
+      "Id": 21681,
+      "Title": " Шумораи 3 - ман натоиҷи афкораи фии марсияи ахиаҳи алсоҳби алаҷали алокроми хоҷаи абдулғанӣ",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh3"
+    },
+    {
+      "Id": 21682,
+      "Title": " Шумораи 4 - таркиби банд дар рсоء",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh4"
+    },
+    {
+      "Id": 21683,
+      "Title": " Шумораи 5 - вела фии марсияи эмоми ҳусайни бен алии алайҳи алтҳиаҳи волсноء",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh5"
+    },
+    {
+      "Id": 21684,
+      "Title": " Шумораи 6 - дар манқибати амӣралмуъминӣни алии бен абитолб ( ъ )",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh6"
+    },
+    {
+      "Id": 21685,
+      "Title": " Шумораи 7 - таркиби банд дар мадҳи эмоми сомини зомини алии бен Мӯсои алрзои алайҳи алтҳиаҳи волсноء",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh7"
+    },
+    {
+      "Id": 21686,
+      "Title": " Шумораи 8 - ин марсияро ҷиҳати аФсҳи албғоءи Сайиди ҳусайн равза хон гуфта",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh8"
+    },
+    {
+      "Id": 21687,
+      "Title": " Шумораи 9 - фии марсияи Муҳамади қулии мирзои ғФроллаҳи зунуба",
+      "FullUrl": "/mohtasham/divan-moh/tarjeeha/sh9"
+    }
+  ]
+}

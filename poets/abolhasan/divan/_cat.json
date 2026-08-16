@@ -1,0 +1,45 @@
+{
+  "Id": 2473,
+  "PoetId": 114,
+  "ParentId": 2472,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/abolhasan/divan",
+  "ChildCats": [
+    {
+      "Id": 2474,
+      "Title": " қасоид",
+      "FullUrl": "/abolhasan/divan/ghaside"
+    },
+    {
+      "Id": 2475,
+      "Title": " ғазалиёт",
+      "FullUrl": "/abolhasan/divan/ghazal"
+    },
+    {
+      "Id": 2476,
+      "Title": " қатаъот",
+      "FullUrl": "/abolhasan/divan/ghete"
+    },
+    {
+      "Id": 2477,
+      "Title": " Ғазалиёти нотамом",
+      "FullUrl": "/abolhasan/divan/natamam"
+    },
+    {
+      "Id": 2478,
+      "Title": " рубоиёт",
+      "FullUrl": "/abolhasan/divan/robaee"
+    },
+    {
+      "Id": 2479,
+      "Title": " муфрадот",
+      "FullUrl": "/abolhasan/divan/mofradat"
+    },
+    {
+      "Id": 2480,
+      "Title": " маснавӣот",
+      "FullUrl": "/abolhasan/divan/masnavi"
+    }
+  ],
+  "Poems": []
+}

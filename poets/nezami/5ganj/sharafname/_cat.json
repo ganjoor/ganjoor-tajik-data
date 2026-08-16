@@ -1,0 +1,325 @@
+{
+  "Id": 115,
+  "PoetId": 6,
+  "ParentId": 111,
+  "TajikTitle": " Аскндрномаҳ - бахши аввал : шарафи нома",
+  "FullUrl": "/nezami/5ganj/sharafname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 9150,
+      "Title": " Бахши 1 - ба номи эзади бахшоянда",
+      "FullUrl": "/nezami/5ganj/sharafname/sh1"
+    },
+    {
+      "Id": 9151,
+      "Title": " Бахши 2 - муноҷот ба даргоҳи бории ъзи шаъна",
+      "FullUrl": "/nezami/5ganj/sharafname/sh2"
+    },
+    {
+      "Id": 9152,
+      "Title": " Бахши 3 - дар наъти хоҷаи коинот",
+      "FullUrl": "/nezami/5ganj/sharafname/sh3"
+    },
+    {
+      "Id": 9153,
+      "Title": " Бахши 4 - дар миъроҷи пайғамбари акрам",
+      "FullUrl": "/nezami/5ganj/sharafname/sh4"
+    },
+    {
+      "Id": 9154,
+      "Title": " Бахши 5 - дар собиқаи назми шарафнома",
+      "FullUrl": "/nezami/5ganj/sharafname/sh5"
+    },
+    {
+      "Id": 9155,
+      "Title": " Бахши 6 - дар ҳасби ҳолу анҷоми рӯзгор",
+      "FullUrl": "/nezami/5ganj/sharafname/sh6"
+    },
+    {
+      "Id": 9156,
+      "Title": " Бахши 7 - дар шарафи ин нома бар дигари нома ҳо",
+      "FullUrl": "/nezami/5ganj/sharafname/sh7"
+    },
+    {
+      "Id": 9157,
+      "Title": " Бахши 8 - таълими Хизр дар гуфтани достон",
+      "FullUrl": "/nezami/5ganj/sharafname/sh8"
+    },
+    {
+      "Id": 9158,
+      "Title": " Бахши 9 - ситоиши атобики аъзами нсрҳолдини абўбкрбни Муҳамад",
+      "FullUrl": "/nezami/5ganj/sharafname/sh9"
+    },
+    {
+      "Id": 9159,
+      "Title": " Бахши 10 - фурӯи гуфтани достон ба тариқи эҷоз",
+      "FullUrl": "/nezami/5ganj/sharafname/sh10"
+    },
+    {
+      "Id": 9160,
+      "Title": " Бахши 11 - рағбати Низомӣ ба назми шарафи нома",
+      "FullUrl": "/nezami/5ganj/sharafname/sh11"
+    },
+    {
+      "Id": 9161,
+      "Title": " Бахши 12 - оғози достону насаби Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh12"
+    },
+    {
+      "Id": 9162,
+      "Title": " Бахши 13 - дониши омухтани Искандар аз нқўмоҷси ҳакими падари Арастӯ",
+      "FullUrl": "/nezami/5ganj/sharafname/sh13"
+    },
+    {
+      "Id": 9163,
+      "Title": " Бахши 14 - подшоҳии Искандар ба ҷои падар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh14"
+    },
+    {
+      "Id": 9164,
+      "Title": " Бахши 15 - тазаллуми Мисрён аз зангёни пеши Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh15"
+    },
+    {
+      "Id": 9165,
+      "Title": " Бахши 16 - пайкори Искандар бо лашгари Зангбор",
+      "FullUrl": "/nezami/5ganj/sharafname/sh16"
+    },
+    {
+      "Id": 9166,
+      "Title": " Бахши 17 - бози гаштани Искандар аз ҷанги занг бо фирӯзӣ",
+      "FullUrl": "/nezami/5ganj/sharafname/sh17"
+    },
+    {
+      "Id": 9167,
+      "Title": " Бахши 18 - сголши намӯдани Искандар бар ҷанги доро",
+      "FullUrl": "/nezami/5ganj/sharafname/sh18"
+    },
+    {
+      "Id": 9168,
+      "Title": " Бахши 19 - ойӣнаи сохтани Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh19"
+    },
+    {
+      "Id": 9169,
+      "Title": " Бахши 20 - хароҷ хостани доро аз Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh20"
+    },
+    {
+      "Id": 9170,
+      "Title": " Бахши 21 - шитофтани Искандар ба ҷанги доро",
+      "FullUrl": "/nezami/5ganj/sharafname/sh21"
+    },
+    {
+      "Id": 9171,
+      "Title": " Бахши 22 - рой задани доро бо бузургони Эрон",
+      "FullUrl": "/nezami/5ganj/sharafname/sh22"
+    },
+    {
+      "Id": 9172,
+      "Title": " Бахши 23 - номаи доро ба Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh23"
+    },
+    {
+      "Id": 9173,
+      "Title": " Бахши 24 - посухи номаи доро аз ҷониби Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh24"
+    },
+    {
+      "Id": 9174,
+      "Title": " Бахши 25 - ҷанги доро бо Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh25"
+    },
+    {
+      "Id": 9175,
+      "Title": " Бахши 26 - куштани сарҳангони доро ро",
+      "FullUrl": "/nezami/5ganj/sharafname/sh26"
+    },
+    {
+      "Id": 9176,
+      "Title": " Бахши 27 - нишастани Искандар бар ҷои доро",
+      "FullUrl": "/nezami/5ganj/sharafname/sh27"
+    },
+    {
+      "Id": 9177,
+      "Title": " Бахши 28 - вайрон кардани Искандари оташкадаҳои Эрони замин ро",
+      "FullUrl": "/nezami/5ganj/sharafname/sh28"
+    },
+    {
+      "Id": 9178,
+      "Title": " Бахши 29 - хостории Искандари равшанак ро",
+      "FullUrl": "/nezami/5ganj/sharafname/sh29"
+    },
+    {
+      "Id": 9179,
+      "Title": " Бахши 30 - ба подшоҳии нишастани Искандар дар истахр",
+      "FullUrl": "/nezami/5ganj/sharafname/sh30"
+    },
+    {
+      "Id": 9180,
+      "Title": " Бахши 31 - фиристодани Искандари равшанакро ба рӯм",
+      "FullUrl": "/nezami/5ganj/sharafname/sh31"
+    },
+    {
+      "Id": 9181,
+      "Title": " Бахши 32 - рафтани Искандар ба ҷониби мағрибу зиёрати каъба",
+      "FullUrl": "/nezami/5ganj/sharafname/sh32"
+    },
+    {
+      "Id": 9182,
+      "Title": " Бахши 33 - достони нӯшобаи подшоҳи брдъ",
+      "FullUrl": "/nezami/5ganj/sharafname/sh33"
+    },
+    {
+      "Id": 9183,
+      "Title": " Бахши 34 - базми Искандар бо нӯшоба",
+      "FullUrl": "/nezami/5ganj/sharafname/sh34"
+    },
+    {
+      "Id": 9184,
+      "Title": " Бахши 35 - рафтани Искандар ба кӯҳи Албурз",
+      "FullUrl": "/nezami/5ganj/sharafname/sh35"
+    },
+    {
+      "Id": 9185,
+      "Title": " Бахши 36 - гушӯдани Искандари дизи дарбандро ба дуои зоҳид",
+      "FullUrl": "/nezami/5ganj/sharafname/sh36"
+    },
+    {
+      "Id": 9186,
+      "Title": " Бахши 37 - рафтани Искандар ба дизи сарир",
+      "FullUrl": "/nezami/5ganj/sharafname/sh37"
+    },
+    {
+      "Id": 9187,
+      "Title": " Бахши 38 - рафтани Искандар ба ғори Кайхусрав",
+      "FullUrl": "/nezami/5ganj/sharafname/sh38"
+    },
+    {
+      "Id": 9188,
+      "Title": " Бахши 39 - рафтани Искандар ба райу хуросон",
+      "FullUrl": "/nezami/5ganj/sharafname/sh39"
+    },
+    {
+      "Id": 9189,
+      "Title": " Бахши 40 - рафтани Искандар ба Ҳиндӯстон",
+      "FullUrl": "/nezami/5ganj/sharafname/sh40"
+    },
+    {
+      "Id": 9190,
+      "Title": " Бахши 41 - расӣдани номаи Искандар ба кед ҳиндӯ",
+      "FullUrl": "/nezami/5ganj/sharafname/sh41"
+    },
+    {
+      "Id": 9191,
+      "Title": " Бахши 42 - рафтани Искандар аз Ҳиндӯстон ба чин",
+      "FullUrl": "/nezami/5ganj/sharafname/sh42"
+    },
+    {
+      "Id": 9192,
+      "Title": " Бахши 43 - сголши хоқон дар посухи Искандар",
+      "FullUrl": "/nezami/5ganj/sharafname/sh43"
+    },
+    {
+      "Id": 9193,
+      "Title": " Бахши 44 - мунозираи наққошони рӯмӣу чинӣ",
+      "FullUrl": "/nezami/5ganj/sharafname/sh44"
+    },
+    {
+      "Id": 9194,
+      "Title": " Бахши 45 - меҳмонӣ кардани хоқони чини Искандар ро",
+      "FullUrl": "/nezami/5ganj/sharafname/sh45"
+    },
+    {
+      "Id": 9195,
+      "Title": " Бахши 46 - бозгаштани Искандар аз чин",
+      "FullUrl": "/nezami/5ganj/sharafname/sh46"
+    },
+    {
+      "Id": 9196,
+      "Title": " Бахши 47 - расӣдани Искандар ба дашти қФчоқ",
+      "FullUrl": "/nezami/5ganj/sharafname/sh47"
+    },
+    {
+      "Id": 9197,
+      "Title": " Бахши 48 - расӣдани Искандар ба кишвари рӯс",
+      "FullUrl": "/nezami/5ganj/sharafname/sh48"
+    },
+    {
+      "Id": 9198,
+      "Title": " Бахши 49 - ҷанги аввали Искандар бо рӯсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh49"
+    },
+    {
+      "Id": 9199,
+      "Title": " Бахши 50 - ҷанги дувуми Искандар бо рӯсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh50"
+    },
+    {
+      "Id": 9200,
+      "Title": " Бахши 51 - ҷанги сеюм Искандар бо рӯсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh51"
+    },
+    {
+      "Id": 9201,
+      "Title": " Бахши 52 - ҷанги чаҳоруми Искандар бо рӯсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh52"
+    },
+    {
+      "Id": 9202,
+      "Title": " Бахши 53 - ҷанги панҷуми Искандари борўсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh53"
+    },
+    {
+      "Id": 9203,
+      "Title": " Бахши 54 - ҷанги шашуми Искандар бо рӯсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh54"
+    },
+    {
+      "Id": 9204,
+      "Title": " Бахши 55 - ҷанги ҳафтуми Искандар бо рӯсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh55"
+    },
+    {
+      "Id": 9205,
+      "Title": " Бахши 56 - пирӯзӣ ёфтан Искандар бар рӯсён",
+      "FullUrl": "/nezami/5ganj/sharafname/sh56"
+    },
+    {
+      "Id": 9206,
+      "Title": " Бахши 57 - раҳоӣ ёфтан нӯшоба",
+      "FullUrl": "/nezami/5ganj/sharafname/sh57"
+    },
+    {
+      "Id": 9207,
+      "Title": " Бахши 58 - нишот кардани Искандар бо канизаки чинӣ",
+      "FullUrl": "/nezami/5ganj/sharafname/sh58"
+    },
+    {
+      "Id": 9208,
+      "Title": " Бахши 59 - афсонаи оби ҳайвон",
+      "FullUrl": "/nezami/5ganj/sharafname/sh59"
+    },
+    {
+      "Id": 9209,
+      "Title": " Бахши 60 - рафтани Искандар ба зулмот",
+      "FullUrl": "/nezami/5ganj/sharafname/sh60"
+    },
+    {
+      "Id": 9210,
+      "Title": " Бахши 61 - берун омадани Искандар аз зулмот",
+      "FullUrl": "/nezami/5ganj/sharafname/sh61"
+    },
+    {
+      "Id": 9211,
+      "Title": " Бахши 62 - боз омадани Искандар ба рӯм",
+      "FullUrl": "/nezami/5ganj/sharafname/sh62"
+    },
+    {
+      "Id": 9212,
+      "Title": " Бахши 63 - дар ситоиши атобаки нсрҳолдин",
+      "FullUrl": "/nezami/5ganj/sharafname/sh63"
+    }
+  ]
+}

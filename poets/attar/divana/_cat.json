@@ -1,0 +1,25 @@
+{
+  "Id": 152,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/attar/divana",
+  "ChildCats": [
+    {
+      "Id": 153,
+      "Title": " ғазалиёт",
+      "FullUrl": "/attar/divana/ghazal-attar"
+    },
+    {
+      "Id": 154,
+      "Title": " қасоид",
+      "FullUrl": "/attar/divana/ghasidea"
+    },
+    {
+      "Id": 155,
+      "Title": " тарҷеъот",
+      "FullUrl": "/attar/divana/tarjeeat-attar"
+    }
+  ],
+  "Poems": []
+}

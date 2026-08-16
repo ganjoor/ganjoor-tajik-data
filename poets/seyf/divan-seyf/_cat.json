@@ -1,0 +1,25 @@
+{
+  "Id": 335,
+  "PoetId": 31,
+  "ParentId": 334,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/seyf/divan-seyf",
+  "ChildCats": [
+    {
+      "Id": 338,
+      "Title": " рубоиёт",
+      "FullUrl": "/seyf/divan-seyf/robaee-seyf"
+    },
+    {
+      "Id": 1861,
+      "Title": " ғазалиёт",
+      "FullUrl": "/seyf/divan-seyf/ghazalsk"
+    },
+    {
+      "Id": 1862,
+      "Title": " Қасоиду қатаъот",
+      "FullUrl": "/seyf/divan-seyf/ghetesk"
+    }
+  ],
+  "Poems": []
+}

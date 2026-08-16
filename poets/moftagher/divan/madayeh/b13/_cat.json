@@ -1,0 +1,20 @@
+{
+  "Id": 2260,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " ттмаҳ",
+  "FullUrl": "/moftagher/divan/madayeh/b13",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86166,
+      "Title": " Шумораи 1 - фии руҷӯъи алҳрми илои алмдинаҳи алтибаҳ",
+      "FullUrl": "/moftagher/divan/madayeh/b13/sh1"
+    },
+    {
+      "Id": 86167,
+      "Title": " Шумораи 2 - фии алксоء",
+      "FullUrl": "/moftagher/divan/madayeh/b13/sh2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 2488,
+  "PoetId": 115,
+  "ParentId": 2482,
+  "TajikTitle": " Рубоиёти мустазод",
+  "FullUrl": "/faghani/divan/mostazad",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 97105,
+      "Title": " Шумораи 1",
+      "FullUrl": "/faghani/divan/mostazad/sh1"
+    },
+    {
+      "Id": 97106,
+      "Title": " Шумораи 2",
+      "FullUrl": "/faghani/divan/mostazad/sh2"
+    }
+  ]
+}

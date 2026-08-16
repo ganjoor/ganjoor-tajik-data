@@ -1,0 +1,95 @@
+{
+  "Id": 82,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии яздгирди буза гар",
+  "FullUrl": "/ferdousi/shahname/bezehgar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1753,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh1"
+    },
+    {
+      "Id": 1754,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh2"
+    },
+    {
+      "Id": 1755,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh3"
+    },
+    {
+      "Id": 1756,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh4"
+    },
+    {
+      "Id": 1757,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh5"
+    },
+    {
+      "Id": 1758,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh6"
+    },
+    {
+      "Id": 1759,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh7"
+    },
+    {
+      "Id": 1760,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh8"
+    },
+    {
+      "Id": 1761,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh9"
+    },
+    {
+      "Id": 1762,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh10"
+    },
+    {
+      "Id": 1763,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh11"
+    },
+    {
+      "Id": 1764,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh12"
+    },
+    {
+      "Id": 1765,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh13"
+    },
+    {
+      "Id": 1766,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh14"
+    },
+    {
+      "Id": 1767,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh15"
+    },
+    {
+      "Id": 1768,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh16"
+    },
+    {
+      "Id": 1769,
+      "Title": " Бахши 17",
+      "FullUrl": "/ferdousi/shahname/bezehgar/sh17"
+    }
+  ]
+}

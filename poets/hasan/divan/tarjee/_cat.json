@@ -1,0 +1,100 @@
+{
+  "Id": 2699,
+  "PoetId": 144,
+  "ParentId": 2695,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/hasan/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 116436,
+      "Title": " Шумораи 1 - дар мадҳи рашиди аддӣн Абутоҳир гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh1"
+    },
+    {
+      "Id": 116437,
+      "Title": " Шумораи 2 - дар мадҳи қавоми алмалики Аҳмад умр гуфт ба таҳнияти хозинии вай",
+      "FullUrl": "/hasan/divan/tarjee/sh2"
+    },
+    {
+      "Id": 116438,
+      "Title": " Шумораи 3 - тарҷеъи банд дар мадҳи наҷиби алмалик",
+      "FullUrl": "/hasan/divan/tarjee/sh3"
+    },
+    {
+      "Id": 116439,
+      "Title": " Шумораи 4",
+      "FullUrl": "/hasan/divan/tarjee/sh4"
+    },
+    {
+      "Id": 116440,
+      "Title": " Шумораи 5",
+      "FullUrl": "/hasan/divan/tarjee/sh5"
+    },
+    {
+      "Id": 116441,
+      "Title": " Шумораи 6 - марсия дар марги яке аз касон шоҳ гуфта",
+      "FullUrl": "/hasan/divan/tarjee/sh6"
+    },
+    {
+      "Id": 116442,
+      "Title": " Шумораи 7 - дар мадҳ Абутоҳир аст",
+      "FullUrl": "/hasan/divan/tarjee/sh7"
+    },
+    {
+      "Id": 116443,
+      "Title": " Шумораи 8 - дар мадҳ мҷдолмлк гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh8"
+    },
+    {
+      "Id": 116444,
+      "Title": " Шумораи 9 - дар мадҳи ҳусайни бен ҳасан гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh9"
+    },
+    {
+      "Id": 116445,
+      "Title": " Шумораи 10 - дар тарҷеъи банд дар мадҳ мҷдолмлк гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh10"
+    },
+    {
+      "Id": 116446,
+      "Title": " Шумораи 11 - дар мадҳи ҳусайн ҳасан гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh11"
+    },
+    {
+      "Id": 116447,
+      "Title": " Шумораи 12 - дрмдҳ ҳамӯ гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh12"
+    },
+    {
+      "Id": 116448,
+      "Title": " Шумораи 13",
+      "FullUrl": "/hasan/divan/tarjee/sh13"
+    },
+    {
+      "Id": 116449,
+      "Title": " Шумораи 14 - дар мадҳи баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh14"
+    },
+    {
+      "Id": 116450,
+      "Title": " Шумораи 15 - дар мадҳи давлату иқболи дўлтшоаҳи бен баҳроми шоҳ",
+      "FullUrl": "/hasan/divan/tarjee/sh15"
+    },
+    {
+      "Id": 116451,
+      "Title": " Шумораи 16 - дар мадҳи наҷиби алмалики писар вай гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh16"
+    },
+    {
+      "Id": 116452,
+      "Title": " Шумораи 17 - дар мадҳи мунтахаби алмалики ҳасан Аҳмад гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh17"
+    },
+    {
+      "Id": 116453,
+      "Title": " Шумораи 18 - дар мадҳи хоҷаи қавоми аддӣни Абунаср Муҳамад гуяд",
+      "FullUrl": "/hasan/divan/tarjee/sh18"
+    }
+  ]
+}

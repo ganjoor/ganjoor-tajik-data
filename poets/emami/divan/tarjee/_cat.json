@@ -1,0 +1,20 @@
+{
+  "Id": 2493,
+  "PoetId": 116,
+  "ParentId": 2491,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/emami/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 97197,
+      "Title": " Аидли андари пардаи тақдири касро роҳ нест",
+      "FullUrl": "/emami/divan/tarjee/sh1"
+    },
+    {
+      "Id": 97198,
+      "Title": " Дар мадҳи эмоми алии бен Мӯсои алрзои алайҳи ассалом",
+      "FullUrl": "/emami/divan/tarjee/sh2"
+    }
+  ]
+}

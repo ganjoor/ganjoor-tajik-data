@@ -1,0 +1,54 @@
+{
+  "Id": 2412,
+  "PoetId": 104,
+  "TajikTitle": " Холиди Нақшбандӣ",
+  "FullUrl": "/khaled",
+  "ChildCats": [
+    {
+      "Id": 2413,
+      "Title": " ғазалиёт",
+      "FullUrl": "/khaled/ghazal"
+    },
+    {
+      "Id": 2414,
+      "Title": " қасоид",
+      "FullUrl": "/khaled/ghaside"
+    },
+    {
+      "Id": 2415,
+      "Title": " қатаъот",
+      "FullUrl": "/khaled/ghete"
+    },
+    {
+      "Id": 2416,
+      "Title": " маснавӣот",
+      "FullUrl": "/khaled/masnavi"
+    },
+    {
+      "Id": 2417,
+      "Title": " рубоиёт",
+      "FullUrl": "/khaled/robaee"
+    },
+    {
+      "Id": 2418,
+      "Title": " мхмсот",
+      "FullUrl": "/khaled/mokhammas"
+    },
+    {
+      "Id": 2419,
+      "Title": " Ашъори арабӣ",
+      "FullUrl": "/khaled/arabi"
+    },
+    {
+      "Id": 2420,
+      "Title": " Ашъор кардӣ",
+      "FullUrl": "/khaled/kordi"
+    },
+    {
+      "Id": 2421,
+      "Title": " Муфрадот ( муаммо ба номҳои хос )",
+      "FullUrl": "/khaled/mofradat"
+    }
+  ],
+  "Poems": []
+}

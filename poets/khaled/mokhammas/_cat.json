@@ -1,0 +1,25 @@
+{
+  "Id": 2418,
+  "PoetId": 104,
+  "ParentId": 2412,
+  "TajikTitle": " мхмсот",
+  "FullUrl": "/khaled/mokhammas",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92266,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khaled/mokhammas/sh1"
+    },
+    {
+      "Id": 92267,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khaled/mokhammas/sh2"
+    },
+    {
+      "Id": 92268,
+      "Title": " Шумораи 3 ( мхмс бар ғазали мавлонои ҷомӣ )",
+      "FullUrl": "/khaled/mokhammas/sh3"
+    }
+  ]
+}

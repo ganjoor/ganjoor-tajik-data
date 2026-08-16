@@ -1,0 +1,1820 @@
+{
+  "Id": 233,
+  "PoetId": 16,
+  "ParentId": 229,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/khaghani/divankh/ghetekh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 27664,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh1"
+    },
+    {
+      "Id": 27665,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh2"
+    },
+    {
+      "Id": 27666,
+      "Title": " Шумораи 3 - дар шикояту ҳикмат",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh3"
+    },
+    {
+      "Id": 27667,
+      "Title": " Шумораи 4 - дар шукр",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh4"
+    },
+    {
+      "Id": 27668,
+      "Title": " Шумораи 5 - дар ҳикмату панд",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh5"
+    },
+    {
+      "Id": 27669,
+      "Title": " Шумораи 6",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh6"
+    },
+    {
+      "Id": 27670,
+      "Title": " Шумораи 7",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh7"
+    },
+    {
+      "Id": 27671,
+      "Title": " Шумораи 8 - дар мадҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh8"
+    },
+    {
+      "Id": 27672,
+      "Title": " Шумораи 9",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh9"
+    },
+    {
+      "Id": 27673,
+      "Title": " Шумораи 10 - дар насиҳату панд",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh10"
+    },
+    {
+      "Id": 27674,
+      "Title": " Шумораи 11",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh11"
+    },
+    {
+      "Id": 27675,
+      "Title": " Шумораи 12 - дар ҳасби ҳоли худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh12"
+    },
+    {
+      "Id": 27676,
+      "Title": " Шумораи 13",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh13"
+    },
+    {
+      "Id": 27677,
+      "Title": " Шумораи 14",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh14"
+    },
+    {
+      "Id": 27678,
+      "Title": " Шумораи 15",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh15"
+    },
+    {
+      "Id": 27679,
+      "Title": " Шумораи 16",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh16"
+    },
+    {
+      "Id": 27680,
+      "Title": " Шумораи 17",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh17"
+    },
+    {
+      "Id": 27681,
+      "Title": " Шумораи 18",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh18"
+    },
+    {
+      "Id": 27682,
+      "Title": " Шумораи 19",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh19"
+    },
+    {
+      "Id": 27683,
+      "Title": " Шумораи 20 - дар мадҳи манӯчеҳри ширвони шоҳ барои бастани сади боқлонӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh20"
+    },
+    {
+      "Id": 27684,
+      "Title": " Шумораи 21",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh21"
+    },
+    {
+      "Id": 27685,
+      "Title": " Шумораи 22 - дар ҳаҷви шаҳри зӯрӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh22"
+    },
+    {
+      "Id": 27686,
+      "Title": " Шумораи 23",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh23"
+    },
+    {
+      "Id": 27687,
+      "Title": " Шумораи 24",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh24"
+    },
+    {
+      "Id": 27688,
+      "Title": " Шумораи 25",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh25"
+    },
+    {
+      "Id": 27689,
+      "Title": " Шумораи 26 - дар марсияи ваҳиди аддӣни амӯии худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh26"
+    },
+    {
+      "Id": 27690,
+      "Title": " Шумораи 27",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh27"
+    },
+    {
+      "Id": 27691,
+      "Title": " Шумораи 28 - дар мадҳи ҷамоли алономи ҳисоми аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh28"
+    },
+    {
+      "Id": 27692,
+      "Title": " Шумораи 29 - дар баёни дӯстӣу душмании халқ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh29"
+    },
+    {
+      "Id": 27693,
+      "Title": " Шумораи 30 - дар мадҳи ҷалоли аддӣни алхзорӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh30"
+    },
+    {
+      "Id": 27694,
+      "Title": " Шумораи 31 - дар накӯҳиши ҳасудон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh31"
+    },
+    {
+      "Id": 27695,
+      "Title": " Шумораи 32",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh32"
+    },
+    {
+      "Id": 27696,
+      "Title": " Шумораи 33",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh33"
+    },
+    {
+      "Id": 27697,
+      "Title": " Шумораи 34 - дар ҳаҷви хоҷаи асъад",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh34"
+    },
+    {
+      "Id": 27698,
+      "Title": " Шумораи 35",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh35"
+    },
+    {
+      "Id": 27699,
+      "Title": " Шумораи 36",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh36"
+    },
+    {
+      "Id": 27700,
+      "Title": " Шумораи 37",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh37"
+    },
+    {
+      "Id": 27701,
+      "Title": " Шумораи 38",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh38"
+    },
+    {
+      "Id": 27702,
+      "Title": " Шумораи 39",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh39"
+    },
+    {
+      "Id": 27703,
+      "Title": " Шумораи 40",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh40"
+    },
+    {
+      "Id": 27704,
+      "Title": " Шумораи 41 - дар зм бе ҳунарон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh41"
+    },
+    {
+      "Id": 27705,
+      "Title": " Шумораи 42",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh42"
+    },
+    {
+      "Id": 27706,
+      "Title": " Шумораи 43 - дар мадҳи низоми алмалики қавоми аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh43"
+    },
+    {
+      "Id": 27707,
+      "Title": " Шумораи 44 - дар зми ғурур ба мол",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh44"
+    },
+    {
+      "Id": 27708,
+      "Title": " Шумораи 45",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh45"
+    },
+    {
+      "Id": 27709,
+      "Title": " Шумораи 46 - дар азлат",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh46"
+    },
+    {
+      "Id": 27710,
+      "Title": " Шумораи 47 - дар мавъизау насиҳат",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh47"
+    },
+    {
+      "Id": 27711,
+      "Title": " Шумораи 48",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh48"
+    },
+    {
+      "Id": 27712,
+      "Title": " Шумораи 49",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh49"
+    },
+    {
+      "Id": 27713,
+      "Title": " Шумораи 50 - дар ҳикмат",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh50"
+    },
+    {
+      "Id": 27714,
+      "Title": " Шумораи 51 - дар мадҳи сФўаҳи аддӣни модари ахстон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh51"
+    },
+    {
+      "Id": 27715,
+      "Title": " Шумораи 52",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh52"
+    },
+    {
+      "Id": 27716,
+      "Title": " Шумораи 53",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh53"
+    },
+    {
+      "Id": 27717,
+      "Title": " Шумораи 54",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh54"
+    },
+    {
+      "Id": 27718,
+      "Title": " Шумораи 55",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh55"
+    },
+    {
+      "Id": 27719,
+      "Title": " Шумораи 56 - дар мадҳи ҷамоли аддӣни Мӯсилии вазир",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh56"
+    },
+    {
+      "Id": 27720,
+      "Title": " Шумораи 57 - дар марсияи манӯчеҳри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh57"
+    },
+    {
+      "Id": 27721,
+      "Title": " Шумораи 58 - дар ҳамоса",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh58"
+    },
+    {
+      "Id": 27722,
+      "Title": " Шумораи 59 - дар вусӯли даҳ шутур аз амири алҳоҷ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh59"
+    },
+    {
+      "Id": 27723,
+      "Title": " Шумораи 60",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh60"
+    },
+    {
+      "Id": 27724,
+      "Title": " Шумораи 61 - дар илму ҷаҳл",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh61"
+    },
+    {
+      "Id": 27725,
+      "Title": " Шумораи 62",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh62"
+    },
+    {
+      "Id": 27726,
+      "Title": " Шумораи 63",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh63"
+    },
+    {
+      "Id": 27727,
+      "Title": " Шумораи 64 - файласуфи аҷали афзали аддӣни соўии ин қитъаро дар он вақт ки хоқонӣ ба рисолати султони Арсалони рафта буд бадв фиристод",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh64"
+    },
+    {
+      "Id": 27728,
+      "Title": " Шумораи 65",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh65"
+    },
+    {
+      "Id": 27729,
+      "Title": " Шумораи 66",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh66"
+    },
+    {
+      "Id": 27730,
+      "Title": " Шумораи 67",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh67"
+    },
+    {
+      "Id": 27731,
+      "Title": " Шумораи 68 - дар талаби ҷоиза",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh68"
+    },
+    {
+      "Id": 27732,
+      "Title": " Шумораи 69 - дар мадҳи низоми алмалики қавоми аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh69"
+    },
+    {
+      "Id": 27733,
+      "Title": " Шумораи 70 - дар накӯҳиши муқаллидон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh70"
+    },
+    {
+      "Id": 27734,
+      "Title": " Шумораи 71 - дар тавсифи қасри сФўаҳи аддӣни бонӯии манӯчеҳри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh71"
+    },
+    {
+      "Id": 27735,
+      "Title": " Шумораи 72",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh72"
+    },
+    {
+      "Id": 27736,
+      "Title": " Шумораи 73",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh73"
+    },
+    {
+      "Id": 27737,
+      "Title": " Шумораи 74 - дар мадҳи паҳлавони ҷаҳон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh74"
+    },
+    {
+      "Id": 27738,
+      "Title": " Шумораи 75 - дар сифати мейри гуштосби мутриб",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh75"
+    },
+    {
+      "Id": 27739,
+      "Title": " Шумораи 76 - дар мадҳи ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh76"
+    },
+    {
+      "Id": 27740,
+      "Title": " Шумораи 77 - дар астғноءи табъи хеш",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh77"
+    },
+    {
+      "Id": 27741,
+      "Title": " Шумораи 78",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh78"
+    },
+    {
+      "Id": 27742,
+      "Title": " Шумораи 79 - дар насиҳат",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh79"
+    },
+    {
+      "Id": 27743,
+      "Title": " Шумораи 80",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh80"
+    },
+    {
+      "Id": 27744,
+      "Title": " Шумораи 81",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh81"
+    },
+    {
+      "Id": 27745,
+      "Title": " Шумораи 82 - дар шукри бории таъолӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh82"
+    },
+    {
+      "Id": 27746,
+      "Title": " Шумораи 83",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh83"
+    },
+    {
+      "Id": 27747,
+      "Title": " Шумораи 84",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh84"
+    },
+    {
+      "Id": 27748,
+      "Title": " Шумораи 85",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh85"
+    },
+    {
+      "Id": 27749,
+      "Title": " Шумораи 86 - дар баҳс бо маъаттал",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh86"
+    },
+    {
+      "Id": 27750,
+      "Title": " Шумораи 87 - дар рсоءи писари худ рашиди аддӣну вафоти духтар",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh87"
+    },
+    {
+      "Id": 27751,
+      "Title": " Шумораи 88 - дар мадҳи ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh88"
+    },
+    {
+      "Id": 27752,
+      "Title": " Шумораи 89",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh89"
+    },
+    {
+      "Id": 27753,
+      "Title": " Шумораи 90 - дар шукр",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh90"
+    },
+    {
+      "Id": 27754,
+      "Title": " Шумораи 91 - дар рсоءи духтари хеш",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh91"
+    },
+    {
+      "Id": 27755,
+      "Title": " Шумораи 92 - дар бораи фӯти духтари худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh92"
+    },
+    {
+      "Id": 27756,
+      "Title": " Шумораи 93",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh93"
+    },
+    {
+      "Id": 27757,
+      "Title": " Шумораи 94",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh94"
+    },
+    {
+      "Id": 27758,
+      "Title": " Шумораи 95",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh95"
+    },
+    {
+      "Id": 27759,
+      "Title": " Шумораи 96",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh96"
+    },
+    {
+      "Id": 27760,
+      "Title": " Шумораи 97 - дар мадҳи рукни аддӣни мҳмдбни абди арраҳмони тғони изк",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh97"
+    },
+    {
+      "Id": 27761,
+      "Title": " Шумораи 98",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh98"
+    },
+    {
+      "Id": 27762,
+      "Title": " Шумораи 99",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh99"
+    },
+    {
+      "Id": 27763,
+      "Title": " Шумораи 100",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh100"
+    },
+    {
+      "Id": 27764,
+      "Title": " Шумораи 101 - дар мадҳи қозии ъмрбни абдулазиз",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh101"
+    },
+    {
+      "Id": 27765,
+      "Title": " Шумораи 102",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh102"
+    },
+    {
+      "Id": 27766,
+      "Title": " Шумораи 103 - ин қитъаро дар воқеаи ҳабс хеш гуфта",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh103"
+    },
+    {
+      "Id": 27767,
+      "Title": " Шумораи 104 - дар дуои модар",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh104"
+    },
+    {
+      "Id": 27768,
+      "Title": " Шумораи 105 - дар ҳамоса",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh105"
+    },
+    {
+      "Id": 27769,
+      "Title": " Шумораи 106 - дар бораи рашиди аддӣни втўот",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh106"
+    },
+    {
+      "Id": 27770,
+      "Title": " Шумораи 107 - дар марсия",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh107"
+    },
+    {
+      "Id": 27771,
+      "Title": " Шумораи 108 - дар мадҳи муҷоҳиди аддӣни низом",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh108"
+    },
+    {
+      "Id": 27772,
+      "Title": " Шумораи 109",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh109"
+    },
+    {
+      "Id": 27773,
+      "Title": " Шумораи 110",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh110"
+    },
+    {
+      "Id": 27774,
+      "Title": " Шумораи 111",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh111"
+    },
+    {
+      "Id": 27775,
+      "Title": " Шумораи 112",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh112"
+    },
+    {
+      "Id": 27776,
+      "Title": " Шумораи 113",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh113"
+    },
+    {
+      "Id": 27777,
+      "Title": " Шумораи 114",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh114"
+    },
+    {
+      "Id": 27778,
+      "Title": " Шумораи 115 - дар мадҳи маҷди аддӣни ифтихори алислом",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh115"
+    },
+    {
+      "Id": 27779,
+      "Title": " Шумораи 116",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh116"
+    },
+    {
+      "Id": 27780,
+      "Title": " Шумораи 117",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh117"
+    },
+    {
+      "Id": 27781,
+      "Title": " Шумораи 118 - дар мадҳи манӯчеҳри ширвони шоҳу шикояти ахстони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh118"
+    },
+    {
+      "Id": 27782,
+      "Title": " Шумораи 119 - дар марсияи эмоми Муҳамади яҳё",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh119"
+    },
+    {
+      "Id": 27783,
+      "Title": " Шумораи 120",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh120"
+    },
+    {
+      "Id": 27784,
+      "Title": " Шумораи 121 - дар ҳангоми зиёрати Мадина Мунаввара гуфта ва дар он хок наҳуфта аст",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh121"
+    },
+    {
+      "Id": 27785,
+      "Title": " Шумораи 122",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh122"
+    },
+    {
+      "Id": 27786,
+      "Title": " Шумораи 123",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh123"
+    },
+    {
+      "Id": 27787,
+      "Title": " Шумораи 124 - дар мадҳи ақзии алқзоаҳи ъзи аддӣни бўъмрон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh124"
+    },
+    {
+      "Id": 27788,
+      "Title": " Шумораи 125 - дар истиғнои табъ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh125"
+    },
+    {
+      "Id": 27789,
+      "Title": " Шумораи 126",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh126"
+    },
+    {
+      "Id": 27790,
+      "Title": " Шумораи 127 - дар марсияи амири рашиди аддӣни асади ширвонӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh127"
+    },
+    {
+      "Id": 27791,
+      "Title": " Шумораи 128 - дар мадҳи хоқони аъзами манӯчеҳри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh128"
+    },
+    {
+      "Id": 27792,
+      "Title": " Шумораи 129 - дар накӯҳиши зан",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh129"
+    },
+    {
+      "Id": 27793,
+      "Title": " Шумораи 130",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh130"
+    },
+    {
+      "Id": 27794,
+      "Title": " Шумораи 131",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh131"
+    },
+    {
+      "Id": 27795,
+      "Title": " Шумораи 132 - дар марсияи эмоми Носири аддӣни иброҳӣми бокўӣӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh132"
+    },
+    {
+      "Id": 27796,
+      "Title": " Шумораи 133",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh133"
+    },
+    {
+      "Id": 27797,
+      "Title": " Шумораи 134",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh134"
+    },
+    {
+      "Id": 27798,
+      "Title": " Шумораи 135",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh135"
+    },
+    {
+      "Id": 27799,
+      "Title": " Шумораи 136 - дар мадҳи хомӯшӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh136"
+    },
+    {
+      "Id": 27800,
+      "Title": " Шумораи 137",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh137"
+    },
+    {
+      "Id": 27801,
+      "Title": " Шумораи 138 - дар марсияи ъзи аддӣни бўъмрон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh138"
+    },
+    {
+      "Id": 27802,
+      "Title": " Шумораи 139",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh139"
+    },
+    {
+      "Id": 27803,
+      "Title": " Шумораи 140 - дар марсияи эмоми абӯи умру асъад",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh140"
+    },
+    {
+      "Id": 27804,
+      "Title": " Шумораи 141",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh141"
+    },
+    {
+      "Id": 27805,
+      "Title": " Шумораи 142",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh142"
+    },
+    {
+      "Id": 27806,
+      "Title": " Шумораи 143 - дар мадҳи Музаффари аддӣни қизили Арсалони аилдгз",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh143"
+    },
+    {
+      "Id": 27807,
+      "Title": " Шумораи 144",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh144"
+    },
+    {
+      "Id": 27808,
+      "Title": " Шумораи 145",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh145"
+    },
+    {
+      "Id": 27809,
+      "Title": " Шумораи 146 - дар тавсифи қалам ва дуот худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh146"
+    },
+    {
+      "Id": 27810,
+      "Title": " Шумораи 147",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh147"
+    },
+    {
+      "Id": 27811,
+      "Title": " Шумораи 148 - аизо дар марсияи эмоми Муҳамади яҳёу хафа шудан ӯ ба дасти ғзон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh148"
+    },
+    {
+      "Id": 27812,
+      "Title": " Шумораи 149 - дар марсияи хоҷаи Носири аддӣни иброҳӣми орифи ганҷа Эй",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh149"
+    },
+    {
+      "Id": 27813,
+      "Title": " Шумораи 150",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh150"
+    },
+    {
+      "Id": 27814,
+      "Title": " Шумораи 151 - дар ҳаҷви шаҳри зӯрӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh151"
+    },
+    {
+      "Id": 27815,
+      "Title": " Шумораи 152 - дар тақозои даҳ шутур аз амири алҳоҷ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh152"
+    },
+    {
+      "Id": 27816,
+      "Title": " Шумораи 153",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh153"
+    },
+    {
+      "Id": 27817,
+      "Title": " Шумораи 154",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh154"
+    },
+    {
+      "Id": 27818,
+      "Title": " Шумораи 155",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh155"
+    },
+    {
+      "Id": 27819,
+      "Title": " Шумораи 156",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh156"
+    },
+    {
+      "Id": 27820,
+      "Title": " Шумораи 157",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh157"
+    },
+    {
+      "Id": 27821,
+      "Title": " Шумораи 158",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh158"
+    },
+    {
+      "Id": 27822,
+      "Title": " Шумораи 159",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh159"
+    },
+    {
+      "Id": 27823,
+      "Title": " Шумораи 160",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh160"
+    },
+    {
+      "Id": 27824,
+      "Title": " Шумораи 161",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh161"
+    },
+    {
+      "Id": 27825,
+      "Title": " Шумораи 162 - дар мавъиза",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh162"
+    },
+    {
+      "Id": 27826,
+      "Title": " Шумораи 163",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh163"
+    },
+    {
+      "Id": 27827,
+      "Title": " Шумораи 164",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh164"
+    },
+    {
+      "Id": 27828,
+      "Title": " Шумораи 165",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh165"
+    },
+    {
+      "Id": 27829,
+      "Title": " Шумораи 166",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh166"
+    },
+    {
+      "Id": 27830,
+      "Title": " Шумораи 167",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh167"
+    },
+    {
+      "Id": 27831,
+      "Title": " Шумораи 168",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh168"
+    },
+    {
+      "Id": 27832,
+      "Title": " Шумораи 169",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh169"
+    },
+    {
+      "Id": 27833,
+      "Title": " Шумораи 170",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh170"
+    },
+    {
+      "Id": 27834,
+      "Title": " Шумораи 171 - дар марсияи ваҳиди аддӣн ъам худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh171"
+    },
+    {
+      "Id": 27835,
+      "Title": " Шумораи 172 - дар марсияи ваҳиди аддӣни амӯии худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh172"
+    },
+    {
+      "Id": 27836,
+      "Title": " Шумораи 173",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh173"
+    },
+    {
+      "Id": 27837,
+      "Title": " Шумораи 174",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh174"
+    },
+    {
+      "Id": 27838,
+      "Title": " Шумораи 175",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh175"
+    },
+    {
+      "Id": 27839,
+      "Title": " Шумораи 176",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh176"
+    },
+    {
+      "Id": 27840,
+      "Title": " Шумораи 177",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh177"
+    },
+    {
+      "Id": 27841,
+      "Title": " Шумораи 178 - дар рсоءи фарзанд",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh178"
+    },
+    {
+      "Id": 27842,
+      "Title": " Шумораи 179",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh179"
+    },
+    {
+      "Id": 27843,
+      "Title": " Шумораи 180",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh180"
+    },
+    {
+      "Id": 27844,
+      "Title": " Шумораи 181 - дар ҷавоби ҳаҷвӣ ки дар бора ӯ гуфта буданд",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh181"
+    },
+    {
+      "Id": 27845,
+      "Title": " Шумораи 182",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh182"
+    },
+    {
+      "Id": 27846,
+      "Title": " Шумораи 183",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh183"
+    },
+    {
+      "Id": 27847,
+      "Title": " Шумораи 184",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh184"
+    },
+    {
+      "Id": 27848,
+      "Title": " Шумораи 185",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh185"
+    },
+    {
+      "Id": 27849,
+      "Title": " Шумораи 186 - болбдиҳаҳ дар мадҳи абўолҳиҷои хоқони Акбари манӯчеҳри бен Фаридуни ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh186"
+    },
+    {
+      "Id": 27850,
+      "Title": " Шумораи 187 - дар таваллуди духтари худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh187"
+    },
+    {
+      "Id": 27851,
+      "Title": " Шумораи 188",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh188"
+    },
+    {
+      "Id": 27852,
+      "Title": " Шумораи 189 - дар марсияи ваҳиди аддӣни амӯии худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh189"
+    },
+    {
+      "Id": 27853,
+      "Title": " Шумораи 190 - дар марсияи садри аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh190"
+    },
+    {
+      "Id": 27854,
+      "Title": " Шумораи 191",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh191"
+    },
+    {
+      "Id": 27855,
+      "Title": " Шумораи 192",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh192"
+    },
+    {
+      "Id": 27856,
+      "Title": " Шумораи 193",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh193"
+    },
+    {
+      "Id": 27857,
+      "Title": " Шумораи 194 - дар ҳақи модари хеш",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh194"
+    },
+    {
+      "Id": 27858,
+      "Title": " Шумораи 195",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh195"
+    },
+    {
+      "Id": 27859,
+      "Title": " Шумораи 196",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh196"
+    },
+    {
+      "Id": 27860,
+      "Title": " Шумораи 197",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh197"
+    },
+    {
+      "Id": 27861,
+      "Title": " Шумораи 198",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh198"
+    },
+    {
+      "Id": 27862,
+      "Title": " Шумораи 199",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh199"
+    },
+    {
+      "Id": 27863,
+      "Title": " Шумораи 200",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh200"
+    },
+    {
+      "Id": 27864,
+      "Title": " Шумораи 201 - дар мазаммати кимиёгарӣу санъати эксир",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh201"
+    },
+    {
+      "Id": 27865,
+      "Title": " Шумораи 202 - дар тҳсри марги рашиди фарзанди худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh202"
+    },
+    {
+      "Id": 27866,
+      "Title": " Шумораи 203",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh203"
+    },
+    {
+      "Id": 27867,
+      "Title": " Шумораи 204",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh204"
+    },
+    {
+      "Id": 27868,
+      "Title": " Шумораи 205 - дар рсоءи ҷамоли аддӣни Абуҷаъфари мҳмдбни алии бен Мансури исфаҳонии вазири қутби аддӣни соҳиби Мӯсил",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh205"
+    },
+    {
+      "Id": 27869,
+      "Title": " Шумораи 206",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh206"
+    },
+    {
+      "Id": 27870,
+      "Title": " Шумораи 207 - дар марсияи ваҳиди аддӣни писар ъам худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh207"
+    },
+    {
+      "Id": 27871,
+      "Title": " Шумораи 208",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh208"
+    },
+    {
+      "Id": 27872,
+      "Title": " Шумораи 209",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh209"
+    },
+    {
+      "Id": 27873,
+      "Title": " Шумораи 210 - дар марсияи аҳли байти худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh210"
+    },
+    {
+      "Id": 27874,
+      "Title": " Шумораи 211",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh211"
+    },
+    {
+      "Id": 27875,
+      "Title": " Шумораи 212",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh212"
+    },
+    {
+      "Id": 27876,
+      "Title": " Шумораи 213 - хоқонии ин қитъаро ба ҷавоб файласуф фиристод",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh213"
+    },
+    {
+      "Id": 27877,
+      "Title": " Шумораи 214",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh214"
+    },
+    {
+      "Id": 27878,
+      "Title": " Шумораи 215",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh215"
+    },
+    {
+      "Id": 27879,
+      "Title": " Шумораи 216",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh216"
+    },
+    {
+      "Id": 27880,
+      "Title": " Шумораи 217",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh217"
+    },
+    {
+      "Id": 27881,
+      "Title": " Шумораи 218",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh218"
+    },
+    {
+      "Id": 27882,
+      "Title": " Шумораи 219",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh219"
+    },
+    {
+      "Id": 27883,
+      "Title": " Шумораи 220",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh220"
+    },
+    {
+      "Id": 27884,
+      "Title": " Шумораи 221",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh221"
+    },
+    {
+      "Id": 27885,
+      "Title": " Шумораи 222",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh222"
+    },
+    {
+      "Id": 27886,
+      "Title": " Шумораи 223",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh223"
+    },
+    {
+      "Id": 27887,
+      "Title": " Шумораи 224 - дар ҳаҷви рашиди аддӣни втўот",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh224"
+    },
+    {
+      "Id": 27888,
+      "Title": " Шумораи 225 - дар шукри атои ҷорӣа ки подшоҳи вақт ба ӯ карда аст",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh225"
+    },
+    {
+      "Id": 27889,
+      "Title": " Шумораи 226",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh226"
+    },
+    {
+      "Id": 27890,
+      "Title": " Шумораи 227",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh227"
+    },
+    {
+      "Id": 27891,
+      "Title": " Шумораи 228 - ин қитъаро артҷолои сохта ва ба дори алхлоФаҳи Бағдод фиристода аст",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh228"
+    },
+    {
+      "Id": 27892,
+      "Title": " Шумораи 229",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh229"
+    },
+    {
+      "Id": 27893,
+      "Title": " Шумораи 230 - дар ҳаҷв",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh230"
+    },
+    {
+      "Id": 27894,
+      "Title": " Шумораи 231 - дар мадҳи тоҷи аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh231"
+    },
+    {
+      "Id": 27895,
+      "Title": " Шумораи 232 - ин қитъаро дар ҷавоби қасидаи рашид втўот гуфта аст",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh232"
+    },
+    {
+      "Id": 27896,
+      "Title": " Шумораи 233",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh233"
+    },
+    {
+      "Id": 27897,
+      "Title": " Шумораи 234",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh234"
+    },
+    {
+      "Id": 27898,
+      "Title": " Шумораи 235",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh235"
+    },
+    {
+      "Id": 27899,
+      "Title": " Шумораи 236 - дар шукри Аёдии шамси аддӣни раис",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh236"
+    },
+    {
+      "Id": 27900,
+      "Title": " Шумораи 237",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh237"
+    },
+    {
+      "Id": 27901,
+      "Title": " Шумораи 238",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh238"
+    },
+    {
+      "Id": 27902,
+      "Title": " Шумораи 239",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh239"
+    },
+    {
+      "Id": 27903,
+      "Title": " Шумораи 240",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh240"
+    },
+    {
+      "Id": 27904,
+      "Title": " Шумораи 241 - дар мадҳи ақзии алқзоаҳи алӣ ва омадан ба иёдати хоқонӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh241"
+    },
+    {
+      "Id": 27905,
+      "Title": " Шумораи 242",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh242"
+    },
+    {
+      "Id": 27906,
+      "Title": " Шумораи 243 - дар марсияи рашиди аддӣни фарзанди худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh243"
+    },
+    {
+      "Id": 27907,
+      "Title": " Шумораи 244",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh244"
+    },
+    {
+      "Id": 27908,
+      "Title": " Шумораи 245 - дар марсияи ҷамоли аддӣни исфаҳонии вазири соҳиби Мӯсилу ваҳиди аддӣни амӯии худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh245"
+    },
+    {
+      "Id": 27909,
+      "Title": " Шумораи 246",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh246"
+    },
+    {
+      "Id": 27910,
+      "Title": " Шумораи 247 - дар марсияи умдаи аддӣни Муҳамади бен асъад аз аъиммаи шофиӣа",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh247"
+    },
+    {
+      "Id": 27911,
+      "Title": " Шумораи 248 - дар марсияи умдаи аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh248"
+    },
+    {
+      "Id": 27912,
+      "Title": " Шумораи 249",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh249"
+    },
+    {
+      "Id": 27913,
+      "Title": " Шумораи 250",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh250"
+    },
+    {
+      "Id": 27914,
+      "Title": " Шумораи 251",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh251"
+    },
+    {
+      "Id": 27915,
+      "Title": " Шумораи 252 - дар шукри Аёдӣу анъоми раиси шамси аддӣни волии арҷяш",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh252"
+    },
+    {
+      "Id": 27916,
+      "Title": " Шумораи 253",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh253"
+    },
+    {
+      "Id": 27917,
+      "Title": " Шумораи 254",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh254"
+    },
+    {
+      "Id": 27918,
+      "Title": " Шумораи 255 - дар таййибат",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh255"
+    },
+    {
+      "Id": 27919,
+      "Title": " Шумораи 256 - дар марсияи имоди аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh256"
+    },
+    {
+      "Id": 27920,
+      "Title": " Шумораи 257",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh257"
+    },
+    {
+      "Id": 27921,
+      "Title": " Шумораи 258",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh258"
+    },
+    {
+      "Id": 27922,
+      "Title": " Шумораи 259",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh259"
+    },
+    {
+      "Id": 27923,
+      "Title": " Шумораи 260",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh260"
+    },
+    {
+      "Id": 27924,
+      "Title": " Шумораи 261 - дар марсияи аҳли байти худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh261"
+    },
+    {
+      "Id": 27925,
+      "Title": " Шумораи 262",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh262"
+    },
+    {
+      "Id": 27926,
+      "Title": " Шумораи 263",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh263"
+    },
+    {
+      "Id": 27927,
+      "Title": " Шумораи 264",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh264"
+    },
+    {
+      "Id": 27928,
+      "Title": " Шумораи 265",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh265"
+    },
+    {
+      "Id": 27929,
+      "Title": " Шумораи 266 - дар шукри анъоми раиси шамси аддӣн",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh266"
+    },
+    {
+      "Id": 27930,
+      "Title": " Шумораи 267",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh267"
+    },
+    {
+      "Id": 27931,
+      "Title": " Шумораи 268 - дар ҳаҷви рашиди втўот",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh268"
+    },
+    {
+      "Id": 27932,
+      "Title": " Шумораи 269",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh269"
+    },
+    {
+      "Id": 27933,
+      "Title": " Шумораи 270",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh270"
+    },
+    {
+      "Id": 27934,
+      "Title": " Шумораи 271",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh271"
+    },
+    {
+      "Id": 27935,
+      "Title": " Шумораи 272",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh272"
+    },
+    {
+      "Id": 27936,
+      "Title": " Шумораи 273",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh273"
+    },
+    {
+      "Id": 27937,
+      "Title": " Шумораи 274",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh274"
+    },
+    {
+      "Id": 27938,
+      "Title": " Шумораи 275",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh275"
+    },
+    {
+      "Id": 27939,
+      "Title": " Шумораи 276 - дар мавъиза",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh276"
+    },
+    {
+      "Id": 27940,
+      "Title": " Шумораи 277",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh277"
+    },
+    {
+      "Id": 27941,
+      "Title": " Шумораи 278 - дар мадҳи ъзи аддӣни абӯи умрон",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh278"
+    },
+    {
+      "Id": 27942,
+      "Title": " Шумораи 279",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh279"
+    },
+    {
+      "Id": 27943,
+      "Title": " Шумораи 280",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh280"
+    },
+    {
+      "Id": 27944,
+      "Title": " Шумораи 281",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh281"
+    },
+    {
+      "Id": 27945,
+      "Title": " Шумораи 282",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh282"
+    },
+    {
+      "Id": 27946,
+      "Title": " Шумораи 283",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh283"
+    },
+    {
+      "Id": 27947,
+      "Title": " Шумораи 284",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh284"
+    },
+    {
+      "Id": 27948,
+      "Title": " Шумораи 285",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh285"
+    },
+    {
+      "Id": 27949,
+      "Title": " Шумораи 286",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh286"
+    },
+    {
+      "Id": 27950,
+      "Title": " Шумораи 287",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh287"
+    },
+    {
+      "Id": 27951,
+      "Title": " Шумораи 288",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh288"
+    },
+    {
+      "Id": 27952,
+      "Title": " Шумораи 289 - дар ҳаҷв",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh289"
+    },
+    {
+      "Id": 27953,
+      "Title": " Шумораи 290 - дар ҳаҷви рашиди втўот",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh290"
+    },
+    {
+      "Id": 27954,
+      "Title": " Шумораи 291 - дар таъриз бар пиндори розӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh291"
+    },
+    {
+      "Id": 27955,
+      "Title": " Шумораи 292",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh292"
+    },
+    {
+      "Id": 27956,
+      "Title": " Шумораи 293",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh293"
+    },
+    {
+      "Id": 27957,
+      "Title": " Шумораи 294 - болбдиҳаҳ дар сифати харбуза",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh294"
+    },
+    {
+      "Id": 27958,
+      "Title": " Шумораи 295",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh295"
+    },
+    {
+      "Id": 27959,
+      "Title": " Шумораи 296",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh296"
+    },
+    {
+      "Id": 27960,
+      "Title": " Шумораи 297",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh297"
+    },
+    {
+      "Id": 27961,
+      "Title": " Шумораи 298 - дар марсияи фалакии ширвонӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh298"
+    },
+    {
+      "Id": 27962,
+      "Title": " Шумораи 299",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh299"
+    },
+    {
+      "Id": 27963,
+      "Title": " Шумораи 300",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh300"
+    },
+    {
+      "Id": 27964,
+      "Title": " Шумораи 301 - дар ҳасрати умри гузашта",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh301"
+    },
+    {
+      "Id": 27965,
+      "Title": " Шумораи 302",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh302"
+    },
+    {
+      "Id": 27966,
+      "Title": " Шумораи 303 - дар ҳаҷви рашиди втўот",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh303"
+    },
+    {
+      "Id": 27967,
+      "Title": " Шумораи 304",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh304"
+    },
+    {
+      "Id": 27968,
+      "Title": " Шумораи 305 - хоқонӣ барои дӯстии асб ва ин шеърро фиристод",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh305"
+    },
+    {
+      "Id": 27969,
+      "Title": " Шумораи 306",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh306"
+    },
+    {
+      "Id": 27970,
+      "Title": " Шумораи 307",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh307"
+    },
+    {
+      "Id": 27971,
+      "Title": " Шумораи 308",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh308"
+    },
+    {
+      "Id": 27972,
+      "Title": " Шумораи 309",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh309"
+    },
+    {
+      "Id": 27973,
+      "Title": " Шумораи 310",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh310"
+    },
+    {
+      "Id": 27974,
+      "Title": " Шумораи 311",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh311"
+    },
+    {
+      "Id": 27975,
+      "Title": " Шумораи 312",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh312"
+    },
+    {
+      "Id": 27976,
+      "Title": " Шумораи 313",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh313"
+    },
+    {
+      "Id": 27977,
+      "Title": " Шумораи 314 - дар шикоят аз рӯзгор",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh314"
+    },
+    {
+      "Id": 27978,
+      "Title": " Шумораи 315",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh315"
+    },
+    {
+      "Id": 27979,
+      "Title": " Шумораи 316",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh316"
+    },
+    {
+      "Id": 27980,
+      "Title": " Шумораи 317",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh317"
+    },
+    {
+      "Id": 27981,
+      "Title": " Шумораи 318",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh318"
+    },
+    {
+      "Id": 27982,
+      "Title": " Шумораи 319",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh319"
+    },
+    {
+      "Id": 27983,
+      "Title": " Шумораи 320",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh320"
+    },
+    {
+      "Id": 27984,
+      "Title": " Шумораи 321 - шукронаи слти аспаҳбуди кёлўошир",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh321"
+    },
+    {
+      "Id": 27985,
+      "Title": " Шумораи 322",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh322"
+    },
+    {
+      "Id": 27986,
+      "Title": " Шумораи 323",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh323"
+    },
+    {
+      "Id": 27987,
+      "Title": " Шумораи 324",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh324"
+    },
+    {
+      "Id": 27988,
+      "Title": " Шумораи 325",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh325"
+    },
+    {
+      "Id": 27989,
+      "Title": " Шумораи 326",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh326"
+    },
+    {
+      "Id": 27990,
+      "Title": " Шумораи 327",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh327"
+    },
+    {
+      "Id": 27991,
+      "Title": " Шумораи 328 - дар мадҳи ъзи аддӣни амири Юсуфи сипаҳи солор",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh328"
+    },
+    {
+      "Id": 27992,
+      "Title": " Шумораи 329 - дар мадҳи ълоءи аддӣни атсзи шоҳи хоразм",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh329"
+    },
+    {
+      "Id": 27993,
+      "Title": " Шумораи 330",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh330"
+    },
+    {
+      "Id": 27994,
+      "Title": " Шумораи 331",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh331"
+    },
+    {
+      "Id": 27995,
+      "Title": " Шумораи 332 - дар ҷавоби мардии сурӯда ки унсуриро бар ӯ тарҷеҳ дода аст",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh332"
+    },
+    {
+      "Id": 27996,
+      "Title": " Шумораи 333",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh333"
+    },
+    {
+      "Id": 27997,
+      "Title": " Шумораи 334 - шеъри қозии тнўхӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh334"
+    },
+    {
+      "Id": 27998,
+      "Title": " Шумораи 335 - дар ҳамосау мадҳи худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh335"
+    },
+    {
+      "Id": 27999,
+      "Title": " Шумораи 336",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh336"
+    },
+    {
+      "Id": 28000,
+      "Title": " Шумораи 337 - дар накӯҳиши Бағдод",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh337"
+    },
+    {
+      "Id": 28001,
+      "Title": " Шумораи 338",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh338"
+    },
+    {
+      "Id": 28002,
+      "Title": " Шумораи 339",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh339"
+    },
+    {
+      "Id": 28003,
+      "Title": " Шумораи 340 - дар марсияи аспаҳбуди кёлўошир",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh340"
+    },
+    {
+      "Id": 28004,
+      "Title": " Шумораи 341",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh341"
+    },
+    {
+      "Id": 28005,
+      "Title": " Шумораи 342",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh342"
+    },
+    {
+      "Id": 28006,
+      "Title": " Шумораи 343",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh343"
+    },
+    {
+      "Id": 28007,
+      "Title": " Шумораи 344",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh344"
+    },
+    {
+      "Id": 28008,
+      "Title": " Шумораи 345",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh345"
+    },
+    {
+      "Id": 28009,
+      "Title": " Шумораи 346 - дар марсияи аҳли байти худ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh346"
+    },
+    {
+      "Id": 28010,
+      "Title": " Шумораи 347 - дар ҳаҷви рашиди аддӣни втўот",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh347"
+    },
+    {
+      "Id": 28011,
+      "Title": " Шумораи 348 - дар марсияи султони шарқ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh348"
+    },
+    {
+      "Id": 28012,
+      "Title": " Шумораи 349",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh349"
+    },
+    {
+      "Id": 28013,
+      "Title": " Шумораи 350",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh350"
+    },
+    {
+      "Id": 28014,
+      "Title": " Шумораи 351 - дар ҳаҷв",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh351"
+    },
+    {
+      "Id": 28015,
+      "Title": " Шумораи 352",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh352"
+    },
+    {
+      "Id": 28016,
+      "Title": " Шумораи 353 - дар тарки шҳўтронӣ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh353"
+    },
+    {
+      "Id": 28017,
+      "Title": " Шумораи 354",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh354"
+    },
+    {
+      "Id": 28018,
+      "Title": " Шумораи 355",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh355"
+    },
+    {
+      "Id": 28019,
+      "Title": " Шумораи 356",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh356"
+    },
+    {
+      "Id": 28020,
+      "Title": " Шумораи 357",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh357"
+    },
+    {
+      "Id": 28021,
+      "Title": " Шумораи 358",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh358"
+    },
+    {
+      "Id": 28022,
+      "Title": " Шумораи 359",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh359"
+    },
+    {
+      "Id": 28023,
+      "Title": " Шумораи 360 - дар ҳаҷви яке аз вузарои ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh360"
+    },
+    {
+      "Id": 28024,
+      "Title": " Шумораи 361",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh361"
+    },
+    {
+      "Id": 31456,
+      "Title": " Шумораи 362",
+      "FullUrl": "/khaghani/divankh/ghetekh/sh362"
+    }
+  ]
+}

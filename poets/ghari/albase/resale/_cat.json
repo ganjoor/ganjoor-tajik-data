@@ -1,0 +1,30 @@
+{
+  "Id": 2975,
+  "PoetId": 169,
+  "ParentId": 2966,
+  "TajikTitle": " Чанд рисола",
+  "FullUrl": "/ghari/albase/resale",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 130100,
+      "Title": " Нишоне ки дар шаъни кулоҳи наврӯзӣ дар девони албаса навишта анд",
+      "FullUrl": "/ghari/albase/resale/kolah"
+    },
+    {
+      "Id": 130101,
+      "Title": " Китоби ороиши нома",
+      "FullUrl": "/ghari/albase/resale/arayesh"
+    },
+    {
+      "Id": 130102,
+      "Title": " Китоби даҳ васл",
+      "FullUrl": "/ghari/albase/resale/10vasl"
+    },
+    {
+      "Id": 130103,
+      "Title": " Рисолаи сад ваъз",
+      "FullUrl": "/ghari/albase/resale/100vaaz"
+    }
+  ]
+}

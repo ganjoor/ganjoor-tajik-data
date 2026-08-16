@@ -1,0 +1,35 @@
+{
+  "Id": 1867,
+  "PoetId": 17,
+  "ParentId": 238,
+  "TajikTitle": " Таркиботу тарҷеъот",
+  "FullUrl": "/masood/divan-masood/tarkibjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 64054,
+      "Title": " Шумораи 1 - дар мадҳи хоҷаи ршидолдин",
+      "FullUrl": "/masood/divan-masood/tarkibjee/sh1"
+    },
+    {
+      "Id": 64055,
+      "Title": " Шумораи 2 - ҳам дар мадҳ ӯ",
+      "FullUrl": "/masood/divan-masood/tarkibjee/sh2"
+    },
+    {
+      "Id": 64056,
+      "Title": " Шумораи 3 - дар мадҳи малики Арсалон",
+      "FullUrl": "/masood/divan-masood/tarkibjee/sh3"
+    },
+    {
+      "Id": 64057,
+      "Title": " Шумораи 4 - марсия барои ршидолдин",
+      "FullUrl": "/masood/divan-masood/tarkibjee/sh4"
+    },
+    {
+      "Id": 64058,
+      "Title": " Шумораи 5 - дар ситоиши бҳромшоаҳ",
+      "FullUrl": "/masood/divan-masood/tarkibjee/sh5"
+    }
+  ]
+}

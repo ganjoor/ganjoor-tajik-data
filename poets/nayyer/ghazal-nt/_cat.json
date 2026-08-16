@@ -1,0 +1,730 @@
+{
+  "Id": 2206,
+  "PoetId": 79,
+  "ParentId": 2203,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/nayyer/ghazal-nt",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84378,
+      "Title": " Шумораи 1",
+      "FullUrl": "/nayyer/ghazal-nt/sh1"
+    },
+    {
+      "Id": 84379,
+      "Title": " Шумораи 2",
+      "FullUrl": "/nayyer/ghazal-nt/sh2"
+    },
+    {
+      "Id": 84380,
+      "Title": " Шумораи 3",
+      "FullUrl": "/nayyer/ghazal-nt/sh3"
+    },
+    {
+      "Id": 84381,
+      "Title": " Шумораи 4",
+      "FullUrl": "/nayyer/ghazal-nt/sh4"
+    },
+    {
+      "Id": 84382,
+      "Title": " Шумораи 5",
+      "FullUrl": "/nayyer/ghazal-nt/sh5"
+    },
+    {
+      "Id": 84383,
+      "Title": " Шумораи 6",
+      "FullUrl": "/nayyer/ghazal-nt/sh6"
+    },
+    {
+      "Id": 84384,
+      "Title": " Шумораи 7",
+      "FullUrl": "/nayyer/ghazal-nt/sh7"
+    },
+    {
+      "Id": 84385,
+      "Title": " Шумораи 8",
+      "FullUrl": "/nayyer/ghazal-nt/sh8"
+    },
+    {
+      "Id": 84386,
+      "Title": " Шумораи 9",
+      "FullUrl": "/nayyer/ghazal-nt/sh9"
+    },
+    {
+      "Id": 84387,
+      "Title": " Шумораи 10",
+      "FullUrl": "/nayyer/ghazal-nt/sh10"
+    },
+    {
+      "Id": 84388,
+      "Title": " Шумораи 11",
+      "FullUrl": "/nayyer/ghazal-nt/sh11"
+    },
+    {
+      "Id": 84389,
+      "Title": " Шумораи 12",
+      "FullUrl": "/nayyer/ghazal-nt/sh12"
+    },
+    {
+      "Id": 84390,
+      "Title": " Шумораи 13",
+      "FullUrl": "/nayyer/ghazal-nt/sh13"
+    },
+    {
+      "Id": 84391,
+      "Title": " Шумораи 14",
+      "FullUrl": "/nayyer/ghazal-nt/sh14"
+    },
+    {
+      "Id": 84392,
+      "Title": " Шумораи 15",
+      "FullUrl": "/nayyer/ghazal-nt/sh15"
+    },
+    {
+      "Id": 84393,
+      "Title": " Шумораи 16",
+      "FullUrl": "/nayyer/ghazal-nt/sh16"
+    },
+    {
+      "Id": 84394,
+      "Title": " Шумораи 17",
+      "FullUrl": "/nayyer/ghazal-nt/sh17"
+    },
+    {
+      "Id": 84395,
+      "Title": " Шумораи 18",
+      "FullUrl": "/nayyer/ghazal-nt/sh18"
+    },
+    {
+      "Id": 84396,
+      "Title": " Шумораи 19",
+      "FullUrl": "/nayyer/ghazal-nt/sh19"
+    },
+    {
+      "Id": 84397,
+      "Title": " Шумораи 20",
+      "FullUrl": "/nayyer/ghazal-nt/sh20"
+    },
+    {
+      "Id": 84398,
+      "Title": " Шумораи 21",
+      "FullUrl": "/nayyer/ghazal-nt/sh21"
+    },
+    {
+      "Id": 84399,
+      "Title": " Шумораи 22",
+      "FullUrl": "/nayyer/ghazal-nt/sh22"
+    },
+    {
+      "Id": 84400,
+      "Title": " Шумораи 23",
+      "FullUrl": "/nayyer/ghazal-nt/sh23"
+    },
+    {
+      "Id": 84401,
+      "Title": " Шумораи 24",
+      "FullUrl": "/nayyer/ghazal-nt/sh24"
+    },
+    {
+      "Id": 84402,
+      "Title": " Шумораи 25",
+      "FullUrl": "/nayyer/ghazal-nt/sh25"
+    },
+    {
+      "Id": 84403,
+      "Title": " Шумораи 26",
+      "FullUrl": "/nayyer/ghazal-nt/sh26"
+    },
+    {
+      "Id": 84404,
+      "Title": " Шумораи 27",
+      "FullUrl": "/nayyer/ghazal-nt/sh27"
+    },
+    {
+      "Id": 84405,
+      "Title": " Шумораи 28",
+      "FullUrl": "/nayyer/ghazal-nt/sh28"
+    },
+    {
+      "Id": 84406,
+      "Title": " Шумораи 29",
+      "FullUrl": "/nayyer/ghazal-nt/sh29"
+    },
+    {
+      "Id": 84407,
+      "Title": " Шумораи 30",
+      "FullUrl": "/nayyer/ghazal-nt/sh30"
+    },
+    {
+      "Id": 84408,
+      "Title": " Шумораи 31",
+      "FullUrl": "/nayyer/ghazal-nt/sh31"
+    },
+    {
+      "Id": 84409,
+      "Title": " Шумораи 32",
+      "FullUrl": "/nayyer/ghazal-nt/sh32"
+    },
+    {
+      "Id": 84410,
+      "Title": " Шумораи 33",
+      "FullUrl": "/nayyer/ghazal-nt/sh33"
+    },
+    {
+      "Id": 84411,
+      "Title": " Шумораи 34",
+      "FullUrl": "/nayyer/ghazal-nt/sh34"
+    },
+    {
+      "Id": 84412,
+      "Title": " Шумораи 35",
+      "FullUrl": "/nayyer/ghazal-nt/sh35"
+    },
+    {
+      "Id": 84413,
+      "Title": " Шумораи 36",
+      "FullUrl": "/nayyer/ghazal-nt/sh36"
+    },
+    {
+      "Id": 84414,
+      "Title": " Шумораи 37",
+      "FullUrl": "/nayyer/ghazal-nt/sh37"
+    },
+    {
+      "Id": 84415,
+      "Title": " Шумораи 38",
+      "FullUrl": "/nayyer/ghazal-nt/sh38"
+    },
+    {
+      "Id": 84416,
+      "Title": " Шумораи 39",
+      "FullUrl": "/nayyer/ghazal-nt/sh39"
+    },
+    {
+      "Id": 84417,
+      "Title": " Шумораи 40",
+      "FullUrl": "/nayyer/ghazal-nt/sh40"
+    },
+    {
+      "Id": 84418,
+      "Title": " Шумораи 41",
+      "FullUrl": "/nayyer/ghazal-nt/sh41"
+    },
+    {
+      "Id": 84419,
+      "Title": " Шумораи 42",
+      "FullUrl": "/nayyer/ghazal-nt/sh42"
+    },
+    {
+      "Id": 84420,
+      "Title": " Шумораи 43",
+      "FullUrl": "/nayyer/ghazal-nt/sh43"
+    },
+    {
+      "Id": 84421,
+      "Title": " Шумораи 44",
+      "FullUrl": "/nayyer/ghazal-nt/sh44"
+    },
+    {
+      "Id": 84422,
+      "Title": " Шумораи 45",
+      "FullUrl": "/nayyer/ghazal-nt/sh45"
+    },
+    {
+      "Id": 84423,
+      "Title": " Шумораи 46",
+      "FullUrl": "/nayyer/ghazal-nt/sh46"
+    },
+    {
+      "Id": 84424,
+      "Title": " Шумораи 47",
+      "FullUrl": "/nayyer/ghazal-nt/sh47"
+    },
+    {
+      "Id": 84425,
+      "Title": " Шумораи 48",
+      "FullUrl": "/nayyer/ghazal-nt/sh48"
+    },
+    {
+      "Id": 84426,
+      "Title": " Шумораи 49",
+      "FullUrl": "/nayyer/ghazal-nt/sh49"
+    },
+    {
+      "Id": 84427,
+      "Title": " Шумораи 50",
+      "FullUrl": "/nayyer/ghazal-nt/sh50"
+    },
+    {
+      "Id": 84428,
+      "Title": " Шумораи 51",
+      "FullUrl": "/nayyer/ghazal-nt/sh51"
+    },
+    {
+      "Id": 84429,
+      "Title": " Шумораи 52",
+      "FullUrl": "/nayyer/ghazal-nt/sh52"
+    },
+    {
+      "Id": 84430,
+      "Title": " Шумораи 53",
+      "FullUrl": "/nayyer/ghazal-nt/sh53"
+    },
+    {
+      "Id": 84431,
+      "Title": " Шумораи 54",
+      "FullUrl": "/nayyer/ghazal-nt/sh54"
+    },
+    {
+      "Id": 84432,
+      "Title": " Шумораи 55",
+      "FullUrl": "/nayyer/ghazal-nt/sh55"
+    },
+    {
+      "Id": 84433,
+      "Title": " Шумораи 56",
+      "FullUrl": "/nayyer/ghazal-nt/sh56"
+    },
+    {
+      "Id": 84434,
+      "Title": " Шумораи 57",
+      "FullUrl": "/nayyer/ghazal-nt/sh57"
+    },
+    {
+      "Id": 84435,
+      "Title": " Шумораи 58",
+      "FullUrl": "/nayyer/ghazal-nt/sh58"
+    },
+    {
+      "Id": 84436,
+      "Title": " Шумораи 59",
+      "FullUrl": "/nayyer/ghazal-nt/sh59"
+    },
+    {
+      "Id": 84437,
+      "Title": " Шумораи 60",
+      "FullUrl": "/nayyer/ghazal-nt/sh60"
+    },
+    {
+      "Id": 84438,
+      "Title": " Шумораи 61",
+      "FullUrl": "/nayyer/ghazal-nt/sh61"
+    },
+    {
+      "Id": 84439,
+      "Title": " Шумораи 62",
+      "FullUrl": "/nayyer/ghazal-nt/sh62"
+    },
+    {
+      "Id": 84440,
+      "Title": " Шумораи 63",
+      "FullUrl": "/nayyer/ghazal-nt/sh63"
+    },
+    {
+      "Id": 84441,
+      "Title": " Шумораи 64",
+      "FullUrl": "/nayyer/ghazal-nt/sh64"
+    },
+    {
+      "Id": 84442,
+      "Title": " Шумораи 65",
+      "FullUrl": "/nayyer/ghazal-nt/sh65"
+    },
+    {
+      "Id": 84443,
+      "Title": " Шумораи 66",
+      "FullUrl": "/nayyer/ghazal-nt/sh66"
+    },
+    {
+      "Id": 84444,
+      "Title": " Шумораи 67",
+      "FullUrl": "/nayyer/ghazal-nt/sh67"
+    },
+    {
+      "Id": 84445,
+      "Title": " Шумораи 68",
+      "FullUrl": "/nayyer/ghazal-nt/sh68"
+    },
+    {
+      "Id": 84446,
+      "Title": " Шумораи 69",
+      "FullUrl": "/nayyer/ghazal-nt/sh69"
+    },
+    {
+      "Id": 84447,
+      "Title": " Шумораи 70",
+      "FullUrl": "/nayyer/ghazal-nt/sh70"
+    },
+    {
+      "Id": 84448,
+      "Title": " Шумораи 71",
+      "FullUrl": "/nayyer/ghazal-nt/sh71"
+    },
+    {
+      "Id": 84449,
+      "Title": " Шумораи 72",
+      "FullUrl": "/nayyer/ghazal-nt/sh72"
+    },
+    {
+      "Id": 84450,
+      "Title": " Шумораи 73",
+      "FullUrl": "/nayyer/ghazal-nt/sh73"
+    },
+    {
+      "Id": 84451,
+      "Title": " Шумораи 74",
+      "FullUrl": "/nayyer/ghazal-nt/sh74"
+    },
+    {
+      "Id": 84452,
+      "Title": " Шумораи 75",
+      "FullUrl": "/nayyer/ghazal-nt/sh75"
+    },
+    {
+      "Id": 84453,
+      "Title": " Шумораи 76",
+      "FullUrl": "/nayyer/ghazal-nt/sh76"
+    },
+    {
+      "Id": 84454,
+      "Title": " Шумораи 77",
+      "FullUrl": "/nayyer/ghazal-nt/sh77"
+    },
+    {
+      "Id": 84455,
+      "Title": " Шумораи 78",
+      "FullUrl": "/nayyer/ghazal-nt/sh78"
+    },
+    {
+      "Id": 84456,
+      "Title": " Шумораи 79",
+      "FullUrl": "/nayyer/ghazal-nt/sh79"
+    },
+    {
+      "Id": 84457,
+      "Title": " Шумораи 80",
+      "FullUrl": "/nayyer/ghazal-nt/sh80"
+    },
+    {
+      "Id": 84458,
+      "Title": " Шумораи 81",
+      "FullUrl": "/nayyer/ghazal-nt/sh81"
+    },
+    {
+      "Id": 84459,
+      "Title": " Шумораи 82",
+      "FullUrl": "/nayyer/ghazal-nt/sh82"
+    },
+    {
+      "Id": 84460,
+      "Title": " Шумораи 83",
+      "FullUrl": "/nayyer/ghazal-nt/sh83"
+    },
+    {
+      "Id": 84461,
+      "Title": " Шумораи 84",
+      "FullUrl": "/nayyer/ghazal-nt/sh84"
+    },
+    {
+      "Id": 84462,
+      "Title": " Шумораи 85",
+      "FullUrl": "/nayyer/ghazal-nt/sh85"
+    },
+    {
+      "Id": 84463,
+      "Title": " Шумораи 86",
+      "FullUrl": "/nayyer/ghazal-nt/sh86"
+    },
+    {
+      "Id": 84464,
+      "Title": " Шумораи 87",
+      "FullUrl": "/nayyer/ghazal-nt/sh87"
+    },
+    {
+      "Id": 84465,
+      "Title": " Шумораи 88",
+      "FullUrl": "/nayyer/ghazal-nt/sh88"
+    },
+    {
+      "Id": 84466,
+      "Title": " Шумораи 89",
+      "FullUrl": "/nayyer/ghazal-nt/sh89"
+    },
+    {
+      "Id": 84467,
+      "Title": " Шумораи 90",
+      "FullUrl": "/nayyer/ghazal-nt/sh90"
+    },
+    {
+      "Id": 84468,
+      "Title": " Шумораи 91",
+      "FullUrl": "/nayyer/ghazal-nt/sh91"
+    },
+    {
+      "Id": 84469,
+      "Title": " Шумораи 92",
+      "FullUrl": "/nayyer/ghazal-nt/sh92"
+    },
+    {
+      "Id": 84470,
+      "Title": " Шумораи 93",
+      "FullUrl": "/nayyer/ghazal-nt/sh93"
+    },
+    {
+      "Id": 84471,
+      "Title": " Шумораи 94",
+      "FullUrl": "/nayyer/ghazal-nt/sh94"
+    },
+    {
+      "Id": 84472,
+      "Title": " Шумораи 95",
+      "FullUrl": "/nayyer/ghazal-nt/sh95"
+    },
+    {
+      "Id": 84473,
+      "Title": " Шумораи 96",
+      "FullUrl": "/nayyer/ghazal-nt/sh96"
+    },
+    {
+      "Id": 84474,
+      "Title": " Шумораи 97",
+      "FullUrl": "/nayyer/ghazal-nt/sh97"
+    },
+    {
+      "Id": 84475,
+      "Title": " Шумораи 98",
+      "FullUrl": "/nayyer/ghazal-nt/sh98"
+    },
+    {
+      "Id": 84476,
+      "Title": " Шумораи 99",
+      "FullUrl": "/nayyer/ghazal-nt/sh99"
+    },
+    {
+      "Id": 84477,
+      "Title": " Шумораи 100",
+      "FullUrl": "/nayyer/ghazal-nt/sh100"
+    },
+    {
+      "Id": 84478,
+      "Title": " Шумораи 101",
+      "FullUrl": "/nayyer/ghazal-nt/sh101"
+    },
+    {
+      "Id": 84479,
+      "Title": " Шумораи 102",
+      "FullUrl": "/nayyer/ghazal-nt/sh102"
+    },
+    {
+      "Id": 84480,
+      "Title": " Шумораи 103",
+      "FullUrl": "/nayyer/ghazal-nt/sh103"
+    },
+    {
+      "Id": 84481,
+      "Title": " Шумораи 104",
+      "FullUrl": "/nayyer/ghazal-nt/sh104"
+    },
+    {
+      "Id": 84482,
+      "Title": " Шумораи 105",
+      "FullUrl": "/nayyer/ghazal-nt/sh105"
+    },
+    {
+      "Id": 84483,
+      "Title": " Шумораи 106",
+      "FullUrl": "/nayyer/ghazal-nt/sh106"
+    },
+    {
+      "Id": 84484,
+      "Title": " Шумораи 107",
+      "FullUrl": "/nayyer/ghazal-nt/sh107"
+    },
+    {
+      "Id": 84485,
+      "Title": " Шумораи 108",
+      "FullUrl": "/nayyer/ghazal-nt/sh108"
+    },
+    {
+      "Id": 84486,
+      "Title": " Шумораи 109",
+      "FullUrl": "/nayyer/ghazal-nt/sh109"
+    },
+    {
+      "Id": 84487,
+      "Title": " Шумораи 110",
+      "FullUrl": "/nayyer/ghazal-nt/sh110"
+    },
+    {
+      "Id": 84488,
+      "Title": " Шумораи 111",
+      "FullUrl": "/nayyer/ghazal-nt/sh111"
+    },
+    {
+      "Id": 84489,
+      "Title": " Шумораи 112",
+      "FullUrl": "/nayyer/ghazal-nt/sh112"
+    },
+    {
+      "Id": 84490,
+      "Title": " Шумораи 113",
+      "FullUrl": "/nayyer/ghazal-nt/sh113"
+    },
+    {
+      "Id": 84491,
+      "Title": " Шумораи 114",
+      "FullUrl": "/nayyer/ghazal-nt/sh114"
+    },
+    {
+      "Id": 84492,
+      "Title": " Шумораи 115",
+      "FullUrl": "/nayyer/ghazal-nt/sh115"
+    },
+    {
+      "Id": 84493,
+      "Title": " Шумораи 116",
+      "FullUrl": "/nayyer/ghazal-nt/sh116"
+    },
+    {
+      "Id": 84494,
+      "Title": " Шумораи 117",
+      "FullUrl": "/nayyer/ghazal-nt/sh117"
+    },
+    {
+      "Id": 84495,
+      "Title": " Шумораи 118",
+      "FullUrl": "/nayyer/ghazal-nt/sh118"
+    },
+    {
+      "Id": 84496,
+      "Title": " Шумораи 119",
+      "FullUrl": "/nayyer/ghazal-nt/sh119"
+    },
+    {
+      "Id": 84497,
+      "Title": " Шумораи 120",
+      "FullUrl": "/nayyer/ghazal-nt/sh120"
+    },
+    {
+      "Id": 84498,
+      "Title": " Шумораи 121",
+      "FullUrl": "/nayyer/ghazal-nt/sh121"
+    },
+    {
+      "Id": 84499,
+      "Title": " Шумораи 122",
+      "FullUrl": "/nayyer/ghazal-nt/sh122"
+    },
+    {
+      "Id": 84500,
+      "Title": " Шумораи 123",
+      "FullUrl": "/nayyer/ghazal-nt/sh123"
+    },
+    {
+      "Id": 84501,
+      "Title": " Шумораи 124",
+      "FullUrl": "/nayyer/ghazal-nt/sh124"
+    },
+    {
+      "Id": 84502,
+      "Title": " Шумораи 125",
+      "FullUrl": "/nayyer/ghazal-nt/sh125"
+    },
+    {
+      "Id": 84503,
+      "Title": " Шумораи 126",
+      "FullUrl": "/nayyer/ghazal-nt/sh126"
+    },
+    {
+      "Id": 84504,
+      "Title": " Шумораи 127",
+      "FullUrl": "/nayyer/ghazal-nt/sh127"
+    },
+    {
+      "Id": 84505,
+      "Title": " Шумораи 128",
+      "FullUrl": "/nayyer/ghazal-nt/sh128"
+    },
+    {
+      "Id": 84506,
+      "Title": " Шумораи 129",
+      "FullUrl": "/nayyer/ghazal-nt/sh129"
+    },
+    {
+      "Id": 84507,
+      "Title": " Шумораи 130",
+      "FullUrl": "/nayyer/ghazal-nt/sh130"
+    },
+    {
+      "Id": 84508,
+      "Title": " Шумораи 131",
+      "FullUrl": "/nayyer/ghazal-nt/sh131"
+    },
+    {
+      "Id": 84509,
+      "Title": " Шумораи 132",
+      "FullUrl": "/nayyer/ghazal-nt/sh132"
+    },
+    {
+      "Id": 84510,
+      "Title": " Шумораи 133",
+      "FullUrl": "/nayyer/ghazal-nt/sh133"
+    },
+    {
+      "Id": 84511,
+      "Title": " Шумораи 134",
+      "FullUrl": "/nayyer/ghazal-nt/sh134"
+    },
+    {
+      "Id": 84512,
+      "Title": " Шумораи 135",
+      "FullUrl": "/nayyer/ghazal-nt/sh135"
+    },
+    {
+      "Id": 84513,
+      "Title": " Шумораи 136",
+      "FullUrl": "/nayyer/ghazal-nt/sh136"
+    },
+    {
+      "Id": 84514,
+      "Title": " Шумораи 137",
+      "FullUrl": "/nayyer/ghazal-nt/sh137"
+    },
+    {
+      "Id": 84515,
+      "Title": " Шумораи 138",
+      "FullUrl": "/nayyer/ghazal-nt/sh138"
+    },
+    {
+      "Id": 84516,
+      "Title": " Шумораи 139",
+      "FullUrl": "/nayyer/ghazal-nt/sh139"
+    },
+    {
+      "Id": 84517,
+      "Title": " Шумораи 140",
+      "FullUrl": "/nayyer/ghazal-nt/sh140"
+    },
+    {
+      "Id": 84518,
+      "Title": " Шумораи 141",
+      "FullUrl": "/nayyer/ghazal-nt/sh141"
+    },
+    {
+      "Id": 84519,
+      "Title": " Шумораи 142",
+      "FullUrl": "/nayyer/ghazal-nt/sh142"
+    },
+    {
+      "Id": 84520,
+      "Title": " Шумораи 143",
+      "FullUrl": "/nayyer/ghazal-nt/sh143"
+    },
+    {
+      "Id": 141844,
+      "Title": " Шумораи 144",
+      "FullUrl": "/nayyer/ghazal-nt/sh144"
+    }
+  ]
+}

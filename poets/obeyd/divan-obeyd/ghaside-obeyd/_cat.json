@@ -1,0 +1,220 @@
+{
+  "Id": 348,
+  "PoetId": 33,
+  "ParentId": 346,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 23657,
+      "Title": " Қасидаи шумораи 1 - дар васфи осмону афлок",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh1"
+    },
+    {
+      "Id": 23658,
+      "Title": " Қасидаи шумораи 2 - дар мадҳи шоҳи шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh2"
+    },
+    {
+      "Id": 23659,
+      "Title": " Қасидаи шумораи 3 - дар мадҳи ҷалоли аддӣни шоҳи шуҷоъи Музаффарӣу фатҳи Исфаҳон",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh3"
+    },
+    {
+      "Id": 23660,
+      "Title": " Қасидаи шумораи 4 - дар мадҳи шоҳи шайхи ҷамоли аддӣни абўосҳқи инҷу",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh4"
+    },
+    {
+      "Id": 23661,
+      "Title": " Қасидаи шумораи 5 - дар мадҳи султони мъзолдини Увайси ҷалоирӣ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh5"
+    },
+    {
+      "Id": 23662,
+      "Title": " Қасидаи шумораи 6 - дар мадҳи ҷалоли аддӣни шоҳи шуҷоъи Музаффарӣ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh6"
+    },
+    {
+      "Id": 23663,
+      "Title": " Қасидаи шумораи 7 - дар мадҳи шоҳи шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh7"
+    },
+    {
+      "Id": 23664,
+      "Title": " Қасидаи шумораи 8 - дар мадҳи яке аз подшоҳони аср",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh8"
+    },
+    {
+      "Id": 23665,
+      "Title": " Қасидаи шумораи 9 - дар мадҳи ҷамоли аддӣни шоҳи шайхи Абӯисҳоқи инҷу",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh9"
+    },
+    {
+      "Id": 23666,
+      "Title": " Қасидаи шумораи 10 - аизо дар мадҳ ҳамӯ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh10"
+    },
+    {
+      "Id": 23667,
+      "Title": " Қасидаи шумораи 11 - аизо дар мадҳ ҳамӯ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh11"
+    },
+    {
+      "Id": 23668,
+      "Title": " Қасидаи шумораи 12 - аизо дар мадҳи шоҳи шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh12"
+    },
+    {
+      "Id": 23669,
+      "Title": " Қасидаи шумораи 13 - дар ситоиши султони мъзолдини Увайси ҷалоирӣ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh13"
+    },
+    {
+      "Id": 23670,
+      "Title": " Қасидаи шумораи 14 - дар мадҳи шоҳи шайх Абӯисҳоқ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh14"
+    },
+    {
+      "Id": 23671,
+      "Title": " Қасидаи шумораи 15 - аизо дар мадҳ ҳамӯ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh15"
+    },
+    {
+      "Id": 23672,
+      "Title": " Қасидаи шумораи 16 - аизо дар мадҳи ҳамӯ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh16"
+    },
+    {
+      "Id": 23673,
+      "Title": " Қасидаи шумораи 17 - дар мадҳи ҷалоли аддӣни шоҳи шуҷоъ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh17"
+    },
+    {
+      "Id": 23674,
+      "Title": " Қасидаи шумораи 18 - дар мадҳи хоҷаи рукни аддӣни ъмидолмлк",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh18"
+    },
+    {
+      "Id": 23675,
+      "Title": " Қасидаи шумораи 19 - дар ситоиши шоҳи шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh19"
+    },
+    {
+      "Id": 23676,
+      "Title": " Қасидаи шумораи 20 - аизо дар мадҳи ҳамӯ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh20"
+    },
+    {
+      "Id": 23677,
+      "Title": " Қасидаи шумораи 21 - дар мадҳи султони мъзолдини Увайси ҷалоирӣ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh21"
+    },
+    {
+      "Id": 23678,
+      "Title": " Қасидаи шумораи 22 - дар ситоиши бодау тахаллус ба мадҳ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh22"
+    },
+    {
+      "Id": 23679,
+      "Title": " Қасидаи шумораи 23 - дар мадҳи шоҳи шайхи абўосҳқ инҷу гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh23"
+    },
+    {
+      "Id": 23680,
+      "Title": " Қасидаи шумораи 24 - аизо дар мадҳи шоҳи шайх Абӯисҳоқ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh24"
+    },
+    {
+      "Id": 23681,
+      "Title": " Қасидаи шумораи 25 - дар ситоиши шоҳи шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh25"
+    },
+    {
+      "Id": 23682,
+      "Title": " Қасидаи шумораи 26 - дар мадҳи шоҳи шайхи Абӯисҳоқу таҳнияти вазорати рукни аддӣни ъмидолмлк",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh26"
+    },
+    {
+      "Id": 23683,
+      "Title": " Қасидаи шумораи 27 - аизо дар мадҳи шайхи Абӯисҳоқу айвонӣ ки ӯ дар Широз месохт мегуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh27"
+    },
+    {
+      "Id": 23684,
+      "Title": " Қасидаи шумораи 28 - аизо дар мадҳи шоҳи шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh28"
+    },
+    {
+      "Id": 23685,
+      "Title": " Қасидаи шумораи 29 - дар таҳнияти муроҷиати шайхи Абӯисҳоқ ба Широз",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh29"
+    },
+    {
+      "Id": 23686,
+      "Title": " Қасидаи шумораи 30 - аизо дар мадҳи ъмидолмлки вазир",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh30"
+    },
+    {
+      "Id": 23687,
+      "Title": " Қасидаи шумораи 31 - дар мадҳи ъмидолмлки вазир",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh31"
+    },
+    {
+      "Id": 23688,
+      "Title": " Қасидаи шумораи 32 - дар ситоиши шоҳи шуҷоъи Музаффарӣу васфи боргоҳ ӯ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh32"
+    },
+    {
+      "Id": 23689,
+      "Title": " Қасидаи шумораи 33 - дар васфи хиттаи Кирмону мадҳи шоҳ шуҷоъ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh33"
+    },
+    {
+      "Id": 23690,
+      "Title": " Қасидаи шумораи 34 - дар мадҳи шоҳи шайхи абўосҳқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh34"
+    },
+    {
+      "Id": 23691,
+      "Title": " Қасидаи шумораи 35 - аизо дар мадҳи шоҳи шайхи абўосҳқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh35"
+    },
+    {
+      "Id": 23692,
+      "Title": " Қасидаи шумораи 36 - дар мадҳи хоҷаи рукни аддӣни ъмидолмлки вазир",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh36"
+    },
+    {
+      "Id": 23693,
+      "Title": " Қасидаи шумораи 37 - дар мадҳи шоҳи шайхи абўосҳқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh37"
+    },
+    {
+      "Id": 23694,
+      "Title": " Қасидаи шумораи 38 - дар васфи боргоҳи шайхи абўосҳқу ситоиш ӯ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh38"
+    },
+    {
+      "Id": 23695,
+      "Title": " Қасидаи шумораи 39 - дар ситоиши шоҳи шайхи абўосҳқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh39"
+    },
+    {
+      "Id": 23696,
+      "Title": " Қасидаи шумораи 40 - дар таърифи иморати шоҳи шайхи абўосҳқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh40"
+    },
+    {
+      "Id": 23697,
+      "Title": " Қасидаи шумораи 41 - дар мадҳи шоҳи шайхи абўосҳқ",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh41"
+    },
+    {
+      "Id": 23698,
+      "Title": " Қасидаи шумораи 42 - дар мадҳи хоҷаи рукни аддӣни ъмидолмлки вазир",
+      "FullUrl": "/obeyd/divan-obeyd/ghaside-obeyd/sh42"
+    }
+  ]
+}

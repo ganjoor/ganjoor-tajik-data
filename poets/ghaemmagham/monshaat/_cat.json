@@ -1,0 +1,36 @@
+{
+  "Id": 2367,
+  "PoetId": 98,
+  "ParentId": 2361,
+  "TajikTitle": " мншот",
+  "FullUrl": "/ghaemmagham/monshaat",
+  "ChildCats": [
+    {
+      "Id": 2368,
+      "Title": " Номаҳои форсӣ",
+      "FullUrl": "/ghaemmagham/monshaat/nameha"
+    },
+    {
+      "Id": 2369,
+      "Title": " Дебоча ҳо",
+      "FullUrl": "/ghaemmagham/monshaat/dibacheha"
+    },
+    {
+      "Id": 2370,
+      "Title": " Рисола ҳо",
+      "FullUrl": "/ghaemmagham/monshaat/resale"
+    },
+    {
+      "Id": 2371,
+      "Title": " Номаҳои арабӣ",
+      "FullUrl": "/ghaemmagham/monshaat/arabi"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 90031,
+      "Title": " Дебочаи мҳмўдхони малики алшъроء бар китоби манишоти қоими мақом",
+      "FullUrl": "/ghaemmagham/monshaat/dibache"
+    }
+  ]
+}

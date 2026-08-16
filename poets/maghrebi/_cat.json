@@ -1,0 +1,49 @@
+{
+  "Id": 2197,
+  "PoetId": 78,
+  "TajikTitle": " Шамси мағрибӣ",
+  "FullUrl": "/maghrebi",
+  "ChildCats": [
+    {
+      "Id": 2198,
+      "Title": " ғазалиёт",
+      "FullUrl": "/maghrebi/ghazal-sm"
+    },
+    {
+      "Id": 2199,
+      "Title": " тарҷеъот",
+      "FullUrl": "/maghrebi/tarjee-sm"
+    },
+    {
+      "Id": 2200,
+      "Title": " рубоиёт",
+      "FullUrl": "/maghrebi/robaee-sm"
+    },
+    {
+      "Id": 3191,
+      "Title": " Ғазалиёт аз манбаии дигар",
+      "FullUrl": "/maghrebi/ghazal2"
+    },
+    {
+      "Id": 3192,
+      "Title": " Ашъори пароканда",
+      "FullUrl": "/maghrebi/parakande"
+    },
+    {
+      "Id": 3193,
+      "Title": " Тарҷеъот аз манбаии дигар",
+      "FullUrl": "/maghrebi/tarjee2"
+    },
+    {
+      "Id": 3194,
+      "Title": " Фҳлўёт",
+      "FullUrl": "/maghrebi/fahlavi"
+    },
+    {
+      "Id": 3195,
+      "Title": " Ашъори арабӣ",
+      "FullUrl": "/maghrebi/arabi"
+    }
+  ],
+  "Poems": []
+}

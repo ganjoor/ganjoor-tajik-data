@@ -1,0 +1,20 @@
+{
+  "Id": 2903,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби панҷум - дар иҷтиҳоду эҳтиёт кардан",
+  "FullUrl": "/nezari/adabname/bab5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126509,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab5/sh1"
+    },
+    {
+      "Id": 126510,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab5/sh2"
+    }
+  ]
+}

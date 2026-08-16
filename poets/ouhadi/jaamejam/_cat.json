@@ -1,0 +1,665 @@
+{
+  "Id": 256,
+  "PoetId": 19,
+  "ParentId": 248,
+  "TajikTitle": " Ҷоми ҷам",
+  "FullUrl": "/ouhadi/jaamejam",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 18148,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/ouhadi/jaamejam/sh1"
+    },
+    {
+      "Id": 18149,
+      "Title": " Бахши 2 - муноҷот",
+      "FullUrl": "/ouhadi/jaamejam/sh2"
+    },
+    {
+      "Id": 18150,
+      "Title": " Бахши 3 - дар одоби илтимос",
+      "FullUrl": "/ouhadi/jaamejam/sh3"
+    },
+    {
+      "Id": 18151,
+      "Title": " Бахши 4 - дар наъти расӯл",
+      "FullUrl": "/ouhadi/jaamejam/sh4"
+    },
+    {
+      "Id": 18152,
+      "Title": " Бахши 5 - зроът дар сӯрати қисм",
+      "FullUrl": "/ouhadi/jaamejam/sh5"
+    },
+    {
+      "Id": 18153,
+      "Title": " Бахши 6 - дар ситоиши хирад",
+      "FullUrl": "/ouhadi/jaamejam/sh6"
+    },
+    {
+      "Id": 18154,
+      "Title": " Бахши 7 - дар тасбеҳи фалак",
+      "FullUrl": "/ouhadi/jaamejam/sh7"
+    },
+    {
+      "Id": 18155,
+      "Title": " Бахши 8 - дар ситоиши султони абӯи Саид",
+      "FullUrl": "/ouhadi/jaamejam/sh8"
+    },
+    {
+      "Id": 18156,
+      "Title": " Бахши 9 - тамомии ин ситоиш бар сиблати иштирок",
+      "FullUrl": "/ouhadi/jaamejam/sh9"
+    },
+    {
+      "Id": 18157,
+      "Title": " Бахши 10 - дар ситоиши хоҷаи ғиоси аддӣн",
+      "FullUrl": "/ouhadi/jaamejam/sh10"
+    },
+    {
+      "Id": 18158,
+      "Title": " Бахши 11 - дар сифати сарои маъмур",
+      "FullUrl": "/ouhadi/jaamejam/sh11"
+    },
+    {
+      "Id": 18159,
+      "Title": " Бахши 12 - дар сифати масҷид",
+      "FullUrl": "/ouhadi/jaamejam/sh12"
+    },
+    {
+      "Id": 18160,
+      "Title": " Бахши 13 - дар сифати хонақоҳу мадриса",
+      "FullUrl": "/ouhadi/jaamejam/sh13"
+    },
+    {
+      "Id": 18161,
+      "Title": " Бахши 14 - дар ҳасби ҳол худ гуяд",
+      "FullUrl": "/ouhadi/jaamejam/sh14"
+    },
+    {
+      "Id": 18162,
+      "Title": " Бахши 15 - дар тахаллус ба исми хоҷаи ғиоси аддӣн",
+      "FullUrl": "/ouhadi/jaamejam/sh15"
+    },
+    {
+      "Id": 18163,
+      "Title": " Бахши 16 - дар томот",
+      "FullUrl": "/ouhadi/jaamejam/sh16"
+    },
+    {
+      "Id": 18164,
+      "Title": " Бахши 17 - дар ғазал",
+      "FullUrl": "/ouhadi/jaamejam/sh17"
+    },
+    {
+      "Id": 18165,
+      "Title": " Бахши 18 - сол аз ҳақиқати коинот",
+      "FullUrl": "/ouhadi/jaamejam/sh18"
+    },
+    {
+      "Id": 18166,
+      "Title": " Бахши 19 - дар сифати илм",
+      "FullUrl": "/ouhadi/jaamejam/sh19"
+    },
+    {
+      "Id": 18167,
+      "Title": " Бахши 20 - дар мазмуни ин китоб",
+      "FullUrl": "/ouhadi/jaamejam/sh20"
+    },
+    {
+      "Id": 18168,
+      "Title": " Бахши 21 - дар қисмати китоб",
+      "FullUrl": "/ouhadi/jaamejam/sh21"
+    },
+    {
+      "Id": 18169,
+      "Title": " Бахши 22 - даври аввал дар мабдаи офариниш",
+      "FullUrl": "/ouhadi/jaamejam/sh22"
+    },
+    {
+      "Id": 18170,
+      "Title": " Бахши 23 - дар тартиби зуҳӯри маволеди салосаи аввал дар сифати маъдан",
+      "FullUrl": "/ouhadi/jaamejam/sh23"
+    },
+    {
+      "Id": 18171,
+      "Title": " Бахши 24 - дар таквини набототу ашҷор",
+      "FullUrl": "/ouhadi/jaamejam/sh24"
+    },
+    {
+      "Id": 18172,
+      "Title": " Бахши 25 - дар зуҳӯри ҳайвон",
+      "FullUrl": "/ouhadi/jaamejam/sh25"
+    },
+    {
+      "Id": 18173,
+      "Title": " Бахши 26 - дар вуҷӯди навъи инсон",
+      "FullUrl": "/ouhadi/jaamejam/sh26"
+    },
+    {
+      "Id": 18174,
+      "Title": " Бахши 27 - дар ҷилавоти ҳоли шахси баъд аз вилодат",
+      "FullUrl": "/ouhadi/jaamejam/sh27"
+    },
+    {
+      "Id": 18175,
+      "Title": " Бахши 28 - сифати таъсии аҷроми самовӣ дар олами куну фасод",
+      "FullUrl": "/ouhadi/jaamejam/sh28"
+    },
+    {
+      "Id": 18176,
+      "Title": " Бахши 29 - дар осори алавӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh29"
+    },
+    {
+      "Id": 18177,
+      "Title": " Бахши 30 - дар хавоси нафаси қудсӣу далоили ҳаракоту ъломоти аҷзои бадан",
+      "FullUrl": "/ouhadi/jaamejam/sh30"
+    },
+    {
+      "Id": 18178,
+      "Title": " Бахши 31 - дар шарафи бенят инсон ба сӯрату маънӣ бар дигари махлуқот",
+      "FullUrl": "/ouhadi/jaamejam/sh31"
+    },
+    {
+      "Id": 18179,
+      "Title": " Бахши 32 - збобаҳи ин фасл дар сиррӣ чанд мармуз",
+      "FullUrl": "/ouhadi/jaamejam/sh32"
+    },
+    {
+      "Id": 18180,
+      "Title": " Бахши 33 - дувум дар кайфияти маоши ҷумҳӯру дарон чанд банд суханаст аввал дар маоши аҳли дунё",
+      "FullUrl": "/ouhadi/jaamejam/sh33"
+    },
+    {
+      "Id": 18181,
+      "Title": " Бахши 34 - дар насиҳати мулӯк ба адл",
+      "FullUrl": "/ouhadi/jaamejam/sh34"
+    },
+    {
+      "Id": 18182,
+      "Title": " Бахши 35 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh35"
+    },
+    {
+      "Id": 18183,
+      "Title": " Бахши 36 - дар боби зулмау зулм",
+      "FullUrl": "/ouhadi/jaamejam/sh36"
+    },
+    {
+      "Id": 18184,
+      "Title": " Бахши 37 - дар мулозимати подшоҳу шароити бандагӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh37"
+    },
+    {
+      "Id": 18185,
+      "Title": " Бахши 38 - дар манъи тбхтру тиш",
+      "FullUrl": "/ouhadi/jaamejam/sh38"
+    },
+    {
+      "Id": 18186,
+      "Title": " Бахши 39 - дар манъи шаробу бнку мастӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh39"
+    },
+    {
+      "Id": 18187,
+      "Title": " Бахши 40 - дар одоб май хӯрдан",
+      "FullUrl": "/ouhadi/jaamejam/sh40"
+    },
+    {
+      "Id": 18188,
+      "Title": " Бахши 41 - дар тартиби манзилу асоси он",
+      "FullUrl": "/ouhadi/jaamejam/sh41"
+    },
+    {
+      "Id": 18189,
+      "Title": " Бахши 42 - дар шароити иморат кардан",
+      "FullUrl": "/ouhadi/jaamejam/sh42"
+    },
+    {
+      "Id": 18190,
+      "Title": " Бахши 43 - дар манъи исроф",
+      "FullUrl": "/ouhadi/jaamejam/sh43"
+    },
+    {
+      "Id": 18191,
+      "Title": " Бахши 44 - дар тнокҳу тўолд",
+      "FullUrl": "/ouhadi/jaamejam/sh44"
+    },
+    {
+      "Id": 18192,
+      "Title": " Бахши 45 - дар ҳолоти занони бад",
+      "FullUrl": "/ouhadi/jaamejam/sh45"
+    },
+    {
+      "Id": 18193,
+      "Title": " Бахши 46 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh46"
+    },
+    {
+      "Id": 18194,
+      "Title": " Бахши 47 - дар насиҳати занони бад",
+      "FullUrl": "/ouhadi/jaamejam/sh47"
+    },
+    {
+      "Id": 18195,
+      "Title": " Бахши 48 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh48"
+    },
+    {
+      "Id": 18196,
+      "Title": " Бахши 49 - дар таҳрис бар кам рондани шаҳвату эҳтиёт дар тўолду таносул",
+      "FullUrl": "/ouhadi/jaamejam/sh49"
+    },
+    {
+      "Id": 18197,
+      "Title": " Бахши 50 - дар тарбияти авлод",
+      "FullUrl": "/ouhadi/jaamejam/sh50"
+    },
+    {
+      "Id": 18198,
+      "Title": " Бахши 51 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh51"
+    },
+    {
+      "Id": 18199,
+      "Title": " Бахши 52 - дар таъсии парваришу вихомати оқибати худ рӯе",
+      "FullUrl": "/ouhadi/jaamejam/sh52"
+    },
+    {
+      "Id": 18200,
+      "Title": " Бахши 53 - дар шафқат бар зери дастон",
+      "FullUrl": "/ouhadi/jaamejam/sh53"
+    },
+    {
+      "Id": 18201,
+      "Title": " Бахши 54 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh54"
+    },
+    {
+      "Id": 18202,
+      "Title": " Бахши 55 - дар мазаммати бухлу бахилон",
+      "FullUrl": "/ouhadi/jaamejam/sh55"
+    },
+    {
+      "Id": 18203,
+      "Title": " Бахши 56 - дар бирўнқии шеъру касоди он",
+      "FullUrl": "/ouhadi/jaamejam/sh56"
+    },
+    {
+      "Id": 18204,
+      "Title": " Бахши 57 - дар шароити дӯстӣу вафо",
+      "FullUrl": "/ouhadi/jaamejam/sh57"
+    },
+    {
+      "Id": 18205,
+      "Title": " Бахши 58 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh58"
+    },
+    {
+      "Id": 18206,
+      "Title": " Бахши 59 - дар сифати футуввату мардӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh59"
+    },
+    {
+      "Id": 18207,
+      "Title": " Бахши 60 - дар футуввати дорон ба дурӯғ",
+      "FullUrl": "/ouhadi/jaamejam/sh60"
+    },
+    {
+      "Id": 18208,
+      "Title": " Бахши 61 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh61"
+    },
+    {
+      "Id": 18209,
+      "Title": " Бахши 62 - дар таҳрис бар муҳофизати фарзандон аз шари нопокон",
+      "FullUrl": "/ouhadi/jaamejam/sh62"
+    },
+    {
+      "Id": 18210,
+      "Title": " Бахши 63 - дар ҳоли пешаи корони рости кирдор",
+      "FullUrl": "/ouhadi/jaamejam/sh63"
+    },
+    {
+      "Id": 18211,
+      "Title": " Бахши 64 - дар касби илму шарафи уламо",
+      "FullUrl": "/ouhadi/jaamejam/sh64"
+    },
+    {
+      "Id": 18212,
+      "Title": " Бахши 65 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh65"
+    },
+    {
+      "Id": 18213,
+      "Title": " Бахши 66 - дар сифати талаби илм",
+      "FullUrl": "/ouhadi/jaamejam/sh66"
+    },
+    {
+      "Id": 18214,
+      "Title": " Бахши 67 - дрнкўҳши фуқаҳоии дун",
+      "FullUrl": "/ouhadi/jaamejam/sh67"
+    },
+    {
+      "Id": 18215,
+      "Title": " Бахши 68 - дар ҳоли қазоау қазо",
+      "FullUrl": "/ouhadi/jaamejam/sh68"
+    },
+    {
+      "Id": 18216,
+      "Title": " Бахши 69 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh69"
+    },
+    {
+      "Id": 18217,
+      "Title": " Бахши 70 - дар одоби ваъз",
+      "FullUrl": "/ouhadi/jaamejam/sh70"
+    },
+    {
+      "Id": 18218,
+      "Title": " Бахши 71 - дар ростӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh71"
+    },
+    {
+      "Id": 18219,
+      "Title": " Бахши 72 - дар ҳикмат",
+      "FullUrl": "/ouhadi/jaamejam/sh72"
+    },
+    {
+      "Id": 18220,
+      "Title": " Бахши 73 - дар сипоси ҳуқуқӣ чанд воҷиб",
+      "FullUrl": "/ouhadi/jaamejam/sh73"
+    },
+    {
+      "Id": 18221,
+      "Title": " Бахши 74 - дар сафару фавойиди он",
+      "FullUrl": "/ouhadi/jaamejam/sh74"
+    },
+    {
+      "Id": 18222,
+      "Title": " Бахши 75 - дар ҳузури дилу эҳёии нафас",
+      "FullUrl": "/ouhadi/jaamejam/sh75"
+    },
+    {
+      "Id": 18223,
+      "Title": " Бахши 76 - суханӣ чанд бар сиблати мавъиза",
+      "FullUrl": "/ouhadi/jaamejam/sh76"
+    },
+    {
+      "Id": 18224,
+      "Title": " Бахши 77 - дар бе вафоеи ҷаҳону хурсандӣ ба ҳукми қазо",
+      "FullUrl": "/ouhadi/jaamejam/sh77"
+    },
+    {
+      "Id": 18225,
+      "Title": " Бахши 78 - боби дувум дар маошу аҳволи охират ва дар он чанд суханаст аввал дар ҷаду ҷаҳду тавваҷуҳи аслӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh78"
+    },
+    {
+      "Id": 18226,
+      "Title": " Бахши 79 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh79"
+    },
+    {
+      "Id": 18227,
+      "Title": " Бахши 80 - дар талаби муршид",
+      "FullUrl": "/ouhadi/jaamejam/sh80"
+    },
+    {
+      "Id": 18228,
+      "Title": " Бахши 81 - дар сифати шайхи муршид",
+      "FullUrl": "/ouhadi/jaamejam/sh81"
+    },
+    {
+      "Id": 18229,
+      "Title": " Бахши 82 - дар боби тавба",
+      "FullUrl": "/ouhadi/jaamejam/sh82"
+    },
+    {
+      "Id": 18230,
+      "Title": " Бахши 83 - дар хирқа додан",
+      "FullUrl": "/ouhadi/jaamejam/sh83"
+    },
+    {
+      "Id": 18231,
+      "Title": " Бахши 84 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh84"
+    },
+    {
+      "Id": 18232,
+      "Title": " Бахши 85 - дар талқини зикр",
+      "FullUrl": "/ouhadi/jaamejam/sh85"
+    },
+    {
+      "Id": 18233,
+      "Title": " Бахши 86 - дар сари калимаи шаҳодат",
+      "FullUrl": "/ouhadi/jaamejam/sh86"
+    },
+    {
+      "Id": 18234,
+      "Title": " Бахши 87 - дар маънии хилват",
+      "FullUrl": "/ouhadi/jaamejam/sh87"
+    },
+    {
+      "Id": 18235,
+      "Title": " Бахши 88 - дар одоби мурӣдӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh88"
+    },
+    {
+      "Id": 18236,
+      "Title": " Бахши 89 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh89"
+    },
+    {
+      "Id": 18237,
+      "Title": " Бахши 90 - дар тарку таҷред",
+      "FullUrl": "/ouhadi/jaamejam/sh90"
+    },
+    {
+      "Id": 18238,
+      "Title": " Бахши 91 - дар фоидаи ҷўъ",
+      "FullUrl": "/ouhadi/jaamejam/sh91"
+    },
+    {
+      "Id": 18239,
+      "Title": " Бахши 92 - дар фазилат бе хобӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh92"
+    },
+    {
+      "Id": 18240,
+      "Title": " Бахши 93 - дар хосияти гӯша гирифтан",
+      "FullUrl": "/ouhadi/jaamejam/sh93"
+    },
+    {
+      "Id": 18241,
+      "Title": " Бахши 94 - дар сифати хомӯшӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh94"
+    },
+    {
+      "Id": 18242,
+      "Title": " Бахши 95 - дар зуҳд",
+      "FullUrl": "/ouhadi/jaamejam/sh95"
+    },
+    {
+      "Id": 18243,
+      "Title": " Бахши 96 - дар ихлос",
+      "FullUrl": "/ouhadi/jaamejam/sh96"
+    },
+    {
+      "Id": 18244,
+      "Title": " Бахши 97 - дар сифати зарқу риёу арбоби он",
+      "FullUrl": "/ouhadi/jaamejam/sh97"
+    },
+    {
+      "Id": 18245,
+      "Title": " Бахши 98 - дар таваккул",
+      "FullUrl": "/ouhadi/jaamejam/sh98"
+    },
+    {
+      "Id": 18246,
+      "Title": " Бахши 99 - дар сабру таслим",
+      "FullUrl": "/ouhadi/jaamejam/sh99"
+    },
+    {
+      "Id": 18247,
+      "Title": " Бахши 100 - дар ситоиши аҳли ризоу хурсандӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh100"
+    },
+    {
+      "Id": 18248,
+      "Title": " Бахши 101 - дар хатари мухлисону нозукии одоби убудийяту вақти озмоишҳои ҳақи субҳона",
+      "FullUrl": "/ouhadi/jaamejam/sh101"
+    },
+    {
+      "Id": 18249,
+      "Title": " Бахши 102 - мисол",
+      "FullUrl": "/ouhadi/jaamejam/sh102"
+    },
+    {
+      "Id": 18250,
+      "Title": " Бахши 103 - дар шукр",
+      "FullUrl": "/ouhadi/jaamejam/sh103"
+    },
+    {
+      "Id": 18251,
+      "Title": " Бахши 104 - дар мартабаи ақлу ҷон",
+      "FullUrl": "/ouhadi/jaamejam/sh104"
+    },
+    {
+      "Id": 18252,
+      "Title": " Бахши 105 - дар маънии дил",
+      "FullUrl": "/ouhadi/jaamejam/sh105"
+    },
+    {
+      "Id": 18253,
+      "Title": " Бахши 106 - дар таҳқиқи дилу нафас ба мазҳаби аҳли сулӯк",
+      "FullUrl": "/ouhadi/jaamejam/sh106"
+    },
+    {
+      "Id": 18254,
+      "Title": " Бахши 107 - дар ишқ",
+      "FullUrl": "/ouhadi/jaamejam/sh107"
+    },
+    {
+      "Id": 18255,
+      "Title": " Бахши 108 - дар маънии самоъ",
+      "FullUrl": "/ouhadi/jaamejam/sh108"
+    },
+    {
+      "Id": 18256,
+      "Title": " Бахши 109 - дар сифати орифу ирфон",
+      "FullUrl": "/ouhadi/jaamejam/sh109"
+    },
+    {
+      "Id": 18257,
+      "Title": " Бахши 110 - дар тавҳид",
+      "FullUrl": "/ouhadi/jaamejam/sh110"
+    },
+    {
+      "Id": 18258,
+      "Title": " Бахши 111 - дар таҳқиқи зиёрати қубӯр",
+      "FullUrl": "/ouhadi/jaamejam/sh111"
+    },
+    {
+      "Id": 18259,
+      "Title": " Бахши 112 - дар тасдиқи каромоти авлиё",
+      "FullUrl": "/ouhadi/jaamejam/sh112"
+    },
+    {
+      "Id": 18260,
+      "Title": " Бахши 113 - дар ҳақиқати иҷобати дуо",
+      "FullUrl": "/ouhadi/jaamejam/sh113"
+    },
+    {
+      "Id": 18261,
+      "Title": " Бахши 114 - дар сифати иршоди пер",
+      "FullUrl": "/ouhadi/jaamejam/sh114"
+    },
+    {
+      "Id": 18262,
+      "Title": " Бахши 115 - дар шарҳи ҳоли аҳли зарқу талбис",
+      "FullUrl": "/ouhadi/jaamejam/sh115"
+    },
+    {
+      "Id": 18263,
+      "Title": " Бахши 116 - дар манъи тақлид",
+      "FullUrl": "/ouhadi/jaamejam/sh116"
+    },
+    {
+      "Id": 18264,
+      "Title": " Бахши 117 - даври сеюм дар шарҳи маъоди хилоиқу аҳволи охират",
+      "FullUrl": "/ouhadi/jaamejam/sh117"
+    },
+    {
+      "Id": 18265,
+      "Title": " Бахши 118 - дар сабаби марги табиӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh118"
+    },
+    {
+      "Id": 18266,
+      "Title": " Бахши 119 - дар зикри маъоду таҷарруди куллӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh119"
+    },
+    {
+      "Id": 18267,
+      "Title": " Бахши 120 - дар тадбири ин сафар",
+      "FullUrl": "/ouhadi/jaamejam/sh120"
+    },
+    {
+      "Id": 18268,
+      "Title": " Бахши 121 - дар урӯҷи рӯҳ ба олами аслӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh121"
+    },
+    {
+      "Id": 18269,
+      "Title": " Бахши 122 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh122"
+    },
+    {
+      "Id": 18270,
+      "Title": " Бахши 123 - дртҳқиқи вусӯли урфӣ",
+      "FullUrl": "/ouhadi/jaamejam/sh123"
+    },
+    {
+      "Id": 18271,
+      "Title": " Бахши 124 - дар баёни улӯмӣ ки ҳамроҳ нафас шаванд",
+      "FullUrl": "/ouhadi/jaamejam/sh124"
+    },
+    {
+      "Id": 18272,
+      "Title": " Бахши 125 - дрсФти биҳишту маротиби он",
+      "FullUrl": "/ouhadi/jaamejam/sh125"
+    },
+    {
+      "Id": 18273,
+      "Title": " Бахши 126 - ҳикоят",
+      "FullUrl": "/ouhadi/jaamejam/sh126"
+    },
+    {
+      "Id": 18274,
+      "Title": " Бахши 127 - дар мъорҷи арвоҳу абадону азоби эшон",
+      "FullUrl": "/ouhadi/jaamejam/sh127"
+    },
+    {
+      "Id": 18275,
+      "Title": " Бахши 128 - хитоб ба хоҷаи ғиоси аддӣни Муҳамад",
+      "FullUrl": "/ouhadi/jaamejam/sh128"
+    },
+    {
+      "Id": 18276,
+      "Title": " Бахши 129 - дар маъзирату фурӯтании худу таърихи китоб",
+      "FullUrl": "/ouhadi/jaamejam/sh129"
+    },
+    {
+      "Id": 18277,
+      "Title": " Бахши 130 - дар эътиқод худ гуяд",
+      "FullUrl": "/ouhadi/jaamejam/sh130"
+    },
+    {
+      "Id": 18278,
+      "Title": " Бахши 131 - дуоу хатми китоб",
+      "FullUrl": "/ouhadi/jaamejam/sh131"
+    }
+  ]
+}

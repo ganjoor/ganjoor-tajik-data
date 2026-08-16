@@ -1,0 +1,900 @@
+{
+  "Id": 1871,
+  "PoetId": 57,
+  "ParentId": 1870,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/ebnehesam/ghazalebn",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 64590,
+      "Title": " Ғазали шумораи 1",
+      "FullUrl": "/ebnehesam/ghazalebn/sh1"
+    },
+    {
+      "Id": 64591,
+      "Title": " Ғазали шумораи 2",
+      "FullUrl": "/ebnehesam/ghazalebn/sh2"
+    },
+    {
+      "Id": 64592,
+      "Title": " Ғазали шумораи 3",
+      "FullUrl": "/ebnehesam/ghazalebn/sh3"
+    },
+    {
+      "Id": 64593,
+      "Title": " Ғазали шумораи 4",
+      "FullUrl": "/ebnehesam/ghazalebn/sh4"
+    },
+    {
+      "Id": 64594,
+      "Title": " Ғазали шумораи 5",
+      "FullUrl": "/ebnehesam/ghazalebn/sh5"
+    },
+    {
+      "Id": 64595,
+      "Title": " Ғазали шумораи 6",
+      "FullUrl": "/ebnehesam/ghazalebn/sh6"
+    },
+    {
+      "Id": 64596,
+      "Title": " Ғазали шумораи 7",
+      "FullUrl": "/ebnehesam/ghazalebn/sh7"
+    },
+    {
+      "Id": 64597,
+      "Title": " Ғазали шумораи 8",
+      "FullUrl": "/ebnehesam/ghazalebn/sh8"
+    },
+    {
+      "Id": 64598,
+      "Title": " Ғазали шумораи 9",
+      "FullUrl": "/ebnehesam/ghazalebn/sh9"
+    },
+    {
+      "Id": 64599,
+      "Title": " Ғазали шумораи 10",
+      "FullUrl": "/ebnehesam/ghazalebn/sh10"
+    },
+    {
+      "Id": 64600,
+      "Title": " Ғазали шумораи 11",
+      "FullUrl": "/ebnehesam/ghazalebn/sh11"
+    },
+    {
+      "Id": 64601,
+      "Title": " Ғазали шумораи 12",
+      "FullUrl": "/ebnehesam/ghazalebn/sh12"
+    },
+    {
+      "Id": 64602,
+      "Title": " Ғазали шумораи 13",
+      "FullUrl": "/ebnehesam/ghazalebn/sh13"
+    },
+    {
+      "Id": 64603,
+      "Title": " Ғазали шумораи 14",
+      "FullUrl": "/ebnehesam/ghazalebn/sh14"
+    },
+    {
+      "Id": 64604,
+      "Title": " Ғазали шумораи 15",
+      "FullUrl": "/ebnehesam/ghazalebn/sh15"
+    },
+    {
+      "Id": 64605,
+      "Title": " Ғазали шумораи 16",
+      "FullUrl": "/ebnehesam/ghazalebn/sh16"
+    },
+    {
+      "Id": 64606,
+      "Title": " Ғазали шумораи 17",
+      "FullUrl": "/ebnehesam/ghazalebn/sh17"
+    },
+    {
+      "Id": 64607,
+      "Title": " Ғазали шумораи 18",
+      "FullUrl": "/ebnehesam/ghazalebn/sh18"
+    },
+    {
+      "Id": 64608,
+      "Title": " Ғазали шумораи 19",
+      "FullUrl": "/ebnehesam/ghazalebn/sh19"
+    },
+    {
+      "Id": 64609,
+      "Title": " Ғазали шумораи 20",
+      "FullUrl": "/ebnehesam/ghazalebn/sh20"
+    },
+    {
+      "Id": 64610,
+      "Title": " Ғазали шумораи 21",
+      "FullUrl": "/ebnehesam/ghazalebn/sh21"
+    },
+    {
+      "Id": 64611,
+      "Title": " Ғазали шумораи 22",
+      "FullUrl": "/ebnehesam/ghazalebn/sh22"
+    },
+    {
+      "Id": 64612,
+      "Title": " Ғазали шумораи 23",
+      "FullUrl": "/ebnehesam/ghazalebn/sh23"
+    },
+    {
+      "Id": 64613,
+      "Title": " Ғазали шумораи 24",
+      "FullUrl": "/ebnehesam/ghazalebn/sh24"
+    },
+    {
+      "Id": 64614,
+      "Title": " Ғазали шумораи 25",
+      "FullUrl": "/ebnehesam/ghazalebn/sh25"
+    },
+    {
+      "Id": 64615,
+      "Title": " Ғазали шумораи 26",
+      "FullUrl": "/ebnehesam/ghazalebn/sh26"
+    },
+    {
+      "Id": 64616,
+      "Title": " Ғазали шумораи 27",
+      "FullUrl": "/ebnehesam/ghazalebn/sh27"
+    },
+    {
+      "Id": 64617,
+      "Title": " Ғазали шумораи 28",
+      "FullUrl": "/ebnehesam/ghazalebn/sh28"
+    },
+    {
+      "Id": 64618,
+      "Title": " Ғазали шумораи 29",
+      "FullUrl": "/ebnehesam/ghazalebn/sh29"
+    },
+    {
+      "Id": 64619,
+      "Title": " Ғазали шумораи 30",
+      "FullUrl": "/ebnehesam/ghazalebn/sh30"
+    },
+    {
+      "Id": 64620,
+      "Title": " Ғазали шумораи 31",
+      "FullUrl": "/ebnehesam/ghazalebn/sh31"
+    },
+    {
+      "Id": 64621,
+      "Title": " Ғазали шумораи 32",
+      "FullUrl": "/ebnehesam/ghazalebn/sh32"
+    },
+    {
+      "Id": 64622,
+      "Title": " Ғазали шумораи 33",
+      "FullUrl": "/ebnehesam/ghazalebn/sh33"
+    },
+    {
+      "Id": 64623,
+      "Title": " Ғазали шумораи 34",
+      "FullUrl": "/ebnehesam/ghazalebn/sh34"
+    },
+    {
+      "Id": 64624,
+      "Title": " Ғазали шумораи 35",
+      "FullUrl": "/ebnehesam/ghazalebn/sh35"
+    },
+    {
+      "Id": 64625,
+      "Title": " Ғазали шумораи 36",
+      "FullUrl": "/ebnehesam/ghazalebn/sh36"
+    },
+    {
+      "Id": 64626,
+      "Title": " Ғазали шумораи 37",
+      "FullUrl": "/ebnehesam/ghazalebn/sh37"
+    },
+    {
+      "Id": 64627,
+      "Title": " Ғазали шумораи 38",
+      "FullUrl": "/ebnehesam/ghazalebn/sh38"
+    },
+    {
+      "Id": 64628,
+      "Title": " Ғазали шумораи 39",
+      "FullUrl": "/ebnehesam/ghazalebn/sh39"
+    },
+    {
+      "Id": 64629,
+      "Title": " Ғазали шумораи 40",
+      "FullUrl": "/ebnehesam/ghazalebn/sh40"
+    },
+    {
+      "Id": 64630,
+      "Title": " Ғазали шумораи 41",
+      "FullUrl": "/ebnehesam/ghazalebn/sh41"
+    },
+    {
+      "Id": 64631,
+      "Title": " Ғазали шумораи 42",
+      "FullUrl": "/ebnehesam/ghazalebn/sh42"
+    },
+    {
+      "Id": 64632,
+      "Title": " Ғазали шумораи 43",
+      "FullUrl": "/ebnehesam/ghazalebn/sh43"
+    },
+    {
+      "Id": 64633,
+      "Title": " Ғазали шумораи 44",
+      "FullUrl": "/ebnehesam/ghazalebn/sh44"
+    },
+    {
+      "Id": 64634,
+      "Title": " Ғазали шумораи 45",
+      "FullUrl": "/ebnehesam/ghazalebn/sh45"
+    },
+    {
+      "Id": 64635,
+      "Title": " Ғазали шумораи 46",
+      "FullUrl": "/ebnehesam/ghazalebn/sh46"
+    },
+    {
+      "Id": 64636,
+      "Title": " Ғазали шумораи 47",
+      "FullUrl": "/ebnehesam/ghazalebn/sh47"
+    },
+    {
+      "Id": 64637,
+      "Title": " Ғазали шумораи 48",
+      "FullUrl": "/ebnehesam/ghazalebn/sh48"
+    },
+    {
+      "Id": 64638,
+      "Title": " Ғазали шумораи 49",
+      "FullUrl": "/ebnehesam/ghazalebn/sh49"
+    },
+    {
+      "Id": 64639,
+      "Title": " Ғазали шумораи 50",
+      "FullUrl": "/ebnehesam/ghazalebn/sh50"
+    },
+    {
+      "Id": 64640,
+      "Title": " Ғазали шумораи 51",
+      "FullUrl": "/ebnehesam/ghazalebn/sh51"
+    },
+    {
+      "Id": 64641,
+      "Title": " Ғазали шумораи 52",
+      "FullUrl": "/ebnehesam/ghazalebn/sh52"
+    },
+    {
+      "Id": 64642,
+      "Title": " Ғазали шумораи 53",
+      "FullUrl": "/ebnehesam/ghazalebn/sh53"
+    },
+    {
+      "Id": 64643,
+      "Title": " Ғазали шумораи 54",
+      "FullUrl": "/ebnehesam/ghazalebn/sh54"
+    },
+    {
+      "Id": 64644,
+      "Title": " Ғазали шумораи 55",
+      "FullUrl": "/ebnehesam/ghazalebn/sh55"
+    },
+    {
+      "Id": 64645,
+      "Title": " Ғазали шумораи 56",
+      "FullUrl": "/ebnehesam/ghazalebn/sh56"
+    },
+    {
+      "Id": 64646,
+      "Title": " Ғазали шумораи 57",
+      "FullUrl": "/ebnehesam/ghazalebn/sh57"
+    },
+    {
+      "Id": 64647,
+      "Title": " Ғазали шумораи 58",
+      "FullUrl": "/ebnehesam/ghazalebn/sh58"
+    },
+    {
+      "Id": 64648,
+      "Title": " Ғазали шумораи 59",
+      "FullUrl": "/ebnehesam/ghazalebn/sh59"
+    },
+    {
+      "Id": 64649,
+      "Title": " Ғазали шумораи 60",
+      "FullUrl": "/ebnehesam/ghazalebn/sh60"
+    },
+    {
+      "Id": 64650,
+      "Title": " Ғазали шумораи 61",
+      "FullUrl": "/ebnehesam/ghazalebn/sh61"
+    },
+    {
+      "Id": 64651,
+      "Title": " Ғазали шумораи 62",
+      "FullUrl": "/ebnehesam/ghazalebn/sh62"
+    },
+    {
+      "Id": 64652,
+      "Title": " Ғазали шумораи 63",
+      "FullUrl": "/ebnehesam/ghazalebn/sh63"
+    },
+    {
+      "Id": 64653,
+      "Title": " Ғазали шумораи 64",
+      "FullUrl": "/ebnehesam/ghazalebn/sh64"
+    },
+    {
+      "Id": 64654,
+      "Title": " Ғазали шумораи 65",
+      "FullUrl": "/ebnehesam/ghazalebn/sh65"
+    },
+    {
+      "Id": 64655,
+      "Title": " Ғазали шумораи 66",
+      "FullUrl": "/ebnehesam/ghazalebn/sh66"
+    },
+    {
+      "Id": 64656,
+      "Title": " Ғазали шумораи 67",
+      "FullUrl": "/ebnehesam/ghazalebn/sh67"
+    },
+    {
+      "Id": 64657,
+      "Title": " Ғазали шумораи 68",
+      "FullUrl": "/ebnehesam/ghazalebn/sh68"
+    },
+    {
+      "Id": 64658,
+      "Title": " Ғазали шумораи 69",
+      "FullUrl": "/ebnehesam/ghazalebn/sh69"
+    },
+    {
+      "Id": 64659,
+      "Title": " Ғазали шумораи 70",
+      "FullUrl": "/ebnehesam/ghazalebn/sh70"
+    },
+    {
+      "Id": 64660,
+      "Title": " Ғазали шумораи 71",
+      "FullUrl": "/ebnehesam/ghazalebn/sh71"
+    },
+    {
+      "Id": 64661,
+      "Title": " Ғазали шумораи 72",
+      "FullUrl": "/ebnehesam/ghazalebn/sh72"
+    },
+    {
+      "Id": 64662,
+      "Title": " Ғазали шумораи 73",
+      "FullUrl": "/ebnehesam/ghazalebn/sh73"
+    },
+    {
+      "Id": 64663,
+      "Title": " Ғазали шумораи 74",
+      "FullUrl": "/ebnehesam/ghazalebn/sh74"
+    },
+    {
+      "Id": 64664,
+      "Title": " Ғазали шумораи 75",
+      "FullUrl": "/ebnehesam/ghazalebn/sh75"
+    },
+    {
+      "Id": 64665,
+      "Title": " Ғазали шумораи 76",
+      "FullUrl": "/ebnehesam/ghazalebn/sh76"
+    },
+    {
+      "Id": 64666,
+      "Title": " Ғазали шумораи 77",
+      "FullUrl": "/ebnehesam/ghazalebn/sh77"
+    },
+    {
+      "Id": 64667,
+      "Title": " Ғазали шумораи 78",
+      "FullUrl": "/ebnehesam/ghazalebn/sh78"
+    },
+    {
+      "Id": 64668,
+      "Title": " Ғазали шумораи 79",
+      "FullUrl": "/ebnehesam/ghazalebn/sh79"
+    },
+    {
+      "Id": 64669,
+      "Title": " Ғазали шумораи 80",
+      "FullUrl": "/ebnehesam/ghazalebn/sh80"
+    },
+    {
+      "Id": 64670,
+      "Title": " Ғазали шумораи 81",
+      "FullUrl": "/ebnehesam/ghazalebn/sh81"
+    },
+    {
+      "Id": 64671,
+      "Title": " Ғазали шумораи 82",
+      "FullUrl": "/ebnehesam/ghazalebn/sh82"
+    },
+    {
+      "Id": 64672,
+      "Title": " Ғазали шумораи 83",
+      "FullUrl": "/ebnehesam/ghazalebn/sh83"
+    },
+    {
+      "Id": 64673,
+      "Title": " Ғазали шумораи 84",
+      "FullUrl": "/ebnehesam/ghazalebn/sh84"
+    },
+    {
+      "Id": 64674,
+      "Title": " Ғазали шумораи 85",
+      "FullUrl": "/ebnehesam/ghazalebn/sh85"
+    },
+    {
+      "Id": 64675,
+      "Title": " Ғазали шумораи 86",
+      "FullUrl": "/ebnehesam/ghazalebn/sh86"
+    },
+    {
+      "Id": 64676,
+      "Title": " Ғазали шумораи 87",
+      "FullUrl": "/ebnehesam/ghazalebn/sh87"
+    },
+    {
+      "Id": 64677,
+      "Title": " Ғазали шумораи 88",
+      "FullUrl": "/ebnehesam/ghazalebn/sh88"
+    },
+    {
+      "Id": 64678,
+      "Title": " Ғазали шумораи 89",
+      "FullUrl": "/ebnehesam/ghazalebn/sh89"
+    },
+    {
+      "Id": 64679,
+      "Title": " Ғазали шумораи 90",
+      "FullUrl": "/ebnehesam/ghazalebn/sh90"
+    },
+    {
+      "Id": 64680,
+      "Title": " Ғазали шумораи 91",
+      "FullUrl": "/ebnehesam/ghazalebn/sh91"
+    },
+    {
+      "Id": 64681,
+      "Title": " Ғазали шумораи 92",
+      "FullUrl": "/ebnehesam/ghazalebn/sh92"
+    },
+    {
+      "Id": 64682,
+      "Title": " Ғазали шумораи 93",
+      "FullUrl": "/ebnehesam/ghazalebn/sh93"
+    },
+    {
+      "Id": 64683,
+      "Title": " Ғазали шумораи 94",
+      "FullUrl": "/ebnehesam/ghazalebn/sh94"
+    },
+    {
+      "Id": 64684,
+      "Title": " Ғазали шумораи 95",
+      "FullUrl": "/ebnehesam/ghazalebn/sh95"
+    },
+    {
+      "Id": 64685,
+      "Title": " Ғазали шумораи 96",
+      "FullUrl": "/ebnehesam/ghazalebn/sh96"
+    },
+    {
+      "Id": 64686,
+      "Title": " Ғазали шумораи 97",
+      "FullUrl": "/ebnehesam/ghazalebn/sh97"
+    },
+    {
+      "Id": 64687,
+      "Title": " Ғазали шумораи 98",
+      "FullUrl": "/ebnehesam/ghazalebn/sh98"
+    },
+    {
+      "Id": 64688,
+      "Title": " Ғазали шумораи 99",
+      "FullUrl": "/ebnehesam/ghazalebn/sh99"
+    },
+    {
+      "Id": 64689,
+      "Title": " Ғазали шумораи 100",
+      "FullUrl": "/ebnehesam/ghazalebn/sh100"
+    },
+    {
+      "Id": 64690,
+      "Title": " Ғазали шумораи 101",
+      "FullUrl": "/ebnehesam/ghazalebn/sh101"
+    },
+    {
+      "Id": 64691,
+      "Title": " Ғазали шумораи 102",
+      "FullUrl": "/ebnehesam/ghazalebn/sh102"
+    },
+    {
+      "Id": 64692,
+      "Title": " Ғазали шумораи 103",
+      "FullUrl": "/ebnehesam/ghazalebn/sh103"
+    },
+    {
+      "Id": 64693,
+      "Title": " Ғазали шумораи 104",
+      "FullUrl": "/ebnehesam/ghazalebn/sh104"
+    },
+    {
+      "Id": 64694,
+      "Title": " Ғазали шумораи 105",
+      "FullUrl": "/ebnehesam/ghazalebn/sh105"
+    },
+    {
+      "Id": 64695,
+      "Title": " Ғазали шумораи 106",
+      "FullUrl": "/ebnehesam/ghazalebn/sh106"
+    },
+    {
+      "Id": 64696,
+      "Title": " Ғазали шумораи 107",
+      "FullUrl": "/ebnehesam/ghazalebn/sh107"
+    },
+    {
+      "Id": 64697,
+      "Title": " Ғазали шумораи 108",
+      "FullUrl": "/ebnehesam/ghazalebn/sh108"
+    },
+    {
+      "Id": 64698,
+      "Title": " Ғазали шумораи 109",
+      "FullUrl": "/ebnehesam/ghazalebn/sh109"
+    },
+    {
+      "Id": 64699,
+      "Title": " Ғазали шумораи 110",
+      "FullUrl": "/ebnehesam/ghazalebn/sh110"
+    },
+    {
+      "Id": 64700,
+      "Title": " Ғазали шумораи 111",
+      "FullUrl": "/ebnehesam/ghazalebn/sh111"
+    },
+    {
+      "Id": 64701,
+      "Title": " Ғазали шумораи 112",
+      "FullUrl": "/ebnehesam/ghazalebn/sh112"
+    },
+    {
+      "Id": 64702,
+      "Title": " Ғазали шумораи 113",
+      "FullUrl": "/ebnehesam/ghazalebn/sh113"
+    },
+    {
+      "Id": 64703,
+      "Title": " Ғазали шумораи 114",
+      "FullUrl": "/ebnehesam/ghazalebn/sh114"
+    },
+    {
+      "Id": 64704,
+      "Title": " Ғазали шумораи 115",
+      "FullUrl": "/ebnehesam/ghazalebn/sh115"
+    },
+    {
+      "Id": 64705,
+      "Title": " Ғазали шумораи 116",
+      "FullUrl": "/ebnehesam/ghazalebn/sh116"
+    },
+    {
+      "Id": 64706,
+      "Title": " Ғазали шумораи 117",
+      "FullUrl": "/ebnehesam/ghazalebn/sh117"
+    },
+    {
+      "Id": 64707,
+      "Title": " Ғазали шумораи 118",
+      "FullUrl": "/ebnehesam/ghazalebn/sh118"
+    },
+    {
+      "Id": 64708,
+      "Title": " Ғазали шумораи 119",
+      "FullUrl": "/ebnehesam/ghazalebn/sh119"
+    },
+    {
+      "Id": 64709,
+      "Title": " Ғазали шумораи 120",
+      "FullUrl": "/ebnehesam/ghazalebn/sh120"
+    },
+    {
+      "Id": 64710,
+      "Title": " Ғазали шумораи 121",
+      "FullUrl": "/ebnehesam/ghazalebn/sh121"
+    },
+    {
+      "Id": 64711,
+      "Title": " Ғазали шумораи 122",
+      "FullUrl": "/ebnehesam/ghazalebn/sh122"
+    },
+    {
+      "Id": 64712,
+      "Title": " Ғазали шумораи 123",
+      "FullUrl": "/ebnehesam/ghazalebn/sh123"
+    },
+    {
+      "Id": 64713,
+      "Title": " Ғазали шумораи 124",
+      "FullUrl": "/ebnehesam/ghazalebn/sh124"
+    },
+    {
+      "Id": 64714,
+      "Title": " Ғазали шумораи 125",
+      "FullUrl": "/ebnehesam/ghazalebn/sh125"
+    },
+    {
+      "Id": 64715,
+      "Title": " Ғазали шумораи 126",
+      "FullUrl": "/ebnehesam/ghazalebn/sh126"
+    },
+    {
+      "Id": 64716,
+      "Title": " Ғазали шумораи 127",
+      "FullUrl": "/ebnehesam/ghazalebn/sh127"
+    },
+    {
+      "Id": 64717,
+      "Title": " Ғазали шумораи 128",
+      "FullUrl": "/ebnehesam/ghazalebn/sh128"
+    },
+    {
+      "Id": 64718,
+      "Title": " Ғазали шумораи 129",
+      "FullUrl": "/ebnehesam/ghazalebn/sh129"
+    },
+    {
+      "Id": 64719,
+      "Title": " Ғазали шумораи 130",
+      "FullUrl": "/ebnehesam/ghazalebn/sh130"
+    },
+    {
+      "Id": 64720,
+      "Title": " Ғазали шумораи 131",
+      "FullUrl": "/ebnehesam/ghazalebn/sh131"
+    },
+    {
+      "Id": 64721,
+      "Title": " Ғазали шумораи 132",
+      "FullUrl": "/ebnehesam/ghazalebn/sh132"
+    },
+    {
+      "Id": 64722,
+      "Title": " Ғазали шумораи 133",
+      "FullUrl": "/ebnehesam/ghazalebn/sh133"
+    },
+    {
+      "Id": 64723,
+      "Title": " Ғазали шумораи 134",
+      "FullUrl": "/ebnehesam/ghazalebn/sh134"
+    },
+    {
+      "Id": 64724,
+      "Title": " Ғазали шумораи 135",
+      "FullUrl": "/ebnehesam/ghazalebn/sh135"
+    },
+    {
+      "Id": 64725,
+      "Title": " Ғазали шумораи 136",
+      "FullUrl": "/ebnehesam/ghazalebn/sh136"
+    },
+    {
+      "Id": 64726,
+      "Title": " Ғазали шумораи 137",
+      "FullUrl": "/ebnehesam/ghazalebn/sh137"
+    },
+    {
+      "Id": 64727,
+      "Title": " Ғазали шумораи 138",
+      "FullUrl": "/ebnehesam/ghazalebn/sh138"
+    },
+    {
+      "Id": 64728,
+      "Title": " Ғазали шумораи 139",
+      "FullUrl": "/ebnehesam/ghazalebn/sh139"
+    },
+    {
+      "Id": 64729,
+      "Title": " Ғазали шумораи 140",
+      "FullUrl": "/ebnehesam/ghazalebn/sh140"
+    },
+    {
+      "Id": 64730,
+      "Title": " Ғазали шумораи 141",
+      "FullUrl": "/ebnehesam/ghazalebn/sh141"
+    },
+    {
+      "Id": 64731,
+      "Title": " Ғазали шумораи 142",
+      "FullUrl": "/ebnehesam/ghazalebn/sh142"
+    },
+    {
+      "Id": 64732,
+      "Title": " Ғазали шумораи 143",
+      "FullUrl": "/ebnehesam/ghazalebn/sh143"
+    },
+    {
+      "Id": 64733,
+      "Title": " Ғазали шумораи 144",
+      "FullUrl": "/ebnehesam/ghazalebn/sh144"
+    },
+    {
+      "Id": 64734,
+      "Title": " Ғазали шумораи 145",
+      "FullUrl": "/ebnehesam/ghazalebn/sh145"
+    },
+    {
+      "Id": 64735,
+      "Title": " Ғазали шумораи 146",
+      "FullUrl": "/ebnehesam/ghazalebn/sh146"
+    },
+    {
+      "Id": 64736,
+      "Title": " Ғазали шумораи 147",
+      "FullUrl": "/ebnehesam/ghazalebn/sh147"
+    },
+    {
+      "Id": 64737,
+      "Title": " Ғазали шумораи 148",
+      "FullUrl": "/ebnehesam/ghazalebn/sh148"
+    },
+    {
+      "Id": 64738,
+      "Title": " Ғазали шумораи 149",
+      "FullUrl": "/ebnehesam/ghazalebn/sh149"
+    },
+    {
+      "Id": 64739,
+      "Title": " Ғазали шумораи 150",
+      "FullUrl": "/ebnehesam/ghazalebn/sh150"
+    },
+    {
+      "Id": 64740,
+      "Title": " Ғазали шумораи 151",
+      "FullUrl": "/ebnehesam/ghazalebn/sh151"
+    },
+    {
+      "Id": 64741,
+      "Title": " Ғазали шумораи 152",
+      "FullUrl": "/ebnehesam/ghazalebn/sh152"
+    },
+    {
+      "Id": 64742,
+      "Title": " Ғазали шумораи 153",
+      "FullUrl": "/ebnehesam/ghazalebn/sh153"
+    },
+    {
+      "Id": 64743,
+      "Title": " Ғазали шумораи 154",
+      "FullUrl": "/ebnehesam/ghazalebn/sh154"
+    },
+    {
+      "Id": 64744,
+      "Title": " Ғазали шумораи 155",
+      "FullUrl": "/ebnehesam/ghazalebn/sh155"
+    },
+    {
+      "Id": 64745,
+      "Title": " Ғазали шумораи 156",
+      "FullUrl": "/ebnehesam/ghazalebn/sh156"
+    },
+    {
+      "Id": 64746,
+      "Title": " Ғазали шумораи 157",
+      "FullUrl": "/ebnehesam/ghazalebn/sh157"
+    },
+    {
+      "Id": 64747,
+      "Title": " Ғазали шумораи 158",
+      "FullUrl": "/ebnehesam/ghazalebn/sh158"
+    },
+    {
+      "Id": 64748,
+      "Title": " Ғазали шумораи 159",
+      "FullUrl": "/ebnehesam/ghazalebn/sh159"
+    },
+    {
+      "Id": 64749,
+      "Title": " Ғазали шумораи 160",
+      "FullUrl": "/ebnehesam/ghazalebn/sh160"
+    },
+    {
+      "Id": 64750,
+      "Title": " Ғазали шумораи 161",
+      "FullUrl": "/ebnehesam/ghazalebn/sh161"
+    },
+    {
+      "Id": 64751,
+      "Title": " Ғазали шумораи 162",
+      "FullUrl": "/ebnehesam/ghazalebn/sh162"
+    },
+    {
+      "Id": 64752,
+      "Title": " Ғазали шумораи 163",
+      "FullUrl": "/ebnehesam/ghazalebn/sh163"
+    },
+    {
+      "Id": 64753,
+      "Title": " Ғазали шумораи 164",
+      "FullUrl": "/ebnehesam/ghazalebn/sh164"
+    },
+    {
+      "Id": 64754,
+      "Title": " Ғазали шумораи 165",
+      "FullUrl": "/ebnehesam/ghazalebn/sh165"
+    },
+    {
+      "Id": 64755,
+      "Title": " Ғазали шумораи 166",
+      "FullUrl": "/ebnehesam/ghazalebn/sh166"
+    },
+    {
+      "Id": 64756,
+      "Title": " Ғазали шумораи 167",
+      "FullUrl": "/ebnehesam/ghazalebn/sh167"
+    },
+    {
+      "Id": 64757,
+      "Title": " Ғазали шумораи 168",
+      "FullUrl": "/ebnehesam/ghazalebn/sh168"
+    },
+    {
+      "Id": 64758,
+      "Title": " Ғазали шумораи 169",
+      "FullUrl": "/ebnehesam/ghazalebn/sh169"
+    },
+    {
+      "Id": 64759,
+      "Title": " Ғазали шумораи 170",
+      "FullUrl": "/ebnehesam/ghazalebn/sh170"
+    },
+    {
+      "Id": 64760,
+      "Title": " Ғазали шумораи 171",
+      "FullUrl": "/ebnehesam/ghazalebn/sh171"
+    },
+    {
+      "Id": 64761,
+      "Title": " Ғазали шумораи 172",
+      "FullUrl": "/ebnehesam/ghazalebn/sh172"
+    },
+    {
+      "Id": 64762,
+      "Title": " Ғазали шумораи 173",
+      "FullUrl": "/ebnehesam/ghazalebn/sh173"
+    },
+    {
+      "Id": 64763,
+      "Title": " Ғазали шумораи 174",
+      "FullUrl": "/ebnehesam/ghazalebn/sh174"
+    },
+    {
+      "Id": 64764,
+      "Title": " Ғазали шумораи 175",
+      "FullUrl": "/ebnehesam/ghazalebn/sh175"
+    },
+    {
+      "Id": 64765,
+      "Title": " Ғазали шумораи 176",
+      "FullUrl": "/ebnehesam/ghazalebn/sh176"
+    },
+    {
+      "Id": 64766,
+      "Title": " Ғазали шумораи 177",
+      "FullUrl": "/ebnehesam/ghazalebn/sh177"
+    },
+    {
+      "Id": 64767,
+      "Title": " Ғазали шумораи 178",
+      "FullUrl": "/ebnehesam/ghazalebn/sh178"
+    }
+  ]
+}

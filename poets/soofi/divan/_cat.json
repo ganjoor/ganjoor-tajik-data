@@ -1,0 +1,25 @@
+{
+  "Id": 3134,
+  "PoetId": 188,
+  "ParentId": 3133,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/soofi/divan",
+  "ChildCats": [
+    {
+      "Id": 3135,
+      "Title": " ғазалиёт",
+      "FullUrl": "/soofi/divan/ghazal"
+    },
+    {
+      "Id": 3136,
+      "Title": " қасоид",
+      "FullUrl": "/soofi/divan/ghaside"
+    },
+    {
+      "Id": 3137,
+      "Title": " тарҷеъот",
+      "FullUrl": "/soofi/divan/tarjee"
+    }
+  ],
+  "Poems": []
+}

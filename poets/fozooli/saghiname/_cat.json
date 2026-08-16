@@ -1,0 +1,90 @@
+{
+  "Id": 2708,
+  "PoetId": 145,
+  "ParentId": 2701,
+  "TajikTitle": " Соқии нома",
+  "FullUrl": "/fozooli/saghiname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 117276,
+      "Title": " Бахши 1 - тамҳид",
+      "FullUrl": "/fozooli/saghiname/sh1"
+    },
+    {
+      "Id": 117277,
+      "Title": " Бахши 2 - нашоҳ ҷоми аввал",
+      "FullUrl": "/fozooli/saghiname/sh2"
+    },
+    {
+      "Id": 117278,
+      "Title": " Бахши 3 - мунозира бо не",
+      "FullUrl": "/fozooli/saghiname/sh3"
+    },
+    {
+      "Id": 117279,
+      "Title": " Бахши 4 - ншأаҳи ҷоми дувум",
+      "FullUrl": "/fozooli/saghiname/sh4"
+    },
+    {
+      "Id": 117280,
+      "Title": " Бахши 5 - мунозира бо даф",
+      "FullUrl": "/fozooli/saghiname/sh5"
+    },
+    {
+      "Id": 117281,
+      "Title": " Бахши 6 - ншأаҳи ҷоми сеюм",
+      "FullUrl": "/fozooli/saghiname/sh6"
+    },
+    {
+      "Id": 117282,
+      "Title": " Бахши 7 - мунозира бо чанг",
+      "FullUrl": "/fozooli/saghiname/sh7"
+    },
+    {
+      "Id": 117283,
+      "Title": " Бахши 8 - ншأаҳи ҷоми чаҳорум",
+      "FullUrl": "/fozooli/saghiname/sh8"
+    },
+    {
+      "Id": 117284,
+      "Title": " Бахши 9 - мунозира бо авд",
+      "FullUrl": "/fozooli/saghiname/sh9"
+    },
+    {
+      "Id": 117285,
+      "Title": " Бахши 10 - ншأаҳи ҷоми панҷум",
+      "FullUrl": "/fozooli/saghiname/sh10"
+    },
+    {
+      "Id": 117286,
+      "Title": " Бахши 11 - мунозира бо танбур",
+      "FullUrl": "/fozooli/saghiname/sh11"
+    },
+    {
+      "Id": 117287,
+      "Title": " Бахши 12 - ншأаҳи ҷоми шашум",
+      "FullUrl": "/fozooli/saghiname/sh12"
+    },
+    {
+      "Id": 117288,
+      "Title": " Бахши 13 - мунозира бо қонӯн",
+      "FullUrl": "/fozooli/saghiname/sh13"
+    },
+    {
+      "Id": 117289,
+      "Title": " Бахши 14 - ншأаҳи ҷоми ҳафтум",
+      "FullUrl": "/fozooli/saghiname/sh14"
+    },
+    {
+      "Id": 117290,
+      "Title": " Бахши 15 - мунозира бо мутриб",
+      "FullUrl": "/fozooli/saghiname/sh15"
+    },
+    {
+      "Id": 117291,
+      "Title": " Бахши 16 - маснавӣ",
+      "FullUrl": "/fozooli/saghiname/sh16"
+    }
+  ]
+}

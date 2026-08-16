@@ -1,0 +1,36 @@
+{
+  "Id": 3012,
+  "PoetId": 175,
+  "ParentId": 3011,
+  "TajikTitle": " Девони форсӣ",
+  "FullUrl": "/mahabadi/divan",
+  "ChildCats": [
+    {
+      "Id": 3013,
+      "Title": " ғазалиёт",
+      "FullUrl": "/mahabadi/divan/ghazal"
+    },
+    {
+      "Id": 3014,
+      "Title": " қасоид",
+      "FullUrl": "/mahabadi/divan/ghaside"
+    },
+    {
+      "Id": 3015,
+      "Title": " мусамматот",
+      "FullUrl": "/mahabadi/divan/mosammat"
+    },
+    {
+      "Id": 3016,
+      "Title": " муфрадот",
+      "FullUrl": "/mahabadi/divan/mofradat"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 131868,
+      "Title": " Маснавии пайки сабо",
+      "FullUrl": "/mahabadi/divan/saba"
+    }
+  ]
+}

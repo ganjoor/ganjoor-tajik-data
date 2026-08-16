@@ -1,0 +1,45 @@
+{
+  "Id": 2710,
+  "PoetId": 146,
+  "ParentId": 2709,
+  "TajikTitle": " Девони ашъори форсӣ",
+  "FullUrl": "/nasimi/divan",
+  "ChildCats": [
+    {
+      "Id": 2711,
+      "Title": " ғазалиёт",
+      "FullUrl": "/nasimi/divan/ghazal"
+    },
+    {
+      "Id": 2712,
+      "Title": " қасоид",
+      "FullUrl": "/nasimi/divan/ghaside"
+    },
+    {
+      "Id": 2713,
+      "Title": " маснавӣот",
+      "FullUrl": "/nasimi/divan/masnavi"
+    },
+    {
+      "Id": 2714,
+      "Title": " рубоиёт",
+      "FullUrl": "/nasimi/divan/robaee"
+    },
+    {
+      "Id": 2715,
+      "Title": " Ашъори арабӣу муламмаъ",
+      "FullUrl": "/nasimi/divan/mollamma"
+    },
+    {
+      "Id": 2716,
+      "Title": " Ашъори илҳоқӣ",
+      "FullUrl": "/nasimi/divan/elhaghi"
+    },
+    {
+      "Id": 2717,
+      "Title": " изофат",
+      "FullUrl": "/nasimi/divan/ezafat"
+    }
+  ],
+  "Poems": []
+}

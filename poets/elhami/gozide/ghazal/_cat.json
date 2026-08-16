@@ -1,0 +1,55 @@
+{
+  "Id": 2812,
+  "PoetId": 155,
+  "ParentId": 2811,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/elhami/gozide/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 122455,
+      "Title": " Шумораи 1",
+      "FullUrl": "/elhami/gozide/ghazal/sh1"
+    },
+    {
+      "Id": 122456,
+      "Title": " Шумораи 2",
+      "FullUrl": "/elhami/gozide/ghazal/sh2"
+    },
+    {
+      "Id": 122457,
+      "Title": " Шумораи 3",
+      "FullUrl": "/elhami/gozide/ghazal/sh3"
+    },
+    {
+      "Id": 122458,
+      "Title": " Шумораи 4",
+      "FullUrl": "/elhami/gozide/ghazal/sh4"
+    },
+    {
+      "Id": 122459,
+      "Title": " Шумораи 5",
+      "FullUrl": "/elhami/gozide/ghazal/sh5"
+    },
+    {
+      "Id": 122460,
+      "Title": " Шумораи 6",
+      "FullUrl": "/elhami/gozide/ghazal/sh6"
+    },
+    {
+      "Id": 122461,
+      "Title": " Шумораи 7",
+      "FullUrl": "/elhami/gozide/ghazal/sh7"
+    },
+    {
+      "Id": 122462,
+      "Title": " Шумораи 8",
+      "FullUrl": "/elhami/gozide/ghazal/sh8"
+    },
+    {
+      "Id": 122463,
+      "Title": " Шумораи 9",
+      "FullUrl": "/elhami/gozide/ghazal/sh9"
+    }
+  ]
+}

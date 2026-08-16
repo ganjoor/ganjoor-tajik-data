@@ -1,0 +1,75 @@
+{
+  "Id": 2189,
+  "PoetId": 24,
+  "ParentId": 2184,
+  "TajikTitle": " Равзаи панҷум ( дар ишқу зикри ҳоли ошиқон )",
+  "FullUrl": "/jami/baharestan/rowze5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 83762,
+      "Title": " Бахши 1",
+      "FullUrl": "/jami/baharestan/rowze5/sh1"
+    },
+    {
+      "Id": 83763,
+      "Title": " Бахши 2",
+      "FullUrl": "/jami/baharestan/rowze5/sh2"
+    },
+    {
+      "Id": 83764,
+      "Title": " Бахши 3",
+      "FullUrl": "/jami/baharestan/rowze5/sh3"
+    },
+    {
+      "Id": 83765,
+      "Title": " Бахши 4",
+      "FullUrl": "/jami/baharestan/rowze5/sh4"
+    },
+    {
+      "Id": 83766,
+      "Title": " Бахши 5",
+      "FullUrl": "/jami/baharestan/rowze5/sh5"
+    },
+    {
+      "Id": 83767,
+      "Title": " Бахши 6",
+      "FullUrl": "/jami/baharestan/rowze5/sh6"
+    },
+    {
+      "Id": 83768,
+      "Title": " Бахши 7",
+      "FullUrl": "/jami/baharestan/rowze5/sh7"
+    },
+    {
+      "Id": 83769,
+      "Title": " Бахши 8",
+      "FullUrl": "/jami/baharestan/rowze5/sh8"
+    },
+    {
+      "Id": 83770,
+      "Title": " Бахши 9",
+      "FullUrl": "/jami/baharestan/rowze5/sh9"
+    },
+    {
+      "Id": 83771,
+      "Title": " Бахши 10",
+      "FullUrl": "/jami/baharestan/rowze5/sh10"
+    },
+    {
+      "Id": 83772,
+      "Title": " Бахши 11",
+      "FullUrl": "/jami/baharestan/rowze5/sh11"
+    },
+    {
+      "Id": 83773,
+      "Title": " Бахши 12",
+      "FullUrl": "/jami/baharestan/rowze5/sh12"
+    },
+    {
+      "Id": 83774,
+      "Title": " Бахши 13",
+      "FullUrl": "/jami/baharestan/rowze5/sh13"
+    }
+  ]
+}

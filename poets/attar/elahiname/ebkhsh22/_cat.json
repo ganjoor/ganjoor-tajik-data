@@ -1,0 +1,75 @@
+{
+  "Id": 771,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши бисту дувум",
+  "FullUrl": "/attar/elahiname/ebkhsh22",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33514,
+      "Title": " Алмқолаҳи ассонӣу алъшрўн",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh1"
+    },
+    {
+      "Id": 33515,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh2"
+    },
+    {
+      "Id": 33516,
+      "Title": " ( 1 ) ҳикояти афлотӯну Искандар",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh3"
+    },
+    {
+      "Id": 33517,
+      "Title": " ( 2 ) ҳикояти он бузург бо хоҷаи алии тӯсӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh4"
+    },
+    {
+      "Id": 33518,
+      "Title": " ( 3 ) ҳикояти он девона ки азу пурседанд ки дард чист",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh5"
+    },
+    {
+      "Id": 33519,
+      "Title": " ( 4 ) ҳикояти он Тифл ки бо модар ббозор омад ва гум шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh6"
+    },
+    {
+      "Id": 33520,
+      "Title": " ( 5 ) ҳикояти Юсуфи алайҳи ассалому назар кардан ӯ дар оина",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh7"
+    },
+    {
+      "Id": 33521,
+      "Title": " ( 6 ) ҳикояти Аҳмади Ғаззолӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh8"
+    },
+    {
+      "Id": 33522,
+      "Title": " ( 7 ) ҳикояти Абӯалии Формдӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh9"
+    },
+    {
+      "Id": 33523,
+      "Title": " ( 8 ) савол кардани соил аз маҷнӯн",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh10"
+    },
+    {
+      "Id": 33524,
+      "Title": " ( 9 ) ҳикояти боязид бо марди мусофир",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh11"
+    },
+    {
+      "Id": 33525,
+      "Title": " ( 10 ) ҳикояти Маҳмӯд бо шайхи хрқонӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh12"
+    },
+    {
+      "Id": 33526,
+      "Title": " ( 11 ) ҳикояти оҳӯ ки машк аз вай ҳосил мешавад",
+      "FullUrl": "/attar/elahiname/ebkhsh22/sh13"
+    }
+  ]
+}

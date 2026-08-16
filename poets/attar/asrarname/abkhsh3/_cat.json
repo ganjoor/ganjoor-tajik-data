@@ -1,0 +1,30 @@
+{
+  "Id": 776,
+  "PoetId": 9,
+  "ParentId": 727,
+  "TajikTitle": " Бахши сеюм",
+  "FullUrl": "/attar/asrarname/abkhsh3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33704,
+      "Title": " Бахши 1 - алмқолаҳи алсолсаҳи фии фазилати асҳоба",
+      "FullUrl": "/attar/asrarname/abkhsh3/sh1"
+    },
+    {
+      "Id": 33705,
+      "Title": " Бахши 2 - фии фазилати амӣралмуъминӣни умри разии аллоҳи анҳу",
+      "FullUrl": "/attar/asrarname/abkhsh3/sh2"
+    },
+    {
+      "Id": 33706,
+      "Title": " Бахши 3 - фии фазилати амӣралмуъминӣни Усмони разии аллоҳи анҳу",
+      "FullUrl": "/attar/asrarname/abkhsh3/sh3"
+    },
+    {
+      "Id": 33707,
+      "Title": " Бахши 4 - фии фазилати амӣралмуъминӣни алии разии аллоҳи анҳу",
+      "FullUrl": "/attar/asrarname/abkhsh3/sh4"
+    }
+  ]
+}

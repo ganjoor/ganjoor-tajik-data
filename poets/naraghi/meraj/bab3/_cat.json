@@ -1,0 +1,35 @@
+{
+  "Id": 2624,
+  "PoetId": 132,
+  "ParentId": 2621,
+  "TajikTitle": " Боби сеюм",
+  "FullUrl": "/naraghi/meraj/bab3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 110904,
+      "Title": " Фасли аввал - муҳофизат аз ахлоқи ҳамида",
+      "FullUrl": "/naraghi/meraj/bab3/sh1"
+    },
+    {
+      "Id": 110905,
+      "Title": " Фасли дувуми муқаддамоти тазкияи нафас",
+      "FullUrl": "/naraghi/meraj/bab3/sh2"
+    },
+    {
+      "Id": 110906,
+      "Title": " Фасли сеюм - ташхиси амрози нафсонӣ",
+      "FullUrl": "/naraghi/meraj/bab3/sh3"
+    },
+    {
+      "Id": 110907,
+      "Title": " Асбоби амрози нафсонӣ",
+      "FullUrl": "/naraghi/meraj/bab3/sh4"
+    },
+    {
+      "Id": 110908,
+      "Title": " Роҳи муолиҷаи амрози нафсонӣ",
+      "FullUrl": "/naraghi/meraj/bab3/sh5"
+    }
+  ]
+}

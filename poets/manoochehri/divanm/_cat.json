@@ -1,0 +1,30 @@
+{
+  "Id": 217,
+  "PoetId": 14,
+  "ParentId": 216,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/manoochehri/divanm",
+  "ChildCats": [
+    {
+      "Id": 218,
+      "Title": " Қасоиду қатаъот",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete"
+    },
+    {
+      "Id": 219,
+      "Title": " мусамматот",
+      "FullUrl": "/manoochehri/divanm/mosammatm"
+    },
+    {
+      "Id": 220,
+      "Title": " рубоиёт",
+      "FullUrl": "/manoochehri/divanm/robaeem"
+    },
+    {
+      "Id": 221,
+      "Title": " Абёти пароканда",
+      "FullUrl": "/manoochehri/divanm/abyat-para"
+    }
+  ],
+  "Poems": []
+}

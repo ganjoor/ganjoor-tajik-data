@@ -1,0 +1,55 @@
+{
+  "Id": 264,
+  "PoetId": 21,
+  "ParentId": 260,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/eraghi/divane/ghetee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 19717,
+      "Title": " Шумораи 1",
+      "FullUrl": "/eraghi/divane/ghetee/sh1"
+    },
+    {
+      "Id": 19718,
+      "Title": " Шумораи 2",
+      "FullUrl": "/eraghi/divane/ghetee/sh2"
+    },
+    {
+      "Id": 29451,
+      "Title": " Шумораи 3",
+      "FullUrl": "/eraghi/divane/ghetee/sh3"
+    },
+    {
+      "Id": 29452,
+      "Title": " Шумораи 4",
+      "FullUrl": "/eraghi/divane/ghetee/sh4"
+    },
+    {
+      "Id": 29453,
+      "Title": " Шумораи 5",
+      "FullUrl": "/eraghi/divane/ghetee/sh5"
+    },
+    {
+      "Id": 29454,
+      "Title": " Шумораи 6",
+      "FullUrl": "/eraghi/divane/ghetee/sh6"
+    },
+    {
+      "Id": 29455,
+      "Title": " Шумораи 7",
+      "FullUrl": "/eraghi/divane/ghetee/sh7"
+    },
+    {
+      "Id": 29456,
+      "Title": " Шумораи 8",
+      "FullUrl": "/eraghi/divane/ghetee/sh8"
+    },
+    {
+      "Id": 29458,
+      "Title": " Шумораи 9 - мусаллас",
+      "FullUrl": "/eraghi/divane/ghetee/sh9"
+    }
+  ]
+}

@@ -1,0 +1,2810 @@
+{
+  "Id": 3068,
+  "PoetId": 181,
+  "ParentId": 3067,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/nasafi/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 134173,
+      "Title": " Шумораи 1",
+      "FullUrl": "/nasafi/divan/ghazal/sh1"
+    },
+    {
+      "Id": 134174,
+      "Title": " Шумораи 2",
+      "FullUrl": "/nasafi/divan/ghazal/sh2"
+    },
+    {
+      "Id": 134175,
+      "Title": " Шумораи 3",
+      "FullUrl": "/nasafi/divan/ghazal/sh3"
+    },
+    {
+      "Id": 134176,
+      "Title": " Шумораи 4",
+      "FullUrl": "/nasafi/divan/ghazal/sh4"
+    },
+    {
+      "Id": 134177,
+      "Title": " Шумораи 5",
+      "FullUrl": "/nasafi/divan/ghazal/sh5"
+    },
+    {
+      "Id": 134178,
+      "Title": " Шумораи 6",
+      "FullUrl": "/nasafi/divan/ghazal/sh6"
+    },
+    {
+      "Id": 134179,
+      "Title": " Шумораи 7",
+      "FullUrl": "/nasafi/divan/ghazal/sh7"
+    },
+    {
+      "Id": 134180,
+      "Title": " Шумораи 8",
+      "FullUrl": "/nasafi/divan/ghazal/sh8"
+    },
+    {
+      "Id": 134181,
+      "Title": " Шумораи 9",
+      "FullUrl": "/nasafi/divan/ghazal/sh9"
+    },
+    {
+      "Id": 134182,
+      "Title": " Шумораи 10",
+      "FullUrl": "/nasafi/divan/ghazal/sh10"
+    },
+    {
+      "Id": 134183,
+      "Title": " Шумораи 11",
+      "FullUrl": "/nasafi/divan/ghazal/sh11"
+    },
+    {
+      "Id": 134184,
+      "Title": " Шумораи 12",
+      "FullUrl": "/nasafi/divan/ghazal/sh12"
+    },
+    {
+      "Id": 134185,
+      "Title": " Шумораи 13",
+      "FullUrl": "/nasafi/divan/ghazal/sh13"
+    },
+    {
+      "Id": 134186,
+      "Title": " Шумораи 14",
+      "FullUrl": "/nasafi/divan/ghazal/sh14"
+    },
+    {
+      "Id": 134187,
+      "Title": " Шумораи 15",
+      "FullUrl": "/nasafi/divan/ghazal/sh15"
+    },
+    {
+      "Id": 134188,
+      "Title": " Шумораи 16",
+      "FullUrl": "/nasafi/divan/ghazal/sh16"
+    },
+    {
+      "Id": 134189,
+      "Title": " Шумораи 17",
+      "FullUrl": "/nasafi/divan/ghazal/sh17"
+    },
+    {
+      "Id": 134190,
+      "Title": " Шумораи 18",
+      "FullUrl": "/nasafi/divan/ghazal/sh18"
+    },
+    {
+      "Id": 134191,
+      "Title": " Шумораи 19",
+      "FullUrl": "/nasafi/divan/ghazal/sh19"
+    },
+    {
+      "Id": 134192,
+      "Title": " Шумораи 20",
+      "FullUrl": "/nasafi/divan/ghazal/sh20"
+    },
+    {
+      "Id": 134193,
+      "Title": " Шумораи 21",
+      "FullUrl": "/nasafi/divan/ghazal/sh21"
+    },
+    {
+      "Id": 134194,
+      "Title": " Шумораи 22",
+      "FullUrl": "/nasafi/divan/ghazal/sh22"
+    },
+    {
+      "Id": 134195,
+      "Title": " Шумораи 23",
+      "FullUrl": "/nasafi/divan/ghazal/sh23"
+    },
+    {
+      "Id": 134196,
+      "Title": " Шумораи 24",
+      "FullUrl": "/nasafi/divan/ghazal/sh24"
+    },
+    {
+      "Id": 134197,
+      "Title": " Шумораи 25",
+      "FullUrl": "/nasafi/divan/ghazal/sh25"
+    },
+    {
+      "Id": 134198,
+      "Title": " Шумораи 26",
+      "FullUrl": "/nasafi/divan/ghazal/sh26"
+    },
+    {
+      "Id": 134199,
+      "Title": " Шумораи 27",
+      "FullUrl": "/nasafi/divan/ghazal/sh27"
+    },
+    {
+      "Id": 134200,
+      "Title": " Шумораи 28",
+      "FullUrl": "/nasafi/divan/ghazal/sh28"
+    },
+    {
+      "Id": 134201,
+      "Title": " Шумораи 29",
+      "FullUrl": "/nasafi/divan/ghazal/sh29"
+    },
+    {
+      "Id": 134202,
+      "Title": " Шумораи 30",
+      "FullUrl": "/nasafi/divan/ghazal/sh30"
+    },
+    {
+      "Id": 134203,
+      "Title": " Шумораи 31",
+      "FullUrl": "/nasafi/divan/ghazal/sh31"
+    },
+    {
+      "Id": 134204,
+      "Title": " Шумораи 32",
+      "FullUrl": "/nasafi/divan/ghazal/sh32"
+    },
+    {
+      "Id": 134205,
+      "Title": " Шумораи 33",
+      "FullUrl": "/nasafi/divan/ghazal/sh33"
+    },
+    {
+      "Id": 134206,
+      "Title": " Шумораи 34",
+      "FullUrl": "/nasafi/divan/ghazal/sh34"
+    },
+    {
+      "Id": 134207,
+      "Title": " Шумораи 35",
+      "FullUrl": "/nasafi/divan/ghazal/sh35"
+    },
+    {
+      "Id": 134208,
+      "Title": " Шумораи 36",
+      "FullUrl": "/nasafi/divan/ghazal/sh36"
+    },
+    {
+      "Id": 134209,
+      "Title": " Шумораи 37",
+      "FullUrl": "/nasafi/divan/ghazal/sh37"
+    },
+    {
+      "Id": 134210,
+      "Title": " Шумораи 38",
+      "FullUrl": "/nasafi/divan/ghazal/sh38"
+    },
+    {
+      "Id": 134211,
+      "Title": " Шумораи 39",
+      "FullUrl": "/nasafi/divan/ghazal/sh39"
+    },
+    {
+      "Id": 134212,
+      "Title": " Шумораи 40",
+      "FullUrl": "/nasafi/divan/ghazal/sh40"
+    },
+    {
+      "Id": 134213,
+      "Title": " Шумораи 41",
+      "FullUrl": "/nasafi/divan/ghazal/sh41"
+    },
+    {
+      "Id": 134214,
+      "Title": " Шумораи 42",
+      "FullUrl": "/nasafi/divan/ghazal/sh42"
+    },
+    {
+      "Id": 134215,
+      "Title": " Шумораи 43",
+      "FullUrl": "/nasafi/divan/ghazal/sh43"
+    },
+    {
+      "Id": 134216,
+      "Title": " Шумораи 44",
+      "FullUrl": "/nasafi/divan/ghazal/sh44"
+    },
+    {
+      "Id": 134217,
+      "Title": " Шумораи 45",
+      "FullUrl": "/nasafi/divan/ghazal/sh45"
+    },
+    {
+      "Id": 134218,
+      "Title": " Шумораи 46",
+      "FullUrl": "/nasafi/divan/ghazal/sh46"
+    },
+    {
+      "Id": 134219,
+      "Title": " Шумораи 47",
+      "FullUrl": "/nasafi/divan/ghazal/sh47"
+    },
+    {
+      "Id": 134220,
+      "Title": " Шумораи 48",
+      "FullUrl": "/nasafi/divan/ghazal/sh48"
+    },
+    {
+      "Id": 134221,
+      "Title": " Шумораи 49",
+      "FullUrl": "/nasafi/divan/ghazal/sh49"
+    },
+    {
+      "Id": 134222,
+      "Title": " Шумораи 50",
+      "FullUrl": "/nasafi/divan/ghazal/sh50"
+    },
+    {
+      "Id": 134223,
+      "Title": " Шумораи 51",
+      "FullUrl": "/nasafi/divan/ghazal/sh51"
+    },
+    {
+      "Id": 134224,
+      "Title": " Шумораи 52",
+      "FullUrl": "/nasafi/divan/ghazal/sh52"
+    },
+    {
+      "Id": 134225,
+      "Title": " Шумораи 53",
+      "FullUrl": "/nasafi/divan/ghazal/sh53"
+    },
+    {
+      "Id": 134226,
+      "Title": " Шумораи 54",
+      "FullUrl": "/nasafi/divan/ghazal/sh54"
+    },
+    {
+      "Id": 134227,
+      "Title": " Шумораи 55",
+      "FullUrl": "/nasafi/divan/ghazal/sh55"
+    },
+    {
+      "Id": 134228,
+      "Title": " Шумораи 56",
+      "FullUrl": "/nasafi/divan/ghazal/sh56"
+    },
+    {
+      "Id": 134229,
+      "Title": " Шумораи 57",
+      "FullUrl": "/nasafi/divan/ghazal/sh57"
+    },
+    {
+      "Id": 134230,
+      "Title": " Шумораи 58",
+      "FullUrl": "/nasafi/divan/ghazal/sh58"
+    },
+    {
+      "Id": 134231,
+      "Title": " Шумораи 59",
+      "FullUrl": "/nasafi/divan/ghazal/sh59"
+    },
+    {
+      "Id": 134232,
+      "Title": " Шумораи 60",
+      "FullUrl": "/nasafi/divan/ghazal/sh60"
+    },
+    {
+      "Id": 134233,
+      "Title": " Шумораи 61",
+      "FullUrl": "/nasafi/divan/ghazal/sh61"
+    },
+    {
+      "Id": 134234,
+      "Title": " Шумораи 62",
+      "FullUrl": "/nasafi/divan/ghazal/sh62"
+    },
+    {
+      "Id": 134235,
+      "Title": " Шумораи 63",
+      "FullUrl": "/nasafi/divan/ghazal/sh63"
+    },
+    {
+      "Id": 134236,
+      "Title": " Шумораи 64",
+      "FullUrl": "/nasafi/divan/ghazal/sh64"
+    },
+    {
+      "Id": 134237,
+      "Title": " Шумораи 65",
+      "FullUrl": "/nasafi/divan/ghazal/sh65"
+    },
+    {
+      "Id": 134238,
+      "Title": " Шумораи 66",
+      "FullUrl": "/nasafi/divan/ghazal/sh66"
+    },
+    {
+      "Id": 134239,
+      "Title": " Шумораи 67",
+      "FullUrl": "/nasafi/divan/ghazal/sh67"
+    },
+    {
+      "Id": 134240,
+      "Title": " Шумораи 68",
+      "FullUrl": "/nasafi/divan/ghazal/sh68"
+    },
+    {
+      "Id": 134241,
+      "Title": " Шумораи 69",
+      "FullUrl": "/nasafi/divan/ghazal/sh69"
+    },
+    {
+      "Id": 134242,
+      "Title": " Шумораи 70",
+      "FullUrl": "/nasafi/divan/ghazal/sh70"
+    },
+    {
+      "Id": 134243,
+      "Title": " Шумораи 71",
+      "FullUrl": "/nasafi/divan/ghazal/sh71"
+    },
+    {
+      "Id": 134244,
+      "Title": " Шумораи 72",
+      "FullUrl": "/nasafi/divan/ghazal/sh72"
+    },
+    {
+      "Id": 134245,
+      "Title": " Шумораи 73",
+      "FullUrl": "/nasafi/divan/ghazal/sh73"
+    },
+    {
+      "Id": 134246,
+      "Title": " Шумораи 74",
+      "FullUrl": "/nasafi/divan/ghazal/sh74"
+    },
+    {
+      "Id": 134247,
+      "Title": " Шумораи 75",
+      "FullUrl": "/nasafi/divan/ghazal/sh75"
+    },
+    {
+      "Id": 134248,
+      "Title": " Шумораи 76",
+      "FullUrl": "/nasafi/divan/ghazal/sh76"
+    },
+    {
+      "Id": 134249,
+      "Title": " Шумораи 77",
+      "FullUrl": "/nasafi/divan/ghazal/sh77"
+    },
+    {
+      "Id": 134250,
+      "Title": " Шумораи 78",
+      "FullUrl": "/nasafi/divan/ghazal/sh78"
+    },
+    {
+      "Id": 134251,
+      "Title": " Шумораи 79",
+      "FullUrl": "/nasafi/divan/ghazal/sh79"
+    },
+    {
+      "Id": 134252,
+      "Title": " Шумораи 80",
+      "FullUrl": "/nasafi/divan/ghazal/sh80"
+    },
+    {
+      "Id": 134253,
+      "Title": " Шумораи 81",
+      "FullUrl": "/nasafi/divan/ghazal/sh81"
+    },
+    {
+      "Id": 134254,
+      "Title": " Шумораи 82",
+      "FullUrl": "/nasafi/divan/ghazal/sh82"
+    },
+    {
+      "Id": 134255,
+      "Title": " Шумораи 83",
+      "FullUrl": "/nasafi/divan/ghazal/sh83"
+    },
+    {
+      "Id": 134256,
+      "Title": " Шумораи 84",
+      "FullUrl": "/nasafi/divan/ghazal/sh84"
+    },
+    {
+      "Id": 134257,
+      "Title": " Шумораи 85",
+      "FullUrl": "/nasafi/divan/ghazal/sh85"
+    },
+    {
+      "Id": 134258,
+      "Title": " Шумораи 86",
+      "FullUrl": "/nasafi/divan/ghazal/sh86"
+    },
+    {
+      "Id": 134259,
+      "Title": " Шумораи 87",
+      "FullUrl": "/nasafi/divan/ghazal/sh87"
+    },
+    {
+      "Id": 134260,
+      "Title": " Шумораи 88",
+      "FullUrl": "/nasafi/divan/ghazal/sh88"
+    },
+    {
+      "Id": 134261,
+      "Title": " Шумораи 89",
+      "FullUrl": "/nasafi/divan/ghazal/sh89"
+    },
+    {
+      "Id": 134262,
+      "Title": " Шумораи 90",
+      "FullUrl": "/nasafi/divan/ghazal/sh90"
+    },
+    {
+      "Id": 134263,
+      "Title": " Шумораи 91",
+      "FullUrl": "/nasafi/divan/ghazal/sh91"
+    },
+    {
+      "Id": 134264,
+      "Title": " Шумораи 92",
+      "FullUrl": "/nasafi/divan/ghazal/sh92"
+    },
+    {
+      "Id": 134265,
+      "Title": " Шумораи 93",
+      "FullUrl": "/nasafi/divan/ghazal/sh93"
+    },
+    {
+      "Id": 134266,
+      "Title": " Шумораи 94",
+      "FullUrl": "/nasafi/divan/ghazal/sh94"
+    },
+    {
+      "Id": 134267,
+      "Title": " Шумораи 95",
+      "FullUrl": "/nasafi/divan/ghazal/sh95"
+    },
+    {
+      "Id": 134268,
+      "Title": " Шумораи 96",
+      "FullUrl": "/nasafi/divan/ghazal/sh96"
+    },
+    {
+      "Id": 134269,
+      "Title": " Шумораи 97",
+      "FullUrl": "/nasafi/divan/ghazal/sh97"
+    },
+    {
+      "Id": 134270,
+      "Title": " Шумораи 98",
+      "FullUrl": "/nasafi/divan/ghazal/sh98"
+    },
+    {
+      "Id": 134271,
+      "Title": " Шумораи 99",
+      "FullUrl": "/nasafi/divan/ghazal/sh99"
+    },
+    {
+      "Id": 134272,
+      "Title": " Шумораи 100",
+      "FullUrl": "/nasafi/divan/ghazal/sh100"
+    },
+    {
+      "Id": 134273,
+      "Title": " Шумораи 101",
+      "FullUrl": "/nasafi/divan/ghazal/sh101"
+    },
+    {
+      "Id": 134274,
+      "Title": " Шумораи 102",
+      "FullUrl": "/nasafi/divan/ghazal/sh102"
+    },
+    {
+      "Id": 134275,
+      "Title": " Шумораи 103",
+      "FullUrl": "/nasafi/divan/ghazal/sh103"
+    },
+    {
+      "Id": 134276,
+      "Title": " Шумораи 104",
+      "FullUrl": "/nasafi/divan/ghazal/sh104"
+    },
+    {
+      "Id": 134277,
+      "Title": " Шумораи 105",
+      "FullUrl": "/nasafi/divan/ghazal/sh105"
+    },
+    {
+      "Id": 134278,
+      "Title": " Шумораи 106",
+      "FullUrl": "/nasafi/divan/ghazal/sh106"
+    },
+    {
+      "Id": 134279,
+      "Title": " Шумораи 107",
+      "FullUrl": "/nasafi/divan/ghazal/sh107"
+    },
+    {
+      "Id": 134280,
+      "Title": " Шумораи 108",
+      "FullUrl": "/nasafi/divan/ghazal/sh108"
+    },
+    {
+      "Id": 134281,
+      "Title": " Шумораи 109",
+      "FullUrl": "/nasafi/divan/ghazal/sh109"
+    },
+    {
+      "Id": 134282,
+      "Title": " Шумораи 110",
+      "FullUrl": "/nasafi/divan/ghazal/sh110"
+    },
+    {
+      "Id": 134283,
+      "Title": " Шумораи 111",
+      "FullUrl": "/nasafi/divan/ghazal/sh111"
+    },
+    {
+      "Id": 134284,
+      "Title": " Шумораи 112",
+      "FullUrl": "/nasafi/divan/ghazal/sh112"
+    },
+    {
+      "Id": 134285,
+      "Title": " Шумораи 113",
+      "FullUrl": "/nasafi/divan/ghazal/sh113"
+    },
+    {
+      "Id": 134286,
+      "Title": " Шумораи 114",
+      "FullUrl": "/nasafi/divan/ghazal/sh114"
+    },
+    {
+      "Id": 134287,
+      "Title": " Шумораи 115",
+      "FullUrl": "/nasafi/divan/ghazal/sh115"
+    },
+    {
+      "Id": 134288,
+      "Title": " Шумораи 116",
+      "FullUrl": "/nasafi/divan/ghazal/sh116"
+    },
+    {
+      "Id": 134289,
+      "Title": " Шумораи 117",
+      "FullUrl": "/nasafi/divan/ghazal/sh117"
+    },
+    {
+      "Id": 134290,
+      "Title": " Шумораи 118",
+      "FullUrl": "/nasafi/divan/ghazal/sh118"
+    },
+    {
+      "Id": 134291,
+      "Title": " Шумораи 119",
+      "FullUrl": "/nasafi/divan/ghazal/sh119"
+    },
+    {
+      "Id": 134292,
+      "Title": " Шумораи 120",
+      "FullUrl": "/nasafi/divan/ghazal/sh120"
+    },
+    {
+      "Id": 134293,
+      "Title": " Шумораи 121",
+      "FullUrl": "/nasafi/divan/ghazal/sh121"
+    },
+    {
+      "Id": 134294,
+      "Title": " Шумораи 122",
+      "FullUrl": "/nasafi/divan/ghazal/sh122"
+    },
+    {
+      "Id": 134295,
+      "Title": " Шумораи 123",
+      "FullUrl": "/nasafi/divan/ghazal/sh123"
+    },
+    {
+      "Id": 134296,
+      "Title": " Шумораи 124",
+      "FullUrl": "/nasafi/divan/ghazal/sh124"
+    },
+    {
+      "Id": 134297,
+      "Title": " Шумораи 125",
+      "FullUrl": "/nasafi/divan/ghazal/sh125"
+    },
+    {
+      "Id": 134298,
+      "Title": " Шумораи 126",
+      "FullUrl": "/nasafi/divan/ghazal/sh126"
+    },
+    {
+      "Id": 134299,
+      "Title": " Шумораи 127",
+      "FullUrl": "/nasafi/divan/ghazal/sh127"
+    },
+    {
+      "Id": 134300,
+      "Title": " Шумораи 128",
+      "FullUrl": "/nasafi/divan/ghazal/sh128"
+    },
+    {
+      "Id": 134301,
+      "Title": " Шумораи 129 - қитъа аз ғазал",
+      "FullUrl": "/nasafi/divan/ghazal/sh129"
+    },
+    {
+      "Id": 134302,
+      "Title": " Шумораи 130",
+      "FullUrl": "/nasafi/divan/ghazal/sh130"
+    },
+    {
+      "Id": 134303,
+      "Title": " Шумораи 131",
+      "FullUrl": "/nasafi/divan/ghazal/sh131"
+    },
+    {
+      "Id": 134304,
+      "Title": " Шумораи 132",
+      "FullUrl": "/nasafi/divan/ghazal/sh132"
+    },
+    {
+      "Id": 134305,
+      "Title": " Шумораи 133",
+      "FullUrl": "/nasafi/divan/ghazal/sh133"
+    },
+    {
+      "Id": 134306,
+      "Title": " Шумораи 134",
+      "FullUrl": "/nasafi/divan/ghazal/sh134"
+    },
+    {
+      "Id": 134307,
+      "Title": " Шумораи 135",
+      "FullUrl": "/nasafi/divan/ghazal/sh135"
+    },
+    {
+      "Id": 134308,
+      "Title": " Шумораи 136",
+      "FullUrl": "/nasafi/divan/ghazal/sh136"
+    },
+    {
+      "Id": 134309,
+      "Title": " Шумораи 137",
+      "FullUrl": "/nasafi/divan/ghazal/sh137"
+    },
+    {
+      "Id": 134310,
+      "Title": " Шумораи 138",
+      "FullUrl": "/nasafi/divan/ghazal/sh138"
+    },
+    {
+      "Id": 134311,
+      "Title": " Шумораи 139",
+      "FullUrl": "/nasafi/divan/ghazal/sh139"
+    },
+    {
+      "Id": 134312,
+      "Title": " Шумораи 140",
+      "FullUrl": "/nasafi/divan/ghazal/sh140"
+    },
+    {
+      "Id": 134313,
+      "Title": " Шумораи 141",
+      "FullUrl": "/nasafi/divan/ghazal/sh141"
+    },
+    {
+      "Id": 134314,
+      "Title": " Шумораи 142",
+      "FullUrl": "/nasafi/divan/ghazal/sh142"
+    },
+    {
+      "Id": 134315,
+      "Title": " Шумораи 143",
+      "FullUrl": "/nasafi/divan/ghazal/sh143"
+    },
+    {
+      "Id": 134316,
+      "Title": " Шумораи 144",
+      "FullUrl": "/nasafi/divan/ghazal/sh144"
+    },
+    {
+      "Id": 134317,
+      "Title": " Шумораи 145",
+      "FullUrl": "/nasafi/divan/ghazal/sh145"
+    },
+    {
+      "Id": 134318,
+      "Title": " Шумораи 146",
+      "FullUrl": "/nasafi/divan/ghazal/sh146"
+    },
+    {
+      "Id": 134319,
+      "Title": " Шумораи 147",
+      "FullUrl": "/nasafi/divan/ghazal/sh147"
+    },
+    {
+      "Id": 134320,
+      "Title": " Шумораи 148",
+      "FullUrl": "/nasafi/divan/ghazal/sh148"
+    },
+    {
+      "Id": 134321,
+      "Title": " Шумораи 149",
+      "FullUrl": "/nasafi/divan/ghazal/sh149"
+    },
+    {
+      "Id": 134322,
+      "Title": " Шумораи 150",
+      "FullUrl": "/nasafi/divan/ghazal/sh150"
+    },
+    {
+      "Id": 134323,
+      "Title": " Шумораи 151",
+      "FullUrl": "/nasafi/divan/ghazal/sh151"
+    },
+    {
+      "Id": 134324,
+      "Title": " Шумораи 152",
+      "FullUrl": "/nasafi/divan/ghazal/sh152"
+    },
+    {
+      "Id": 134325,
+      "Title": " Шумораи 153",
+      "FullUrl": "/nasafi/divan/ghazal/sh153"
+    },
+    {
+      "Id": 134326,
+      "Title": " Шумораи 154",
+      "FullUrl": "/nasafi/divan/ghazal/sh154"
+    },
+    {
+      "Id": 134327,
+      "Title": " Шумораи 155",
+      "FullUrl": "/nasafi/divan/ghazal/sh155"
+    },
+    {
+      "Id": 134328,
+      "Title": " Шумораи 156",
+      "FullUrl": "/nasafi/divan/ghazal/sh156"
+    },
+    {
+      "Id": 134329,
+      "Title": " Шумораи 157",
+      "FullUrl": "/nasafi/divan/ghazal/sh157"
+    },
+    {
+      "Id": 134330,
+      "Title": " Шумораи 158",
+      "FullUrl": "/nasafi/divan/ghazal/sh158"
+    },
+    {
+      "Id": 134331,
+      "Title": " Шумораи 159",
+      "FullUrl": "/nasafi/divan/ghazal/sh159"
+    },
+    {
+      "Id": 134332,
+      "Title": " Шумораи 160",
+      "FullUrl": "/nasafi/divan/ghazal/sh160"
+    },
+    {
+      "Id": 134333,
+      "Title": " Шумораи 161",
+      "FullUrl": "/nasafi/divan/ghazal/sh161"
+    },
+    {
+      "Id": 134334,
+      "Title": " Шумораи 162",
+      "FullUrl": "/nasafi/divan/ghazal/sh162"
+    },
+    {
+      "Id": 134335,
+      "Title": " Шумораи 163",
+      "FullUrl": "/nasafi/divan/ghazal/sh163"
+    },
+    {
+      "Id": 134336,
+      "Title": " Шумораи 164",
+      "FullUrl": "/nasafi/divan/ghazal/sh164"
+    },
+    {
+      "Id": 134337,
+      "Title": " Шумораи 165",
+      "FullUrl": "/nasafi/divan/ghazal/sh165"
+    },
+    {
+      "Id": 134338,
+      "Title": " Шумораи 166",
+      "FullUrl": "/nasafi/divan/ghazal/sh166"
+    },
+    {
+      "Id": 134339,
+      "Title": " Шумораи 167",
+      "FullUrl": "/nasafi/divan/ghazal/sh167"
+    },
+    {
+      "Id": 134340,
+      "Title": " Шумораи 168",
+      "FullUrl": "/nasafi/divan/ghazal/sh168"
+    },
+    {
+      "Id": 134341,
+      "Title": " Шумораи 169",
+      "FullUrl": "/nasafi/divan/ghazal/sh169"
+    },
+    {
+      "Id": 134342,
+      "Title": " Шумораи 170",
+      "FullUrl": "/nasafi/divan/ghazal/sh170"
+    },
+    {
+      "Id": 134343,
+      "Title": " Шумораи 171",
+      "FullUrl": "/nasafi/divan/ghazal/sh171"
+    },
+    {
+      "Id": 134344,
+      "Title": " Шумораи 172",
+      "FullUrl": "/nasafi/divan/ghazal/sh172"
+    },
+    {
+      "Id": 134345,
+      "Title": " Шумораи 173",
+      "FullUrl": "/nasafi/divan/ghazal/sh173"
+    },
+    {
+      "Id": 134346,
+      "Title": " Шумораи 174",
+      "FullUrl": "/nasafi/divan/ghazal/sh174"
+    },
+    {
+      "Id": 134347,
+      "Title": " Шумораи 175",
+      "FullUrl": "/nasafi/divan/ghazal/sh175"
+    },
+    {
+      "Id": 134348,
+      "Title": " Шумораи 176",
+      "FullUrl": "/nasafi/divan/ghazal/sh176"
+    },
+    {
+      "Id": 134349,
+      "Title": " Шумораи 177",
+      "FullUrl": "/nasafi/divan/ghazal/sh177"
+    },
+    {
+      "Id": 134350,
+      "Title": " Шумораи 178",
+      "FullUrl": "/nasafi/divan/ghazal/sh178"
+    },
+    {
+      "Id": 134351,
+      "Title": " Шумораи 179",
+      "FullUrl": "/nasafi/divan/ghazal/sh179"
+    },
+    {
+      "Id": 134352,
+      "Title": " Шумораи 180",
+      "FullUrl": "/nasafi/divan/ghazal/sh180"
+    },
+    {
+      "Id": 134353,
+      "Title": " Шумораи 181",
+      "FullUrl": "/nasafi/divan/ghazal/sh181"
+    },
+    {
+      "Id": 134354,
+      "Title": " Шумораи 182",
+      "FullUrl": "/nasafi/divan/ghazal/sh182"
+    },
+    {
+      "Id": 134355,
+      "Title": " Шумораи 183",
+      "FullUrl": "/nasafi/divan/ghazal/sh183"
+    },
+    {
+      "Id": 134356,
+      "Title": " Шумораи 184",
+      "FullUrl": "/nasafi/divan/ghazal/sh184"
+    },
+    {
+      "Id": 134357,
+      "Title": " Шумораи 185",
+      "FullUrl": "/nasafi/divan/ghazal/sh185"
+    },
+    {
+      "Id": 134358,
+      "Title": " Шумораи 186",
+      "FullUrl": "/nasafi/divan/ghazal/sh186"
+    },
+    {
+      "Id": 134359,
+      "Title": " Шумораи 187",
+      "FullUrl": "/nasafi/divan/ghazal/sh187"
+    },
+    {
+      "Id": 134360,
+      "Title": " Шумораи 188",
+      "FullUrl": "/nasafi/divan/ghazal/sh188"
+    },
+    {
+      "Id": 134361,
+      "Title": " Шумораи 189",
+      "FullUrl": "/nasafi/divan/ghazal/sh189"
+    },
+    {
+      "Id": 134362,
+      "Title": " Шумораи 190",
+      "FullUrl": "/nasafi/divan/ghazal/sh190"
+    },
+    {
+      "Id": 134363,
+      "Title": " Шумораи 191",
+      "FullUrl": "/nasafi/divan/ghazal/sh191"
+    },
+    {
+      "Id": 134364,
+      "Title": " Шумораи 192",
+      "FullUrl": "/nasafi/divan/ghazal/sh192"
+    },
+    {
+      "Id": 134365,
+      "Title": " Шумораи 193",
+      "FullUrl": "/nasafi/divan/ghazal/sh193"
+    },
+    {
+      "Id": 134366,
+      "Title": " Шумораи 194",
+      "FullUrl": "/nasafi/divan/ghazal/sh194"
+    },
+    {
+      "Id": 134367,
+      "Title": " Шумораи 195",
+      "FullUrl": "/nasafi/divan/ghazal/sh195"
+    },
+    {
+      "Id": 134368,
+      "Title": " Шумораи 196",
+      "FullUrl": "/nasafi/divan/ghazal/sh196"
+    },
+    {
+      "Id": 134369,
+      "Title": " Шумораи 197",
+      "FullUrl": "/nasafi/divan/ghazal/sh197"
+    },
+    {
+      "Id": 134370,
+      "Title": " Шумораи 198",
+      "FullUrl": "/nasafi/divan/ghazal/sh198"
+    },
+    {
+      "Id": 134371,
+      "Title": " Шумораи 199",
+      "FullUrl": "/nasafi/divan/ghazal/sh199"
+    },
+    {
+      "Id": 134372,
+      "Title": " Шумораи 200",
+      "FullUrl": "/nasafi/divan/ghazal/sh200"
+    },
+    {
+      "Id": 134373,
+      "Title": " Шумораи 201",
+      "FullUrl": "/nasafi/divan/ghazal/sh201"
+    },
+    {
+      "Id": 134374,
+      "Title": " Шумораи 202",
+      "FullUrl": "/nasafi/divan/ghazal/sh202"
+    },
+    {
+      "Id": 134375,
+      "Title": " Шумораи 203",
+      "FullUrl": "/nasafi/divan/ghazal/sh203"
+    },
+    {
+      "Id": 134376,
+      "Title": " Шумораи 204",
+      "FullUrl": "/nasafi/divan/ghazal/sh204"
+    },
+    {
+      "Id": 134377,
+      "Title": " Шумораи 205",
+      "FullUrl": "/nasafi/divan/ghazal/sh205"
+    },
+    {
+      "Id": 134378,
+      "Title": " Шумораи 206",
+      "FullUrl": "/nasafi/divan/ghazal/sh206"
+    },
+    {
+      "Id": 134379,
+      "Title": " Шумораи 207",
+      "FullUrl": "/nasafi/divan/ghazal/sh207"
+    },
+    {
+      "Id": 134380,
+      "Title": " Шумораи 208",
+      "FullUrl": "/nasafi/divan/ghazal/sh208"
+    },
+    {
+      "Id": 134381,
+      "Title": " Шумораи 209",
+      "FullUrl": "/nasafi/divan/ghazal/sh209"
+    },
+    {
+      "Id": 134382,
+      "Title": " Шумораи 210",
+      "FullUrl": "/nasafi/divan/ghazal/sh210"
+    },
+    {
+      "Id": 134383,
+      "Title": " Шумораи 211",
+      "FullUrl": "/nasafi/divan/ghazal/sh211"
+    },
+    {
+      "Id": 134384,
+      "Title": " Шумораи 212",
+      "FullUrl": "/nasafi/divan/ghazal/sh212"
+    },
+    {
+      "Id": 134385,
+      "Title": " Шумораи 213",
+      "FullUrl": "/nasafi/divan/ghazal/sh213"
+    },
+    {
+      "Id": 134386,
+      "Title": " Шумораи 214",
+      "FullUrl": "/nasafi/divan/ghazal/sh214"
+    },
+    {
+      "Id": 134387,
+      "Title": " Шумораи 215",
+      "FullUrl": "/nasafi/divan/ghazal/sh215"
+    },
+    {
+      "Id": 134388,
+      "Title": " Шумораи 216",
+      "FullUrl": "/nasafi/divan/ghazal/sh216"
+    },
+    {
+      "Id": 134389,
+      "Title": " Шумораи 217",
+      "FullUrl": "/nasafi/divan/ghazal/sh217"
+    },
+    {
+      "Id": 134390,
+      "Title": " Шумораи 218",
+      "FullUrl": "/nasafi/divan/ghazal/sh218"
+    },
+    {
+      "Id": 134391,
+      "Title": " Шумораи 219",
+      "FullUrl": "/nasafi/divan/ghazal/sh219"
+    },
+    {
+      "Id": 134392,
+      "Title": " Шумораи 220",
+      "FullUrl": "/nasafi/divan/ghazal/sh220"
+    },
+    {
+      "Id": 134393,
+      "Title": " Шумораи 221",
+      "FullUrl": "/nasafi/divan/ghazal/sh221"
+    },
+    {
+      "Id": 134394,
+      "Title": " Шумораи 222",
+      "FullUrl": "/nasafi/divan/ghazal/sh222"
+    },
+    {
+      "Id": 134395,
+      "Title": " Шумораи 223",
+      "FullUrl": "/nasafi/divan/ghazal/sh223"
+    },
+    {
+      "Id": 134396,
+      "Title": " Шумораи 224",
+      "FullUrl": "/nasafi/divan/ghazal/sh224"
+    },
+    {
+      "Id": 134397,
+      "Title": " Шумораи 225",
+      "FullUrl": "/nasafi/divan/ghazal/sh225"
+    },
+    {
+      "Id": 134398,
+      "Title": " Шумораи 226",
+      "FullUrl": "/nasafi/divan/ghazal/sh226"
+    },
+    {
+      "Id": 134399,
+      "Title": " Шумораи 227",
+      "FullUrl": "/nasafi/divan/ghazal/sh227"
+    },
+    {
+      "Id": 134400,
+      "Title": " Шумораи 228",
+      "FullUrl": "/nasafi/divan/ghazal/sh228"
+    },
+    {
+      "Id": 134401,
+      "Title": " Шумораи 229",
+      "FullUrl": "/nasafi/divan/ghazal/sh229"
+    },
+    {
+      "Id": 134402,
+      "Title": " Шумораи 230",
+      "FullUrl": "/nasafi/divan/ghazal/sh230"
+    },
+    {
+      "Id": 134403,
+      "Title": " Шумораи 231",
+      "FullUrl": "/nasafi/divan/ghazal/sh231"
+    },
+    {
+      "Id": 134404,
+      "Title": " Шумораи 232",
+      "FullUrl": "/nasafi/divan/ghazal/sh232"
+    },
+    {
+      "Id": 134405,
+      "Title": " Шумораи 233",
+      "FullUrl": "/nasafi/divan/ghazal/sh233"
+    },
+    {
+      "Id": 134406,
+      "Title": " Шумораи 234",
+      "FullUrl": "/nasafi/divan/ghazal/sh234"
+    },
+    {
+      "Id": 134407,
+      "Title": " Шумораи 235",
+      "FullUrl": "/nasafi/divan/ghazal/sh235"
+    },
+    {
+      "Id": 134408,
+      "Title": " Шумораи 236",
+      "FullUrl": "/nasafi/divan/ghazal/sh236"
+    },
+    {
+      "Id": 134409,
+      "Title": " Шумораи 237",
+      "FullUrl": "/nasafi/divan/ghazal/sh237"
+    },
+    {
+      "Id": 134410,
+      "Title": " Шумораи 238",
+      "FullUrl": "/nasafi/divan/ghazal/sh238"
+    },
+    {
+      "Id": 134411,
+      "Title": " Шумораи 239",
+      "FullUrl": "/nasafi/divan/ghazal/sh239"
+    },
+    {
+      "Id": 134412,
+      "Title": " Шумораи 240",
+      "FullUrl": "/nasafi/divan/ghazal/sh240"
+    },
+    {
+      "Id": 134413,
+      "Title": " Шумораи 241",
+      "FullUrl": "/nasafi/divan/ghazal/sh241"
+    },
+    {
+      "Id": 134414,
+      "Title": " Шумораи 242",
+      "FullUrl": "/nasafi/divan/ghazal/sh242"
+    },
+    {
+      "Id": 134415,
+      "Title": " Шумораи 243",
+      "FullUrl": "/nasafi/divan/ghazal/sh243"
+    },
+    {
+      "Id": 134416,
+      "Title": " Шумораи 244",
+      "FullUrl": "/nasafi/divan/ghazal/sh244"
+    },
+    {
+      "Id": 134417,
+      "Title": " Шумораи 245",
+      "FullUrl": "/nasafi/divan/ghazal/sh245"
+    },
+    {
+      "Id": 134418,
+      "Title": " Шумораи 246",
+      "FullUrl": "/nasafi/divan/ghazal/sh246"
+    },
+    {
+      "Id": 134419,
+      "Title": " Шумораи 247",
+      "FullUrl": "/nasafi/divan/ghazal/sh247"
+    },
+    {
+      "Id": 134420,
+      "Title": " Шумораи 248",
+      "FullUrl": "/nasafi/divan/ghazal/sh248"
+    },
+    {
+      "Id": 134421,
+      "Title": " Шумораи 249",
+      "FullUrl": "/nasafi/divan/ghazal/sh249"
+    },
+    {
+      "Id": 134422,
+      "Title": " Шумораи 250",
+      "FullUrl": "/nasafi/divan/ghazal/sh250"
+    },
+    {
+      "Id": 134423,
+      "Title": " Шумораи 251",
+      "FullUrl": "/nasafi/divan/ghazal/sh251"
+    },
+    {
+      "Id": 134424,
+      "Title": " Шумораи 252",
+      "FullUrl": "/nasafi/divan/ghazal/sh252"
+    },
+    {
+      "Id": 134425,
+      "Title": " Шумораи 253",
+      "FullUrl": "/nasafi/divan/ghazal/sh253"
+    },
+    {
+      "Id": 134426,
+      "Title": " Шумораи 254",
+      "FullUrl": "/nasafi/divan/ghazal/sh254"
+    },
+    {
+      "Id": 134427,
+      "Title": " Шумораи 255",
+      "FullUrl": "/nasafi/divan/ghazal/sh255"
+    },
+    {
+      "Id": 134428,
+      "Title": " Шумораи 256",
+      "FullUrl": "/nasafi/divan/ghazal/sh256"
+    },
+    {
+      "Id": 134429,
+      "Title": " Шумораи 257",
+      "FullUrl": "/nasafi/divan/ghazal/sh257"
+    },
+    {
+      "Id": 134430,
+      "Title": " Шумораи 258",
+      "FullUrl": "/nasafi/divan/ghazal/sh258"
+    },
+    {
+      "Id": 134431,
+      "Title": " Шумораи 259",
+      "FullUrl": "/nasafi/divan/ghazal/sh259"
+    },
+    {
+      "Id": 134432,
+      "Title": " Шумораи 260",
+      "FullUrl": "/nasafi/divan/ghazal/sh260"
+    },
+    {
+      "Id": 134433,
+      "Title": " Шумораи 261",
+      "FullUrl": "/nasafi/divan/ghazal/sh261"
+    },
+    {
+      "Id": 134434,
+      "Title": " Шумораи 262",
+      "FullUrl": "/nasafi/divan/ghazal/sh262"
+    },
+    {
+      "Id": 134435,
+      "Title": " Шумораи 263",
+      "FullUrl": "/nasafi/divan/ghazal/sh263"
+    },
+    {
+      "Id": 134436,
+      "Title": " Шумораи 264",
+      "FullUrl": "/nasafi/divan/ghazal/sh264"
+    },
+    {
+      "Id": 134437,
+      "Title": " Шумораи 265",
+      "FullUrl": "/nasafi/divan/ghazal/sh265"
+    },
+    {
+      "Id": 134438,
+      "Title": " Шумораи 266",
+      "FullUrl": "/nasafi/divan/ghazal/sh266"
+    },
+    {
+      "Id": 134439,
+      "Title": " Шумораи 267",
+      "FullUrl": "/nasafi/divan/ghazal/sh267"
+    },
+    {
+      "Id": 134440,
+      "Title": " Шумораи 268",
+      "FullUrl": "/nasafi/divan/ghazal/sh268"
+    },
+    {
+      "Id": 134441,
+      "Title": " Шумораи 269",
+      "FullUrl": "/nasafi/divan/ghazal/sh269"
+    },
+    {
+      "Id": 134442,
+      "Title": " Шумораи 270",
+      "FullUrl": "/nasafi/divan/ghazal/sh270"
+    },
+    {
+      "Id": 134443,
+      "Title": " Шумораи 271",
+      "FullUrl": "/nasafi/divan/ghazal/sh271"
+    },
+    {
+      "Id": 134444,
+      "Title": " Шумораи 272",
+      "FullUrl": "/nasafi/divan/ghazal/sh272"
+    },
+    {
+      "Id": 134445,
+      "Title": " Шумораи 273",
+      "FullUrl": "/nasafi/divan/ghazal/sh273"
+    },
+    {
+      "Id": 134446,
+      "Title": " Шумораи 274",
+      "FullUrl": "/nasafi/divan/ghazal/sh274"
+    },
+    {
+      "Id": 134447,
+      "Title": " Шумораи 275",
+      "FullUrl": "/nasafi/divan/ghazal/sh275"
+    },
+    {
+      "Id": 134448,
+      "Title": " Шумораи 276",
+      "FullUrl": "/nasafi/divan/ghazal/sh276"
+    },
+    {
+      "Id": 134449,
+      "Title": " Шумораи 277",
+      "FullUrl": "/nasafi/divan/ghazal/sh277"
+    },
+    {
+      "Id": 134450,
+      "Title": " Шумораи 278",
+      "FullUrl": "/nasafi/divan/ghazal/sh278"
+    },
+    {
+      "Id": 134451,
+      "Title": " Шумораи 279",
+      "FullUrl": "/nasafi/divan/ghazal/sh279"
+    },
+    {
+      "Id": 134452,
+      "Title": " Шумораи 280",
+      "FullUrl": "/nasafi/divan/ghazal/sh280"
+    },
+    {
+      "Id": 134453,
+      "Title": " Шумораи 281",
+      "FullUrl": "/nasafi/divan/ghazal/sh281"
+    },
+    {
+      "Id": 134454,
+      "Title": " Шумораи 282",
+      "FullUrl": "/nasafi/divan/ghazal/sh282"
+    },
+    {
+      "Id": 134455,
+      "Title": " Шумораи 283",
+      "FullUrl": "/nasafi/divan/ghazal/sh283"
+    },
+    {
+      "Id": 134456,
+      "Title": " Шумораи 284",
+      "FullUrl": "/nasafi/divan/ghazal/sh284"
+    },
+    {
+      "Id": 134457,
+      "Title": " Шумораи 285",
+      "FullUrl": "/nasafi/divan/ghazal/sh285"
+    },
+    {
+      "Id": 134458,
+      "Title": " Шумораи 286",
+      "FullUrl": "/nasafi/divan/ghazal/sh286"
+    },
+    {
+      "Id": 134459,
+      "Title": " Шумораи 287",
+      "FullUrl": "/nasafi/divan/ghazal/sh287"
+    },
+    {
+      "Id": 134460,
+      "Title": " Шумораи 288",
+      "FullUrl": "/nasafi/divan/ghazal/sh288"
+    },
+    {
+      "Id": 134461,
+      "Title": " Шумораи 289",
+      "FullUrl": "/nasafi/divan/ghazal/sh289"
+    },
+    {
+      "Id": 134462,
+      "Title": " Шумораи 290",
+      "FullUrl": "/nasafi/divan/ghazal/sh290"
+    },
+    {
+      "Id": 134463,
+      "Title": " Шумораи 291",
+      "FullUrl": "/nasafi/divan/ghazal/sh291"
+    },
+    {
+      "Id": 134464,
+      "Title": " Шумораи 292",
+      "FullUrl": "/nasafi/divan/ghazal/sh292"
+    },
+    {
+      "Id": 134465,
+      "Title": " Шумораи 293",
+      "FullUrl": "/nasafi/divan/ghazal/sh293"
+    },
+    {
+      "Id": 134466,
+      "Title": " Шумораи 294",
+      "FullUrl": "/nasafi/divan/ghazal/sh294"
+    },
+    {
+      "Id": 134467,
+      "Title": " Шумораи 295",
+      "FullUrl": "/nasafi/divan/ghazal/sh295"
+    },
+    {
+      "Id": 134468,
+      "Title": " Шумораи 296",
+      "FullUrl": "/nasafi/divan/ghazal/sh296"
+    },
+    {
+      "Id": 134469,
+      "Title": " Шумораи 297",
+      "FullUrl": "/nasafi/divan/ghazal/sh297"
+    },
+    {
+      "Id": 134470,
+      "Title": " Шумораи 298",
+      "FullUrl": "/nasafi/divan/ghazal/sh298"
+    },
+    {
+      "Id": 134471,
+      "Title": " Шумораи 299",
+      "FullUrl": "/nasafi/divan/ghazal/sh299"
+    },
+    {
+      "Id": 134472,
+      "Title": " Шумораи 300",
+      "FullUrl": "/nasafi/divan/ghazal/sh300"
+    },
+    {
+      "Id": 134473,
+      "Title": " Шумораи 301",
+      "FullUrl": "/nasafi/divan/ghazal/sh301"
+    },
+    {
+      "Id": 134474,
+      "Title": " Шумораи 302",
+      "FullUrl": "/nasafi/divan/ghazal/sh302"
+    },
+    {
+      "Id": 134475,
+      "Title": " Шумораи 303",
+      "FullUrl": "/nasafi/divan/ghazal/sh303"
+    },
+    {
+      "Id": 134476,
+      "Title": " Шумораи 304",
+      "FullUrl": "/nasafi/divan/ghazal/sh304"
+    },
+    {
+      "Id": 134477,
+      "Title": " Шумораи 305",
+      "FullUrl": "/nasafi/divan/ghazal/sh305"
+    },
+    {
+      "Id": 134478,
+      "Title": " Шумораи 306",
+      "FullUrl": "/nasafi/divan/ghazal/sh306"
+    },
+    {
+      "Id": 134479,
+      "Title": " Шумораи 307",
+      "FullUrl": "/nasafi/divan/ghazal/sh307"
+    },
+    {
+      "Id": 134480,
+      "Title": " Шумораи 308",
+      "FullUrl": "/nasafi/divan/ghazal/sh308"
+    },
+    {
+      "Id": 134481,
+      "Title": " Шумораи 309",
+      "FullUrl": "/nasafi/divan/ghazal/sh309"
+    },
+    {
+      "Id": 134482,
+      "Title": " Шумораи 310",
+      "FullUrl": "/nasafi/divan/ghazal/sh310"
+    },
+    {
+      "Id": 134483,
+      "Title": " Шумораи 311",
+      "FullUrl": "/nasafi/divan/ghazal/sh311"
+    },
+    {
+      "Id": 134484,
+      "Title": " Шумораи 312",
+      "FullUrl": "/nasafi/divan/ghazal/sh312"
+    },
+    {
+      "Id": 134485,
+      "Title": " Шумораи 313",
+      "FullUrl": "/nasafi/divan/ghazal/sh313"
+    },
+    {
+      "Id": 134486,
+      "Title": " Шумораи 314",
+      "FullUrl": "/nasafi/divan/ghazal/sh314"
+    },
+    {
+      "Id": 134487,
+      "Title": " Шумораи 315",
+      "FullUrl": "/nasafi/divan/ghazal/sh315"
+    },
+    {
+      "Id": 134488,
+      "Title": " Шумораи 316",
+      "FullUrl": "/nasafi/divan/ghazal/sh316"
+    },
+    {
+      "Id": 134489,
+      "Title": " Шумораи 317",
+      "FullUrl": "/nasafi/divan/ghazal/sh317"
+    },
+    {
+      "Id": 134490,
+      "Title": " Шумораи 318",
+      "FullUrl": "/nasafi/divan/ghazal/sh318"
+    },
+    {
+      "Id": 134491,
+      "Title": " Шумораи 319",
+      "FullUrl": "/nasafi/divan/ghazal/sh319"
+    },
+    {
+      "Id": 134492,
+      "Title": " Шумораи 320",
+      "FullUrl": "/nasafi/divan/ghazal/sh320"
+    },
+    {
+      "Id": 134493,
+      "Title": " Шумораи 321",
+      "FullUrl": "/nasafi/divan/ghazal/sh321"
+    },
+    {
+      "Id": 134494,
+      "Title": " Шумораи 322",
+      "FullUrl": "/nasafi/divan/ghazal/sh322"
+    },
+    {
+      "Id": 134495,
+      "Title": " Шумораи 323",
+      "FullUrl": "/nasafi/divan/ghazal/sh323"
+    },
+    {
+      "Id": 134496,
+      "Title": " Шумораи 324",
+      "FullUrl": "/nasafi/divan/ghazal/sh324"
+    },
+    {
+      "Id": 134497,
+      "Title": " Шумораи 325",
+      "FullUrl": "/nasafi/divan/ghazal/sh325"
+    },
+    {
+      "Id": 134498,
+      "Title": " Шумораи 326",
+      "FullUrl": "/nasafi/divan/ghazal/sh326"
+    },
+    {
+      "Id": 134499,
+      "Title": " Шумораи 327",
+      "FullUrl": "/nasafi/divan/ghazal/sh327"
+    },
+    {
+      "Id": 134500,
+      "Title": " Шумораи 328",
+      "FullUrl": "/nasafi/divan/ghazal/sh328"
+    },
+    {
+      "Id": 134501,
+      "Title": " Шумораи 329",
+      "FullUrl": "/nasafi/divan/ghazal/sh329"
+    },
+    {
+      "Id": 134502,
+      "Title": " Шумораи 330",
+      "FullUrl": "/nasafi/divan/ghazal/sh330"
+    },
+    {
+      "Id": 134503,
+      "Title": " Шумораи 331",
+      "FullUrl": "/nasafi/divan/ghazal/sh331"
+    },
+    {
+      "Id": 134504,
+      "Title": " Шумораи 332",
+      "FullUrl": "/nasafi/divan/ghazal/sh332"
+    },
+    {
+      "Id": 134505,
+      "Title": " Шумораи 333",
+      "FullUrl": "/nasafi/divan/ghazal/sh333"
+    },
+    {
+      "Id": 134506,
+      "Title": " Шумораи 334",
+      "FullUrl": "/nasafi/divan/ghazal/sh334"
+    },
+    {
+      "Id": 134507,
+      "Title": " Шумораи 335",
+      "FullUrl": "/nasafi/divan/ghazal/sh335"
+    },
+    {
+      "Id": 134508,
+      "Title": " Шумораи 336",
+      "FullUrl": "/nasafi/divan/ghazal/sh336"
+    },
+    {
+      "Id": 134509,
+      "Title": " Шумораи 337",
+      "FullUrl": "/nasafi/divan/ghazal/sh337"
+    },
+    {
+      "Id": 134510,
+      "Title": " Шумораи 338",
+      "FullUrl": "/nasafi/divan/ghazal/sh338"
+    },
+    {
+      "Id": 134511,
+      "Title": " Шумораи 339",
+      "FullUrl": "/nasafi/divan/ghazal/sh339"
+    },
+    {
+      "Id": 134512,
+      "Title": " Шумораи 340",
+      "FullUrl": "/nasafi/divan/ghazal/sh340"
+    },
+    {
+      "Id": 134513,
+      "Title": " Шумораи 341",
+      "FullUrl": "/nasafi/divan/ghazal/sh341"
+    },
+    {
+      "Id": 134514,
+      "Title": " Шумораи 342",
+      "FullUrl": "/nasafi/divan/ghazal/sh342"
+    },
+    {
+      "Id": 134515,
+      "Title": " Шумораи 343",
+      "FullUrl": "/nasafi/divan/ghazal/sh343"
+    },
+    {
+      "Id": 134516,
+      "Title": " Шумораи 344",
+      "FullUrl": "/nasafi/divan/ghazal/sh344"
+    },
+    {
+      "Id": 134517,
+      "Title": " Шумораи 345",
+      "FullUrl": "/nasafi/divan/ghazal/sh345"
+    },
+    {
+      "Id": 134518,
+      "Title": " Шумораи 346",
+      "FullUrl": "/nasafi/divan/ghazal/sh346"
+    },
+    {
+      "Id": 134519,
+      "Title": " Шумораи 347",
+      "FullUrl": "/nasafi/divan/ghazal/sh347"
+    },
+    {
+      "Id": 134520,
+      "Title": " Шумораи 348",
+      "FullUrl": "/nasafi/divan/ghazal/sh348"
+    },
+    {
+      "Id": 134521,
+      "Title": " Шумораи 349",
+      "FullUrl": "/nasafi/divan/ghazal/sh349"
+    },
+    {
+      "Id": 134522,
+      "Title": " Шумораи 350",
+      "FullUrl": "/nasafi/divan/ghazal/sh350"
+    },
+    {
+      "Id": 134523,
+      "Title": " Шумораи 351",
+      "FullUrl": "/nasafi/divan/ghazal/sh351"
+    },
+    {
+      "Id": 134524,
+      "Title": " Шумораи 352",
+      "FullUrl": "/nasafi/divan/ghazal/sh352"
+    },
+    {
+      "Id": 134525,
+      "Title": " Шумораи 353",
+      "FullUrl": "/nasafi/divan/ghazal/sh353"
+    },
+    {
+      "Id": 134526,
+      "Title": " Шумораи 354",
+      "FullUrl": "/nasafi/divan/ghazal/sh354"
+    },
+    {
+      "Id": 134527,
+      "Title": " Шумораи 355",
+      "FullUrl": "/nasafi/divan/ghazal/sh355"
+    },
+    {
+      "Id": 134528,
+      "Title": " Шумораи 356",
+      "FullUrl": "/nasafi/divan/ghazal/sh356"
+    },
+    {
+      "Id": 134529,
+      "Title": " Шумораи 357",
+      "FullUrl": "/nasafi/divan/ghazal/sh357"
+    },
+    {
+      "Id": 134530,
+      "Title": " Шумораи 358",
+      "FullUrl": "/nasafi/divan/ghazal/sh358"
+    },
+    {
+      "Id": 134531,
+      "Title": " Шумораи 359",
+      "FullUrl": "/nasafi/divan/ghazal/sh359"
+    },
+    {
+      "Id": 134532,
+      "Title": " Шумораи 360",
+      "FullUrl": "/nasafi/divan/ghazal/sh360"
+    },
+    {
+      "Id": 134533,
+      "Title": " Шумораи 361",
+      "FullUrl": "/nasafi/divan/ghazal/sh361"
+    },
+    {
+      "Id": 134534,
+      "Title": " Шумораи 362",
+      "FullUrl": "/nasafi/divan/ghazal/sh362"
+    },
+    {
+      "Id": 134535,
+      "Title": " Шумораи 363",
+      "FullUrl": "/nasafi/divan/ghazal/sh363"
+    },
+    {
+      "Id": 134536,
+      "Title": " Шумораи 364",
+      "FullUrl": "/nasafi/divan/ghazal/sh364"
+    },
+    {
+      "Id": 134537,
+      "Title": " Шумораи 365",
+      "FullUrl": "/nasafi/divan/ghazal/sh365"
+    },
+    {
+      "Id": 134538,
+      "Title": " Шумораи 366",
+      "FullUrl": "/nasafi/divan/ghazal/sh366"
+    },
+    {
+      "Id": 134539,
+      "Title": " Шумораи 367",
+      "FullUrl": "/nasafi/divan/ghazal/sh367"
+    },
+    {
+      "Id": 134540,
+      "Title": " Шумораи 368",
+      "FullUrl": "/nasafi/divan/ghazal/sh368"
+    },
+    {
+      "Id": 134541,
+      "Title": " Шумораи 369",
+      "FullUrl": "/nasafi/divan/ghazal/sh369"
+    },
+    {
+      "Id": 134542,
+      "Title": " Шумораи 370",
+      "FullUrl": "/nasafi/divan/ghazal/sh370"
+    },
+    {
+      "Id": 134543,
+      "Title": " Шумораи 371",
+      "FullUrl": "/nasafi/divan/ghazal/sh371"
+    },
+    {
+      "Id": 134544,
+      "Title": " Шумораи 372",
+      "FullUrl": "/nasafi/divan/ghazal/sh372"
+    },
+    {
+      "Id": 134545,
+      "Title": " Шумораи 373",
+      "FullUrl": "/nasafi/divan/ghazal/sh373"
+    },
+    {
+      "Id": 134546,
+      "Title": " Шумораи 374",
+      "FullUrl": "/nasafi/divan/ghazal/sh374"
+    },
+    {
+      "Id": 134547,
+      "Title": " Шумораи 375",
+      "FullUrl": "/nasafi/divan/ghazal/sh375"
+    },
+    {
+      "Id": 134548,
+      "Title": " Шумораи 376",
+      "FullUrl": "/nasafi/divan/ghazal/sh376"
+    },
+    {
+      "Id": 134549,
+      "Title": " Шумораи 377",
+      "FullUrl": "/nasafi/divan/ghazal/sh377"
+    },
+    {
+      "Id": 134550,
+      "Title": " Шумораи 378",
+      "FullUrl": "/nasafi/divan/ghazal/sh378"
+    },
+    {
+      "Id": 134551,
+      "Title": " Шумораи 379",
+      "FullUrl": "/nasafi/divan/ghazal/sh379"
+    },
+    {
+      "Id": 134552,
+      "Title": " Шумораи 380",
+      "FullUrl": "/nasafi/divan/ghazal/sh380"
+    },
+    {
+      "Id": 134553,
+      "Title": " Шумораи 381",
+      "FullUrl": "/nasafi/divan/ghazal/sh381"
+    },
+    {
+      "Id": 134554,
+      "Title": " Шумораи 382",
+      "FullUrl": "/nasafi/divan/ghazal/sh382"
+    },
+    {
+      "Id": 134555,
+      "Title": " Шумораи 383",
+      "FullUrl": "/nasafi/divan/ghazal/sh383"
+    },
+    {
+      "Id": 134556,
+      "Title": " Шумораи 384",
+      "FullUrl": "/nasafi/divan/ghazal/sh384"
+    },
+    {
+      "Id": 134557,
+      "Title": " Шумораи 385",
+      "FullUrl": "/nasafi/divan/ghazal/sh385"
+    },
+    {
+      "Id": 134558,
+      "Title": " Шумораи 386",
+      "FullUrl": "/nasafi/divan/ghazal/sh386"
+    },
+    {
+      "Id": 134559,
+      "Title": " Шумораи 387",
+      "FullUrl": "/nasafi/divan/ghazal/sh387"
+    },
+    {
+      "Id": 134560,
+      "Title": " Шумораи 388",
+      "FullUrl": "/nasafi/divan/ghazal/sh388"
+    },
+    {
+      "Id": 134561,
+      "Title": " Шумораи 389",
+      "FullUrl": "/nasafi/divan/ghazal/sh389"
+    },
+    {
+      "Id": 134562,
+      "Title": " Шумораи 390",
+      "FullUrl": "/nasafi/divan/ghazal/sh390"
+    },
+    {
+      "Id": 134563,
+      "Title": " Шумораи 391",
+      "FullUrl": "/nasafi/divan/ghazal/sh391"
+    },
+    {
+      "Id": 134564,
+      "Title": " Шумораи 392",
+      "FullUrl": "/nasafi/divan/ghazal/sh392"
+    },
+    {
+      "Id": 134565,
+      "Title": " Шумораи 393",
+      "FullUrl": "/nasafi/divan/ghazal/sh393"
+    },
+    {
+      "Id": 134566,
+      "Title": " Шумораи 394",
+      "FullUrl": "/nasafi/divan/ghazal/sh394"
+    },
+    {
+      "Id": 134567,
+      "Title": " Шумораи 395",
+      "FullUrl": "/nasafi/divan/ghazal/sh395"
+    },
+    {
+      "Id": 134568,
+      "Title": " Шумораи 396",
+      "FullUrl": "/nasafi/divan/ghazal/sh396"
+    },
+    {
+      "Id": 134569,
+      "Title": " Шумораи 397",
+      "FullUrl": "/nasafi/divan/ghazal/sh397"
+    },
+    {
+      "Id": 134570,
+      "Title": " Шумораи 398",
+      "FullUrl": "/nasafi/divan/ghazal/sh398"
+    },
+    {
+      "Id": 134571,
+      "Title": " Шумораи 399",
+      "FullUrl": "/nasafi/divan/ghazal/sh399"
+    },
+    {
+      "Id": 134572,
+      "Title": " Шумораи 400",
+      "FullUrl": "/nasafi/divan/ghazal/sh400"
+    },
+    {
+      "Id": 134573,
+      "Title": " Шумораи 401",
+      "FullUrl": "/nasafi/divan/ghazal/sh401"
+    },
+    {
+      "Id": 134574,
+      "Title": " Шумораи 402",
+      "FullUrl": "/nasafi/divan/ghazal/sh402"
+    },
+    {
+      "Id": 134575,
+      "Title": " Шумораи 403",
+      "FullUrl": "/nasafi/divan/ghazal/sh403"
+    },
+    {
+      "Id": 134576,
+      "Title": " Шумораи 404",
+      "FullUrl": "/nasafi/divan/ghazal/sh404"
+    },
+    {
+      "Id": 134577,
+      "Title": " Шумораи 405",
+      "FullUrl": "/nasafi/divan/ghazal/sh405"
+    },
+    {
+      "Id": 134578,
+      "Title": " Шумораи 406",
+      "FullUrl": "/nasafi/divan/ghazal/sh406"
+    },
+    {
+      "Id": 134579,
+      "Title": " Шумораи 407",
+      "FullUrl": "/nasafi/divan/ghazal/sh407"
+    },
+    {
+      "Id": 134580,
+      "Title": " Шумораи 408",
+      "FullUrl": "/nasafi/divan/ghazal/sh408"
+    },
+    {
+      "Id": 134581,
+      "Title": " Шумораи 409",
+      "FullUrl": "/nasafi/divan/ghazal/sh409"
+    },
+    {
+      "Id": 134582,
+      "Title": " Шумораи 410",
+      "FullUrl": "/nasafi/divan/ghazal/sh410"
+    },
+    {
+      "Id": 134583,
+      "Title": " Шумораи 411",
+      "FullUrl": "/nasafi/divan/ghazal/sh411"
+    },
+    {
+      "Id": 134584,
+      "Title": " Шумораи 412",
+      "FullUrl": "/nasafi/divan/ghazal/sh412"
+    },
+    {
+      "Id": 134585,
+      "Title": " Шумораи 413",
+      "FullUrl": "/nasafi/divan/ghazal/sh413"
+    },
+    {
+      "Id": 134586,
+      "Title": " Шумораи 414",
+      "FullUrl": "/nasafi/divan/ghazal/sh414"
+    },
+    {
+      "Id": 134587,
+      "Title": " Шумораи 415",
+      "FullUrl": "/nasafi/divan/ghazal/sh415"
+    },
+    {
+      "Id": 134588,
+      "Title": " Шумораи 416",
+      "FullUrl": "/nasafi/divan/ghazal/sh416"
+    },
+    {
+      "Id": 134589,
+      "Title": " Шумораи 417",
+      "FullUrl": "/nasafi/divan/ghazal/sh417"
+    },
+    {
+      "Id": 134590,
+      "Title": " Шумораи 418",
+      "FullUrl": "/nasafi/divan/ghazal/sh418"
+    },
+    {
+      "Id": 134591,
+      "Title": " Шумораи 419",
+      "FullUrl": "/nasafi/divan/ghazal/sh419"
+    },
+    {
+      "Id": 134592,
+      "Title": " Шумораи 420",
+      "FullUrl": "/nasafi/divan/ghazal/sh420"
+    },
+    {
+      "Id": 134593,
+      "Title": " Шумораи 421",
+      "FullUrl": "/nasafi/divan/ghazal/sh421"
+    },
+    {
+      "Id": 134594,
+      "Title": " Шумораи 422",
+      "FullUrl": "/nasafi/divan/ghazal/sh422"
+    },
+    {
+      "Id": 134595,
+      "Title": " Шумораи 423",
+      "FullUrl": "/nasafi/divan/ghazal/sh423"
+    },
+    {
+      "Id": 134596,
+      "Title": " Шумораи 424",
+      "FullUrl": "/nasafi/divan/ghazal/sh424"
+    },
+    {
+      "Id": 134597,
+      "Title": " Шумораи 425",
+      "FullUrl": "/nasafi/divan/ghazal/sh425"
+    },
+    {
+      "Id": 134598,
+      "Title": " Шумораи 426",
+      "FullUrl": "/nasafi/divan/ghazal/sh426"
+    },
+    {
+      "Id": 134599,
+      "Title": " Шумораи 427",
+      "FullUrl": "/nasafi/divan/ghazal/sh427"
+    },
+    {
+      "Id": 134600,
+      "Title": " Шумораи 428",
+      "FullUrl": "/nasafi/divan/ghazal/sh428"
+    },
+    {
+      "Id": 134601,
+      "Title": " Шумораи 429",
+      "FullUrl": "/nasafi/divan/ghazal/sh429"
+    },
+    {
+      "Id": 134602,
+      "Title": " Шумораи 430",
+      "FullUrl": "/nasafi/divan/ghazal/sh430"
+    },
+    {
+      "Id": 134603,
+      "Title": " Шумораи 431",
+      "FullUrl": "/nasafi/divan/ghazal/sh431"
+    },
+    {
+      "Id": 134604,
+      "Title": " Шумораи 432",
+      "FullUrl": "/nasafi/divan/ghazal/sh432"
+    },
+    {
+      "Id": 134605,
+      "Title": " Шумораи 433",
+      "FullUrl": "/nasafi/divan/ghazal/sh433"
+    },
+    {
+      "Id": 134606,
+      "Title": " Шумораи 434",
+      "FullUrl": "/nasafi/divan/ghazal/sh434"
+    },
+    {
+      "Id": 134607,
+      "Title": " Шумораи 435",
+      "FullUrl": "/nasafi/divan/ghazal/sh435"
+    },
+    {
+      "Id": 134608,
+      "Title": " Шумораи 436",
+      "FullUrl": "/nasafi/divan/ghazal/sh436"
+    },
+    {
+      "Id": 134609,
+      "Title": " Шумораи 437",
+      "FullUrl": "/nasafi/divan/ghazal/sh437"
+    },
+    {
+      "Id": 134610,
+      "Title": " Шумораи 438",
+      "FullUrl": "/nasafi/divan/ghazal/sh438"
+    },
+    {
+      "Id": 134611,
+      "Title": " Шумораи 439",
+      "FullUrl": "/nasafi/divan/ghazal/sh439"
+    },
+    {
+      "Id": 134612,
+      "Title": " Шумораи 440",
+      "FullUrl": "/nasafi/divan/ghazal/sh440"
+    },
+    {
+      "Id": 134613,
+      "Title": " Шумораи 441",
+      "FullUrl": "/nasafi/divan/ghazal/sh441"
+    },
+    {
+      "Id": 134614,
+      "Title": " Шумораи 442",
+      "FullUrl": "/nasafi/divan/ghazal/sh442"
+    },
+    {
+      "Id": 134615,
+      "Title": " Шумораи 443",
+      "FullUrl": "/nasafi/divan/ghazal/sh443"
+    },
+    {
+      "Id": 134616,
+      "Title": " Шумораи 444",
+      "FullUrl": "/nasafi/divan/ghazal/sh444"
+    },
+    {
+      "Id": 134617,
+      "Title": " Шумораи 445",
+      "FullUrl": "/nasafi/divan/ghazal/sh445"
+    },
+    {
+      "Id": 134618,
+      "Title": " Шумораи 446",
+      "FullUrl": "/nasafi/divan/ghazal/sh446"
+    },
+    {
+      "Id": 134619,
+      "Title": " Шумораи 447",
+      "FullUrl": "/nasafi/divan/ghazal/sh447"
+    },
+    {
+      "Id": 134620,
+      "Title": " Шумораи 448",
+      "FullUrl": "/nasafi/divan/ghazal/sh448"
+    },
+    {
+      "Id": 134621,
+      "Title": " Шумораи 449",
+      "FullUrl": "/nasafi/divan/ghazal/sh449"
+    },
+    {
+      "Id": 134622,
+      "Title": " Шумораи 450",
+      "FullUrl": "/nasafi/divan/ghazal/sh450"
+    },
+    {
+      "Id": 134623,
+      "Title": " Шумораи 451",
+      "FullUrl": "/nasafi/divan/ghazal/sh451"
+    },
+    {
+      "Id": 134624,
+      "Title": " Шумораи 452",
+      "FullUrl": "/nasafi/divan/ghazal/sh452"
+    },
+    {
+      "Id": 134625,
+      "Title": " Шумораи 453",
+      "FullUrl": "/nasafi/divan/ghazal/sh453"
+    },
+    {
+      "Id": 134626,
+      "Title": " Шумораи 454",
+      "FullUrl": "/nasafi/divan/ghazal/sh454"
+    },
+    {
+      "Id": 134627,
+      "Title": " Шумораи 455",
+      "FullUrl": "/nasafi/divan/ghazal/sh455"
+    },
+    {
+      "Id": 134628,
+      "Title": " Шумораи 456",
+      "FullUrl": "/nasafi/divan/ghazal/sh456"
+    },
+    {
+      "Id": 134629,
+      "Title": " Шумораи 457",
+      "FullUrl": "/nasafi/divan/ghazal/sh457"
+    },
+    {
+      "Id": 134630,
+      "Title": " Шумораи 458",
+      "FullUrl": "/nasafi/divan/ghazal/sh458"
+    },
+    {
+      "Id": 134631,
+      "Title": " Шумораи 459",
+      "FullUrl": "/nasafi/divan/ghazal/sh459"
+    },
+    {
+      "Id": 134632,
+      "Title": " Шумораи 460",
+      "FullUrl": "/nasafi/divan/ghazal/sh460"
+    },
+    {
+      "Id": 134633,
+      "Title": " Шумораи 461",
+      "FullUrl": "/nasafi/divan/ghazal/sh461"
+    },
+    {
+      "Id": 134634,
+      "Title": " Шумораи 462 - қитъа",
+      "FullUrl": "/nasafi/divan/ghazal/sh462"
+    },
+    {
+      "Id": 134635,
+      "Title": " Шумораи 463",
+      "FullUrl": "/nasafi/divan/ghazal/sh463"
+    },
+    {
+      "Id": 134636,
+      "Title": " Шумораи 464",
+      "FullUrl": "/nasafi/divan/ghazal/sh464"
+    },
+    {
+      "Id": 134637,
+      "Title": " Шумораи 465",
+      "FullUrl": "/nasafi/divan/ghazal/sh465"
+    },
+    {
+      "Id": 134638,
+      "Title": " Шумораи 466",
+      "FullUrl": "/nasafi/divan/ghazal/sh466"
+    },
+    {
+      "Id": 134639,
+      "Title": " Шумораи 467",
+      "FullUrl": "/nasafi/divan/ghazal/sh467"
+    },
+    {
+      "Id": 134640,
+      "Title": " Шумораи 468",
+      "FullUrl": "/nasafi/divan/ghazal/sh468"
+    },
+    {
+      "Id": 134641,
+      "Title": " Шумораи 469",
+      "FullUrl": "/nasafi/divan/ghazal/sh469"
+    },
+    {
+      "Id": 134642,
+      "Title": " Шумораи 470",
+      "FullUrl": "/nasafi/divan/ghazal/sh470"
+    },
+    {
+      "Id": 134643,
+      "Title": " Шумораи 471",
+      "FullUrl": "/nasafi/divan/ghazal/sh471"
+    },
+    {
+      "Id": 134644,
+      "Title": " Шумораи 472",
+      "FullUrl": "/nasafi/divan/ghazal/sh472"
+    },
+    {
+      "Id": 134645,
+      "Title": " Шумораи 473",
+      "FullUrl": "/nasafi/divan/ghazal/sh473"
+    },
+    {
+      "Id": 134646,
+      "Title": " Шумораи 474",
+      "FullUrl": "/nasafi/divan/ghazal/sh474"
+    },
+    {
+      "Id": 134647,
+      "Title": " Шумораи 475",
+      "FullUrl": "/nasafi/divan/ghazal/sh475"
+    },
+    {
+      "Id": 134648,
+      "Title": " Шумораи 476",
+      "FullUrl": "/nasafi/divan/ghazal/sh476"
+    },
+    {
+      "Id": 134649,
+      "Title": " Шумораи 477",
+      "FullUrl": "/nasafi/divan/ghazal/sh477"
+    },
+    {
+      "Id": 134650,
+      "Title": " Шумораи 478",
+      "FullUrl": "/nasafi/divan/ghazal/sh478"
+    },
+    {
+      "Id": 134651,
+      "Title": " Шумораи 479",
+      "FullUrl": "/nasafi/divan/ghazal/sh479"
+    },
+    {
+      "Id": 134652,
+      "Title": " Шумораи 480",
+      "FullUrl": "/nasafi/divan/ghazal/sh480"
+    },
+    {
+      "Id": 134653,
+      "Title": " Шумораи 481",
+      "FullUrl": "/nasafi/divan/ghazal/sh481"
+    },
+    {
+      "Id": 134654,
+      "Title": " Шумораи 482",
+      "FullUrl": "/nasafi/divan/ghazal/sh482"
+    },
+    {
+      "Id": 134655,
+      "Title": " Шумораи 483",
+      "FullUrl": "/nasafi/divan/ghazal/sh483"
+    },
+    {
+      "Id": 134656,
+      "Title": " Шумораи 484",
+      "FullUrl": "/nasafi/divan/ghazal/sh484"
+    },
+    {
+      "Id": 134657,
+      "Title": " Шумораи 485",
+      "FullUrl": "/nasafi/divan/ghazal/sh485"
+    },
+    {
+      "Id": 134658,
+      "Title": " Шумораи 486",
+      "FullUrl": "/nasafi/divan/ghazal/sh486"
+    },
+    {
+      "Id": 134659,
+      "Title": " Шумораи 487",
+      "FullUrl": "/nasafi/divan/ghazal/sh487"
+    },
+    {
+      "Id": 134660,
+      "Title": " Шумораи 488",
+      "FullUrl": "/nasafi/divan/ghazal/sh488"
+    },
+    {
+      "Id": 134661,
+      "Title": " Шумораи 489",
+      "FullUrl": "/nasafi/divan/ghazal/sh489"
+    },
+    {
+      "Id": 134662,
+      "Title": " Шумораи 490",
+      "FullUrl": "/nasafi/divan/ghazal/sh490"
+    },
+    {
+      "Id": 134663,
+      "Title": " Шумораи 491",
+      "FullUrl": "/nasafi/divan/ghazal/sh491"
+    },
+    {
+      "Id": 134664,
+      "Title": " Шумораи 492",
+      "FullUrl": "/nasafi/divan/ghazal/sh492"
+    },
+    {
+      "Id": 134665,
+      "Title": " Шумораи 493",
+      "FullUrl": "/nasafi/divan/ghazal/sh493"
+    },
+    {
+      "Id": 134666,
+      "Title": " Шумораи 494",
+      "FullUrl": "/nasafi/divan/ghazal/sh494"
+    },
+    {
+      "Id": 134667,
+      "Title": " Шумораи 495",
+      "FullUrl": "/nasafi/divan/ghazal/sh495"
+    },
+    {
+      "Id": 134668,
+      "Title": " Шумораи 496",
+      "FullUrl": "/nasafi/divan/ghazal/sh496"
+    },
+    {
+      "Id": 134669,
+      "Title": " Шумораи 497",
+      "FullUrl": "/nasafi/divan/ghazal/sh497"
+    },
+    {
+      "Id": 134670,
+      "Title": " Шумораи 498",
+      "FullUrl": "/nasafi/divan/ghazal/sh498"
+    },
+    {
+      "Id": 134671,
+      "Title": " Шумораи 499",
+      "FullUrl": "/nasafi/divan/ghazal/sh499"
+    },
+    {
+      "Id": 134672,
+      "Title": " Шумораи 500",
+      "FullUrl": "/nasafi/divan/ghazal/sh500"
+    },
+    {
+      "Id": 134673,
+      "Title": " Шумораи 501",
+      "FullUrl": "/nasafi/divan/ghazal/sh501"
+    },
+    {
+      "Id": 134674,
+      "Title": " Шумораи 502",
+      "FullUrl": "/nasafi/divan/ghazal/sh502"
+    },
+    {
+      "Id": 134675,
+      "Title": " Шумораи 503",
+      "FullUrl": "/nasafi/divan/ghazal/sh503"
+    },
+    {
+      "Id": 134676,
+      "Title": " Шумораи 504",
+      "FullUrl": "/nasafi/divan/ghazal/sh504"
+    },
+    {
+      "Id": 134677,
+      "Title": " Шумораи 505",
+      "FullUrl": "/nasafi/divan/ghazal/sh505"
+    },
+    {
+      "Id": 134678,
+      "Title": " Шумораи 506",
+      "FullUrl": "/nasafi/divan/ghazal/sh506"
+    },
+    {
+      "Id": 134679,
+      "Title": " Шумораи 507",
+      "FullUrl": "/nasafi/divan/ghazal/sh507"
+    },
+    {
+      "Id": 134680,
+      "Title": " Шумораи 508",
+      "FullUrl": "/nasafi/divan/ghazal/sh508"
+    },
+    {
+      "Id": 134681,
+      "Title": " Шумораи 509",
+      "FullUrl": "/nasafi/divan/ghazal/sh509"
+    },
+    {
+      "Id": 134682,
+      "Title": " Шумораи 510",
+      "FullUrl": "/nasafi/divan/ghazal/sh510"
+    },
+    {
+      "Id": 134683,
+      "Title": " Шумораи 511",
+      "FullUrl": "/nasafi/divan/ghazal/sh511"
+    },
+    {
+      "Id": 134684,
+      "Title": " Шумораи 512",
+      "FullUrl": "/nasafi/divan/ghazal/sh512"
+    },
+    {
+      "Id": 134685,
+      "Title": " Шумораи 513",
+      "FullUrl": "/nasafi/divan/ghazal/sh513"
+    },
+    {
+      "Id": 134686,
+      "Title": " Шумораи 514",
+      "FullUrl": "/nasafi/divan/ghazal/sh514"
+    },
+    {
+      "Id": 134687,
+      "Title": " Шумораи 515",
+      "FullUrl": "/nasafi/divan/ghazal/sh515"
+    },
+    {
+      "Id": 134688,
+      "Title": " Шумораи 516",
+      "FullUrl": "/nasafi/divan/ghazal/sh516"
+    },
+    {
+      "Id": 134689,
+      "Title": " Шумораи 517",
+      "FullUrl": "/nasafi/divan/ghazal/sh517"
+    },
+    {
+      "Id": 134690,
+      "Title": " Шумораи 518",
+      "FullUrl": "/nasafi/divan/ghazal/sh518"
+    },
+    {
+      "Id": 134691,
+      "Title": " Шумораи 519",
+      "FullUrl": "/nasafi/divan/ghazal/sh519"
+    },
+    {
+      "Id": 134692,
+      "Title": " Шумораи 520",
+      "FullUrl": "/nasafi/divan/ghazal/sh520"
+    },
+    {
+      "Id": 134693,
+      "Title": " Шумораи 521",
+      "FullUrl": "/nasafi/divan/ghazal/sh521"
+    },
+    {
+      "Id": 134694,
+      "Title": " Шумораи 522",
+      "FullUrl": "/nasafi/divan/ghazal/sh522"
+    },
+    {
+      "Id": 134695,
+      "Title": " Шумораи 523",
+      "FullUrl": "/nasafi/divan/ghazal/sh523"
+    },
+    {
+      "Id": 134696,
+      "Title": " Шумораи 524",
+      "FullUrl": "/nasafi/divan/ghazal/sh524"
+    },
+    {
+      "Id": 134697,
+      "Title": " Шумораи 525",
+      "FullUrl": "/nasafi/divan/ghazal/sh525"
+    },
+    {
+      "Id": 134698,
+      "Title": " Шумораи 526",
+      "FullUrl": "/nasafi/divan/ghazal/sh526"
+    },
+    {
+      "Id": 134699,
+      "Title": " Шумораи 527",
+      "FullUrl": "/nasafi/divan/ghazal/sh527"
+    },
+    {
+      "Id": 134700,
+      "Title": " Шумораи 528",
+      "FullUrl": "/nasafi/divan/ghazal/sh528"
+    },
+    {
+      "Id": 134701,
+      "Title": " Шумораи 529",
+      "FullUrl": "/nasafi/divan/ghazal/sh529"
+    },
+    {
+      "Id": 134702,
+      "Title": " Шумораи 530",
+      "FullUrl": "/nasafi/divan/ghazal/sh530"
+    },
+    {
+      "Id": 134703,
+      "Title": " Шумораи 531",
+      "FullUrl": "/nasafi/divan/ghazal/sh531"
+    },
+    {
+      "Id": 134704,
+      "Title": " Шумораи 532",
+      "FullUrl": "/nasafi/divan/ghazal/sh532"
+    },
+    {
+      "Id": 134705,
+      "Title": " Шумораи 533",
+      "FullUrl": "/nasafi/divan/ghazal/sh533"
+    },
+    {
+      "Id": 134706,
+      "Title": " Шумораи 534",
+      "FullUrl": "/nasafi/divan/ghazal/sh534"
+    },
+    {
+      "Id": 134707,
+      "Title": " Шумораи 535",
+      "FullUrl": "/nasafi/divan/ghazal/sh535"
+    },
+    {
+      "Id": 134708,
+      "Title": " Шумораи 536",
+      "FullUrl": "/nasafi/divan/ghazal/sh536"
+    },
+    {
+      "Id": 134709,
+      "Title": " Шумораи 537",
+      "FullUrl": "/nasafi/divan/ghazal/sh537"
+    },
+    {
+      "Id": 134710,
+      "Title": " Шумораи 538",
+      "FullUrl": "/nasafi/divan/ghazal/sh538"
+    },
+    {
+      "Id": 134711,
+      "Title": " Шумораи 539",
+      "FullUrl": "/nasafi/divan/ghazal/sh539"
+    },
+    {
+      "Id": 134712,
+      "Title": " Шумораи 540",
+      "FullUrl": "/nasafi/divan/ghazal/sh540"
+    },
+    {
+      "Id": 134713,
+      "Title": " Шумораи 541",
+      "FullUrl": "/nasafi/divan/ghazal/sh541"
+    },
+    {
+      "Id": 134714,
+      "Title": " Шумораи 542",
+      "FullUrl": "/nasafi/divan/ghazal/sh542"
+    },
+    {
+      "Id": 134715,
+      "Title": " Шумораи 543",
+      "FullUrl": "/nasafi/divan/ghazal/sh543"
+    },
+    {
+      "Id": 134716,
+      "Title": " Шумораи 544",
+      "FullUrl": "/nasafi/divan/ghazal/sh544"
+    },
+    {
+      "Id": 134717,
+      "Title": " Шумораи 545",
+      "FullUrl": "/nasafi/divan/ghazal/sh545"
+    },
+    {
+      "Id": 134718,
+      "Title": " Шумораи 546",
+      "FullUrl": "/nasafi/divan/ghazal/sh546"
+    },
+    {
+      "Id": 134719,
+      "Title": " Шумораи 547",
+      "FullUrl": "/nasafi/divan/ghazal/sh547"
+    },
+    {
+      "Id": 134720,
+      "Title": " Шумораи 548",
+      "FullUrl": "/nasafi/divan/ghazal/sh548"
+    },
+    {
+      "Id": 134721,
+      "Title": " Шумораи 549",
+      "FullUrl": "/nasafi/divan/ghazal/sh549"
+    },
+    {
+      "Id": 134722,
+      "Title": " Шумораи 550",
+      "FullUrl": "/nasafi/divan/ghazal/sh550"
+    },
+    {
+      "Id": 134723,
+      "Title": " Шумораи 551",
+      "FullUrl": "/nasafi/divan/ghazal/sh551"
+    },
+    {
+      "Id": 134724,
+      "Title": " Шумораи 552",
+      "FullUrl": "/nasafi/divan/ghazal/sh552"
+    },
+    {
+      "Id": 134725,
+      "Title": " Шумораи 553",
+      "FullUrl": "/nasafi/divan/ghazal/sh553"
+    },
+    {
+      "Id": 134726,
+      "Title": " Шумораи 554",
+      "FullUrl": "/nasafi/divan/ghazal/sh554"
+    },
+    {
+      "Id": 134727,
+      "Title": " Шумораи 555",
+      "FullUrl": "/nasafi/divan/ghazal/sh555"
+    },
+    {
+      "Id": 134728,
+      "Title": " Шумораи 556",
+      "FullUrl": "/nasafi/divan/ghazal/sh556"
+    },
+    {
+      "Id": 134729,
+      "Title": " Шумораи 557",
+      "FullUrl": "/nasafi/divan/ghazal/sh557"
+    },
+    {
+      "Id": 134730,
+      "Title": " Шумораи 558",
+      "FullUrl": "/nasafi/divan/ghazal/sh558"
+    },
+    {
+      "Id": 134731,
+      "Title": " Шумораи 559",
+      "FullUrl": "/nasafi/divan/ghazal/sh559"
+    },
+    {
+      "Id": 134732,
+      "Title": " Шумораи 560",
+      "FullUrl": "/nasafi/divan/ghazal/sh560"
+    }
+  ]
+}

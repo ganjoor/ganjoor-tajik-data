@@ -1,0 +1,420 @@
+{
+  "Id": 2392,
+  "PoetId": 101,
+  "ParentId": 2389,
+  "TajikTitle": " Боби дувум",
+  "FullUrl": "/osmani/qushayriyya/bab2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91671,
+      "Title": " Бахши 1 - боби дувум дар зикри машойихи ин тариқау ончӣ аз сирау қавли эшон далел кунад бар таъзими шариъат",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh1"
+    },
+    {
+      "Id": 91672,
+      "Title": " Бахши 2 - иброҳӣми бен адҳам",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh2"
+    },
+    {
+      "Id": 91673,
+      "Title": " Бахши 3 - зоолнўни алмсрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh3"
+    },
+    {
+      "Id": 91674,
+      "Title": " Бахши 4 - Абӯалии алФзили бен ъёз",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh4"
+    },
+    {
+      "Id": 91675,
+      "Title": " Бахши 5 - Абумаҳфӯзи маърӯфи бен фирӯзи алкрхӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh5"
+    },
+    {
+      "Id": 91676,
+      "Title": " Бахши 6 - Абулҳасани сиррии бен алмғлси алсқтӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh6"
+    },
+    {
+      "Id": 91677,
+      "Title": " Бахши 7 - абўнсрбшрбни алҳорси алҳоФӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh7"
+    },
+    {
+      "Id": 91678,
+      "Title": " Бахши 8 - Абуабдуллои алҳорси бен асдолмҳосбӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh8"
+    },
+    {
+      "Id": 91679,
+      "Title": " Бахши 9 - Абусулаймони доўдбни нсиролтоӣӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh9"
+    },
+    {
+      "Id": 91680,
+      "Title": " Бахши 10 - Абӯалии шқиқи бен иброҳӣми алблхӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh10"
+    },
+    {
+      "Id": 91681,
+      "Title": " Бахши 11 - Абуязиди тиФўрбни исои албстомӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh11"
+    },
+    {
+      "Id": 91682,
+      "Title": " Бахши 12 - абўмҳмдсҳли бен Абдуллоҳи алтстрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh12"
+    },
+    {
+      "Id": 91683,
+      "Title": " Бахши 13 - Абусулаймони абдурраҳмони бен ътиаҳи алдоронӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh13"
+    },
+    {
+      "Id": 91684,
+      "Title": " Бахши 14 - Абуабдурраҳмони ҳотами бен унвон",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh14"
+    },
+    {
+      "Id": 91685,
+      "Title": " Бахши 15 - Абузакариёи яҳёи бен мъозолрозии алўоъз",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh15"
+    },
+    {
+      "Id": 91686,
+      "Title": " Бахши 16 - Абуҳомиди аҳмдбни хзрўиаҳи алблхӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh16"
+    },
+    {
+      "Id": 91687,
+      "Title": " Бахши 17 - Абулҳасани аҳмдбни аҳмдбни абии алҳўорӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh17"
+    },
+    {
+      "Id": 91688,
+      "Title": " Бахши 18 - абўҳФси умри бен силами алҳдод",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh18"
+    },
+    {
+      "Id": 91689,
+      "Title": " Бахши 19 - Абӯтуроби аскари бен алҳсини алнхшбӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh19"
+    },
+    {
+      "Id": 91690,
+      "Title": " Бахши 20 - АбуМуҳамади Абдуллоҳи бен хбиқ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh20"
+    },
+    {
+      "Id": 91691,
+      "Title": " Бахши 21 - Абӯалии Аҳмади бен ъосми алонтокӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh21"
+    },
+    {
+      "Id": 91692,
+      "Title": " Бахши 22 - Абусиррии Мансури бен аммор",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh22"
+    },
+    {
+      "Id": 91693,
+      "Title": " Бахши 23 - Абусолеҳи ҳмдўни бен Аҳмади бен аммораи алқсори ншобўрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh23"
+    },
+    {
+      "Id": 91694,
+      "Title": " Бахши 24 - Абулқосими алҷниди бен Муҳамад",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh24"
+    },
+    {
+      "Id": 91695,
+      "Title": " Бахши 25 - АбуУсмони Саиди алҳирӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh25"
+    },
+    {
+      "Id": 91696,
+      "Title": " Бахши 26 - Абуалҳусайн Аҳмади бен Муҳамади алнўрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh26"
+    },
+    {
+      "Id": 91697,
+      "Title": " Бахши 27 - Абуабдуллои Аҳмади бен яҳёи алҷـло",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh27"
+    },
+    {
+      "Id": 91698,
+      "Title": " Бахши 28 - АбуМуҳамад рӯем бен Аҳмад",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh28"
+    },
+    {
+      "Id": 91699,
+      "Title": " Бахши 29 - Абуабдуллои Муҳамади бен алФзли алблхӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh29"
+    },
+    {
+      "Id": 91700,
+      "Title": " Бахши 30 - Абубакри Аҳмади бен насри алзқоқи алкбир",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh30"
+    },
+    {
+      "Id": 91701,
+      "Title": " Бахши 31 - Абуабдуллои Амри бен Усмони алмкӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh31"
+    },
+    {
+      "Id": 91702,
+      "Title": " Бахши 32 - смнўни бен Ҳамза",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh32"
+    },
+    {
+      "Id": 91703,
+      "Title": " Бахши 33 - Абуубайди албсрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh33"
+    },
+    {
+      "Id": 91704,
+      "Title": " Бахши 34 - абўолФўорси шоҳи бен шуҷоъи алкрмонӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh34"
+    },
+    {
+      "Id": 91705,
+      "Title": " Бахши 35 - Юсуфи бен алҳусайн",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh35"
+    },
+    {
+      "Id": 91706,
+      "Title": " Бахши 36 - Абуабдуллои Муҳамади бен алии алтрмзӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh36"
+    },
+    {
+      "Id": 91707,
+      "Title": " Бахши 37 - Абӯсаиди Аҳмади бен исои алхроз",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh37"
+    },
+    {
+      "Id": 91708,
+      "Title": " Бахши 38 - Абуабдуллои Муҳамади бен асмъили алмғрбӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh38"
+    },
+    {
+      "Id": 91709,
+      "Title": " Бахши 39 - Абулҳасани алии бен саҳли алосФҳонӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh39"
+    },
+    {
+      "Id": 91710,
+      "Title": " Бахши 40 - АбуМуҳамади Аҳмади бен Муҳамади бен алҳусайн алҷрирӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh40"
+    },
+    {
+      "Id": 91711,
+      "Title": " Бахши 41 - Аҳмади бен Муҳамади бен саҳли бен атои алодмӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh41"
+    },
+    {
+      "Id": 91712,
+      "Title": " Бахши 42 - абўосҳқи иброҳӣми бен Аҳмади алхўос",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh42"
+    },
+    {
+      "Id": 91713,
+      "Title": " Бахши 43 - АбуМуҳамади Абдуллоҳи бен Муҳамади алхрози розӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh43"
+    },
+    {
+      "Id": 91714,
+      "Title": " Бахши 44 - Абулҳасани бенон бен Муҳамади алҳмол",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh44"
+    },
+    {
+      "Id": 91715,
+      "Title": " Бахши 45 - АбуҲамзаи алБағдодӣ албзоз",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh45"
+    },
+    {
+      "Id": 91716,
+      "Title": " Бахши 46 - Абубакри Муҳамади бен Мӯсои алўостӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh46"
+    },
+    {
+      "Id": 91717,
+      "Title": " Бахши 47 - Абулҳасани алсоӣғ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh47"
+    },
+    {
+      "Id": 91718,
+      "Title": " Бахши 48 - абўосҳқи иброҳӣми бен Довӯди алрқӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh48"
+    },
+    {
+      "Id": 91719,
+      "Title": " Бахши 49 - ?машаади алдинўрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh49"
+    },
+    {
+      "Id": 91720,
+      "Title": " Бахши 50 - хиролнсоҷ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh50"
+    },
+    {
+      "Id": 91721,
+      "Title": " Бахши 51 - АбуҲамзаи алхросонӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh51"
+    },
+    {
+      "Id": 91722,
+      "Title": " Бахши 52 - бўбкри длФи бен ҷҳдри алшблӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh52"
+    },
+    {
+      "Id": 91723,
+      "Title": " Бахши 53 - АбуМуҳамади Абдуллоҳи бен Муҳамади алмртъш",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh53"
+    },
+    {
+      "Id": 91724,
+      "Title": " Бахши 54 - Абӯалии Аҳмади бен Муҳамади алрўдборӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh54"
+    },
+    {
+      "Id": 91725,
+      "Title": " Бахши 55 - АбуМуҳамади Абдуллоҳи бен манозил",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh55"
+    },
+    {
+      "Id": 91726,
+      "Title": " Бахши 56 - Абӯалии мҳмдбни абдулваҳҳоби алсқФӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh56"
+    },
+    {
+      "Id": 91727,
+      "Title": " Бахши 57 - абўолхири алоқтъ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh57"
+    },
+    {
+      "Id": 91728,
+      "Title": " Бахши 58 - Абубакри Муҳамади бен алии алктонӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh58"
+    },
+    {
+      "Id": 91729,
+      "Title": " Бахши 59 - Абуёқӯби асҳқи бен Муҳамади алнҳрҷўрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh59"
+    },
+    {
+      "Id": 91730,
+      "Title": " Бахши 60 - Абулҳасани алии бен Муҳамади алмзин",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh60"
+    },
+    {
+      "Id": 91731,
+      "Title": " Бахши 61 - Абӯалии бен алкотб",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh61"
+    },
+    {
+      "Id": 91732,
+      "Title": " Бахши 62 - Музаффари қрмисинӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh62"
+    },
+    {
+      "Id": 91733,
+      "Title": " Бахши 63 - Абубакри Абдуллоҳи бен тоҳири алобҳрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh63"
+    },
+    {
+      "Id": 91734,
+      "Title": " Бахши 64 - Абуалҳусайн бен бенон",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh64"
+    },
+    {
+      "Id": 91735,
+      "Title": " Бахши 65 - абўосҳқи иброҳӣми бен шебони алқрмисинӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh65"
+    },
+    {
+      "Id": 91736,
+      "Title": " Бахши 66 - Абубакри алҳусайн бен алии бен издонёр",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh66"
+    },
+    {
+      "Id": 91737,
+      "Title": " Бахши 67 - абўсъидбни алоъробӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh67"
+    },
+    {
+      "Id": 91738,
+      "Title": " Бахши 68 - АбуАмри мҳмдбни иброҳӣми алзҷоҷии алнисобўрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh68"
+    },
+    {
+      "Id": 91739,
+      "Title": " Бахши 69 - АбуМуҳамади ҷаъфари бен мҳмдбни насир",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh69"
+    },
+    {
+      "Id": 91740,
+      "Title": " Бахши 70 - абўолъбоси алсёрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh70"
+    },
+    {
+      "Id": 91741,
+      "Title": " Бахши 71 - АбуМуҳамади Абдуллоҳи бен Муҳамади алрозӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh71"
+    },
+    {
+      "Id": 91742,
+      "Title": " Бахши 72 - АбуАмри Исмоили бен нҷид",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh72"
+    },
+    {
+      "Id": 91743,
+      "Title": " Бахши 73 - Абулҳасани алии бен аҳмдбни саҳли албўшнҷӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh73"
+    },
+    {
+      "Id": 91744,
+      "Title": " Бахши 74 - Абуабдуллои мҳмдбни хафифи алширозӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh74"
+    },
+    {
+      "Id": 91745,
+      "Title": " Бахши 75 - Абуалҳусайн бендори бен алҳусайн алширозӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh75"
+    },
+    {
+      "Id": 91746,
+      "Title": " Бахши 76 - Абубакри алтмстонӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh76"
+    },
+    {
+      "Id": 91747,
+      "Title": " Бахши 77 - абўолъбоси аҳмдбни Муҳамади алдинўрӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh77"
+    },
+    {
+      "Id": 91748,
+      "Title": " Бахши 78 - АбуУсмони Саиди бен саломи алмғрбӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh78"
+    },
+    {
+      "Id": 91749,
+      "Title": " Бахши 79 - Абулқосими иброҳӣми бен Муҳамади алнсри ободӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh79"
+    },
+    {
+      "Id": 91750,
+      "Title": " Бахши 80 - Абулҳасани алии бен иброҳӣми алҳсрии басарӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh80"
+    },
+    {
+      "Id": 91751,
+      "Title": " Бахши 81 - Абуабдуллои аҳмдбни ътоءи алрўдборӣ",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh81"
+    },
+    {
+      "Id": 91752,
+      "Title": " Бахши 82",
+      "FullUrl": "/osmani/qushayriyya/bab2/sh82"
+    }
+  ]
+}

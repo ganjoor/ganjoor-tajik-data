@@ -1,0 +1,30 @@
+{
+  "Id": 2073,
+  "PoetId": 69,
+  "ParentId": 2070,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/zahir/tarkibz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 73575,
+      "Title": " Шумораи 1",
+      "FullUrl": "/zahir/tarkibz/sh1"
+    },
+    {
+      "Id": 73576,
+      "Title": " Шумораи 2",
+      "FullUrl": "/zahir/tarkibz/sh2"
+    },
+    {
+      "Id": 73577,
+      "Title": " Шумораи 3",
+      "FullUrl": "/zahir/tarkibz/sh3"
+    },
+    {
+      "Id": 73578,
+      "Title": " Шумораи 4",
+      "FullUrl": "/zahir/tarkibz/sh4"
+    }
+  ]
+}

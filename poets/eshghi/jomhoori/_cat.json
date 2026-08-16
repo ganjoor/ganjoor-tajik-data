@@ -1,0 +1,40 @@
+{
+  "Id": 2795,
+  "PoetId": 153,
+  "ParentId": 2784,
+  "TajikTitle": " Ҷумҳурии нома",
+  "FullUrl": "/eshghi/jomhoori",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 121396,
+      "Title": " Бахши 1 - Ҷумҳурии савор , тафсили ҷаноби ҷмбўл",
+      "FullUrl": "/eshghi/jomhoori/sh1"
+    },
+    {
+      "Id": 121397,
+      "Title": " Бахши 2 - мазҳари Ҷумҳурӣ",
+      "FullUrl": "/eshghi/jomhoori/sh2"
+    },
+    {
+      "Id": 121398,
+      "Title": " Бахши 3 - навҳаи Ҷумҳурӣ",
+      "FullUrl": "/eshghi/jomhoori/sh3"
+    },
+    {
+      "Id": 121399,
+      "Title": " Бахши 4 - Ҷумҳурии нома",
+      "FullUrl": "/eshghi/jomhoori/sh4"
+    },
+    {
+      "Id": 121400,
+      "Title": " Бахши 5 - бовар макун",
+      "FullUrl": "/eshghi/jomhoori/sh5"
+    },
+    {
+      "Id": 121401,
+      "Title": " Бахши 6 - таснифи Ҷумҳурӣ",
+      "FullUrl": "/eshghi/jomhoori/sh6"
+    }
+  ]
+}

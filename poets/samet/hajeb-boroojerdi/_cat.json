@@ -1,0 +1,75 @@
+{
+  "Id": 2111,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Мухтасарӣ аз ашъори аФсҳи алшъроء ( мирзои ҳоҷиби бурӯҷирдӣ )",
+  "FullUrl": "/samet/hajeb-boroojerdi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76969,
+      "Title": " Шумораи 1 - масоибу ғайра",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh1"
+    },
+    {
+      "Id": 76970,
+      "Title": " Шумораи 2 - дар танбеҳу гурез ба мусӣбати ҳазрати алии Асғар",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh2"
+    },
+    {
+      "Id": 76971,
+      "Title": " Шумораи 3 - дар танбеҳу гурез ба мусӣбати ҳазрати аббос ( ъ )",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh3"
+    },
+    {
+      "Id": 76972,
+      "Title": " Шумораи 4 - вуруди усаро дар шоми хароб",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh4"
+    },
+    {
+      "Id": 76973,
+      "Title": " Шумораи 5 - ҳамчунин дар мусӣбат",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh5"
+    },
+    {
+      "Id": 76974,
+      "Title": " Шумораи 6 - фии алмрсиаҳ",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh6"
+    },
+    {
+      "Id": 76975,
+      "Title": " Шумораи 7 - забони ҳоли улёи ҷоҳи ҳазрати Заҳро ( с )",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh7"
+    },
+    {
+      "Id": 76976,
+      "Title": " Шумораи 8 - дар шикояти замонау истиғоса ба эмоми аср ( аҷ )",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh8"
+    },
+    {
+      "Id": 76977,
+      "Title": " Шумораи 9 - дар таърихи фӯти марҳӯми сомит аз каломи ҳоҷиби бурӯҷирдӣ",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh9"
+    },
+    {
+      "Id": 76978,
+      "Title": " Шумораи 10 - ( ҳамчунин мода дар таърихи фӯти марҳӯми сомит аз каломи ҳоҷиб )",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh10"
+    },
+    {
+      "Id": 76979,
+      "Title": " Шумораи 11 - дар шкргзорӣ аз хизмати гузории ин китоб аз ҷанобони ҳоҷи асадуллоҳу ҳоҷи Сайиди ҳасани зайди тавфиқҳо",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh11"
+    },
+    {
+      "Id": 76980,
+      "Title": " Шумораи 12 - аз ашъори машҳури сомит ки ҷдидои бадаст омадааст ( дар ронда шудани Иблис аз даргоҳи ҳазрати аҳадяту нузули Ҷабраил дар гавдоли қатлгоҳ )",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh12"
+    },
+    {
+      "Id": 76981,
+      "Title": " Шумораи 13 - забони ҳоли ҳазрати зайнаб бо зулҷаноҳ",
+      "FullUrl": "/samet/hajeb-boroojerdi/sh13"
+    }
+  ]
+}

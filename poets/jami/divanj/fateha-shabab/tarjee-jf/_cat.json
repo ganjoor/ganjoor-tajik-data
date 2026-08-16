@@ -1,0 +1,30 @@
+{
+  "Id": 2131,
+  "PoetId": 24,
+  "ParentId": 2125,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/jami/divanj/fateha-shabab/tarjee-jf",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 79616,
+      "Title": " Шумораи 1 - наът расӯл худост слу силами алайҳ",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarjee-jf/sh1"
+    },
+    {
+      "Id": 79617,
+      "Title": " Шумораи 2 - карда дар ӣнҷои баёни маърифати суфиён",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarjee-jf/sh2"
+    },
+    {
+      "Id": 79618,
+      "Title": " Шумораи 3 - дар либос муҷоз гуфта шуда аст",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarjee-jf/sh3"
+    },
+    {
+      "Id": 79619,
+      "Title": " Шумораи 4 - ин низ тариқа муҷоз аст",
+      "FullUrl": "/jami/divanj/fateha-shabab/tarjee-jf/sh4"
+    }
+  ]
+}

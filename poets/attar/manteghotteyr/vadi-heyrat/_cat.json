@@ -1,0 +1,40 @@
+{
+  "Id": 184,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Баёни водии ҳайрат",
+  "FullUrl": "/attar/manteghotteyr/vadi-heyrat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12038,
+      "Title": " Баёни водии ҳайрат",
+      "FullUrl": "/attar/manteghotteyr/vadi-heyrat/sh1"
+    },
+    {
+      "Id": 12039,
+      "Title": " Ҳикояти духтари подшоҳ ки бар ғуломӣ шефта шуду таҳайюри ғуломи пас аз васл дар олам бе хабарӣ",
+      "FullUrl": "/attar/manteghotteyr/vadi-heyrat/sh2"
+    },
+    {
+      "Id": 12040,
+      "Title": " Модарӣ ки бар хок духтар ме гирист",
+      "FullUrl": "/attar/manteghotteyr/vadi-heyrat/sh3"
+    },
+    {
+      "Id": 12041,
+      "Title": " Гуфтори як сӯфӣ бо мардӣ ки калидашро гум карда буд",
+      "FullUrl": "/attar/manteghotteyr/vadi-heyrat/sh4"
+    },
+    {
+      "Id": 12042,
+      "Title": " Ҳикояти шайхи насри обод ки пас аз чиҳил ҳаҷи тавофи оташгоҳ габрон ме кард",
+      "FullUrl": "/attar/manteghotteyr/vadi-heyrat/sh5"
+    },
+    {
+      "Id": 12043,
+      "Title": " Нўмридӣ ки пери худро ба хоб дид",
+      "FullUrl": "/attar/manteghotteyr/vadi-heyrat/sh6"
+    }
+  ]
+}

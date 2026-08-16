@@ -1,0 +1,30 @@
+{
+  "Id": 2724,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/adib/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118027,
+      "Title": " Шумораи 1",
+      "FullUrl": "/adib/divan/tarjee/sh1"
+    },
+    {
+      "Id": 118028,
+      "Title": " Шумораи 2",
+      "FullUrl": "/adib/divan/tarjee/sh2"
+    },
+    {
+      "Id": 118029,
+      "Title": " Шумораи 3 - дар накӯҳиши машрӯтаи хоҳони дурӯғӣу зимомдорони пас аз бмбордмони равоқи мутаҳҳари эмоми ҳаштум",
+      "FullUrl": "/adib/divan/tarjee/sh3"
+    },
+    {
+      "Id": 118030,
+      "Title": " Шумораи 4 - дар андарзи аҳзоби сиёсии ботҳоду тарки ихтилоф",
+      "FullUrl": "/adib/divan/tarjee/sh4"
+    }
+  ]
+}

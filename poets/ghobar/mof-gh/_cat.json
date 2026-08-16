@@ -1,0 +1,35 @@
+{
+  "Id": 2196,
+  "PoetId": 77,
+  "ParentId": 2193,
+  "TajikTitle": " муфрадот",
+  "FullUrl": "/ghobar/mof-gh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84006,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghobar/mof-gh/sh1"
+    },
+    {
+      "Id": 84007,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghobar/mof-gh/sh2"
+    },
+    {
+      "Id": 84008,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ghobar/mof-gh/sh3"
+    },
+    {
+      "Id": 84009,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghobar/mof-gh/sh4"
+    },
+    {
+      "Id": 84010,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghobar/mof-gh/sh5"
+    }
+  ]
+}

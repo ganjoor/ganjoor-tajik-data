@@ -1,0 +1,70 @@
+{
+  "Id": 3127,
+  "PoetId": 187,
+  "ParentId": 3125,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/safi/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 138648,
+      "Title": " Шумораи 1",
+      "FullUrl": "/safi/divan/ghaside/sh1"
+    },
+    {
+      "Id": 138649,
+      "Title": " Шумораи 2",
+      "FullUrl": "/safi/divan/ghaside/sh2"
+    },
+    {
+      "Id": 138650,
+      "Title": " Шумораи 3",
+      "FullUrl": "/safi/divan/ghaside/sh3"
+    },
+    {
+      "Id": 138651,
+      "Title": " Шумораи 4",
+      "FullUrl": "/safi/divan/ghaside/sh4"
+    },
+    {
+      "Id": 138652,
+      "Title": " Шумораи 5",
+      "FullUrl": "/safi/divan/ghaside/sh5"
+    },
+    {
+      "Id": 138653,
+      "Title": " Шумораи 6",
+      "FullUrl": "/safi/divan/ghaside/sh6"
+    },
+    {
+      "Id": 138654,
+      "Title": " Шумораи 7",
+      "FullUrl": "/safi/divan/ghaside/sh7"
+    },
+    {
+      "Id": 138655,
+      "Title": " Шумораи 8",
+      "FullUrl": "/safi/divan/ghaside/sh8"
+    },
+    {
+      "Id": 138656,
+      "Title": " Шумораи 9",
+      "FullUrl": "/safi/divan/ghaside/sh9"
+    },
+    {
+      "Id": 138657,
+      "Title": " Шумораи 10",
+      "FullUrl": "/safi/divan/ghaside/sh10"
+    },
+    {
+      "Id": 138658,
+      "Title": " Шумораи 11",
+      "FullUrl": "/safi/divan/ghaside/sh11"
+    },
+    {
+      "Id": 138659,
+      "Title": " Шумораи 12",
+      "FullUrl": "/safi/divan/ghaside/sh12"
+    }
+  ]
+}

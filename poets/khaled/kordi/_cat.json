@@ -1,0 +1,45 @@
+{
+  "Id": 2420,
+  "PoetId": 104,
+  "ParentId": 2412,
+  "TajikTitle": " Ашъор кардӣ",
+  "FullUrl": "/khaled/kordi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92274,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khaled/kordi/sh1"
+    },
+    {
+      "Id": 92275,
+      "Title": " Шумораи 2 ( мўўлонои ӣаҳи ми порчаи шиъраҳ ӣ ?лаи маи дайна ӣ мўнаҳи вўаҳи раҳи втўўаҳ )",
+      "FullUrl": "/khaled/kordi/sh2"
+    },
+    {
+      "Id": 92276,
+      "Title": " Шумораи 3",
+      "FullUrl": "/khaled/kordi/sh3"
+    },
+    {
+      "Id": 92277,
+      "Title": " Шумораи 4",
+      "FullUrl": "/khaled/kordi/sh4"
+    },
+    {
+      "Id": 92278,
+      "Title": " Шумораи 5",
+      "FullUrl": "/khaled/kordi/sh5"
+    },
+    {
+      "Id": 92279,
+      "Title": " Шумораи 6",
+      "FullUrl": "/khaled/kordi/sh6"
+    },
+    {
+      "Id": 92280,
+      "Title": " Шумораи 7 ( мўноҷот )",
+      "FullUrl": "/khaled/kordi/sh7"
+    }
+  ]
+}

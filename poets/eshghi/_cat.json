@@ -1,0 +1,29 @@
+{
+  "Id": 2784,
+  "PoetId": 153,
+  "TajikTitle": " Мирзодаи ишқӣ",
+  "FullUrl": "/eshghi",
+  "ChildCats": [
+    {
+      "Id": 2785,
+      "Title": " Девони ашъор",
+      "FullUrl": "/eshghi/divan"
+    },
+    {
+      "Id": 2791,
+      "Title": " намойишнома",
+      "FullUrl": "/eshghi/namayesh"
+    },
+    {
+      "Id": 2794,
+      "Title": " Наврӯзии нома",
+      "FullUrl": "/eshghi/noroozi"
+    },
+    {
+      "Id": 2795,
+      "Title": " Ҷумҳурии нома",
+      "FullUrl": "/eshghi/jomhoori"
+    }
+  ],
+  "Poems": []
+}

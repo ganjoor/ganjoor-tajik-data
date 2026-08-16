@@ -1,0 +1,34 @@
+{
+  "Id": 2082,
+  "PoetId": 71,
+  "TajikTitle": " Қудсии машҳадӣ",
+  "FullUrl": "/ghodsi",
+  "ChildCats": [
+    {
+      "Id": 2083,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ghodsi/ghazalgm"
+    },
+    {
+      "Id": 2084,
+      "Title": " Мтолъу мутафарриқот",
+      "FullUrl": "/ghodsi/mmgh"
+    },
+    {
+      "Id": 2085,
+      "Title": " рубоиёт",
+      "FullUrl": "/ghodsi/robghm"
+    },
+    {
+      "Id": 2086,
+      "Title": " Маснавӣ ҳо",
+      "FullUrl": "/ghodsi/masnavigm"
+    },
+    {
+      "Id": 2087,
+      "Title": " Соқии нома",
+      "FullUrl": "/ghodsi/saaghinamegm"
+    }
+  ],
+  "Poems": []
+}

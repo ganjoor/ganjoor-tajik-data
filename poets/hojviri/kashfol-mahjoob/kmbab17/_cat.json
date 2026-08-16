@@ -1,0 +1,50 @@
+{
+  "Id": 1769,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби алмҳбаҳ ва мо итълқи баҳо",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49956,
+      "Title": " Бахши 1 - боби алмҳбаҳ ва мо итълқи баҳо",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh1"
+    },
+    {
+      "Id": 49957,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh2"
+    },
+    {
+      "Id": 49958,
+      "Title": " Бахши 3 - кайфӣаи алмҳбаҳи ман аллоҳи таъолии бأўлёӣаҳ ва ман аўлёӣаҳи إлии ҳазрата",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh3"
+    },
+    {
+      "Id": 49959,
+      "Title": " Бахши 4 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh4"
+    },
+    {
+      "Id": 49960,
+      "Title": " Бахши 5 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh5"
+    },
+    {
+      "Id": 49961,
+      "Title": " Бахши 6 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh6"
+    },
+    {
+      "Id": 49962,
+      "Title": " Бахши 7 - кашфи алҳҷоби алсодси фии алзкўаҳ",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh7"
+    },
+    {
+      "Id": 49963,
+      "Title": " Бахши 8 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab17/sh8"
+    }
+  ]
+}

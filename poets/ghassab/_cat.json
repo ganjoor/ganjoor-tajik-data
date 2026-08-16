@@ -1,0 +1,14 @@
+{
+  "Id": 2240,
+  "PoetId": 86,
+  "TajikTitle": " Қассоби кошонӣ",
+  "FullUrl": "/ghassab",
+  "ChildCats": [
+    {
+      "Id": 2241,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ghassab/divan"
+    }
+  ],
+  "Poems": []
+}

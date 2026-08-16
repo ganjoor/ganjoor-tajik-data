@@ -1,0 +1,175 @@
+{
+  "Id": 2607,
+  "PoetId": 129,
+  "ParentId": 2597,
+  "TajikTitle": " Аниси алъорФин",
+  "FullUrl": "/ghasem/anis",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 108862,
+      "Title": " Бахши 1 - тамҳид",
+      "FullUrl": "/ghasem/anis/sh1"
+    },
+    {
+      "Id": 108863,
+      "Title": " Бахши 2 - фии назми аниси алъорФин",
+      "FullUrl": "/ghasem/anis/sh2"
+    },
+    {
+      "Id": 108864,
+      "Title": " Бахши 3 - фии наъти сидолмрслин , салавоти аллоҳу саломаи алайҳ",
+      "FullUrl": "/ghasem/anis/sh3"
+    },
+    {
+      "Id": 108865,
+      "Title": " Бахши 4 - фии алндомаҳу алтأсФи вФиаҳи маорифи ксиро",
+      "FullUrl": "/ghasem/anis/sh4"
+    },
+    {
+      "Id": 108866,
+      "Title": " Бахши 5 - фии алнсиҳаҳ",
+      "FullUrl": "/ghasem/anis/sh5"
+    },
+    {
+      "Id": 108867,
+      "Title": " Бахши 6 - алҳкоиаҳи фии ҳқиқаҳи алнФс",
+      "FullUrl": "/ghasem/anis/sh6"
+    },
+    {
+      "Id": 108868,
+      "Title": " Бахши 7 - фии сабаби аншоءи алкитоб",
+      "FullUrl": "/ghasem/anis/sh7"
+    },
+    {
+      "Id": 108869,
+      "Title": " Бахши 8 - фии муъаррифа , моҳӣаи алнФс",
+      "FullUrl": "/ghasem/anis/sh8"
+    },
+    {
+      "Id": 108870,
+      "Title": " Бахши 9 - фии сафаи аломораҳ",
+      "FullUrl": "/ghasem/anis/sh9"
+    },
+    {
+      "Id": 108871,
+      "Title": " Бахши 10 - фии муъаррифаи алъҷбу алкбру алҳрс",
+      "FullUrl": "/ghasem/anis/sh10"
+    },
+    {
+      "Id": 108872,
+      "Title": " Бахши 11 - фии сафаи алрё",
+      "FullUrl": "/ghasem/anis/sh11"
+    },
+    {
+      "Id": 108873,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/ghasem/anis/sh12"
+    },
+    {
+      "Id": 108874,
+      "Title": " Бахши 13 - фии муъаррифаи алрё",
+      "FullUrl": "/ghasem/anis/sh13"
+    },
+    {
+      "Id": 108875,
+      "Title": " Бахши 14 - дар маърифати олами риёе",
+      "FullUrl": "/ghasem/anis/sh14"
+    },
+    {
+      "Id": 108876,
+      "Title": " Бахши 15 - дар маърифати бухл",
+      "FullUrl": "/ghasem/anis/sh15"
+    },
+    {
+      "Id": 108877,
+      "Title": " Бахши 16 - ҳикоят",
+      "FullUrl": "/ghasem/anis/sh16"
+    },
+    {
+      "Id": 108878,
+      "Title": " Бахши 17 - дар маърифати амл",
+      "FullUrl": "/ghasem/anis/sh17"
+    },
+    {
+      "Id": 108879,
+      "Title": " Бахши 18 - алҳкоиаҳ",
+      "FullUrl": "/ghasem/anis/sh18"
+    },
+    {
+      "Id": 108880,
+      "Title": " Бахши 19 - фии ҳқиқаҳи алкўни алъшқи волъқли волрўҳи волқлб",
+      "FullUrl": "/ghasem/anis/sh19"
+    },
+    {
+      "Id": 108881,
+      "Title": " Бахши 20 - дар маърифати сифоти алқлб",
+      "FullUrl": "/ghasem/anis/sh20"
+    },
+    {
+      "Id": 108882,
+      "Title": " Бахши 21 - ҳикоят дар маърифати қалб",
+      "FullUrl": "/ghasem/anis/sh21"
+    },
+    {
+      "Id": 108883,
+      "Title": " Бахши 22 - ҳикоят",
+      "FullUrl": "/ghasem/anis/sh22"
+    },
+    {
+      "Id": 108884,
+      "Title": " Бахши 23 - фии муъаррифаи алъшқу алъқлу адборҳмо",
+      "FullUrl": "/ghasem/anis/sh23"
+    },
+    {
+      "Id": 108885,
+      "Title": " Бахши 24 - фии маърифати сифоти рӯҳи қудсӣ",
+      "FullUrl": "/ghasem/anis/sh24"
+    },
+    {
+      "Id": 108886,
+      "Title": " Бахши 25 - фоидаи дарин боб",
+      "FullUrl": "/ghasem/anis/sh25"
+    },
+    {
+      "Id": 108887,
+      "Title": " Бахши 26 - фии аршодолъқл",
+      "FullUrl": "/ghasem/anis/sh26"
+    },
+    {
+      "Id": 108888,
+      "Title": " Бахши 27 - алҳкоиаҳи фии муъаррифаи алъшқ",
+      "FullUrl": "/ghasem/anis/sh27"
+    },
+    {
+      "Id": 108889,
+      "Title": " Бахши 28 - алҳкоиаҳи фии камоли алъшқу алтўҳид",
+      "FullUrl": "/ghasem/anis/sh28"
+    },
+    {
+      "Id": 108890,
+      "Title": " Бахши 29 - хитоби алшмъи маъаи алнор",
+      "FullUrl": "/ghasem/anis/sh29"
+    },
+    {
+      "Id": 108891,
+      "Title": " Бахши 30 - хитоби шамъ бо оташ",
+      "FullUrl": "/ghasem/anis/sh30"
+    },
+    {
+      "Id": 108892,
+      "Title": " Бахши 31 - ҳикояти марди марӣз",
+      "FullUrl": "/ghasem/anis/sh31"
+    },
+    {
+      "Id": 108893,
+      "Title": " Бахши 32 - ҳикояти устоду шогирд",
+      "FullUrl": "/ghasem/anis/sh32"
+    },
+    {
+      "Id": 108894,
+      "Title": " Бахши 33 - фоида",
+      "FullUrl": "/ghasem/anis/sh33"
+    }
+  ]
+}

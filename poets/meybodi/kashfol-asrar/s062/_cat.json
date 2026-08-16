@@ -1,0 +1,25 @@
+{
+  "Id": 1967,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 62 - сӯраи алҷмъаҳ - маданӣа",
+  "FullUrl": "/meybodi/kashfol-asrar/s062",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67742,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s062/sh1"
+    },
+    {
+      "Id": 67743,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s062/sh2"
+    },
+    {
+      "Id": 67744,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s062/sh3"
+    }
+  ]
+}

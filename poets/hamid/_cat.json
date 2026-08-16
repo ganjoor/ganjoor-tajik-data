@@ -1,0 +1,19 @@
+{
+  "Id": 2870,
+  "PoetId": 162,
+  "TajikTitle": " Ҳмидолдини балхӣ",
+  "FullUrl": "/hamid",
+  "ChildCats": [
+    {
+      "Id": 2871,
+      "Title": " Мақомоти ҳамидӣ",
+      "FullUrl": "/hamid/maghamat"
+    },
+    {
+      "Id": 2872,
+      "Title": " Сафарномаи манзум",
+      "FullUrl": "/hamid/safarname"
+    }
+  ],
+  "Poems": []
+}

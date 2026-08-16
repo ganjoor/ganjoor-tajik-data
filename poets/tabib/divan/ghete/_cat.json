@@ -1,0 +1,75 @@
+{
+  "Id": 2655,
+  "PoetId": 138,
+  "ParentId": 2652,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/tabib/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 114441,
+      "Title": " Шумораи 1 - оғоз",
+      "FullUrl": "/tabib/divan/ghete/sh1"
+    },
+    {
+      "Id": 114442,
+      "Title": " Шумораи 2 - дар астмҳол аз пардохт вом фармоед",
+      "FullUrl": "/tabib/divan/ghete/sh2"
+    },
+    {
+      "Id": 114443,
+      "Title": " Шумораи 3",
+      "FullUrl": "/tabib/divan/ghete/sh3"
+    },
+    {
+      "Id": 114444,
+      "Title": " Шумораи 4",
+      "FullUrl": "/tabib/divan/ghete/sh4"
+    },
+    {
+      "Id": 114445,
+      "Title": " Шумораи 5",
+      "FullUrl": "/tabib/divan/ghete/sh5"
+    },
+    {
+      "Id": 114446,
+      "Title": " Шумораи 6",
+      "FullUrl": "/tabib/divan/ghete/sh6"
+    },
+    {
+      "Id": 114447,
+      "Title": " Шумораи 7",
+      "FullUrl": "/tabib/divan/ghete/sh7"
+    },
+    {
+      "Id": 114448,
+      "Title": " Шумораи 8",
+      "FullUrl": "/tabib/divan/ghete/sh8"
+    },
+    {
+      "Id": 114449,
+      "Title": " Шумораи 9",
+      "FullUrl": "/tabib/divan/ghete/sh9"
+    },
+    {
+      "Id": 114450,
+      "Title": " Шумораи 10",
+      "FullUrl": "/tabib/divan/ghete/sh10"
+    },
+    {
+      "Id": 114451,
+      "Title": " Шумораи 11",
+      "FullUrl": "/tabib/divan/ghete/sh11"
+    },
+    {
+      "Id": 114452,
+      "Title": " Шумораи 12",
+      "FullUrl": "/tabib/divan/ghete/sh12"
+    },
+    {
+      "Id": 114453,
+      "Title": " Шумораи 13",
+      "FullUrl": "/tabib/divan/ghete/sh13"
+    }
+  ]
+}

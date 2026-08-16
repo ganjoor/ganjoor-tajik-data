@@ -1,0 +1,65 @@
+{
+  "Id": 204,
+  "PoetId": 11,
+  "ParentId": 198,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/vahshi/divanv/tarkibatv",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 13662,
+      "Title": " Шарҳи парешоне",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh1"
+    },
+    {
+      "Id": 13663,
+      "Title": " Гилаи ёри дили озор",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh2"
+    },
+    {
+      "Id": 13664,
+      "Title": " Дар ситоиши мирмирон",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh3"
+    },
+    {
+      "Id": 13665,
+      "Title": " Дар ситоиши шоҳи ғиоси аддӣну шҳзодгон",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh4"
+    },
+    {
+      "Id": 13666,
+      "Title": " Дар ҳаҷви муллои фаҳмӣ",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh5"
+    },
+    {
+      "Id": 13667,
+      "Title": " Дар сӯгвории ҳазрати ҳусайн « ъ »",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh6"
+    },
+    {
+      "Id": 13668,
+      "Title": " Дар сӯгвории қосими беги қисмӣ",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh7"
+    },
+    {
+      "Id": 13669,
+      "Title": " Сӯгворӣ бар марги дӯст",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh8"
+    },
+    {
+      "Id": 13670,
+      "Title": " Сӯгворӣ бар марги шоҳ",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh9"
+    },
+    {
+      "Id": 13671,
+      "Title": " Сӯгворӣ бар марги шарафи аддӣни алӣ",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh10"
+    },
+    {
+      "Id": 13672,
+      "Title": " Сӯгворӣ бар марги бародар",
+      "FullUrl": "/vahshi/divanv/tarkibatv/sh11"
+    }
+  ]
+}

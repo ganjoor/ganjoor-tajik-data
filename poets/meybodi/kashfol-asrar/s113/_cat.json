@@ -1,0 +1,25 @@
+{
+  "Id": 2018,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 113 - сӯра - алФлқ - маданӣау қили ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s113",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67894,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s113/sh1"
+    },
+    {
+      "Id": 67895,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s113/sh2"
+    },
+    {
+      "Id": 67896,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s113/sh3"
+    }
+  ]
+}

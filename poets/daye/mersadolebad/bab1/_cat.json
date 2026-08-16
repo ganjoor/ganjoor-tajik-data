@@ -1,0 +1,25 @@
+{
+  "Id": 2399,
+  "PoetId": 102,
+  "ParentId": 2397,
+  "TajikTitle": " Боби аввал",
+  "FullUrl": "/daye/mersadolebad/bab1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91865,
+      "Title": " Боби аввал дар дебочаи китоб",
+      "FullUrl": "/daye/mersadolebad/bab1/sh1"
+    },
+    {
+      "Id": 91866,
+      "Title": " Фасли дувум",
+      "FullUrl": "/daye/mersadolebad/bab1/sh2"
+    },
+    {
+      "Id": 91867,
+      "Title": " Фасли сим",
+      "FullUrl": "/daye/mersadolebad/bab1/sh3"
+    }
+  ]
+}

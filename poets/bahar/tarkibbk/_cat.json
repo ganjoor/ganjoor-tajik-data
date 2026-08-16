@@ -1,0 +1,75 @@
+{
+  "Id": 1837,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/bahar/tarkibbk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51684,
+      "Title": " Интиқод аз анҷумани ҳиммат",
+      "FullUrl": "/bahar/tarkibbk/sh1"
+    },
+    {
+      "Id": 51685,
+      "Title": " Таронаи миллӣ",
+      "FullUrl": "/bahar/tarkibbk/sh2"
+    },
+    {
+      "Id": 51686,
+      "Title": " манқибат",
+      "FullUrl": "/bahar/tarkibbk/sh3"
+    },
+    {
+      "Id": 51687,
+      "Title": " Интиқод аз давлат",
+      "FullUrl": "/bahar/tarkibbk/sh4"
+    },
+    {
+      "Id": 51688,
+      "Title": " Интиқод аз авзоъи хуросон",
+      "FullUrl": "/bahar/tarkibbk/sh5"
+    },
+    {
+      "Id": 51689,
+      "Title": " Носири алмалик",
+      "FullUrl": "/bahar/tarkibbk/sh6"
+    },
+    {
+      "Id": 51690,
+      "Title": " Тӯби рӯс",
+      "FullUrl": "/bahar/tarkibbk/sh7"
+    },
+    {
+      "Id": 51691,
+      "Title": " Шаби қадар",
+      "FullUrl": "/bahar/tarkibbk/sh8"
+    },
+    {
+      "Id": 51692,
+      "Title": " Маҷлиси сеюм",
+      "FullUrl": "/bahar/tarkibbk/sh9"
+    },
+    {
+      "Id": 51693,
+      "Title": " Хешро эҳё кунед",
+      "FullUrl": "/bahar/tarkibbk/sh10"
+    },
+    {
+      "Id": 51694,
+      "Title": " Шаби зимистон",
+      "FullUrl": "/bahar/tarkibbk/sh11"
+    },
+    {
+      "Id": 51695,
+      "Title": " Дар рсоءи ҷамили сидқии алзҳоўӣ",
+      "FullUrl": "/bahar/tarkibbk/sh12"
+    },
+    {
+      "Id": 51696,
+      "Title": " Накиру мункир",
+      "FullUrl": "/bahar/tarkibbk/sh13"
+    }
+  ]
+}

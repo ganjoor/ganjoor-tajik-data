@@ -1,0 +1,105 @@
+{
+  "Id": 2750,
+  "PoetId": 149,
+  "ParentId": 2748,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/neshat/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 119472,
+      "Title": " Шумораи 1",
+      "FullUrl": "/neshat/divan/ghaside/sh1"
+    },
+    {
+      "Id": 119473,
+      "Title": " Шумораи 2",
+      "FullUrl": "/neshat/divan/ghaside/sh2"
+    },
+    {
+      "Id": 119474,
+      "Title": " Шумораи 3",
+      "FullUrl": "/neshat/divan/ghaside/sh3"
+    },
+    {
+      "Id": 119475,
+      "Title": " Шумораи 4",
+      "FullUrl": "/neshat/divan/ghaside/sh4"
+    },
+    {
+      "Id": 119476,
+      "Title": " Шумораи 5",
+      "FullUrl": "/neshat/divan/ghaside/sh5"
+    },
+    {
+      "Id": 119477,
+      "Title": " Шумораи 6",
+      "FullUrl": "/neshat/divan/ghaside/sh6"
+    },
+    {
+      "Id": 119478,
+      "Title": " Шумораи 7",
+      "FullUrl": "/neshat/divan/ghaside/sh7"
+    },
+    {
+      "Id": 119479,
+      "Title": " Шумораи 8",
+      "FullUrl": "/neshat/divan/ghaside/sh8"
+    },
+    {
+      "Id": 119480,
+      "Title": " Шумораи 9",
+      "FullUrl": "/neshat/divan/ghaside/sh9"
+    },
+    {
+      "Id": 119481,
+      "Title": " Шумораи 10",
+      "FullUrl": "/neshat/divan/ghaside/sh10"
+    },
+    {
+      "Id": 119482,
+      "Title": " Шумораи 11",
+      "FullUrl": "/neshat/divan/ghaside/sh11"
+    },
+    {
+      "Id": 119483,
+      "Title": " Шумораи 12",
+      "FullUrl": "/neshat/divan/ghaside/sh12"
+    },
+    {
+      "Id": 119484,
+      "Title": " Шумораи 13",
+      "FullUrl": "/neshat/divan/ghaside/sh13"
+    },
+    {
+      "Id": 119485,
+      "Title": " Шумораи 14",
+      "FullUrl": "/neshat/divan/ghaside/sh14"
+    },
+    {
+      "Id": 119486,
+      "Title": " Шумораи 15",
+      "FullUrl": "/neshat/divan/ghaside/sh15"
+    },
+    {
+      "Id": 119487,
+      "Title": " Шумораи 16",
+      "FullUrl": "/neshat/divan/ghaside/sh16"
+    },
+    {
+      "Id": 119488,
+      "Title": " Шумораи 17",
+      "FullUrl": "/neshat/divan/ghaside/sh17"
+    },
+    {
+      "Id": 119489,
+      "Title": " Шумораи 18",
+      "FullUrl": "/neshat/divan/ghaside/sh18"
+    },
+    {
+      "Id": 119490,
+      "Title": " Шумораи 19",
+      "FullUrl": "/neshat/divan/ghaside/sh19"
+    }
+  ]
+}

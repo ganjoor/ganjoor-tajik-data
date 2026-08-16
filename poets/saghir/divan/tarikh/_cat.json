@@ -1,0 +1,235 @@
+{
+  "Id": 3081,
+  "PoetId": 182,
+  "ParentId": 3075,
+  "TajikTitle": " Модаи таърихҳоу қатаъоти муносибатӣ",
+  "FullUrl": "/saghir/divan/tarikh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 135865,
+      "Title": " Шумораи 67 - таърихи санаи мҷоъаҳ",
+      "FullUrl": "/saghir/divan/tarikh/sh1"
+    },
+    {
+      "Id": 135866,
+      "Title": " Шумораи 68 - таърихи китоби мусӣбати номаи шуъарои анҷумани донишкадаи Исфаҳон",
+      "FullUrl": "/saghir/divan/tarikh/sh2"
+    },
+    {
+      "Id": 135867,
+      "Title": " Шумораи 69 - таърихи вафоти волиди моҷди ҳақири марҳӯми оқои асдолаҳ",
+      "FullUrl": "/saghir/divan/tarikh/sh3"
+    },
+    {
+      "Id": 135868,
+      "Title": " Шумораи 70 - таърихи фӯти марҳӯми мирзои ҳасани алмтхлси ботш",
+      "FullUrl": "/saghir/divan/tarikh/sh4"
+    },
+    {
+      "Id": 135869,
+      "Title": " Шумораи 71 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh5"
+    },
+    {
+      "Id": 135870,
+      "Title": " Шумораи 72 - таърихи фоҷеъаи азимаи риҳлати қутби алФлки алҳқиқаҳ",
+      "FullUrl": "/saghir/divan/tarikh/sh6"
+    },
+    {
+      "Id": 135871,
+      "Title": " Шумораи 73 - таърихи риҳлати шамси алФлки алҳқиқаҳи ҷомеъи алшриъаҳ",
+      "FullUrl": "/saghir/divan/tarikh/sh7"
+    },
+    {
+      "Id": 135872,
+      "Title": " Шумораи 74 - таърихи вафоти шоири фозил",
+      "FullUrl": "/saghir/divan/tarikh/sh8"
+    },
+    {
+      "Id": 135873,
+      "Title": " Шумораи 75 - таърихи фӯти марҳӯми ҳоҷи мҳмдкозми алмтхлси бғмгин",
+      "FullUrl": "/saghir/divan/tarikh/sh9"
+    },
+    {
+      "Id": 135874,
+      "Title": " Шумораи 76 - таърихи вафоти маҳрӯми мирзои Муҳамади ҷаъфари широзӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh10"
+    },
+    {
+      "Id": 135875,
+      "Title": " Шумораи 77 - таърихи риҳлати пери равшани замири шамси фалаки огоҳии ҳодӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh11"
+    },
+    {
+      "Id": 135876,
+      "Title": " Шумораи 78 - таърихи фӯти марҳӯми ҳоҷи абдулҳусайни алмтхлси бмшФқ",
+      "FullUrl": "/saghir/divan/tarikh/sh12"
+    },
+    {
+      "Id": 135877,
+      "Title": " Шумораи 79 - таърихи таъмири мақбараи ҳазрати шоҳи халили аллоҳ",
+      "FullUrl": "/saghir/divan/tarikh/sh13"
+    },
+    {
+      "Id": 135878,
+      "Title": " Шумораи 80 - таърихи дарби остони млоики посбони хомси оли ъабои ҳазрати абоабдиллоҳи алайҳи ассалом",
+      "FullUrl": "/saghir/divan/tarikh/sh14"
+    },
+    {
+      "Id": 135879,
+      "Title": " Шумораи 81 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh15"
+    },
+    {
+      "Id": 135880,
+      "Title": " Шумораи 82 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh16"
+    },
+    {
+      "Id": 135881,
+      "Title": " Шумораи 83 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh17"
+    },
+    {
+      "Id": 135882,
+      "Title": " Шумораи 84 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh18"
+    },
+    {
+      "Id": 135883,
+      "Title": " Шумораи 85 - таърихи итмоми масҷиди ҷомеъи Чолӯс",
+      "FullUrl": "/saghir/divan/tarikh/sh19"
+    },
+    {
+      "Id": 135884,
+      "Title": " Шумораи 86 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh20"
+    },
+    {
+      "Id": 135885,
+      "Title": " Шумораи 87 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh21"
+    },
+    {
+      "Id": 135886,
+      "Title": " Шумораи 88 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh22"
+    },
+    {
+      "Id": 135887,
+      "Title": " Шумораи 89 - таърих таъмирастона марҳӯми ҳоҷи саййидмуҳаммади боқир",
+      "FullUrl": "/saghir/divan/tarikh/sh23"
+    },
+    {
+      "Id": 135888,
+      "Title": " Шумораи 90 - таърихи ҷанги байни алмилали дувум",
+      "FullUrl": "/saghir/divan/tarikh/sh24"
+    },
+    {
+      "Id": 135889,
+      "Title": " Шумораи 91 - таърихи фӯти шоири ширини сухани марҳӯми ранҷӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh25"
+    },
+    {
+      "Id": 135890,
+      "Title": " Шумораи 92 - таърихи мадрисаи марҳӯми ҳуҷҷата дар Қум",
+      "FullUrl": "/saghir/divan/tarikh/sh26"
+    },
+    {
+      "Id": 135891,
+      "Title": " Шумораи 93 - таърихи масҷиди сатторӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh27"
+    },
+    {
+      "Id": 135892,
+      "Title": " Шумораи 94 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh28"
+    },
+    {
+      "Id": 135893,
+      "Title": " Шумораи 95 - таърихи пули оҳанӣн ки дар қасабаи рез рӯй рӯдхона зоянда равад сохтанд",
+      "FullUrl": "/saghir/divan/tarikh/sh29"
+    },
+    {
+      "Id": 135894,
+      "Title": " Шумораи 96 - таърихи дарби муҷаллали ҳарами мутаҳҳари муқаддаси козимӣин ълиҳмоолслом",
+      "FullUrl": "/saghir/divan/tarikh/sh30"
+    },
+    {
+      "Id": 135895,
+      "Title": " Шумораи 97 - таърих",
+      "FullUrl": "/saghir/divan/tarikh/sh31"
+    },
+    {
+      "Id": 135896,
+      "Title": " Шумораи 98 - дар таърифи адаб",
+      "FullUrl": "/saghir/divan/tarikh/sh32"
+    },
+    {
+      "Id": 135897,
+      "Title": " Шумораи 99 - бмносбти муроҷиати ҷаноб оқоӣам иръбоси неъмати аллоҳӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh33"
+    },
+    {
+      "Id": 135898,
+      "Title": " Шумораи 100 - дар ташарруфи сидолъорФини млозолсолкини мирзои зини алъобдин неъмати ълишоаҳ",
+      "FullUrl": "/saghir/divan/tarikh/sh34"
+    },
+    {
+      "Id": 135899,
+      "Title": " Шумораи 101 - дар талаби сулҳи ҳақиқӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh35"
+    },
+    {
+      "Id": 135900,
+      "Title": " Шумораи 103 - дар таърифи хати порсӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh36"
+    },
+    {
+      "Id": 135901,
+      "Title": " Шумораи 105 - қитъа дар таҷлили рӯзӣ ки онрои рӯзи шеър номида анд",
+      "FullUrl": "/saghir/divan/tarikh/sh37"
+    },
+    {
+      "Id": 135902,
+      "Title": " Шумораи 106 - дар таърифи сухану аҳли сухан",
+      "FullUrl": "/saghir/divan/tarikh/sh38"
+    },
+    {
+      "Id": 135903,
+      "Title": " Шумораи 107 - дар таъриф зинда равад Исфаҳон дар соли 1315 шамсӣ сурӯда шуд",
+      "FullUrl": "/saghir/divan/tarikh/sh39"
+    },
+    {
+      "Id": 135904,
+      "Title": " Шумораи 108 - дар таърифи Широзу фузалои он",
+      "FullUrl": "/saghir/divan/tarikh/sh40"
+    },
+    {
+      "Id": 135905,
+      "Title": " Шумораи 109 - ин ашъори шевои асари табъи шоири гиронмояи ақои Аҳмади ҳишмат зода широзӣаст",
+      "FullUrl": "/saghir/divan/tarikh/sh41"
+    },
+    {
+      "Id": 135906,
+      "Title": " Шумораи 110 - дар исботи маъоди ҷисмонӣ",
+      "FullUrl": "/saghir/divan/tarikh/sh42"
+    },
+    {
+      "Id": 135907,
+      "Title": " Шумораи 111 - баёни ҳақиқат",
+      "FullUrl": "/saghir/divan/tarikh/sh43"
+    },
+    {
+      "Id": 135908,
+      "Title": " Шумораи 112 - андарз дар ҷилавгирӣ аз интиҳор",
+      "FullUrl": "/saghir/divan/tarikh/sh44"
+    },
+    {
+      "Id": 135909,
+      "Title": " Шумораи 113 - дар таърифи Эрон",
+      "FullUrl": "/saghir/divan/tarikh/sh45"
+    }
+  ]
+}

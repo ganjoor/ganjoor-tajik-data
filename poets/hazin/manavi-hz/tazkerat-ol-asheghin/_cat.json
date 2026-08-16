@@ -1,0 +1,65 @@
+{
+  "Id": 2178,
+  "PoetId": 76,
+  "ParentId": 2176,
+  "TajikTitle": " Тазкираи алъошқин",
+  "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 83524,
+      "Title": " Бахши 1 - маснавии тазкираи алъошқин",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh1"
+    },
+    {
+      "Id": 83525,
+      "Title": " Бахши 2 - дар муноҷоти бории таъолии ъзи исма",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh2"
+    },
+    {
+      "Id": 83526,
+      "Title": " Бахши 3 - наъти сарвари анбиёи фахр банӣ одами Муҳамади Мустафо ( с )",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh3"
+    },
+    {
+      "Id": 83527,
+      "Title": " Бахши 4 - арзи замини бӯс ба ҳазрати хатмии паноҳи алайҳи алтҳиаҳи волсноء",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh4"
+    },
+    {
+      "Id": 83528,
+      "Title": " Бахши 5 - дар манқибати шоҳи савори арсаи лоФтии саломи аллоҳи алайҳ",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh5"
+    },
+    {
+      "Id": 83529,
+      "Title": " Бахши 6 - дар мадҳи ҷадаши шайхи зоҳиди гӣлонӣ сурӯда аст",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh6"
+    },
+    {
+      "Id": 83530,
+      "Title": " Бахши 7 - дарбора падари донишманди худ сурӯда аст",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh7"
+    },
+    {
+      "Id": 83531,
+      "Title": " Бахши 8 - андарз ба шоҳи сафавӣ",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh8"
+    },
+    {
+      "Id": 83532,
+      "Title": " Бахши 9 - тамсил",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh9"
+    },
+    {
+      "Id": 83533,
+      "Title": " Бахши 10 - дар мухотабаи нафасу хотима китоб гуяд",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh10"
+    },
+    {
+      "Id": 83534,
+      "Title": " Бахши 11 - мноҷон",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin/sh11"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "Id": 1945,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 40 - сӯраи алмؤмн - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s040",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67610,
+      "Title": " 1 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh1"
+    },
+    {
+      "Id": 67611,
+      "Title": " 1 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh2"
+    },
+    {
+      "Id": 67612,
+      "Title": " 1 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh3"
+    },
+    {
+      "Id": 67613,
+      "Title": " 2 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh4"
+    },
+    {
+      "Id": 67614,
+      "Title": " 2 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh5"
+    },
+    {
+      "Id": 67615,
+      "Title": " 2 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh6"
+    },
+    {
+      "Id": 67616,
+      "Title": " 3 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh7"
+    },
+    {
+      "Id": 67617,
+      "Title": " 3 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh8"
+    },
+    {
+      "Id": 67618,
+      "Title": " 3 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh9"
+    },
+    {
+      "Id": 67619,
+      "Title": " 4 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh10"
+    },
+    {
+      "Id": 67620,
+      "Title": " 4 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh11"
+    },
+    {
+      "Id": 67621,
+      "Title": " 4 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s040/sh12"
+    }
+  ]
+}

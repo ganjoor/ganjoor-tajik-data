@@ -1,0 +1,70 @@
+{
+  "Id": 2229,
+  "PoetId": 84,
+  "ParentId": 2226,
+  "TajikTitle": " Мақолати дувум : дар моҳияти илми шеъру салоҳияти шоир",
+  "FullUrl": "/aroozi/4maghale/sher",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 85275,
+      "Title": " Бахши 1 - муқаддамау ҳикояти аввал аз Аҳмади бен Абдуллоҳи хҷстонӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh1"
+    },
+    {
+      "Id": 85276,
+      "Title": " Бахши 2 - дар ногузирии бақои исми подшоҳ аз шоирони некӯ",
+      "FullUrl": "/aroozi/4maghale/sher/sh2"
+    },
+    {
+      "Id": 85277,
+      "Title": " Бахши 3 - фасл дар чигунагии шоиру шеър ӯ",
+      "FullUrl": "/aroozi/4maghale/sher/sh3"
+    },
+    {
+      "Id": 85278,
+      "Title": " Бахши 4 - ҳикояти ду - рӯдакӣу қасидаи буии ҷӯии мавлоон",
+      "FullUrl": "/aroozi/4maghale/sher/sh4"
+    },
+    {
+      "Id": 85279,
+      "Title": " Бахши 5 - ҳикояти се - Маҳмӯду Аёзу унсурӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh5"
+    },
+    {
+      "Id": 85280,
+      "Title": " Бахши 6 - ҳикояти чаҳор - фаррухии систонӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh6"
+    },
+    {
+      "Id": 85281,
+      "Title": " Бахши 7 - ҳикояти панҷ - амирмъзӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh7"
+    },
+    {
+      "Id": 85282,
+      "Title": " Бахши 8 - ҳикояти шаш - азрақӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh8"
+    },
+    {
+      "Id": 85283,
+      "Title": " Бахши 9 - ҳикояти ҳафт - масъӯди саъди салмон",
+      "FullUrl": "/aroozi/4maghale/sher/sh9"
+    },
+    {
+      "Id": 85284,
+      "Title": " Бахши 10 - ҳикояти ҳашт - рашидӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh10"
+    },
+    {
+      "Id": 85285,
+      "Title": " Бахши 11 - ҳикоят на - Фирдавсӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh11"
+    },
+    {
+      "Id": 85286,
+      "Title": " Бахши 12 - ҳикояти даҳ - се Низомӣ",
+      "FullUrl": "/aroozi/4maghale/sher/sh12"
+    }
+  ]
+}

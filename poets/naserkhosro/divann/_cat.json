@@ -1,0 +1,26 @@
+{
+  "Id": 213,
+  "PoetId": 13,
+  "ParentId": 212,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/naserkhosro/divann",
+  "ChildCats": [
+    {
+      "Id": 214,
+      "Title": " қасоид",
+      "FullUrl": "/naserkhosro/divann/ghaside-naser"
+    },
+    {
+      "Id": 215,
+      "Title": " рубоиёт",
+      "FullUrl": "/naserkhosro/divann/robaeen"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 14175,
+      "Title": " мусаммат",
+      "FullUrl": "/naserkhosro/divann/mosammat"
+    }
+  ]
+}

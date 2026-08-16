@@ -1,0 +1,25 @@
+{
+  "Id": 2850,
+  "PoetId": 160,
+  "ParentId": 2849,
+  "TajikTitle": " Кимиёии саодат",
+  "FullUrl": "/ghazzali/kimia",
+  "ChildCats": [
+    {
+      "Id": 2851,
+      "Title": " Дебочау феҳрист",
+      "FullUrl": "/ghazzali/kimia/dibache"
+    },
+    {
+      "Id": 2852,
+      "Title": " Унвони мусулмонӣ",
+      "FullUrl": "/ghazzali/kimia/onvan"
+    },
+    {
+      "Id": 2857,
+      "Title": " Арқони мъомлти мусулмонӣ",
+      "FullUrl": "/ghazzali/kimia/arkan"
+    }
+  ],
+  "Poems": []
+}

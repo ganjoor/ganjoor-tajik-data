@@ -1,0 +1,14 @@
+{
+  "Id": 3140,
+  "PoetId": 189,
+  "TajikTitle": " Туркии широзӣ",
+  "FullUrl": "/torki",
+  "ChildCats": [
+    {
+      "Id": 3141,
+      "Title": " Девони ашъор",
+      "FullUrl": "/torki/divan"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,55 @@
+{
+  "Id": 235,
+  "PoetId": 16,
+  "ParentId": 229,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/khaghani/divankh/tarkibatkh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 15483,
+      "Title": " Шумораи 1 - дар ваъзу ҳасани тахаллус ба наъти пайғамбари акраму тахаллус ба мадҳи Носири аддӣни иброҳӣм",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh1"
+    },
+    {
+      "Id": 15484,
+      "Title": " Шумораи 2 - дар мадҳи хоқони кабӣри ҷалоли аддӣни волднёи ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh2"
+    },
+    {
+      "Id": 15485,
+      "Title": " Шумораи 3 - дар мадҳи рукни аддӣни Арсалони шоҳи бен туғрул",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh3"
+    },
+    {
+      "Id": 15486,
+      "Title": " Шумораи 4 - дар мадҳи султони ҷалоли аддӣни абӯи алмзФри ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh4"
+    },
+    {
+      "Id": 15487,
+      "Title": " Шумораи 5 - дар мадҳи малики алўзроءи мухтори аддӣн",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh5"
+    },
+    {
+      "Id": 15488,
+      "Title": " Шумораи 6 - дар марсияи хоқони аъзами манӯчеҳри писари Фаридуни ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh6"
+    },
+    {
+      "Id": 15489,
+      "Title": " Шумораи 7 - дар марсияи амири ъзди аддӣни фиребурзу хоҳар ӯ , ду фарзанди ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh7"
+    },
+    {
+      "Id": 15490,
+      "Title": " Шумораи 8 - дар марсияи хоҷаи Абуалфорис",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh8"
+    },
+    {
+      "Id": 15491,
+      "Title": " Шумораи 9 - дар марсияи фарзанди худ рашиди аддӣн",
+      "FullUrl": "/khaghani/divankh/tarkibatkh/sh9"
+    }
+  ]
+}

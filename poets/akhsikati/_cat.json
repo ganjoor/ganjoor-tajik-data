@@ -1,0 +1,14 @@
+{
+  "Id": 2686,
+  "PoetId": 143,
+  "TajikTitle": " Асири ахсиктӣ",
+  "FullUrl": "/akhsikati",
+  "ChildCats": [
+    {
+      "Id": 2687,
+      "Title": " Девони ашъор",
+      "FullUrl": "/akhsikati/divan"
+    }
+  ],
+  "Poems": []
+}

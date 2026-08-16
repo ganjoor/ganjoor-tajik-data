@@ -1,0 +1,100 @@
+{
+  "Id": 1851,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " таснифҳо",
+  "FullUrl": "/bahar/tasnifbk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 52132,
+      "Title": " эй чарх !",
+      "FullUrl": "/bahar/tasnifbk/sh1"
+    },
+    {
+      "Id": 52133,
+      "Title": " Пас аз фатҳи тҳри ан ба дасти млиўн дар аввали машрӯтият",
+      "FullUrl": "/bahar/tasnifbk/sh2"
+    },
+    {
+      "Id": 52134,
+      "Title": " Сурӯди миллӣ дар моҳўр ( 1296 х )",
+      "FullUrl": "/bahar/tasnifbk/sh3"
+    },
+    {
+      "Id": 52135,
+      "Title": " Дар ҳиҷоз ( ғазали зарбӣ )",
+      "FullUrl": "/bahar/tasnifbk/sh4"
+    },
+    {
+      "Id": 52136,
+      "Title": " Мурғи саҳар ( дар дастгоҳи моҳўр )",
+      "FullUrl": "/bahar/tasnifbk/sh5"
+    },
+    {
+      "Id": 52137,
+      "Title": " Арӯси гул ( дар Афшорӣу рҳоб - ҳангоми рафъи ҳиҷоб )",
+      "FullUrl": "/bahar/tasnifbk/sh6"
+    },
+    {
+      "Id": 52138,
+      "Title": " Ғазал ( дар баёти тарк , ишора ба ҳамлаи қушӯни рӯси тзарӣ ба пойтахт )",
+      "FullUrl": "/bahar/tasnifbk/sh7"
+    },
+    {
+      "Id": 52139,
+      "Title": " Тасниф ( ишора ба ҳамлаи қушӯни рӯси тзарӣ ба пойтахт )",
+      "FullUrl": "/bahar/tasnifbk/sh8"
+    },
+    {
+      "Id": 52140,
+      "Title": " Дар Абуато",
+      "FullUrl": "/bahar/tasnifbk/sh9"
+    },
+    {
+      "Id": 52141,
+      "Title": " Дар марги парвона ( хонанда )",
+      "FullUrl": "/bahar/tasnifbk/sh10"
+    },
+    {
+      "Id": 52142,
+      "Title": " Боди хазон ( дар Афшорӣ )",
+      "FullUrl": "/bahar/tasnifbk/sh11"
+    },
+    {
+      "Id": 52143,
+      "Title": " Ғазали зарбӣ ( дар дастгоҳи ҳумоюн )",
+      "FullUrl": "/bahar/tasnifbk/sh12"
+    },
+    {
+      "Id": 52144,
+      "Title": " Боди сабо ( дар дастгоҳи шӯштарӣ )",
+      "FullUrl": "/bahar/tasnifbk/sh13"
+    },
+    {
+      "Id": 52145,
+      "Title": " Дар дастгоҳи моҳўр",
+      "FullUrl": "/bahar/tasnifbk/sh14"
+    },
+    {
+      "Id": 52146,
+      "Title": " эй Эронӣ ( дар дастгоҳи даштӣ )",
+      "FullUrl": "/bahar/tasnifbk/sh15"
+    },
+    {
+      "Id": 52147,
+      "Title": " Зан бо ҳунар ( се гоҳ )",
+      "FullUrl": "/bahar/tasnifbk/sh16"
+    },
+    {
+      "Id": 52148,
+      "Title": " Ғазали зарбӣ ( дар моҳўр )",
+      "FullUrl": "/bahar/tasnifbk/sh17"
+    },
+    {
+      "Id": 52149,
+      "Title": " Баёти Исфаҳон",
+      "FullUrl": "/bahar/tasnifbk/sh18"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "Id": 40,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Фаридун",
+  "FullUrl": "/ferdousi/shahname/fereydoon",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1358,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh1"
+    },
+    {
+      "Id": 1359,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh2"
+    },
+    {
+      "Id": 1360,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh3"
+    },
+    {
+      "Id": 1361,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh4"
+    },
+    {
+      "Id": 1362,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh5"
+    },
+    {
+      "Id": 1363,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh6"
+    },
+    {
+      "Id": 1364,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh7"
+    },
+    {
+      "Id": 1365,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh8"
+    },
+    {
+      "Id": 1366,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh9"
+    },
+    {
+      "Id": 1367,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh10"
+    },
+    {
+      "Id": 1368,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh11"
+    },
+    {
+      "Id": 1369,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh12"
+    },
+    {
+      "Id": 1370,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh13"
+    },
+    {
+      "Id": 1371,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh14"
+    },
+    {
+      "Id": 1372,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh15"
+    },
+    {
+      "Id": 1373,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh16"
+    },
+    {
+      "Id": 1374,
+      "Title": " Бахши 17",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh17"
+    },
+    {
+      "Id": 1375,
+      "Title": " Бахши 18",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh18"
+    },
+    {
+      "Id": 1376,
+      "Title": " Бахши 19",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh19"
+    },
+    {
+      "Id": 1377,
+      "Title": " Бахши 20",
+      "FullUrl": "/ferdousi/shahname/fereydoon/sh20"
+    }
+  ]
+}

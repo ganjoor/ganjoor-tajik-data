@@ -1,0 +1,40 @@
+{
+  "Id": 2257,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " Мадоеҳу мросии қосими бен алҳсни ълиҳмоолслом",
+  "FullUrl": "/moftagher/divan/madayeh/b10",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86152,
+      "Title": " Шумораи 1 - фии мадҳи қосими бен алҳсну рсоӣаҳи ълиҳмоолслом",
+      "FullUrl": "/moftagher/divan/madayeh/b10/sh1"
+    },
+    {
+      "Id": 86153,
+      "Title": " Шумораи 2 - фии рсоءи алқосми бен алҳсни саломи аллоҳи ъалиҳумо",
+      "FullUrl": "/moftagher/divan/madayeh/b10/sh2"
+    },
+    {
+      "Id": 86154,
+      "Title": " Шумораи 3 - фии рсоءи алқосми бен алҳсни алзкии ъалиҳумо ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b10/sh3"
+    },
+    {
+      "Id": 86155,
+      "Title": " Шумораи 4 - фии рсоءи алқосми бен алҳсни алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b10/sh4"
+    },
+    {
+      "Id": 86156,
+      "Title": " Шумораи 5 - фии рсоءи алқосми бен алҳсни саломи аллоҳи ъалиҳумо",
+      "FullUrl": "/moftagher/divan/madayeh/b10/sh5"
+    },
+    {
+      "Id": 86157,
+      "Title": " Шумораи 6 - аизои фии рсоءи алқосми бен алҳсни ълиҳмоолслом",
+      "FullUrl": "/moftagher/divan/madayeh/b10/sh6"
+    }
+  ]
+}

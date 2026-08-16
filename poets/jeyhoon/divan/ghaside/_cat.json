@@ -1,0 +1,535 @@
+{
+  "Id": 3050,
+  "PoetId": 178,
+  "ParentId": 3049,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/jeyhoon/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 133503,
+      "Title": " Шумораи 1",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh1"
+    },
+    {
+      "Id": 133504,
+      "Title": " Шумораи 2 - дар манқибати асадуллоҳи алғолби алии ибни абитолби саломи аллоҳи алайҳ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh2"
+    },
+    {
+      "Id": 133505,
+      "Title": " Шумораи 3 - дар таҳнияти иди ғадиру ситоиши алии бен абитолби саломи аллоҳи алайҳ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh3"
+    },
+    {
+      "Id": 133506,
+      "Title": " Шумораи 4 - дар манқибати асадуллоҳи алғолби алии бен абитолб ( ъ )",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh4"
+    },
+    {
+      "Id": 133507,
+      "Title": " Шумораи 5 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh5"
+    },
+    {
+      "Id": 133508,
+      "Title": " Шумораи 6 - дар мадҳи қотеъи бурҳону шарики қуръони воҳби алФтҳу алнсрҳҷти аср ( ъ )",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh6"
+    },
+    {
+      "Id": 133509,
+      "Title": " Шумораи 7 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh7"
+    },
+    {
+      "Id": 133510,
+      "Title": " Шумораи 8 - дар таҳнияти вилодати Амиралмӯъминини алии бен абитолби алайҳи ассалом",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh8"
+    },
+    {
+      "Id": 133511,
+      "Title": " Шумораи 9 -у ?ла",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh9"
+    },
+    {
+      "Id": 133512,
+      "Title": " Шумораи 10 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh10"
+    },
+    {
+      "Id": 133513,
+      "Title": " Шумораи 11 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh11"
+    },
+    {
+      "Id": 133514,
+      "Title": " Шумораи 12 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh12"
+    },
+    {
+      "Id": 133515,
+      "Title": " Шумораи 13 - дар мадҳи исмати куброи сидиқаи суғрои ҳазрати Маъсӯмаи саломи аллоҳи алайҳо",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh13"
+    },
+    {
+      "Id": 133516,
+      "Title": " Шумораи 14 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh14"
+    },
+    {
+      "Id": 133517,
+      "Title": " Шумораи 15 - дар мадҳи кнзоломҷоду Фхролоўтоди мураввиҷи алодбоءи оқои алии оқои зайди ъзаҳ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh15"
+    },
+    {
+      "Id": 133518,
+      "Title": " Шумораи 16 - дар таҳнияти иди рамазон",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh16"
+    },
+    {
+      "Id": 133519,
+      "Title": " Шумораи 17 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh17"
+    },
+    {
+      "Id": 133520,
+      "Title": " Шумораи 18 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh18"
+    },
+    {
+      "Id": 133521,
+      "Title": " Шумораи 19 - дар таҳнияти иди қурбон",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh19"
+    },
+    {
+      "Id": 133522,
+      "Title": " Шумораи 20 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh20"
+    },
+    {
+      "Id": 133523,
+      "Title": " Шумораи 21 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh21"
+    },
+    {
+      "Id": 133524,
+      "Title": " Шумораи 22 - дртҳнити иди қурбон",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh22"
+    },
+    {
+      "Id": 133525,
+      "Title": " Шумораи 23 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh23"
+    },
+    {
+      "Id": 133526,
+      "Title": " Шумораи 24 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh24"
+    },
+    {
+      "Id": 133527,
+      "Title": " Шумораи 25 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh25"
+    },
+    {
+      "Id": 133528,
+      "Title": " Шумораи 26 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh26"
+    },
+    {
+      "Id": 133529,
+      "Title": " Шумораи 27 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh27"
+    },
+    {
+      "Id": 133530,
+      "Title": " Шумораи 28 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh28"
+    },
+    {
+      "Id": 133531,
+      "Title": " Шумораи 29 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh29"
+    },
+    {
+      "Id": 133532,
+      "Title": " Шумораи 30 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh30"
+    },
+    {
+      "Id": 133533,
+      "Title": " Шумораи 31 - дар таҳнияти иди ғадиру манқибати мавлои муттақеони алии бен абитолби алайҳи ассалом",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh31"
+    },
+    {
+      "Id": 133534,
+      "Title": " Шумораи 32 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh32"
+    },
+    {
+      "Id": 133535,
+      "Title": " Шумораи 33 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh33"
+    },
+    {
+      "Id": 133536,
+      "Title": " Шумораи 34 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh34"
+    },
+    {
+      "Id": 133537,
+      "Title": " Шумораи 35 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh35"
+    },
+    {
+      "Id": 133538,
+      "Title": " Шумораи 36 - матлаъи сонӣ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh36"
+    },
+    {
+      "Id": 133539,
+      "Title": " Шумораи 37 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh37"
+    },
+    {
+      "Id": 133540,
+      "Title": " Шумораи 38 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh38"
+    },
+    {
+      "Id": 133541,
+      "Title": " Шумораи 39 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh39"
+    },
+    {
+      "Id": 133542,
+      "Title": " Шумораи 40 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh40"
+    },
+    {
+      "Id": 133543,
+      "Title": " Шумораи 41 - мамдуҳи ин қасида маълум нест",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh41"
+    },
+    {
+      "Id": 133544,
+      "Title": " Шумораи 42 - дар таҳнияти иди рамазон",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh42"
+    },
+    {
+      "Id": 133545,
+      "Title": " Шумораи 43 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh43"
+    },
+    {
+      "Id": 133546,
+      "Title": " Шумораи 44 - матлаъи сонӣ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh44"
+    },
+    {
+      "Id": 133547,
+      "Title": " Шумораи 45 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh45"
+    },
+    {
+      "Id": 133548,
+      "Title": " Шумораи 46 - дрҳирт аз ҳаводиси куну фасоду мадҳи маҳбӯби холиқи Акбари Мӯсои бен ҷаъфар ( ъ )",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh46"
+    },
+    {
+      "Id": 133549,
+      "Title": " Шумораи 47 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh47"
+    },
+    {
+      "Id": 133550,
+      "Title": " Шумораи 48 - мамдуҳи ин қасида маълум нест",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh48"
+    },
+    {
+      "Id": 133551,
+      "Title": " Шумораи 49 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh49"
+    },
+    {
+      "Id": 133552,
+      "Title": " Шумораи 50 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh50"
+    },
+    {
+      "Id": 133553,
+      "Title": " Шумораи 51 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh51"
+    },
+    {
+      "Id": 133554,
+      "Title": " Шумораи 52 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh52"
+    },
+    {
+      "Id": 133555,
+      "Title": " Шумораи 53 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh53"
+    },
+    {
+      "Id": 133556,
+      "Title": " Шумораи 54 - дртҳнити рӯзи вилодат бо саодати хотам , мҳмдмстФии слии аллоҳи алайҳи волаҳ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh54"
+    },
+    {
+      "Id": 133557,
+      "Title": " Шумораи 55 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh55"
+    },
+    {
+      "Id": 133558,
+      "Title": " Шумораи 56 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh56"
+    },
+    {
+      "Id": 133559,
+      "Title": " Шумораи 57 - дар таҳнияти иди қурбон",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh57"
+    },
+    {
+      "Id": 133560,
+      "Title": " Шумораи 58 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh58"
+    },
+    {
+      "Id": 133561,
+      "Title": " Шумораи 59 - дар ситоиши зоти кбрёӣии сифоти ҳазрати ризои алайҳи олоФи алтҳиаҳу алснои ء",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh59"
+    },
+    {
+      "Id": 133562,
+      "Title": " Шумораи 60 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh60"
+    },
+    {
+      "Id": 133563,
+      "Title": " Шумораи 61 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh61"
+    },
+    {
+      "Id": 133564,
+      "Title": " Шумораи 62 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh62"
+    },
+    {
+      "Id": 133565,
+      "Title": " Шумораи 63 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh63"
+    },
+    {
+      "Id": 133566,
+      "Title": " Шумораи 64 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh64"
+    },
+    {
+      "Id": 133567,
+      "Title": " Шумораи 65 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh65"
+    },
+    {
+      "Id": 133568,
+      "Title": " Шумораи 66 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh66"
+    },
+    {
+      "Id": 133569,
+      "Title": " Шумораи 67 - даромадани моҳи мубораки рамазон",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh67"
+    },
+    {
+      "Id": 133570,
+      "Title": " Шумораи 68 - мамдуҳи ин қасида маълум нест",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh68"
+    },
+    {
+      "Id": 133571,
+      "Title": " Шумораи 69 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh69"
+    },
+    {
+      "Id": 133572,
+      "Title": " Шумораи 70 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh70"
+    },
+    {
+      "Id": 133573,
+      "Title": " Шумораи 71 - дар таҳнияти иди сиём",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh71"
+    },
+    {
+      "Id": 133574,
+      "Title": " Шумораи 72 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh72"
+    },
+    {
+      "Id": 133575,
+      "Title": " Шумораи 73 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh73"
+    },
+    {
+      "Id": 133576,
+      "Title": " Шумораи 74 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh74"
+    },
+    {
+      "Id": 133577,
+      "Title": " Шумораи 75 - матлаъи сонӣ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh75"
+    },
+    {
+      "Id": 133578,
+      "Title": " Шумораи 76 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh76"
+    },
+    {
+      "Id": 133579,
+      "Title": " Шумораи 77 - лғзи самовару мадеҳа",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh77"
+    },
+    {
+      "Id": 133580,
+      "Title": " Шумораи 78 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh78"
+    },
+    {
+      "Id": 133581,
+      "Title": " Шумораи 79 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh79"
+    },
+    {
+      "Id": 133582,
+      "Title": " Шумораи 80 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh80"
+    },
+    {
+      "Id": 133583,
+      "Title": " Шумораи 81 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh81"
+    },
+    {
+      "Id": 133584,
+      "Title": " Шумораи 82 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh82"
+    },
+    {
+      "Id": 133585,
+      "Title": " Шумораи 83 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh83"
+    },
+    {
+      "Id": 133586,
+      "Title": " Шумораи 84 - дрмнқби зоти кбрёӣии сифоти алии бен Мӯсои алрзои алайҳи олоФи алтҳиаҳи волсноء",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh84"
+    },
+    {
+      "Id": 133587,
+      "Title": " Шумораи 85 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh85"
+    },
+    {
+      "Id": 133588,
+      "Title": " Шумораи 86 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh86"
+    },
+    {
+      "Id": 133589,
+      "Title": " Шумораи 87 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh87"
+    },
+    {
+      "Id": 133590,
+      "Title": " Шумораи 88 - дар мадҳи гӯшвори арши худои хомси оли ъабои рӯҳӣу рӯҳи Алъоламин ?лаи алФдо",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh88"
+    },
+    {
+      "Id": 133591,
+      "Title": " Шумораи 89 - матлаъи сонӣ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh89"
+    },
+    {
+      "Id": 133592,
+      "Title": " Шумораи 90 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh90"
+    },
+    {
+      "Id": 133593,
+      "Title": " Шумораи 91 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh91"
+    },
+    {
+      "Id": 133594,
+      "Title": " Шумораи 92 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh92"
+    },
+    {
+      "Id": 133595,
+      "Title": " Шумораи 93 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh93"
+    },
+    {
+      "Id": 133596,
+      "Title": " Шумораи 94 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh94"
+    },
+    {
+      "Id": 133597,
+      "Title": " Шумораи 95 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh95"
+    },
+    {
+      "Id": 133598,
+      "Title": " Шумораи 96 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh96"
+    },
+    {
+      "Id": 133599,
+      "Title": " Шумораи 97 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh97"
+    },
+    {
+      "Id": 133600,
+      "Title": " Шумораи 98 - дар ҷашни иди ғадиру манқибати мавлои муттақеони амири муъминони алии бен абии толиб ( ъ )",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh98"
+    },
+    {
+      "Id": 133601,
+      "Title": " Шумораи 99 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh99"
+    },
+    {
+      "Id": 133602,
+      "Title": " Шумораи 100 - матлаъи сонӣ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh100"
+    },
+    {
+      "Id": 133603,
+      "Title": " Шумораи 101 - дар таҳнияти иди қурбон",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh101"
+    },
+    {
+      "Id": 133604,
+      "Title": " Шумораи 102 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh102"
+    },
+    {
+      "Id": 133605,
+      "Title": " Шумораи 103 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh103"
+    },
+    {
+      "Id": 133606,
+      "Title": " Шумораи 104 - тағаззулӣаст дар истиқболи ҳакими унсурӣ",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh104"
+    },
+    {
+      "Id": 133607,
+      "Title": " Шумораи 105 - вела",
+      "FullUrl": "/jeyhoon/divan/ghaside/sh105"
+    }
+  ]
+}

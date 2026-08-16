@@ -1,0 +1,125 @@
+{
+  "Id": 2380,
+  "PoetId": 100,
+  "ParentId": 2375,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/kalim/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 90801,
+      "Title": " Шумораи 1 - китобаи қаср « дили афрӯз »у таърихи баннои он",
+      "FullUrl": "/kalim/divan/masnavi/sh1"
+    },
+    {
+      "Id": 90802,
+      "Title": " Шумораи 2 - китобхонаи дўлтхонаҳи акбробод",
+      "FullUrl": "/kalim/divan/masnavi/sh2"
+    },
+    {
+      "Id": 90803,
+      "Title": " Шумораи 3 - таърифи акбрободу боғи ҷаҳони оро",
+      "FullUrl": "/kalim/divan/masnavi/sh3"
+    },
+    {
+      "Id": 90804,
+      "Title": " Шумораи 4 - таърифи ҷанги фили шоҳзодаи авранги зеб",
+      "FullUrl": "/kalim/divan/masnavi/sh4"
+    },
+    {
+      "Id": 90805,
+      "Title": " Шумораи 5 - таърифи қаҳти дкн",
+      "FullUrl": "/kalim/divan/masnavi/sh5"
+    },
+    {
+      "Id": 90806,
+      "Title": " Шумораи 6 - барои нақш кардан бар ҳошияи ҷилди китобӣ ки садафи корӣ шуда бӯда аст",
+      "FullUrl": "/kalim/divan/masnavi/sh6"
+    },
+    {
+      "Id": 90807,
+      "Title": " Шумораи 7 - бҷҳти нақш кардан бар ҳошияи саропардаи шоҳӣ",
+      "FullUrl": "/kalim/divan/masnavi/sh7"
+    },
+    {
+      "Id": 90808,
+      "Title": " Шумораи 8 - барои нақш кардан бар даври сипари подшоҳӣ",
+      "FullUrl": "/kalim/divan/masnavi/sh8"
+    },
+    {
+      "Id": 90809,
+      "Title": " Шумораи 9 - дар шикастани даст худ гуфта",
+      "FullUrl": "/kalim/divan/masnavi/sh9"
+    },
+    {
+      "Id": 90810,
+      "Title": " Шумораи 10 - дар таърифи асбу тавсифи беморӣ ӯ",
+      "FullUrl": "/kalim/divan/masnavi/sh10"
+    },
+    {
+      "Id": 90811,
+      "Title": " Шумораи 11 - китобаи иморати шоҳнўози хон ( аз умарои шоҳи ҷаҳон )",
+      "FullUrl": "/kalim/divan/masnavi/sh11"
+    },
+    {
+      "Id": 90812,
+      "Title": " Шумораи 12 - дар васфи қасри подшоҳӣ",
+      "FullUrl": "/kalim/divan/masnavi/sh12"
+    },
+    {
+      "Id": 90813,
+      "Title": " Шумораи 13 - аизои ?ла",
+      "FullUrl": "/kalim/divan/masnavi/sh13"
+    },
+    {
+      "Id": 90814,
+      "Title": " Шумораи 14 - вела аизо",
+      "FullUrl": "/kalim/divan/masnavi/sh14"
+    },
+    {
+      "Id": 90815,
+      "Title": " Шумораи 15 - вела аизо",
+      "FullUrl": "/kalim/divan/masnavi/sh15"
+    },
+    {
+      "Id": 90816,
+      "Title": " Шумораи 16 - дртъриФи Кашмӣр",
+      "FullUrl": "/kalim/divan/masnavi/sh16"
+    },
+    {
+      "Id": 90817,
+      "Title": " Шумораи 17 - китобаи дўлтхонаҳи сФопўр",
+      "FullUrl": "/kalim/divan/masnavi/sh17"
+    },
+    {
+      "Id": 90818,
+      "Title": " Шумораи 18 - китобаи иморати боғи файзи бахш",
+      "FullUrl": "/kalim/divan/masnavi/sh18"
+    },
+    {
+      "Id": 90819,
+      "Title": " Шумораи 19 - китобаи ҳаммоми подшоҳӣ",
+      "FullUrl": "/kalim/divan/masnavi/sh19"
+    },
+    {
+      "Id": 90820,
+      "Title": " Шумораи 20 - китобаи иморати Лоҳур",
+      "FullUrl": "/kalim/divan/masnavi/sh20"
+    },
+    {
+      "Id": 90821,
+      "Title": " Шумораи 21 - китобаи дўлтхонаҳи подшоҳӣ",
+      "FullUrl": "/kalim/divan/masnavi/sh21"
+    },
+    {
+      "Id": 90822,
+      "Title": " Шумораи 22 - таърифи борандагӣу гулу лои домани кӯҳи Кашмӣр",
+      "FullUrl": "/kalim/divan/masnavi/sh22"
+    },
+    {
+      "Id": 90823,
+      "Title": " Шумораи 23 - достони саркӯбӣу қатли ҷҷҳори снкҳаҳи бндӣлаҳ ба сардории авранги зеби писари шоҳи ҷаҳон ки баъд аз вай бслтнт нишаст",
+      "FullUrl": "/kalim/divan/masnavi/sh23"
+    }
+  ]
+}

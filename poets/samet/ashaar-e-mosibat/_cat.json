@@ -1,0 +1,180 @@
+{
+  "Id": 2104,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Ашъори мусӣбат",
+  "FullUrl": "/samet/ashaar-e-mosibat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76826,
+      "Title": " Шумораи 1 - мусаммат дар ситоиши парвардгор",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh1"
+    },
+    {
+      "Id": 76827,
+      "Title": " Шумораи 2 - мавлуду мнқти фахри олам ( с )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh2"
+    },
+    {
+      "Id": 76828,
+      "Title": " Шумораи 3 - дар мадҳи ҳазрати Амиралмӯъминин ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh3"
+    },
+    {
+      "Id": 76829,
+      "Title": " Шумораи 4 - дар мадҳи ҳазрати Амиралмӯъминин ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh4"
+    },
+    {
+      "Id": 76830,
+      "Title": " Шумораи 5 - дар мадҳи ҳуҷҷати аллоҳ ( аҷи аллоҳи таъолии фараҷа )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh5"
+    },
+    {
+      "Id": 76831,
+      "Title": " Шумораи 6 - дар мадҳи қосими бен алҳсн ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh6"
+    },
+    {
+      "Id": 76832,
+      "Title": " Шумораи 7 - фахр дар мадҳи аҳли байти исмат ( алайҳими ассалом )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh7"
+    },
+    {
+      "Id": 76833,
+      "Title": " Шумораи 8 - дар мадҳи ҳазрати Мӯсои бен ҷаъфар ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh8"
+    },
+    {
+      "Id": 76834,
+      "Title": " Шумораи 9 - дар мадҳи ҳазрати Амиралмӯъминин ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh9"
+    },
+    {
+      "Id": 76835,
+      "Title": " Шумораи 10 - дар тавҳиду мадҳи аъиммаи тоҳирин алайҳими ассалом",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh10"
+    },
+    {
+      "Id": 76836,
+      "Title": " Шумораи 11 - дар мадҳи шаҳоби соқиби алии бен абии толиб ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh11"
+    },
+    {
+      "Id": 76837,
+      "Title": " Шумораи 12 - дар мадҳи ҳазрати Амиралмӯъминин ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh12"
+    },
+    {
+      "Id": 76838,
+      "Title": " Шумораи 13 - дар мадҳи ҳазрати алии бен Мӯсои алрзо ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh13"
+    },
+    {
+      "Id": 76839,
+      "Title": " Шумораи 14 - дар мадҳи моҳ банӣ ҳошими ҳазрати аббос ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh14"
+    },
+    {
+      "Id": 76840,
+      "Title": " Шумораи 15 - дар мадҳи фарзанди эмоми ҳасани Муҷтабо ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh15"
+    },
+    {
+      "Id": 76841,
+      "Title": " Шумораи 16 - дар мадҳи шаҳоби соқиби алии бен абитолб ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh16"
+    },
+    {
+      "Id": 76842,
+      "Title": " Шумораи 17 - дар нимаи шаъбону мадҳи ҳазрати ҳуҷҷат ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh17"
+    },
+    {
+      "Id": 76843,
+      "Title": " Шумораи 18 - дар мадҳи сомини алоъма алайҳими ассалом",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh18"
+    },
+    {
+      "Id": 76844,
+      "Title": " Шумораи 19 - дар мадҳи ҳазрати эмоми ҳасани аскарӣ ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh19"
+    },
+    {
+      "Id": 76845,
+      "Title": " Шумораи 20 - дар истиғоса ба ҳазрати эмоми замони арвоҳи Алъоламин ?лаи алФдоء",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh20"
+    },
+    {
+      "Id": 76846,
+      "Title": " Шумораи 21 - тавваҷуҳи эмом ( ъ ) ба сӯии Карбало",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh21"
+    },
+    {
+      "Id": 76847,
+      "Title": " Шумораи 22 - мўлўдиаҳи хотами алонбёء ( с )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh22"
+    },
+    {
+      "Id": 76848,
+      "Title": " Шумораи 23 - мусӣбати ҳазрати Амиралмӯъминин ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh23"
+    },
+    {
+      "Id": 76849,
+      "Title": " Шумораи 24 - вақойиъи ҷаноби ҳури бен язиди риёҳӣ",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh24"
+    },
+    {
+      "Id": 76850,
+      "Title": " Шумораи 25 - воқеаи ёздаҳуми ъошўроء",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh25"
+    },
+    {
+      "Id": 76851,
+      "Title": " Шумораи 26 - воқеаи замини Карбало",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh26"
+    },
+    {
+      "Id": 76852,
+      "Title": " Шумораи 27 - ҳамчунин мусӣбат",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh27"
+    },
+    {
+      "Id": 76853,
+      "Title": " Шумораи 28 - баёни воқеаи дайри роҳиб",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh28"
+    },
+    {
+      "Id": 76854,
+      "Title": " Шумораи 29 - шаҳодати насронӣ дар рӯзи ошуро",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh29"
+    },
+    {
+      "Id": 76855,
+      "Title": " Шумораи 30 - дар мусӣбати ғариби алғрбо ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh30"
+    },
+    {
+      "Id": 76856,
+      "Title": " Шумораи 31 - мадҳу мусӣбати руқияи хотун ( ъ )",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh31"
+    },
+    {
+      "Id": 76857,
+      "Title": " Шумораи 32 - хутбаи ҳазрати Сайиди саҷҷод ( ъ ) дар шоми хароб",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh32"
+    },
+    {
+      "Id": 76858,
+      "Title": " Шумораи 33 - мусаммати ғро дар шарҳи ҳадиси ксоء",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh33"
+    },
+    {
+      "Id": 76859,
+      "Title": " Шумораи 34 - дар мадҳи сидиқаи тоҳираи саломи аллоҳи алайҳо",
+      "FullUrl": "/samet/ashaar-e-mosibat/sh34"
+    }
+  ]
+}

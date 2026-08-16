@@ -1,0 +1,705 @@
+{
+  "Id": 2722,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/adib/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 117881,
+      "Title": " Шумораи 1 - ҳангоми ҷанги умумӣ дар иттиҳод ислом фармоед",
+      "FullUrl": "/adib/divan/ghazal/sh1"
+    },
+    {
+      "Id": 117882,
+      "Title": " Шумораи 2",
+      "FullUrl": "/adib/divan/ghazal/sh2"
+    },
+    {
+      "Id": 117883,
+      "Title": " Шумораи 3 - ғазал дар ҷавоби тақризи ҳаҷа алислом фармоед",
+      "FullUrl": "/adib/divan/ghazal/sh3"
+    },
+    {
+      "Id": 117884,
+      "Title": " Шумораи 4",
+      "FullUrl": "/adib/divan/ghazal/sh4"
+    },
+    {
+      "Id": 117885,
+      "Title": " Шумораи 5",
+      "FullUrl": "/adib/divan/ghazal/sh5"
+    },
+    {
+      "Id": 117886,
+      "Title": " Шумораи 6",
+      "FullUrl": "/adib/divan/ghazal/sh6"
+    },
+    {
+      "Id": 117887,
+      "Title": " Шумораи 7 - дар накӯҳиши амҷдолслтони номӣ ки дар адлия муовинат дошта фармоед",
+      "FullUrl": "/adib/divan/ghazal/sh7"
+    },
+    {
+      "Id": 117888,
+      "Title": " Шумораи 8 - пас аз фатҳи Теҳрону халъи Муҳамади алии мирзои хитоб",
+      "FullUrl": "/adib/divan/ghazal/sh8"
+    },
+    {
+      "Id": 117889,
+      "Title": " Шумораи 9 - бҳоҷии ҳусайни оқои малик бар сиблати таййибат нигошта аст",
+      "FullUrl": "/adib/divan/ghazal/sh9"
+    },
+    {
+      "Id": 117890,
+      "Title": " Шумораи 10",
+      "FullUrl": "/adib/divan/ghazal/sh10"
+    },
+    {
+      "Id": 117891,
+      "Title": " Шумораи 11",
+      "FullUrl": "/adib/divan/ghazal/sh11"
+    },
+    {
+      "Id": 117892,
+      "Title": " Шумораи 12",
+      "FullUrl": "/adib/divan/ghazal/sh12"
+    },
+    {
+      "Id": 117893,
+      "Title": " Шумораи 13",
+      "FullUrl": "/adib/divan/ghazal/sh13"
+    },
+    {
+      "Id": 117894,
+      "Title": " Шумораи 14",
+      "FullUrl": "/adib/divan/ghazal/sh14"
+    },
+    {
+      "Id": 117895,
+      "Title": " Шумораи 15",
+      "FullUrl": "/adib/divan/ghazal/sh15"
+    },
+    {
+      "Id": 117896,
+      "Title": " Шумораи 16",
+      "FullUrl": "/adib/divan/ghazal/sh16"
+    },
+    {
+      "Id": 117897,
+      "Title": " Шумораи 17 - хитоб ба анбози хеши хонуми ақдас",
+      "FullUrl": "/adib/divan/ghazal/sh17"
+    },
+    {
+      "Id": 117898,
+      "Title": " Шумораи 18 - модаи таърихи ҳоҷии оқои Муҳсини ироқӣ",
+      "FullUrl": "/adib/divan/ghazal/sh18"
+    },
+    {
+      "Id": 117899,
+      "Title": " Шумораи 19",
+      "FullUrl": "/adib/divan/ghazal/sh19"
+    },
+    {
+      "Id": 117900,
+      "Title": " Шумораи 20 - дар ситоиши дониши бпорсии сира",
+      "FullUrl": "/adib/divan/ghazal/sh20"
+    },
+    {
+      "Id": 117901,
+      "Title": " Шумораи 21 - махтуми баноми шоҳи вилоят",
+      "FullUrl": "/adib/divan/ghazal/sh21"
+    },
+    {
+      "Id": 117902,
+      "Title": " Шумораи 22 - дар васфи қаноти айни алшрФ ки ниролдўлаҳ дар саҳни мутаҳҳари ҷории сохта",
+      "FullUrl": "/adib/divan/ghazal/sh22"
+    },
+    {
+      "Id": 117903,
+      "Title": " Шумораи 23",
+      "FullUrl": "/adib/divan/ghazal/sh23"
+    },
+    {
+      "Id": 117904,
+      "Title": " Шумораи 24 - чанд қитъае ки марҳӯми адиби алмамолик дарбора чину мнчўрӣу рӯсу ҷопон дар маҷаллаи адаби соли сеюм ۱۳۲۲аҳ . қ ва 25 аврели 1904 дарҷ карда аст",
+      "FullUrl": "/adib/divan/ghazal/sh24"
+    },
+    {
+      "Id": 117905,
+      "Title": " Шумораи 25 - аизо аз забони чин",
+      "FullUrl": "/adib/divan/ghazal/sh25"
+    },
+    {
+      "Id": 117906,
+      "Title": " Шумораи 26 - мнчўрӣ ме гуяд",
+      "FullUrl": "/adib/divan/ghazal/sh26"
+    },
+    {
+      "Id": 117907,
+      "Title": " Шумораи 27 - чин",
+      "FullUrl": "/adib/divan/ghazal/sh27"
+    },
+    {
+      "Id": 117908,
+      "Title": " Шумораи 28 - чинён",
+      "FullUrl": "/adib/divan/ghazal/sh28"
+    },
+    {
+      "Id": 117909,
+      "Title": " Шумораи 29",
+      "FullUrl": "/adib/divan/ghazal/sh29"
+    },
+    {
+      "Id": 117910,
+      "Title": " Шумораи 30",
+      "FullUrl": "/adib/divan/ghazal/sh30"
+    },
+    {
+      "Id": 117911,
+      "Title": " Шумораи 31 - мутояба",
+      "FullUrl": "/adib/divan/ghazal/sh31"
+    },
+    {
+      "Id": 117912,
+      "Title": " Шумораи 32 - андарз бар сиблати ғазал",
+      "FullUrl": "/adib/divan/ghazal/sh32"
+    },
+    {
+      "Id": 117913,
+      "Title": " Шумораи 33",
+      "FullUrl": "/adib/divan/ghazal/sh33"
+    },
+    {
+      "Id": 117914,
+      "Title": " Шумораи 34",
+      "FullUrl": "/adib/divan/ghazal/sh34"
+    },
+    {
+      "Id": 117915,
+      "Title": " Шумораи 35",
+      "FullUrl": "/adib/divan/ghazal/sh35"
+    },
+    {
+      "Id": 117916,
+      "Title": " Шумораи 36",
+      "FullUrl": "/adib/divan/ghazal/sh36"
+    },
+    {
+      "Id": 117917,
+      "Title": " Шумораи 37",
+      "FullUrl": "/adib/divan/ghazal/sh37"
+    },
+    {
+      "Id": 117918,
+      "Title": " Шумораи 38 - дар накӯҳиши ришва",
+      "FullUrl": "/adib/divan/ghazal/sh38"
+    },
+    {
+      "Id": 117919,
+      "Title": " Шумораи 39",
+      "FullUrl": "/adib/divan/ghazal/sh39"
+    },
+    {
+      "Id": 117920,
+      "Title": " Шумораи 40",
+      "FullUrl": "/adib/divan/ghazal/sh40"
+    },
+    {
+      "Id": 117921,
+      "Title": " Шумораи 41",
+      "FullUrl": "/adib/divan/ghazal/sh41"
+    },
+    {
+      "Id": 117922,
+      "Title": " Шумораи 42",
+      "FullUrl": "/adib/divan/ghazal/sh42"
+    },
+    {
+      "Id": 117923,
+      "Title": " Шумораи 43 - мўшҳи баноми бдролдўлаҳи султони бегам",
+      "FullUrl": "/adib/divan/ghazal/sh43"
+    },
+    {
+      "Id": 117924,
+      "Title": " Шумораи 44",
+      "FullUrl": "/adib/divan/ghazal/sh44"
+    },
+    {
+      "Id": 117925,
+      "Title": " Шумораи 45",
+      "FullUrl": "/adib/divan/ghazal/sh45"
+    },
+    {
+      "Id": 117926,
+      "Title": " Шумораи 46",
+      "FullUrl": "/adib/divan/ghazal/sh46"
+    },
+    {
+      "Id": 117927,
+      "Title": " Шумораи 47",
+      "FullUrl": "/adib/divan/ghazal/sh47"
+    },
+    {
+      "Id": 117928,
+      "Title": " Шумораи 48 - тазмини ғазали хоҷаи Широз",
+      "FullUrl": "/adib/divan/ghazal/sh48"
+    },
+    {
+      "Id": 117929,
+      "Title": " Шумораи 49",
+      "FullUrl": "/adib/divan/ghazal/sh49"
+    },
+    {
+      "Id": 117930,
+      "Title": " Шумораи 50",
+      "FullUrl": "/adib/divan/ghazal/sh50"
+    },
+    {
+      "Id": 117931,
+      "Title": " Шумораи 51",
+      "FullUrl": "/adib/divan/ghazal/sh51"
+    },
+    {
+      "Id": 117932,
+      "Title": " Шумораи 52",
+      "FullUrl": "/adib/divan/ghazal/sh52"
+    },
+    {
+      "Id": 117933,
+      "Title": " Шумораи 53",
+      "FullUrl": "/adib/divan/ghazal/sh53"
+    },
+    {
+      "Id": 117934,
+      "Title": " Шумораи 54 - тарҷума аз арабӣ",
+      "FullUrl": "/adib/divan/ghazal/sh54"
+    },
+    {
+      "Id": 117935,
+      "Title": " Шумораи 55",
+      "FullUrl": "/adib/divan/ghazal/sh55"
+    },
+    {
+      "Id": 117936,
+      "Title": " Шумораи 56 - бўзири авқофи вақт нигошта аст",
+      "FullUrl": "/adib/divan/ghazal/sh56"
+    },
+    {
+      "Id": 117937,
+      "Title": " Шумораи 57",
+      "FullUrl": "/adib/divan/ghazal/sh57"
+    },
+    {
+      "Id": 117938,
+      "Title": " Шумораи 58 - истилоҳоти аккосӣ",
+      "FullUrl": "/adib/divan/ghazal/sh58"
+    },
+    {
+      "Id": 117939,
+      "Title": " Шумораи 59",
+      "FullUrl": "/adib/divan/ghazal/sh59"
+    },
+    {
+      "Id": 117940,
+      "Title": " Шумораи 60",
+      "FullUrl": "/adib/divan/ghazal/sh60"
+    },
+    {
+      "Id": 117941,
+      "Title": " Шумораи 61",
+      "FullUrl": "/adib/divan/ghazal/sh61"
+    },
+    {
+      "Id": 117942,
+      "Title": " Шумораи 62",
+      "FullUrl": "/adib/divan/ghazal/sh62"
+    },
+    {
+      "Id": 117943,
+      "Title": " Шумораи 63 - дар васфи пранси арФъи аддавла",
+      "FullUrl": "/adib/divan/ghazal/sh63"
+    },
+    {
+      "Id": 117944,
+      "Title": " Шумораи 64",
+      "FullUrl": "/adib/divan/ghazal/sh64"
+    },
+    {
+      "Id": 117945,
+      "Title": " Шумораи 65 - хитоб ба маъшӯқ",
+      "FullUrl": "/adib/divan/ghazal/sh65"
+    },
+    {
+      "Id": 117946,
+      "Title": " Шумораи 66 - ҷавоб аз забони маъшӯқ",
+      "FullUrl": "/adib/divan/ghazal/sh66"
+    },
+    {
+      "Id": 117947,
+      "Title": " Шумораи 67 - ғазали нотамом",
+      "FullUrl": "/adib/divan/ghazal/sh67"
+    },
+    {
+      "Id": 117948,
+      "Title": " Шумораи 68",
+      "FullUrl": "/adib/divan/ghazal/sh68"
+    },
+    {
+      "Id": 117949,
+      "Title": " Шумораи 69",
+      "FullUrl": "/adib/divan/ghazal/sh69"
+    },
+    {
+      "Id": 117950,
+      "Title": " Шумораи 70 - марсия",
+      "FullUrl": "/adib/divan/ghazal/sh70"
+    },
+    {
+      "Id": 117951,
+      "Title": " Шумораи 71 - накӯҳиши адлияи асри қоҷор",
+      "FullUrl": "/adib/divan/ghazal/sh71"
+    },
+    {
+      "Id": 117952,
+      "Title": " Шумораи 72",
+      "FullUrl": "/adib/divan/ghazal/sh72"
+    },
+    {
+      "Id": 117953,
+      "Title": " Шумораи 73 - бмрҳўми малики алтҷори теҳронӣ ки дар завқу адаб маърӯфаст нигошта",
+      "FullUrl": "/adib/divan/ghazal/sh73"
+    },
+    {
+      "Id": 117954,
+      "Title": " Шумораи 74 - ҳоҷии малики алтҷор дар ҷавоби навишта ва дар девони адиб забт аст",
+      "FullUrl": "/adib/divan/ghazal/sh74"
+    },
+    {
+      "Id": 117955,
+      "Title": " Шумораи 75 - накӯҳиши алқоб бе маврид",
+      "FullUrl": "/adib/divan/ghazal/sh75"
+    },
+    {
+      "Id": 117956,
+      "Title": " Шумораи 76",
+      "FullUrl": "/adib/divan/ghazal/sh76"
+    },
+    {
+      "Id": 117957,
+      "Title": " Шумораи 77",
+      "FullUrl": "/adib/divan/ghazal/sh77"
+    },
+    {
+      "Id": 117958,
+      "Title": " Шумораи 78 - ҳакими донои мирзои Абулҳасан ҷоўаҳ фармоед :",
+      "FullUrl": "/adib/divan/ghazal/sh78"
+    },
+    {
+      "Id": 117959,
+      "Title": " Шумораи 79",
+      "FullUrl": "/adib/divan/ghazal/sh79"
+    },
+    {
+      "Id": 117960,
+      "Title": " Шумораи 80 - иди қурбон",
+      "FullUrl": "/adib/divan/ghazal/sh80"
+    },
+    {
+      "Id": 117961,
+      "Title": " Шумораи 81 - ҳамоса",
+      "FullUrl": "/adib/divan/ghazal/sh81"
+    },
+    {
+      "Id": 117962,
+      "Title": " Шумораи 82",
+      "FullUrl": "/adib/divan/ghazal/sh82"
+    },
+    {
+      "Id": 117963,
+      "Title": " Шумораи 83 - модаи таърих",
+      "FullUrl": "/adib/divan/ghazal/sh83"
+    },
+    {
+      "Id": 117964,
+      "Title": " Шумораи 84",
+      "FullUrl": "/adib/divan/ghazal/sh84"
+    },
+    {
+      "Id": 117965,
+      "Title": " Шумораи 85",
+      "FullUrl": "/adib/divan/ghazal/sh85"
+    },
+    {
+      "Id": 117966,
+      "Title": " Шумораи 86",
+      "FullUrl": "/adib/divan/ghazal/sh86"
+    },
+    {
+      "Id": 117967,
+      "Title": " Шумораи 87",
+      "FullUrl": "/adib/divan/ghazal/sh87"
+    },
+    {
+      "Id": 117968,
+      "Title": " Шумораи 88",
+      "FullUrl": "/adib/divan/ghazal/sh88"
+    },
+    {
+      "Id": 117969,
+      "Title": " Шумораи 89 - дар таии тақризи муфассал бар китоби ҳолати нигоштаи мирзои Муҳамади ҳусайни малики алкитоб Фароҳонӣ фармоед",
+      "FullUrl": "/adib/divan/ghazal/sh89"
+    },
+    {
+      "Id": 117970,
+      "Title": " Шумораи 90",
+      "FullUrl": "/adib/divan/ghazal/sh90"
+    },
+    {
+      "Id": 117971,
+      "Title": " Шумораи 91 - дар ҷашни соли дувуми маҷлиси шӯрои миллии 1325",
+      "FullUrl": "/adib/divan/ghazal/sh91"
+    },
+    {
+      "Id": 117972,
+      "Title": " Шумораи 92",
+      "FullUrl": "/adib/divan/ghazal/sh92"
+    },
+    {
+      "Id": 117973,
+      "Title": " Шумораи 93",
+      "FullUrl": "/adib/divan/ghazal/sh93"
+    },
+    {
+      "Id": 117974,
+      "Title": " Шумораи 94",
+      "FullUrl": "/adib/divan/ghazal/sh94"
+    },
+    {
+      "Id": 117975,
+      "Title": " Шумораи 95 - модаи таърих",
+      "FullUrl": "/adib/divan/ghazal/sh95"
+    },
+    {
+      "Id": 117976,
+      "Title": " Шумораи 96",
+      "FullUrl": "/adib/divan/ghazal/sh96"
+    },
+    {
+      "Id": 117977,
+      "Title": " Шумораи 97",
+      "FullUrl": "/adib/divan/ghazal/sh97"
+    },
+    {
+      "Id": 117978,
+      "Title": " Шумораи 98",
+      "FullUrl": "/adib/divan/ghazal/sh98"
+    },
+    {
+      "Id": 117979,
+      "Title": " Шумораи 99",
+      "FullUrl": "/adib/divan/ghazal/sh99"
+    },
+    {
+      "Id": 117980,
+      "Title": " Шумораи 100",
+      "FullUrl": "/adib/divan/ghazal/sh100"
+    },
+    {
+      "Id": 117981,
+      "Title": " Шумораи 101",
+      "FullUrl": "/adib/divan/ghazal/sh101"
+    },
+    {
+      "Id": 117982,
+      "Title": " Шумораи 102",
+      "FullUrl": "/adib/divan/ghazal/sh102"
+    },
+    {
+      "Id": 117983,
+      "Title": " Шумораи 103 - модаи таърихи китоби гавҳари ховарии таълӣфи пранси арФъи аддавла",
+      "FullUrl": "/adib/divan/ghazal/sh103"
+    },
+    {
+      "Id": 117984,
+      "Title": " Шумораи 104 - мутояба",
+      "FullUrl": "/adib/divan/ghazal/sh104"
+    },
+    {
+      "Id": 117985,
+      "Title": " Шумораи 105 - таърихи вафоти мирзои ҳсинълихони фарзанди низоми ассалтана",
+      "FullUrl": "/adib/divan/ghazal/sh105"
+    },
+    {
+      "Id": 117986,
+      "Title": " Шумораи 106 - хитоби бмирзои ҳайдари алии камолии исфаҳонӣ",
+      "FullUrl": "/adib/divan/ghazal/sh106"
+    },
+    {
+      "Id": 117987,
+      "Title": " Шумораи 107",
+      "FullUrl": "/adib/divan/ghazal/sh107"
+    },
+    {
+      "Id": 117988,
+      "Title": " Шумораи 108",
+      "FullUrl": "/adib/divan/ghazal/sh108"
+    },
+    {
+      "Id": 117989,
+      "Title": " Шумораи 109 - дар накӯҳиши тақвимнигорон тоза",
+      "FullUrl": "/adib/divan/ghazal/sh109"
+    },
+    {
+      "Id": 117990,
+      "Title": " Шумораи 110",
+      "FullUrl": "/adib/divan/ghazal/sh110"
+    },
+    {
+      "Id": 117991,
+      "Title": " Шумораи 111",
+      "FullUrl": "/adib/divan/ghazal/sh111"
+    },
+    {
+      "Id": 117992,
+      "Title": " Шумораи 112",
+      "FullUrl": "/adib/divan/ghazal/sh112"
+    },
+    {
+      "Id": 117993,
+      "Title": " Шумораи 113 - дар ситоиши пранси арФъи аддавла",
+      "FullUrl": "/adib/divan/ghazal/sh113"
+    },
+    {
+      "Id": 117994,
+      "Title": " Шумораи 114",
+      "FullUrl": "/adib/divan/ghazal/sh114"
+    },
+    {
+      "Id": 117995,
+      "Title": " Шумораи 115",
+      "FullUrl": "/adib/divan/ghazal/sh115"
+    },
+    {
+      "Id": 117996,
+      "Title": " Шумораи 116 - таърихи риҳлати амири Сайиди Абдуллоҳи хони атобакии шоири маърӯф",
+      "FullUrl": "/adib/divan/ghazal/sh116"
+    },
+    {
+      "Id": 117997,
+      "Title": " Шумораи 117",
+      "FullUrl": "/adib/divan/ghazal/sh117"
+    },
+    {
+      "Id": 117998,
+      "Title": " Шумораи 118 - накӯҳиши шӯрои олии адлияи вақт",
+      "FullUrl": "/adib/divan/ghazal/sh118"
+    },
+    {
+      "Id": 117999,
+      "Title": " Шумораи 119",
+      "FullUrl": "/adib/divan/ghazal/sh119"
+    },
+    {
+      "Id": 118000,
+      "Title": " Шумораи 120",
+      "FullUrl": "/adib/divan/ghazal/sh120"
+    },
+    {
+      "Id": 118001,
+      "Title": " Шумораи 121",
+      "FullUrl": "/adib/divan/ghazal/sh121"
+    },
+    {
+      "Id": 118002,
+      "Title": " Шумораи 122",
+      "FullUrl": "/adib/divan/ghazal/sh122"
+    },
+    {
+      "Id": 118003,
+      "Title": " Шумораи 123 - муколамаи тахту тоҷи бмносбти вақъаи ҳафтуми муҳаррами 1333",
+      "FullUrl": "/adib/divan/ghazal/sh123"
+    },
+    {
+      "Id": 118004,
+      "Title": " Шумораи 124",
+      "FullUrl": "/adib/divan/ghazal/sh124"
+    },
+    {
+      "Id": 118005,
+      "Title": " Шумораи 125",
+      "FullUrl": "/adib/divan/ghazal/sh125"
+    },
+    {
+      "Id": 118006,
+      "Title": " Шумораи 126 - таърихи риҳлати шамси алмъолӣ",
+      "FullUrl": "/adib/divan/ghazal/sh126"
+    },
+    {
+      "Id": 118007,
+      "Title": " Шумораи 127",
+      "FullUrl": "/adib/divan/ghazal/sh127"
+    },
+    {
+      "Id": 118008,
+      "Title": " Шумораи 128 - таъриху марсияи шайхи назари алӣ",
+      "FullUrl": "/adib/divan/ghazal/sh128"
+    },
+    {
+      "Id": 118009,
+      "Title": " Шумораи 129",
+      "FullUrl": "/adib/divan/ghazal/sh129"
+    },
+    {
+      "Id": 118010,
+      "Title": " Шумораи 130 - модаи таърихи таҷдиди яке аз банноҳои шаҳри Қум",
+      "FullUrl": "/adib/divan/ghazal/sh130"
+    },
+    {
+      "Id": 118011,
+      "Title": " Шумораи 131 - модаи таърихи дигар",
+      "FullUrl": "/adib/divan/ghazal/sh131"
+    },
+    {
+      "Id": 118012,
+      "Title": " Шумораи 132",
+      "FullUrl": "/adib/divan/ghazal/sh132"
+    },
+    {
+      "Id": 118013,
+      "Title": " Шумораи 133",
+      "FullUrl": "/adib/divan/ghazal/sh133"
+    },
+    {
+      "Id": 118014,
+      "Title": " Шумораи 134 - таъриху марсияи шайхи назари алӣ",
+      "FullUrl": "/adib/divan/ghazal/sh134"
+    },
+    {
+      "Id": 118015,
+      "Title": " Шумораи 135",
+      "FullUrl": "/adib/divan/ghazal/sh135"
+    },
+    {
+      "Id": 118016,
+      "Title": " Шумораи 136 - сими шаъбони 1317 дар табриз манзум дошта аст",
+      "FullUrl": "/adib/divan/ghazal/sh136"
+    },
+    {
+      "Id": 118017,
+      "Title": " Шумораи 137",
+      "FullUrl": "/adib/divan/ghazal/sh137"
+    },
+    {
+      "Id": 118018,
+      "Title": " Шумораи 138",
+      "FullUrl": "/adib/divan/ghazal/sh138"
+    },
+    {
+      "Id": 118019,
+      "Title": " Шумораи 139 - хитоб ба шайхи нзрълӣ",
+      "FullUrl": "/adib/divan/ghazal/sh139"
+    }
+  ]
+}

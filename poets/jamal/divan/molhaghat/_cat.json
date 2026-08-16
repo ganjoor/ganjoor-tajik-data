@@ -1,0 +1,25 @@
+{
+  "Id": 2442,
+  "PoetId": 107,
+  "ParentId": 2436,
+  "TajikTitle": " мулҳақот",
+  "FullUrl": "/jamal/divan/molhaghat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 95124,
+      "Title": " Шумораи 1 - қитъа",
+      "FullUrl": "/jamal/divan/molhaghat/sh1"
+    },
+    {
+      "Id": 95125,
+      "Title": " Шумораи 2",
+      "FullUrl": "/jamal/divan/molhaghat/sh2"
+    },
+    {
+      "Id": 140641,
+      "Title": " Шумораи 3 - абётӣ чанд аз қасида ки тамом он ёфт нашуд",
+      "FullUrl": "/jamal/divan/molhaghat/sh3"
+    }
+  ]
+}

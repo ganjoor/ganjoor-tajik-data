@@ -1,0 +1,30 @@
+{
+  "Id": 2606,
+  "PoetId": 129,
+  "ParentId": 2604,
+  "TajikTitle": " Муламмаъоти туркӣ",
+  "FullUrl": "/ghasem/divan/molamma/torki",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 108856,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghasem/divan/molamma/torki/sh1"
+    },
+    {
+      "Id": 108857,
+      "Title": " Шумораи 2 : биё , эй соқии ҷонҳо , биор он бода дар гулшан",
+      "FullUrl": "/ghasem/divan/molamma/torki/sh2"
+    },
+    {
+      "Id": 108858,
+      "Title": " Шумораи 3 : сабоҳин мубораки алсн , чалабии қлоки алсн",
+      "FullUrl": "/ghasem/divan/molamma/torki/sh3"
+    },
+    {
+      "Id": 108859,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghasem/divan/molamma/torki/sh4"
+    }
+  ]
+}

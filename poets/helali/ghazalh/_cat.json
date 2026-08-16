@@ -1,0 +1,2125 @@
+{
+  "Id": 1711,
+  "PoetId": 50,
+  "ParentId": 1710,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/helali/ghazalh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 68357,
+      "Title": " Шумораи 1",
+      "FullUrl": "/helali/ghazalh/sh1"
+    },
+    {
+      "Id": 68358,
+      "Title": " Шумораи 2",
+      "FullUrl": "/helali/ghazalh/sh2"
+    },
+    {
+      "Id": 68359,
+      "Title": " Шумораи 3",
+      "FullUrl": "/helali/ghazalh/sh3"
+    },
+    {
+      "Id": 68360,
+      "Title": " Шумораи 4",
+      "FullUrl": "/helali/ghazalh/sh4"
+    },
+    {
+      "Id": 68361,
+      "Title": " Шумораи 5",
+      "FullUrl": "/helali/ghazalh/sh5"
+    },
+    {
+      "Id": 68362,
+      "Title": " Шумораи 6",
+      "FullUrl": "/helali/ghazalh/sh6"
+    },
+    {
+      "Id": 68363,
+      "Title": " Шумораи 7",
+      "FullUrl": "/helali/ghazalh/sh7"
+    },
+    {
+      "Id": 68364,
+      "Title": " Шумораи 8",
+      "FullUrl": "/helali/ghazalh/sh8"
+    },
+    {
+      "Id": 68365,
+      "Title": " Шумораи 9",
+      "FullUrl": "/helali/ghazalh/sh9"
+    },
+    {
+      "Id": 68366,
+      "Title": " Шумораи 10",
+      "FullUrl": "/helali/ghazalh/sh10"
+    },
+    {
+      "Id": 68367,
+      "Title": " Шумораи 11",
+      "FullUrl": "/helali/ghazalh/sh11"
+    },
+    {
+      "Id": 68368,
+      "Title": " Шумораи 12",
+      "FullUrl": "/helali/ghazalh/sh12"
+    },
+    {
+      "Id": 68369,
+      "Title": " Шумораи 13",
+      "FullUrl": "/helali/ghazalh/sh13"
+    },
+    {
+      "Id": 68370,
+      "Title": " Шумораи 14",
+      "FullUrl": "/helali/ghazalh/sh14"
+    },
+    {
+      "Id": 68371,
+      "Title": " Шумораи 15",
+      "FullUrl": "/helali/ghazalh/sh15"
+    },
+    {
+      "Id": 68372,
+      "Title": " Шумораи 16",
+      "FullUrl": "/helali/ghazalh/sh16"
+    },
+    {
+      "Id": 68373,
+      "Title": " Шумораи 17",
+      "FullUrl": "/helali/ghazalh/sh17"
+    },
+    {
+      "Id": 68374,
+      "Title": " Шумораи 18",
+      "FullUrl": "/helali/ghazalh/sh18"
+    },
+    {
+      "Id": 68375,
+      "Title": " Шумораи 19",
+      "FullUrl": "/helali/ghazalh/sh19"
+    },
+    {
+      "Id": 68376,
+      "Title": " Шумораи 20",
+      "FullUrl": "/helali/ghazalh/sh20"
+    },
+    {
+      "Id": 68377,
+      "Title": " Шумораи 21",
+      "FullUrl": "/helali/ghazalh/sh21"
+    },
+    {
+      "Id": 68378,
+      "Title": " Шумораи 22",
+      "FullUrl": "/helali/ghazalh/sh22"
+    },
+    {
+      "Id": 68379,
+      "Title": " Шумораи 23",
+      "FullUrl": "/helali/ghazalh/sh23"
+    },
+    {
+      "Id": 68380,
+      "Title": " Шумораи 24",
+      "FullUrl": "/helali/ghazalh/sh24"
+    },
+    {
+      "Id": 68381,
+      "Title": " Шумораи 25",
+      "FullUrl": "/helali/ghazalh/sh25"
+    },
+    {
+      "Id": 68382,
+      "Title": " Шумораи 26",
+      "FullUrl": "/helali/ghazalh/sh26"
+    },
+    {
+      "Id": 68383,
+      "Title": " Шумораи 27",
+      "FullUrl": "/helali/ghazalh/sh27"
+    },
+    {
+      "Id": 68384,
+      "Title": " Шумораи 28",
+      "FullUrl": "/helali/ghazalh/sh28"
+    },
+    {
+      "Id": 68385,
+      "Title": " Шумораи 29",
+      "FullUrl": "/helali/ghazalh/sh29"
+    },
+    {
+      "Id": 68386,
+      "Title": " Шумораи 30",
+      "FullUrl": "/helali/ghazalh/sh30"
+    },
+    {
+      "Id": 68387,
+      "Title": " Шумораи 31",
+      "FullUrl": "/helali/ghazalh/sh31"
+    },
+    {
+      "Id": 68388,
+      "Title": " Шумораи 32",
+      "FullUrl": "/helali/ghazalh/sh32"
+    },
+    {
+      "Id": 68389,
+      "Title": " Шумораи 33",
+      "FullUrl": "/helali/ghazalh/sh33"
+    },
+    {
+      "Id": 68390,
+      "Title": " Шумораи 34",
+      "FullUrl": "/helali/ghazalh/sh34"
+    },
+    {
+      "Id": 68391,
+      "Title": " Шумораи 35",
+      "FullUrl": "/helali/ghazalh/sh35"
+    },
+    {
+      "Id": 68392,
+      "Title": " Шумораи 36",
+      "FullUrl": "/helali/ghazalh/sh36"
+    },
+    {
+      "Id": 68393,
+      "Title": " Шумораи 37",
+      "FullUrl": "/helali/ghazalh/sh37"
+    },
+    {
+      "Id": 68394,
+      "Title": " Шумораи 38",
+      "FullUrl": "/helali/ghazalh/sh38"
+    },
+    {
+      "Id": 68395,
+      "Title": " Шумораи 39",
+      "FullUrl": "/helali/ghazalh/sh39"
+    },
+    {
+      "Id": 68396,
+      "Title": " Шумораи 40",
+      "FullUrl": "/helali/ghazalh/sh40"
+    },
+    {
+      "Id": 68397,
+      "Title": " Шумораи 41",
+      "FullUrl": "/helali/ghazalh/sh41"
+    },
+    {
+      "Id": 68398,
+      "Title": " Шумораи 42",
+      "FullUrl": "/helali/ghazalh/sh42"
+    },
+    {
+      "Id": 68399,
+      "Title": " Шумораи 43",
+      "FullUrl": "/helali/ghazalh/sh43"
+    },
+    {
+      "Id": 68400,
+      "Title": " Шумораи 44",
+      "FullUrl": "/helali/ghazalh/sh44"
+    },
+    {
+      "Id": 68401,
+      "Title": " Шумораи 45",
+      "FullUrl": "/helali/ghazalh/sh45"
+    },
+    {
+      "Id": 68402,
+      "Title": " Шумораи 46",
+      "FullUrl": "/helali/ghazalh/sh46"
+    },
+    {
+      "Id": 68403,
+      "Title": " Шумораи 47",
+      "FullUrl": "/helali/ghazalh/sh47"
+    },
+    {
+      "Id": 68404,
+      "Title": " Шумораи 48",
+      "FullUrl": "/helali/ghazalh/sh48"
+    },
+    {
+      "Id": 68405,
+      "Title": " Шумораи 49",
+      "FullUrl": "/helali/ghazalh/sh49"
+    },
+    {
+      "Id": 68406,
+      "Title": " Шумораи 50",
+      "FullUrl": "/helali/ghazalh/sh50"
+    },
+    {
+      "Id": 68407,
+      "Title": " Шумораи 51",
+      "FullUrl": "/helali/ghazalh/sh51"
+    },
+    {
+      "Id": 68408,
+      "Title": " Шумораи 52",
+      "FullUrl": "/helali/ghazalh/sh52"
+    },
+    {
+      "Id": 68409,
+      "Title": " Шумораи 53",
+      "FullUrl": "/helali/ghazalh/sh53"
+    },
+    {
+      "Id": 68410,
+      "Title": " Шумораи 54",
+      "FullUrl": "/helali/ghazalh/sh54"
+    },
+    {
+      "Id": 68411,
+      "Title": " Шумораи 55",
+      "FullUrl": "/helali/ghazalh/sh55"
+    },
+    {
+      "Id": 68412,
+      "Title": " Шумораи 56",
+      "FullUrl": "/helali/ghazalh/sh56"
+    },
+    {
+      "Id": 68413,
+      "Title": " Шумораи 57",
+      "FullUrl": "/helali/ghazalh/sh57"
+    },
+    {
+      "Id": 68414,
+      "Title": " Шумораи 58",
+      "FullUrl": "/helali/ghazalh/sh58"
+    },
+    {
+      "Id": 68415,
+      "Title": " Шумораи 59",
+      "FullUrl": "/helali/ghazalh/sh59"
+    },
+    {
+      "Id": 68416,
+      "Title": " Шумораи 60",
+      "FullUrl": "/helali/ghazalh/sh60"
+    },
+    {
+      "Id": 68417,
+      "Title": " Шумораи 61",
+      "FullUrl": "/helali/ghazalh/sh61"
+    },
+    {
+      "Id": 68418,
+      "Title": " Шумораи 62",
+      "FullUrl": "/helali/ghazalh/sh62"
+    },
+    {
+      "Id": 68419,
+      "Title": " Шумораи 63",
+      "FullUrl": "/helali/ghazalh/sh63"
+    },
+    {
+      "Id": 68420,
+      "Title": " Шумораи 64",
+      "FullUrl": "/helali/ghazalh/sh64"
+    },
+    {
+      "Id": 68421,
+      "Title": " Шумораи 65",
+      "FullUrl": "/helali/ghazalh/sh65"
+    },
+    {
+      "Id": 68422,
+      "Title": " Шумораи 66",
+      "FullUrl": "/helali/ghazalh/sh66"
+    },
+    {
+      "Id": 68423,
+      "Title": " Шумораи 67",
+      "FullUrl": "/helali/ghazalh/sh67"
+    },
+    {
+      "Id": 68424,
+      "Title": " Шумораи 68",
+      "FullUrl": "/helali/ghazalh/sh68"
+    },
+    {
+      "Id": 68425,
+      "Title": " Шумораи 69",
+      "FullUrl": "/helali/ghazalh/sh69"
+    },
+    {
+      "Id": 68426,
+      "Title": " Шумораи 70",
+      "FullUrl": "/helali/ghazalh/sh70"
+    },
+    {
+      "Id": 68427,
+      "Title": " Шумораи 71",
+      "FullUrl": "/helali/ghazalh/sh71"
+    },
+    {
+      "Id": 68428,
+      "Title": " Шумораи 72",
+      "FullUrl": "/helali/ghazalh/sh72"
+    },
+    {
+      "Id": 68429,
+      "Title": " Шумораи 73",
+      "FullUrl": "/helali/ghazalh/sh73"
+    },
+    {
+      "Id": 68430,
+      "Title": " Шумораи 74",
+      "FullUrl": "/helali/ghazalh/sh74"
+    },
+    {
+      "Id": 68431,
+      "Title": " Шумораи 75",
+      "FullUrl": "/helali/ghazalh/sh75"
+    },
+    {
+      "Id": 68432,
+      "Title": " Шумораи 76",
+      "FullUrl": "/helali/ghazalh/sh76"
+    },
+    {
+      "Id": 68433,
+      "Title": " Шумораи 77",
+      "FullUrl": "/helali/ghazalh/sh77"
+    },
+    {
+      "Id": 68434,
+      "Title": " Шумораи 78",
+      "FullUrl": "/helali/ghazalh/sh78"
+    },
+    {
+      "Id": 68435,
+      "Title": " Шумораи 79",
+      "FullUrl": "/helali/ghazalh/sh79"
+    },
+    {
+      "Id": 68436,
+      "Title": " Шумораи 80",
+      "FullUrl": "/helali/ghazalh/sh80"
+    },
+    {
+      "Id": 68437,
+      "Title": " Шумораи 81",
+      "FullUrl": "/helali/ghazalh/sh81"
+    },
+    {
+      "Id": 68438,
+      "Title": " Шумораи 82",
+      "FullUrl": "/helali/ghazalh/sh82"
+    },
+    {
+      "Id": 68439,
+      "Title": " Шумораи 83",
+      "FullUrl": "/helali/ghazalh/sh83"
+    },
+    {
+      "Id": 68440,
+      "Title": " Шумораи 84",
+      "FullUrl": "/helali/ghazalh/sh84"
+    },
+    {
+      "Id": 68441,
+      "Title": " Шумораи 85",
+      "FullUrl": "/helali/ghazalh/sh85"
+    },
+    {
+      "Id": 68442,
+      "Title": " Шумораи 86",
+      "FullUrl": "/helali/ghazalh/sh86"
+    },
+    {
+      "Id": 68443,
+      "Title": " Шумораи 87",
+      "FullUrl": "/helali/ghazalh/sh87"
+    },
+    {
+      "Id": 68444,
+      "Title": " Шумораи 88",
+      "FullUrl": "/helali/ghazalh/sh88"
+    },
+    {
+      "Id": 68445,
+      "Title": " Шумораи 89",
+      "FullUrl": "/helali/ghazalh/sh89"
+    },
+    {
+      "Id": 68446,
+      "Title": " Шумораи 90",
+      "FullUrl": "/helali/ghazalh/sh90"
+    },
+    {
+      "Id": 68447,
+      "Title": " Шумораи 91",
+      "FullUrl": "/helali/ghazalh/sh91"
+    },
+    {
+      "Id": 68448,
+      "Title": " Шумораи 92",
+      "FullUrl": "/helali/ghazalh/sh92"
+    },
+    {
+      "Id": 68449,
+      "Title": " Шумораи 93",
+      "FullUrl": "/helali/ghazalh/sh93"
+    },
+    {
+      "Id": 68450,
+      "Title": " Шумораи 94",
+      "FullUrl": "/helali/ghazalh/sh94"
+    },
+    {
+      "Id": 68451,
+      "Title": " Шумораи 95",
+      "FullUrl": "/helali/ghazalh/sh95"
+    },
+    {
+      "Id": 68452,
+      "Title": " Шумораи 96",
+      "FullUrl": "/helali/ghazalh/sh96"
+    },
+    {
+      "Id": 68453,
+      "Title": " Шумораи 97",
+      "FullUrl": "/helali/ghazalh/sh97"
+    },
+    {
+      "Id": 68454,
+      "Title": " Шумораи 98",
+      "FullUrl": "/helali/ghazalh/sh98"
+    },
+    {
+      "Id": 68455,
+      "Title": " Шумораи 99",
+      "FullUrl": "/helali/ghazalh/sh99"
+    },
+    {
+      "Id": 68456,
+      "Title": " Шумораи 100",
+      "FullUrl": "/helali/ghazalh/sh100"
+    },
+    {
+      "Id": 68457,
+      "Title": " Шумораи 101",
+      "FullUrl": "/helali/ghazalh/sh101"
+    },
+    {
+      "Id": 68458,
+      "Title": " Шумораи 102",
+      "FullUrl": "/helali/ghazalh/sh102"
+    },
+    {
+      "Id": 68459,
+      "Title": " Шумораи 103",
+      "FullUrl": "/helali/ghazalh/sh103"
+    },
+    {
+      "Id": 68460,
+      "Title": " Шумораи 104",
+      "FullUrl": "/helali/ghazalh/sh104"
+    },
+    {
+      "Id": 68461,
+      "Title": " Шумораи 105",
+      "FullUrl": "/helali/ghazalh/sh105"
+    },
+    {
+      "Id": 68462,
+      "Title": " Шумораи 106",
+      "FullUrl": "/helali/ghazalh/sh106"
+    },
+    {
+      "Id": 68463,
+      "Title": " Шумораи 107",
+      "FullUrl": "/helali/ghazalh/sh107"
+    },
+    {
+      "Id": 68464,
+      "Title": " Шумораи 108",
+      "FullUrl": "/helali/ghazalh/sh108"
+    },
+    {
+      "Id": 68465,
+      "Title": " Шумораи 109",
+      "FullUrl": "/helali/ghazalh/sh109"
+    },
+    {
+      "Id": 68466,
+      "Title": " Шумораи 110",
+      "FullUrl": "/helali/ghazalh/sh110"
+    },
+    {
+      "Id": 68467,
+      "Title": " Шумораи 111",
+      "FullUrl": "/helali/ghazalh/sh111"
+    },
+    {
+      "Id": 68468,
+      "Title": " Шумораи 112",
+      "FullUrl": "/helali/ghazalh/sh112"
+    },
+    {
+      "Id": 68469,
+      "Title": " Шумораи 113",
+      "FullUrl": "/helali/ghazalh/sh113"
+    },
+    {
+      "Id": 68470,
+      "Title": " Шумораи 114",
+      "FullUrl": "/helali/ghazalh/sh114"
+    },
+    {
+      "Id": 68471,
+      "Title": " Шумораи 115",
+      "FullUrl": "/helali/ghazalh/sh115"
+    },
+    {
+      "Id": 68472,
+      "Title": " Шумораи 116",
+      "FullUrl": "/helali/ghazalh/sh116"
+    },
+    {
+      "Id": 68473,
+      "Title": " Шумораи 117",
+      "FullUrl": "/helali/ghazalh/sh117"
+    },
+    {
+      "Id": 68474,
+      "Title": " Шумораи 118",
+      "FullUrl": "/helali/ghazalh/sh118"
+    },
+    {
+      "Id": 68475,
+      "Title": " Шумораи 119",
+      "FullUrl": "/helali/ghazalh/sh119"
+    },
+    {
+      "Id": 68476,
+      "Title": " Шумораи 120",
+      "FullUrl": "/helali/ghazalh/sh120"
+    },
+    {
+      "Id": 68477,
+      "Title": " Шумораи 121",
+      "FullUrl": "/helali/ghazalh/sh121"
+    },
+    {
+      "Id": 68478,
+      "Title": " Шумораи 122",
+      "FullUrl": "/helali/ghazalh/sh122"
+    },
+    {
+      "Id": 68479,
+      "Title": " Шумораи 123",
+      "FullUrl": "/helali/ghazalh/sh123"
+    },
+    {
+      "Id": 68480,
+      "Title": " Шумораи 124",
+      "FullUrl": "/helali/ghazalh/sh124"
+    },
+    {
+      "Id": 68481,
+      "Title": " Шумораи 125",
+      "FullUrl": "/helali/ghazalh/sh125"
+    },
+    {
+      "Id": 68482,
+      "Title": " Шумораи 126",
+      "FullUrl": "/helali/ghazalh/sh126"
+    },
+    {
+      "Id": 68483,
+      "Title": " Шумораи 127",
+      "FullUrl": "/helali/ghazalh/sh127"
+    },
+    {
+      "Id": 68484,
+      "Title": " Шумораи 128",
+      "FullUrl": "/helali/ghazalh/sh128"
+    },
+    {
+      "Id": 68485,
+      "Title": " Шумораи 129",
+      "FullUrl": "/helali/ghazalh/sh129"
+    },
+    {
+      "Id": 68486,
+      "Title": " Шумораи 130",
+      "FullUrl": "/helali/ghazalh/sh130"
+    },
+    {
+      "Id": 68487,
+      "Title": " Шумораи 131",
+      "FullUrl": "/helali/ghazalh/sh131"
+    },
+    {
+      "Id": 68488,
+      "Title": " Шумораи 132",
+      "FullUrl": "/helali/ghazalh/sh132"
+    },
+    {
+      "Id": 68489,
+      "Title": " Шумораи 133",
+      "FullUrl": "/helali/ghazalh/sh133"
+    },
+    {
+      "Id": 68490,
+      "Title": " Шумораи 134",
+      "FullUrl": "/helali/ghazalh/sh134"
+    },
+    {
+      "Id": 68491,
+      "Title": " Шумораи 135",
+      "FullUrl": "/helali/ghazalh/sh135"
+    },
+    {
+      "Id": 68492,
+      "Title": " Шумораи 136",
+      "FullUrl": "/helali/ghazalh/sh136"
+    },
+    {
+      "Id": 68493,
+      "Title": " Шумораи 137",
+      "FullUrl": "/helali/ghazalh/sh137"
+    },
+    {
+      "Id": 68494,
+      "Title": " Шумораи 138",
+      "FullUrl": "/helali/ghazalh/sh138"
+    },
+    {
+      "Id": 68495,
+      "Title": " Шумораи 139",
+      "FullUrl": "/helali/ghazalh/sh139"
+    },
+    {
+      "Id": 68496,
+      "Title": " Шумораи 140",
+      "FullUrl": "/helali/ghazalh/sh140"
+    },
+    {
+      "Id": 68497,
+      "Title": " Шумораи 141",
+      "FullUrl": "/helali/ghazalh/sh141"
+    },
+    {
+      "Id": 68498,
+      "Title": " Шумораи 142",
+      "FullUrl": "/helali/ghazalh/sh142"
+    },
+    {
+      "Id": 68499,
+      "Title": " Шумораи 143",
+      "FullUrl": "/helali/ghazalh/sh143"
+    },
+    {
+      "Id": 68500,
+      "Title": " Шумораи 144",
+      "FullUrl": "/helali/ghazalh/sh144"
+    },
+    {
+      "Id": 68501,
+      "Title": " Шумораи 145",
+      "FullUrl": "/helali/ghazalh/sh145"
+    },
+    {
+      "Id": 68502,
+      "Title": " Шумораи 146",
+      "FullUrl": "/helali/ghazalh/sh146"
+    },
+    {
+      "Id": 68503,
+      "Title": " Шумораи 147",
+      "FullUrl": "/helali/ghazalh/sh147"
+    },
+    {
+      "Id": 68504,
+      "Title": " Шумораи 148",
+      "FullUrl": "/helali/ghazalh/sh148"
+    },
+    {
+      "Id": 68505,
+      "Title": " Шумораи 149",
+      "FullUrl": "/helali/ghazalh/sh149"
+    },
+    {
+      "Id": 68506,
+      "Title": " Шумораи 150",
+      "FullUrl": "/helali/ghazalh/sh150"
+    },
+    {
+      "Id": 68507,
+      "Title": " Шумораи 151",
+      "FullUrl": "/helali/ghazalh/sh151"
+    },
+    {
+      "Id": 68508,
+      "Title": " Шумораи 152",
+      "FullUrl": "/helali/ghazalh/sh152"
+    },
+    {
+      "Id": 68509,
+      "Title": " Шумораи 153",
+      "FullUrl": "/helali/ghazalh/sh153"
+    },
+    {
+      "Id": 68510,
+      "Title": " Шумораи 154",
+      "FullUrl": "/helali/ghazalh/sh154"
+    },
+    {
+      "Id": 68511,
+      "Title": " Шумораи 155",
+      "FullUrl": "/helali/ghazalh/sh155"
+    },
+    {
+      "Id": 68512,
+      "Title": " Шумораи 156",
+      "FullUrl": "/helali/ghazalh/sh156"
+    },
+    {
+      "Id": 68513,
+      "Title": " Шумораи 157",
+      "FullUrl": "/helali/ghazalh/sh157"
+    },
+    {
+      "Id": 68514,
+      "Title": " Шумораи 158",
+      "FullUrl": "/helali/ghazalh/sh158"
+    },
+    {
+      "Id": 68515,
+      "Title": " Шумораи 159",
+      "FullUrl": "/helali/ghazalh/sh159"
+    },
+    {
+      "Id": 68516,
+      "Title": " Шумораи 160",
+      "FullUrl": "/helali/ghazalh/sh160"
+    },
+    {
+      "Id": 68517,
+      "Title": " Шумораи 161",
+      "FullUrl": "/helali/ghazalh/sh161"
+    },
+    {
+      "Id": 68518,
+      "Title": " Шумораи 162",
+      "FullUrl": "/helali/ghazalh/sh162"
+    },
+    {
+      "Id": 68519,
+      "Title": " Шумораи 163",
+      "FullUrl": "/helali/ghazalh/sh163"
+    },
+    {
+      "Id": 68520,
+      "Title": " Шумораи 164",
+      "FullUrl": "/helali/ghazalh/sh164"
+    },
+    {
+      "Id": 68521,
+      "Title": " Шумораи 165",
+      "FullUrl": "/helali/ghazalh/sh165"
+    },
+    {
+      "Id": 68522,
+      "Title": " Шумораи 166",
+      "FullUrl": "/helali/ghazalh/sh166"
+    },
+    {
+      "Id": 68523,
+      "Title": " Шумораи 167",
+      "FullUrl": "/helali/ghazalh/sh167"
+    },
+    {
+      "Id": 68524,
+      "Title": " Шумораи 168",
+      "FullUrl": "/helali/ghazalh/sh168"
+    },
+    {
+      "Id": 68525,
+      "Title": " Шумораи 169",
+      "FullUrl": "/helali/ghazalh/sh169"
+    },
+    {
+      "Id": 68526,
+      "Title": " Шумораи 170",
+      "FullUrl": "/helali/ghazalh/sh170"
+    },
+    {
+      "Id": 68527,
+      "Title": " Шумораи 171",
+      "FullUrl": "/helali/ghazalh/sh171"
+    },
+    {
+      "Id": 68528,
+      "Title": " Шумораи 172",
+      "FullUrl": "/helali/ghazalh/sh172"
+    },
+    {
+      "Id": 68529,
+      "Title": " Шумораи 173",
+      "FullUrl": "/helali/ghazalh/sh173"
+    },
+    {
+      "Id": 68530,
+      "Title": " Шумораи 174",
+      "FullUrl": "/helali/ghazalh/sh174"
+    },
+    {
+      "Id": 68531,
+      "Title": " Шумораи 175",
+      "FullUrl": "/helali/ghazalh/sh175"
+    },
+    {
+      "Id": 68532,
+      "Title": " Шумораи 176",
+      "FullUrl": "/helali/ghazalh/sh176"
+    },
+    {
+      "Id": 68533,
+      "Title": " Шумораи 177",
+      "FullUrl": "/helali/ghazalh/sh177"
+    },
+    {
+      "Id": 68534,
+      "Title": " Шумораи 178",
+      "FullUrl": "/helali/ghazalh/sh178"
+    },
+    {
+      "Id": 68535,
+      "Title": " Шумораи 179",
+      "FullUrl": "/helali/ghazalh/sh179"
+    },
+    {
+      "Id": 68536,
+      "Title": " Шумораи 180",
+      "FullUrl": "/helali/ghazalh/sh180"
+    },
+    {
+      "Id": 68537,
+      "Title": " Шумораи 181",
+      "FullUrl": "/helali/ghazalh/sh181"
+    },
+    {
+      "Id": 68538,
+      "Title": " Шумораи 182",
+      "FullUrl": "/helali/ghazalh/sh182"
+    },
+    {
+      "Id": 68539,
+      "Title": " Шумораи 183",
+      "FullUrl": "/helali/ghazalh/sh183"
+    },
+    {
+      "Id": 68540,
+      "Title": " Шумораи 184",
+      "FullUrl": "/helali/ghazalh/sh184"
+    },
+    {
+      "Id": 68541,
+      "Title": " Шумораи 185",
+      "FullUrl": "/helali/ghazalh/sh185"
+    },
+    {
+      "Id": 68542,
+      "Title": " Шумораи 186",
+      "FullUrl": "/helali/ghazalh/sh186"
+    },
+    {
+      "Id": 68543,
+      "Title": " Шумораи 187",
+      "FullUrl": "/helali/ghazalh/sh187"
+    },
+    {
+      "Id": 68544,
+      "Title": " Шумораи 188",
+      "FullUrl": "/helali/ghazalh/sh188"
+    },
+    {
+      "Id": 68545,
+      "Title": " Шумораи 189",
+      "FullUrl": "/helali/ghazalh/sh189"
+    },
+    {
+      "Id": 68546,
+      "Title": " Шумораи 190",
+      "FullUrl": "/helali/ghazalh/sh190"
+    },
+    {
+      "Id": 68547,
+      "Title": " Шумораи 191",
+      "FullUrl": "/helali/ghazalh/sh191"
+    },
+    {
+      "Id": 68548,
+      "Title": " Шумораи 192",
+      "FullUrl": "/helali/ghazalh/sh192"
+    },
+    {
+      "Id": 68549,
+      "Title": " Шумораи 193",
+      "FullUrl": "/helali/ghazalh/sh193"
+    },
+    {
+      "Id": 68550,
+      "Title": " Шумораи 194",
+      "FullUrl": "/helali/ghazalh/sh194"
+    },
+    {
+      "Id": 68551,
+      "Title": " Шумораи 195",
+      "FullUrl": "/helali/ghazalh/sh195"
+    },
+    {
+      "Id": 68552,
+      "Title": " Шумораи 196",
+      "FullUrl": "/helali/ghazalh/sh196"
+    },
+    {
+      "Id": 68553,
+      "Title": " Шумораи 197",
+      "FullUrl": "/helali/ghazalh/sh197"
+    },
+    {
+      "Id": 68554,
+      "Title": " Шумораи 198",
+      "FullUrl": "/helali/ghazalh/sh198"
+    },
+    {
+      "Id": 68555,
+      "Title": " Шумораи 199",
+      "FullUrl": "/helali/ghazalh/sh199"
+    },
+    {
+      "Id": 68556,
+      "Title": " Шумораи 200",
+      "FullUrl": "/helali/ghazalh/sh200"
+    },
+    {
+      "Id": 68557,
+      "Title": " Шумораи 201",
+      "FullUrl": "/helali/ghazalh/sh201"
+    },
+    {
+      "Id": 68558,
+      "Title": " Шумораи 202",
+      "FullUrl": "/helali/ghazalh/sh202"
+    },
+    {
+      "Id": 68559,
+      "Title": " Шумораи 203",
+      "FullUrl": "/helali/ghazalh/sh203"
+    },
+    {
+      "Id": 68560,
+      "Title": " Шумораи 204",
+      "FullUrl": "/helali/ghazalh/sh204"
+    },
+    {
+      "Id": 68561,
+      "Title": " Шумораи 205",
+      "FullUrl": "/helali/ghazalh/sh205"
+    },
+    {
+      "Id": 68562,
+      "Title": " Шумораи 206",
+      "FullUrl": "/helali/ghazalh/sh206"
+    },
+    {
+      "Id": 68563,
+      "Title": " Шумораи 207",
+      "FullUrl": "/helali/ghazalh/sh207"
+    },
+    {
+      "Id": 68564,
+      "Title": " Шумораи 208",
+      "FullUrl": "/helali/ghazalh/sh208"
+    },
+    {
+      "Id": 68565,
+      "Title": " Шумораи 209",
+      "FullUrl": "/helali/ghazalh/sh209"
+    },
+    {
+      "Id": 68566,
+      "Title": " Шумораи 210",
+      "FullUrl": "/helali/ghazalh/sh210"
+    },
+    {
+      "Id": 68567,
+      "Title": " Шумораи 211",
+      "FullUrl": "/helali/ghazalh/sh211"
+    },
+    {
+      "Id": 68568,
+      "Title": " Шумораи 212",
+      "FullUrl": "/helali/ghazalh/sh212"
+    },
+    {
+      "Id": 68569,
+      "Title": " Шумораи 213",
+      "FullUrl": "/helali/ghazalh/sh213"
+    },
+    {
+      "Id": 68570,
+      "Title": " Шумораи 214",
+      "FullUrl": "/helali/ghazalh/sh214"
+    },
+    {
+      "Id": 68571,
+      "Title": " Шумораи 215",
+      "FullUrl": "/helali/ghazalh/sh215"
+    },
+    {
+      "Id": 68572,
+      "Title": " Шумораи 216",
+      "FullUrl": "/helali/ghazalh/sh216"
+    },
+    {
+      "Id": 68573,
+      "Title": " Шумораи 217",
+      "FullUrl": "/helali/ghazalh/sh217"
+    },
+    {
+      "Id": 68574,
+      "Title": " Шумораи 218",
+      "FullUrl": "/helali/ghazalh/sh218"
+    },
+    {
+      "Id": 68575,
+      "Title": " Шумораи 219",
+      "FullUrl": "/helali/ghazalh/sh219"
+    },
+    {
+      "Id": 68576,
+      "Title": " Шумораи 220",
+      "FullUrl": "/helali/ghazalh/sh220"
+    },
+    {
+      "Id": 68577,
+      "Title": " Шумораи 221",
+      "FullUrl": "/helali/ghazalh/sh221"
+    },
+    {
+      "Id": 68578,
+      "Title": " Шумораи 222",
+      "FullUrl": "/helali/ghazalh/sh222"
+    },
+    {
+      "Id": 68579,
+      "Title": " Шумораи 223",
+      "FullUrl": "/helali/ghazalh/sh223"
+    },
+    {
+      "Id": 68580,
+      "Title": " Шумораи 224",
+      "FullUrl": "/helali/ghazalh/sh224"
+    },
+    {
+      "Id": 68581,
+      "Title": " Шумораи 225",
+      "FullUrl": "/helali/ghazalh/sh225"
+    },
+    {
+      "Id": 68582,
+      "Title": " Шумораи 226",
+      "FullUrl": "/helali/ghazalh/sh226"
+    },
+    {
+      "Id": 68583,
+      "Title": " Шумораи 227",
+      "FullUrl": "/helali/ghazalh/sh227"
+    },
+    {
+      "Id": 68584,
+      "Title": " Шумораи 228",
+      "FullUrl": "/helali/ghazalh/sh228"
+    },
+    {
+      "Id": 68585,
+      "Title": " Шумораи 229",
+      "FullUrl": "/helali/ghazalh/sh229"
+    },
+    {
+      "Id": 68586,
+      "Title": " Шумораи 230",
+      "FullUrl": "/helali/ghazalh/sh230"
+    },
+    {
+      "Id": 68587,
+      "Title": " Шумораи 231",
+      "FullUrl": "/helali/ghazalh/sh231"
+    },
+    {
+      "Id": 68588,
+      "Title": " Шумораи 232",
+      "FullUrl": "/helali/ghazalh/sh232"
+    },
+    {
+      "Id": 68589,
+      "Title": " Шумораи 233",
+      "FullUrl": "/helali/ghazalh/sh233"
+    },
+    {
+      "Id": 68590,
+      "Title": " Шумораи 234",
+      "FullUrl": "/helali/ghazalh/sh234"
+    },
+    {
+      "Id": 68591,
+      "Title": " Шумораи 235",
+      "FullUrl": "/helali/ghazalh/sh235"
+    },
+    {
+      "Id": 68592,
+      "Title": " Шумораи 236",
+      "FullUrl": "/helali/ghazalh/sh236"
+    },
+    {
+      "Id": 68593,
+      "Title": " Шумораи 237",
+      "FullUrl": "/helali/ghazalh/sh237"
+    },
+    {
+      "Id": 68594,
+      "Title": " Шумораи 238",
+      "FullUrl": "/helali/ghazalh/sh238"
+    },
+    {
+      "Id": 68595,
+      "Title": " Шумораи 239",
+      "FullUrl": "/helali/ghazalh/sh239"
+    },
+    {
+      "Id": 68596,
+      "Title": " Шумораи 240",
+      "FullUrl": "/helali/ghazalh/sh240"
+    },
+    {
+      "Id": 68597,
+      "Title": " Шумораи 241",
+      "FullUrl": "/helali/ghazalh/sh241"
+    },
+    {
+      "Id": 68598,
+      "Title": " Шумораи 242",
+      "FullUrl": "/helali/ghazalh/sh242"
+    },
+    {
+      "Id": 68599,
+      "Title": " Шумораи 243",
+      "FullUrl": "/helali/ghazalh/sh243"
+    },
+    {
+      "Id": 68600,
+      "Title": " Шумораи 244",
+      "FullUrl": "/helali/ghazalh/sh244"
+    },
+    {
+      "Id": 68601,
+      "Title": " Шумораи 245",
+      "FullUrl": "/helali/ghazalh/sh245"
+    },
+    {
+      "Id": 68602,
+      "Title": " Шумораи 246",
+      "FullUrl": "/helali/ghazalh/sh246"
+    },
+    {
+      "Id": 68603,
+      "Title": " Шумораи 247",
+      "FullUrl": "/helali/ghazalh/sh247"
+    },
+    {
+      "Id": 68604,
+      "Title": " Шумораи 248",
+      "FullUrl": "/helali/ghazalh/sh248"
+    },
+    {
+      "Id": 68605,
+      "Title": " Шумораи 249",
+      "FullUrl": "/helali/ghazalh/sh249"
+    },
+    {
+      "Id": 68606,
+      "Title": " Шумораи 250",
+      "FullUrl": "/helali/ghazalh/sh250"
+    },
+    {
+      "Id": 68607,
+      "Title": " Шумораи 251",
+      "FullUrl": "/helali/ghazalh/sh251"
+    },
+    {
+      "Id": 68608,
+      "Title": " Шумораи 252",
+      "FullUrl": "/helali/ghazalh/sh252"
+    },
+    {
+      "Id": 68609,
+      "Title": " Шумораи 253",
+      "FullUrl": "/helali/ghazalh/sh253"
+    },
+    {
+      "Id": 68610,
+      "Title": " Шумораи 254",
+      "FullUrl": "/helali/ghazalh/sh254"
+    },
+    {
+      "Id": 68611,
+      "Title": " Шумораи 255",
+      "FullUrl": "/helali/ghazalh/sh255"
+    },
+    {
+      "Id": 68612,
+      "Title": " Шумораи 256",
+      "FullUrl": "/helali/ghazalh/sh256"
+    },
+    {
+      "Id": 68613,
+      "Title": " Шумораи 257",
+      "FullUrl": "/helali/ghazalh/sh257"
+    },
+    {
+      "Id": 68614,
+      "Title": " Шумораи 258",
+      "FullUrl": "/helali/ghazalh/sh258"
+    },
+    {
+      "Id": 68615,
+      "Title": " Шумораи 259",
+      "FullUrl": "/helali/ghazalh/sh259"
+    },
+    {
+      "Id": 68616,
+      "Title": " Шумораи 260",
+      "FullUrl": "/helali/ghazalh/sh260"
+    },
+    {
+      "Id": 68617,
+      "Title": " Шумораи 261",
+      "FullUrl": "/helali/ghazalh/sh261"
+    },
+    {
+      "Id": 68618,
+      "Title": " Шумораи 262",
+      "FullUrl": "/helali/ghazalh/sh262"
+    },
+    {
+      "Id": 68619,
+      "Title": " Шумораи 263",
+      "FullUrl": "/helali/ghazalh/sh263"
+    },
+    {
+      "Id": 68620,
+      "Title": " Шумораи 264",
+      "FullUrl": "/helali/ghazalh/sh264"
+    },
+    {
+      "Id": 68621,
+      "Title": " Шумораи 265",
+      "FullUrl": "/helali/ghazalh/sh265"
+    },
+    {
+      "Id": 68622,
+      "Title": " Шумораи 266",
+      "FullUrl": "/helali/ghazalh/sh266"
+    },
+    {
+      "Id": 68623,
+      "Title": " Шумораи 267",
+      "FullUrl": "/helali/ghazalh/sh267"
+    },
+    {
+      "Id": 68624,
+      "Title": " Шумораи 268",
+      "FullUrl": "/helali/ghazalh/sh268"
+    },
+    {
+      "Id": 68625,
+      "Title": " Шумораи 269",
+      "FullUrl": "/helali/ghazalh/sh269"
+    },
+    {
+      "Id": 68626,
+      "Title": " Шумораи 270",
+      "FullUrl": "/helali/ghazalh/sh270"
+    },
+    {
+      "Id": 68627,
+      "Title": " Шумораи 271",
+      "FullUrl": "/helali/ghazalh/sh271"
+    },
+    {
+      "Id": 68628,
+      "Title": " Шумораи 272",
+      "FullUrl": "/helali/ghazalh/sh272"
+    },
+    {
+      "Id": 68629,
+      "Title": " Шумораи 273",
+      "FullUrl": "/helali/ghazalh/sh273"
+    },
+    {
+      "Id": 68630,
+      "Title": " Шумораи 274",
+      "FullUrl": "/helali/ghazalh/sh274"
+    },
+    {
+      "Id": 68631,
+      "Title": " Шумораи 275",
+      "FullUrl": "/helali/ghazalh/sh275"
+    },
+    {
+      "Id": 68632,
+      "Title": " Шумораи 276",
+      "FullUrl": "/helali/ghazalh/sh276"
+    },
+    {
+      "Id": 68633,
+      "Title": " Шумораи 277",
+      "FullUrl": "/helali/ghazalh/sh277"
+    },
+    {
+      "Id": 68634,
+      "Title": " Шумораи 278",
+      "FullUrl": "/helali/ghazalh/sh278"
+    },
+    {
+      "Id": 68635,
+      "Title": " Шумораи 279",
+      "FullUrl": "/helali/ghazalh/sh279"
+    },
+    {
+      "Id": 68636,
+      "Title": " Шумораи 280",
+      "FullUrl": "/helali/ghazalh/sh280"
+    },
+    {
+      "Id": 68637,
+      "Title": " Шумораи 281",
+      "FullUrl": "/helali/ghazalh/sh281"
+    },
+    {
+      "Id": 68638,
+      "Title": " Шумораи 282",
+      "FullUrl": "/helali/ghazalh/sh282"
+    },
+    {
+      "Id": 68639,
+      "Title": " Шумораи 283",
+      "FullUrl": "/helali/ghazalh/sh283"
+    },
+    {
+      "Id": 68640,
+      "Title": " Шумораи 284",
+      "FullUrl": "/helali/ghazalh/sh284"
+    },
+    {
+      "Id": 68641,
+      "Title": " Шумораи 285",
+      "FullUrl": "/helali/ghazalh/sh285"
+    },
+    {
+      "Id": 68642,
+      "Title": " Шумораи 286",
+      "FullUrl": "/helali/ghazalh/sh286"
+    },
+    {
+      "Id": 68643,
+      "Title": " Шумораи 287",
+      "FullUrl": "/helali/ghazalh/sh287"
+    },
+    {
+      "Id": 68644,
+      "Title": " Шумораи 288",
+      "FullUrl": "/helali/ghazalh/sh288"
+    },
+    {
+      "Id": 68645,
+      "Title": " Шумораи 289",
+      "FullUrl": "/helali/ghazalh/sh289"
+    },
+    {
+      "Id": 68646,
+      "Title": " Шумораи 290",
+      "FullUrl": "/helali/ghazalh/sh290"
+    },
+    {
+      "Id": 68647,
+      "Title": " Шумораи 291",
+      "FullUrl": "/helali/ghazalh/sh291"
+    },
+    {
+      "Id": 68648,
+      "Title": " Шумораи 292",
+      "FullUrl": "/helali/ghazalh/sh292"
+    },
+    {
+      "Id": 68649,
+      "Title": " Шумораи 293",
+      "FullUrl": "/helali/ghazalh/sh293"
+    },
+    {
+      "Id": 68650,
+      "Title": " Шумораи 294",
+      "FullUrl": "/helali/ghazalh/sh294"
+    },
+    {
+      "Id": 68651,
+      "Title": " Шумораи 295",
+      "FullUrl": "/helali/ghazalh/sh295"
+    },
+    {
+      "Id": 68652,
+      "Title": " Шумораи 296",
+      "FullUrl": "/helali/ghazalh/sh296"
+    },
+    {
+      "Id": 68653,
+      "Title": " Шумораи 297",
+      "FullUrl": "/helali/ghazalh/sh297"
+    },
+    {
+      "Id": 68654,
+      "Title": " Шумораи 298",
+      "FullUrl": "/helali/ghazalh/sh298"
+    },
+    {
+      "Id": 68655,
+      "Title": " Шумораи 299",
+      "FullUrl": "/helali/ghazalh/sh299"
+    },
+    {
+      "Id": 68656,
+      "Title": " Шумораи 300",
+      "FullUrl": "/helali/ghazalh/sh300"
+    },
+    {
+      "Id": 68657,
+      "Title": " Шумораи 301",
+      "FullUrl": "/helali/ghazalh/sh301"
+    },
+    {
+      "Id": 68658,
+      "Title": " Шумораи 302",
+      "FullUrl": "/helali/ghazalh/sh302"
+    },
+    {
+      "Id": 68659,
+      "Title": " Шумораи 303",
+      "FullUrl": "/helali/ghazalh/sh303"
+    },
+    {
+      "Id": 68660,
+      "Title": " Шумораи 304",
+      "FullUrl": "/helali/ghazalh/sh304"
+    },
+    {
+      "Id": 68661,
+      "Title": " Шумораи 305",
+      "FullUrl": "/helali/ghazalh/sh305"
+    },
+    {
+      "Id": 68662,
+      "Title": " Шумораи 306",
+      "FullUrl": "/helali/ghazalh/sh306"
+    },
+    {
+      "Id": 68663,
+      "Title": " Шумораи 307",
+      "FullUrl": "/helali/ghazalh/sh307"
+    },
+    {
+      "Id": 68664,
+      "Title": " Шумораи 308",
+      "FullUrl": "/helali/ghazalh/sh308"
+    },
+    {
+      "Id": 68665,
+      "Title": " Шумораи 309",
+      "FullUrl": "/helali/ghazalh/sh309"
+    },
+    {
+      "Id": 68666,
+      "Title": " Шумораи 310",
+      "FullUrl": "/helali/ghazalh/sh310"
+    },
+    {
+      "Id": 68667,
+      "Title": " Шумораи 311",
+      "FullUrl": "/helali/ghazalh/sh311"
+    },
+    {
+      "Id": 68668,
+      "Title": " Шумораи 312",
+      "FullUrl": "/helali/ghazalh/sh312"
+    },
+    {
+      "Id": 68669,
+      "Title": " Шумораи 313",
+      "FullUrl": "/helali/ghazalh/sh313"
+    },
+    {
+      "Id": 68670,
+      "Title": " Шумораи 314",
+      "FullUrl": "/helali/ghazalh/sh314"
+    },
+    {
+      "Id": 68671,
+      "Title": " Шумораи 315",
+      "FullUrl": "/helali/ghazalh/sh315"
+    },
+    {
+      "Id": 68672,
+      "Title": " Шумораи 316",
+      "FullUrl": "/helali/ghazalh/sh316"
+    },
+    {
+      "Id": 68673,
+      "Title": " Шумораи 317",
+      "FullUrl": "/helali/ghazalh/sh317"
+    },
+    {
+      "Id": 68674,
+      "Title": " Шумораи 318",
+      "FullUrl": "/helali/ghazalh/sh318"
+    },
+    {
+      "Id": 68675,
+      "Title": " Шумораи 319",
+      "FullUrl": "/helali/ghazalh/sh319"
+    },
+    {
+      "Id": 68676,
+      "Title": " Шумораи 320",
+      "FullUrl": "/helali/ghazalh/sh320"
+    },
+    {
+      "Id": 68677,
+      "Title": " Шумораи 321",
+      "FullUrl": "/helali/ghazalh/sh321"
+    },
+    {
+      "Id": 68678,
+      "Title": " Шумораи 322",
+      "FullUrl": "/helali/ghazalh/sh322"
+    },
+    {
+      "Id": 68679,
+      "Title": " Шумораи 323",
+      "FullUrl": "/helali/ghazalh/sh323"
+    },
+    {
+      "Id": 68680,
+      "Title": " Шумораи 324",
+      "FullUrl": "/helali/ghazalh/sh324"
+    },
+    {
+      "Id": 68681,
+      "Title": " Шумораи 325",
+      "FullUrl": "/helali/ghazalh/sh325"
+    },
+    {
+      "Id": 68682,
+      "Title": " Шумораи 326",
+      "FullUrl": "/helali/ghazalh/sh326"
+    },
+    {
+      "Id": 68683,
+      "Title": " Шумораи 327",
+      "FullUrl": "/helali/ghazalh/sh327"
+    },
+    {
+      "Id": 68684,
+      "Title": " Шумораи 328",
+      "FullUrl": "/helali/ghazalh/sh328"
+    },
+    {
+      "Id": 68685,
+      "Title": " Шумораи 329",
+      "FullUrl": "/helali/ghazalh/sh329"
+    },
+    {
+      "Id": 68686,
+      "Title": " Шумораи 330",
+      "FullUrl": "/helali/ghazalh/sh330"
+    },
+    {
+      "Id": 68687,
+      "Title": " Шумораи 331",
+      "FullUrl": "/helali/ghazalh/sh331"
+    },
+    {
+      "Id": 68688,
+      "Title": " Шумораи 332",
+      "FullUrl": "/helali/ghazalh/sh332"
+    },
+    {
+      "Id": 68689,
+      "Title": " Шумораи 333",
+      "FullUrl": "/helali/ghazalh/sh333"
+    },
+    {
+      "Id": 68690,
+      "Title": " Шумораи 334",
+      "FullUrl": "/helali/ghazalh/sh334"
+    },
+    {
+      "Id": 68691,
+      "Title": " Шумораи 335",
+      "FullUrl": "/helali/ghazalh/sh335"
+    },
+    {
+      "Id": 68692,
+      "Title": " Шумораи 336",
+      "FullUrl": "/helali/ghazalh/sh336"
+    },
+    {
+      "Id": 68693,
+      "Title": " Шумораи 337",
+      "FullUrl": "/helali/ghazalh/sh337"
+    },
+    {
+      "Id": 68694,
+      "Title": " Шумораи 338",
+      "FullUrl": "/helali/ghazalh/sh338"
+    },
+    {
+      "Id": 68695,
+      "Title": " Шумораи 339",
+      "FullUrl": "/helali/ghazalh/sh339"
+    },
+    {
+      "Id": 68696,
+      "Title": " Шумораи 340",
+      "FullUrl": "/helali/ghazalh/sh340"
+    },
+    {
+      "Id": 68697,
+      "Title": " Шумораи 341",
+      "FullUrl": "/helali/ghazalh/sh341"
+    },
+    {
+      "Id": 68698,
+      "Title": " Шумораи 342",
+      "FullUrl": "/helali/ghazalh/sh342"
+    },
+    {
+      "Id": 68699,
+      "Title": " Шумораи 343",
+      "FullUrl": "/helali/ghazalh/sh343"
+    },
+    {
+      "Id": 68700,
+      "Title": " Шумораи 344",
+      "FullUrl": "/helali/ghazalh/sh344"
+    },
+    {
+      "Id": 68701,
+      "Title": " Шумораи 345",
+      "FullUrl": "/helali/ghazalh/sh345"
+    },
+    {
+      "Id": 68702,
+      "Title": " Шумораи 346",
+      "FullUrl": "/helali/ghazalh/sh346"
+    },
+    {
+      "Id": 68703,
+      "Title": " Шумораи 347",
+      "FullUrl": "/helali/ghazalh/sh347"
+    },
+    {
+      "Id": 68704,
+      "Title": " Шумораи 348",
+      "FullUrl": "/helali/ghazalh/sh348"
+    },
+    {
+      "Id": 68705,
+      "Title": " Шумораи 349",
+      "FullUrl": "/helali/ghazalh/sh349"
+    },
+    {
+      "Id": 68706,
+      "Title": " Шумораи 350",
+      "FullUrl": "/helali/ghazalh/sh350"
+    },
+    {
+      "Id": 68707,
+      "Title": " Шумораи 351",
+      "FullUrl": "/helali/ghazalh/sh351"
+    },
+    {
+      "Id": 68708,
+      "Title": " Шумораи 352",
+      "FullUrl": "/helali/ghazalh/sh352"
+    },
+    {
+      "Id": 68709,
+      "Title": " Шумораи 353",
+      "FullUrl": "/helali/ghazalh/sh353"
+    },
+    {
+      "Id": 68710,
+      "Title": " Шумораи 354",
+      "FullUrl": "/helali/ghazalh/sh354"
+    },
+    {
+      "Id": 68711,
+      "Title": " Шумораи 355",
+      "FullUrl": "/helali/ghazalh/sh355"
+    },
+    {
+      "Id": 68712,
+      "Title": " Шумораи 356",
+      "FullUrl": "/helali/ghazalh/sh356"
+    },
+    {
+      "Id": 68713,
+      "Title": " Шумораи 357",
+      "FullUrl": "/helali/ghazalh/sh357"
+    },
+    {
+      "Id": 68714,
+      "Title": " Шумораи 358",
+      "FullUrl": "/helali/ghazalh/sh358"
+    },
+    {
+      "Id": 68715,
+      "Title": " Шумораи 359",
+      "FullUrl": "/helali/ghazalh/sh359"
+    },
+    {
+      "Id": 68716,
+      "Title": " Шумораи 360",
+      "FullUrl": "/helali/ghazalh/sh360"
+    },
+    {
+      "Id": 68717,
+      "Title": " Шумораи 361",
+      "FullUrl": "/helali/ghazalh/sh361"
+    },
+    {
+      "Id": 68718,
+      "Title": " Шумораи 362",
+      "FullUrl": "/helali/ghazalh/sh362"
+    },
+    {
+      "Id": 68719,
+      "Title": " Шумораи 363",
+      "FullUrl": "/helali/ghazalh/sh363"
+    },
+    {
+      "Id": 68720,
+      "Title": " Шумораи 364",
+      "FullUrl": "/helali/ghazalh/sh364"
+    },
+    {
+      "Id": 68721,
+      "Title": " Шумораи 365",
+      "FullUrl": "/helali/ghazalh/sh365"
+    },
+    {
+      "Id": 68722,
+      "Title": " Шумораи 366",
+      "FullUrl": "/helali/ghazalh/sh366"
+    },
+    {
+      "Id": 68723,
+      "Title": " Шумораи 367",
+      "FullUrl": "/helali/ghazalh/sh367"
+    },
+    {
+      "Id": 68724,
+      "Title": " Шумораи 368",
+      "FullUrl": "/helali/ghazalh/sh368"
+    },
+    {
+      "Id": 68725,
+      "Title": " Шумораи 369",
+      "FullUrl": "/helali/ghazalh/sh369"
+    },
+    {
+      "Id": 68726,
+      "Title": " Шумораи 370",
+      "FullUrl": "/helali/ghazalh/sh370"
+    },
+    {
+      "Id": 68727,
+      "Title": " Шумораи 371",
+      "FullUrl": "/helali/ghazalh/sh371"
+    },
+    {
+      "Id": 68728,
+      "Title": " Шумораи 372",
+      "FullUrl": "/helali/ghazalh/sh372"
+    },
+    {
+      "Id": 68729,
+      "Title": " Шумораи 373",
+      "FullUrl": "/helali/ghazalh/sh373"
+    },
+    {
+      "Id": 68730,
+      "Title": " Шумораи 374",
+      "FullUrl": "/helali/ghazalh/sh374"
+    },
+    {
+      "Id": 68731,
+      "Title": " Шумораи 375",
+      "FullUrl": "/helali/ghazalh/sh375"
+    },
+    {
+      "Id": 68732,
+      "Title": " Шумораи 376",
+      "FullUrl": "/helali/ghazalh/sh376"
+    },
+    {
+      "Id": 68733,
+      "Title": " Шумораи 377",
+      "FullUrl": "/helali/ghazalh/sh377"
+    },
+    {
+      "Id": 68734,
+      "Title": " Шумораи 378",
+      "FullUrl": "/helali/ghazalh/sh378"
+    },
+    {
+      "Id": 68735,
+      "Title": " Шумораи 379",
+      "FullUrl": "/helali/ghazalh/sh379"
+    },
+    {
+      "Id": 68736,
+      "Title": " Шумораи 380",
+      "FullUrl": "/helali/ghazalh/sh380"
+    },
+    {
+      "Id": 68737,
+      "Title": " Шумораи 381",
+      "FullUrl": "/helali/ghazalh/sh381"
+    },
+    {
+      "Id": 68738,
+      "Title": " Шумораи 382",
+      "FullUrl": "/helali/ghazalh/sh382"
+    },
+    {
+      "Id": 68739,
+      "Title": " Шумораи 383",
+      "FullUrl": "/helali/ghazalh/sh383"
+    },
+    {
+      "Id": 68740,
+      "Title": " Шумораи 384",
+      "FullUrl": "/helali/ghazalh/sh384"
+    },
+    {
+      "Id": 68741,
+      "Title": " Шумораи 385",
+      "FullUrl": "/helali/ghazalh/sh385"
+    },
+    {
+      "Id": 68742,
+      "Title": " Шумораи 386",
+      "FullUrl": "/helali/ghazalh/sh386"
+    },
+    {
+      "Id": 68743,
+      "Title": " Шумораи 387",
+      "FullUrl": "/helali/ghazalh/sh387"
+    },
+    {
+      "Id": 68744,
+      "Title": " Шумораи 388",
+      "FullUrl": "/helali/ghazalh/sh388"
+    },
+    {
+      "Id": 68745,
+      "Title": " Шумораи 389",
+      "FullUrl": "/helali/ghazalh/sh389"
+    },
+    {
+      "Id": 68746,
+      "Title": " Шумораи 390",
+      "FullUrl": "/helali/ghazalh/sh390"
+    },
+    {
+      "Id": 68747,
+      "Title": " Шумораи 391",
+      "FullUrl": "/helali/ghazalh/sh391"
+    },
+    {
+      "Id": 68748,
+      "Title": " Шумораи 392",
+      "FullUrl": "/helali/ghazalh/sh392"
+    },
+    {
+      "Id": 68749,
+      "Title": " Шумораи 393",
+      "FullUrl": "/helali/ghazalh/sh393"
+    },
+    {
+      "Id": 68750,
+      "Title": " Шумораи 394",
+      "FullUrl": "/helali/ghazalh/sh394"
+    },
+    {
+      "Id": 68751,
+      "Title": " Шумораи 395",
+      "FullUrl": "/helali/ghazalh/sh395"
+    },
+    {
+      "Id": 68752,
+      "Title": " Шумораи 396",
+      "FullUrl": "/helali/ghazalh/sh396"
+    },
+    {
+      "Id": 68753,
+      "Title": " Шумораи 397",
+      "FullUrl": "/helali/ghazalh/sh397"
+    },
+    {
+      "Id": 68754,
+      "Title": " Шумораи 398",
+      "FullUrl": "/helali/ghazalh/sh398"
+    },
+    {
+      "Id": 68755,
+      "Title": " Шумораи 399",
+      "FullUrl": "/helali/ghazalh/sh399"
+    },
+    {
+      "Id": 68756,
+      "Title": " Шумораи 400",
+      "FullUrl": "/helali/ghazalh/sh400"
+    },
+    {
+      "Id": 68757,
+      "Title": " Шумораи 401",
+      "FullUrl": "/helali/ghazalh/sh401"
+    },
+    {
+      "Id": 68758,
+      "Title": " Шумораи 402",
+      "FullUrl": "/helali/ghazalh/sh402"
+    },
+    {
+      "Id": 68759,
+      "Title": " Шумораи 403",
+      "FullUrl": "/helali/ghazalh/sh403"
+    },
+    {
+      "Id": 68760,
+      "Title": " Шумораи 404",
+      "FullUrl": "/helali/ghazalh/sh404"
+    },
+    {
+      "Id": 68761,
+      "Title": " Шумораи 405",
+      "FullUrl": "/helali/ghazalh/sh405"
+    },
+    {
+      "Id": 68762,
+      "Title": " Шумораи 406",
+      "FullUrl": "/helali/ghazalh/sh406"
+    },
+    {
+      "Id": 68763,
+      "Title": " Шумораи 407",
+      "FullUrl": "/helali/ghazalh/sh407"
+    },
+    {
+      "Id": 68764,
+      "Title": " Шумораи 408",
+      "FullUrl": "/helali/ghazalh/sh408"
+    },
+    {
+      "Id": 68765,
+      "Title": " Шумораи 409",
+      "FullUrl": "/helali/ghazalh/sh409"
+    },
+    {
+      "Id": 68766,
+      "Title": " Шумораи 410",
+      "FullUrl": "/helali/ghazalh/sh410"
+    },
+    {
+      "Id": 68767,
+      "Title": " Шумораи 411",
+      "FullUrl": "/helali/ghazalh/sh411"
+    },
+    {
+      "Id": 68768,
+      "Title": " Шумораи 412",
+      "FullUrl": "/helali/ghazalh/sh412"
+    },
+    {
+      "Id": 68769,
+      "Title": " Шумораи 413",
+      "FullUrl": "/helali/ghazalh/sh413"
+    },
+    {
+      "Id": 68770,
+      "Title": " Шумораи 414",
+      "FullUrl": "/helali/ghazalh/sh414"
+    },
+    {
+      "Id": 68771,
+      "Title": " Шумораи 415",
+      "FullUrl": "/helali/ghazalh/sh415"
+    },
+    {
+      "Id": 68772,
+      "Title": " Шумораи 416",
+      "FullUrl": "/helali/ghazalh/sh416"
+    },
+    {
+      "Id": 68773,
+      "Title": " Шумораи 417",
+      "FullUrl": "/helali/ghazalh/sh417"
+    },
+    {
+      "Id": 68774,
+      "Title": " Шумораи 418",
+      "FullUrl": "/helali/ghazalh/sh418"
+    },
+    {
+      "Id": 68775,
+      "Title": " Шумораи 419",
+      "FullUrl": "/helali/ghazalh/sh419"
+    },
+    {
+      "Id": 68776,
+      "Title": " Шумораи 420",
+      "FullUrl": "/helali/ghazalh/sh420"
+    },
+    {
+      "Id": 68777,
+      "Title": " Шумораи 421",
+      "FullUrl": "/helali/ghazalh/sh421"
+    },
+    {
+      "Id": 140640,
+      "Title": " Шумораи 422",
+      "FullUrl": "/helali/ghazalh/sh422"
+    },
+    {
+      "Id": 141772,
+      "Title": " Шумораи 423",
+      "FullUrl": "/helali/ghazalh/sh423"
+    }
+  ]
+}

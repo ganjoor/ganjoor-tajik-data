@@ -1,0 +1,90 @@
+{
+  "Id": 52,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Достони комуси кашоне",
+  "FullUrl": "/ferdousi/shahname/kamoos",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1504,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh1"
+    },
+    {
+      "Id": 87980,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh2"
+    },
+    {
+      "Id": 87981,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh3"
+    },
+    {
+      "Id": 87982,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh4"
+    },
+    {
+      "Id": 87983,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh5"
+    },
+    {
+      "Id": 87984,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh6"
+    },
+    {
+      "Id": 87985,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh7"
+    },
+    {
+      "Id": 87986,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh8"
+    },
+    {
+      "Id": 87987,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh9"
+    },
+    {
+      "Id": 87988,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh10"
+    },
+    {
+      "Id": 87989,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh11"
+    },
+    {
+      "Id": 87990,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh12"
+    },
+    {
+      "Id": 87991,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh13"
+    },
+    {
+      "Id": 87992,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh14"
+    },
+    {
+      "Id": 87993,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh15"
+    },
+    {
+      "Id": 87994,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/kamoos/sh16"
+    }
+  ]
+}

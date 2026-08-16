@@ -1,0 +1,20 @@
+{
+  "Id": 2593,
+  "PoetId": 128,
+  "ParentId": 2589,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/saeeda/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 107892,
+      "Title": " Шумораи 1",
+      "FullUrl": "/saeeda/divan/masnavi/sh1"
+    },
+    {
+      "Id": 107893,
+      "Title": " Шумораи 2 - наъти Сайиди алмрслин",
+      "FullUrl": "/saeeda/divan/masnavi/sh2"
+    }
+  ]
+}

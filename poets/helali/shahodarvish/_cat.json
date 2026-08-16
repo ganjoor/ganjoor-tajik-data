@@ -1,0 +1,275 @@
+{
+  "Id": 1715,
+  "PoetId": 50,
+  "ParentId": 1710,
+  "TajikTitle": " Шоҳу дарвеш",
+  "FullUrl": "/helali/shahodarvish",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45380,
+      "Title": " Бахши 1",
+      "FullUrl": "/helali/shahodarvish/sh1"
+    },
+    {
+      "Id": 45381,
+      "Title": " Бахши 2 - мсоиби мусаннифу муноҷот",
+      "FullUrl": "/helali/shahodarvish/sh2"
+    },
+    {
+      "Id": 45382,
+      "Title": " Бахши 3 - муноҷот",
+      "FullUrl": "/helali/shahodarvish/sh3"
+    },
+    {
+      "Id": 45383,
+      "Title": " Бахши 4 - дар наъти сидолмрслини слии аллоҳи алайҳу силам",
+      "FullUrl": "/helali/shahodarvish/sh4"
+    },
+    {
+      "Id": 45384,
+      "Title": " Бахши 5 - васфи миъроҷи расӯли аллоҳу саҳобаи кбори он",
+      "FullUrl": "/helali/shahodarvish/sh5"
+    },
+    {
+      "Id": 45385,
+      "Title": " Бахши 6 - дар манқибати ҳазрати шоҳи авлиёи алайҳи ассалом",
+      "FullUrl": "/helali/shahodarvish/sh6"
+    },
+    {
+      "Id": 45386,
+      "Title": " Бахши 7 - таърифи каломи фасеҳу шеър",
+      "FullUrl": "/helali/shahodarvish/sh7"
+    },
+    {
+      "Id": 45387,
+      "Title": " Бахши 8 - сабаби таснифи китоб",
+      "FullUrl": "/helali/shahodarvish/sh8"
+    },
+    {
+      "Id": 45388,
+      "Title": " Бахши 9 - хитоби ҳилолӣ бо муддаӣ",
+      "FullUrl": "/helali/shahodarvish/sh9"
+    },
+    {
+      "Id": 45389,
+      "Title": " Бахши 10 - оғози қиссаи шоҳу дарвеш",
+      "FullUrl": "/helali/shahodarvish/sh10"
+    },
+    {
+      "Id": 45390,
+      "Title": " Бахши 11 - дар озод шудани шаҳи зода аз мактабу малул бӯдани дарвеш",
+      "FullUrl": "/helali/shahodarvish/sh11"
+    },
+    {
+      "Id": 45391,
+      "Title": " Бахши 12 - ҳоли гадо ба вақти шаб дар ҷудои шоҳи зода",
+      "FullUrl": "/helali/shahodarvish/sh12"
+    },
+    {
+      "Id": 45392,
+      "Title": " Бахши 13 - ҳолоти шоҳу гадо дар мактаб",
+      "FullUrl": "/helali/shahodarvish/sh13"
+    },
+    {
+      "Id": 45393,
+      "Title": " Бахши 14 - дар фусунсозӣ шаҳи зода ба муаллим ба ҷиҳати дилдории дарвеш",
+      "FullUrl": "/helali/shahodarvish/sh14"
+    },
+    {
+      "Id": 45394,
+      "Title": " Бахши 15 - ҳоли ишқи шоҳи зода бо гадо",
+      "FullUrl": "/helali/shahodarvish/sh15"
+    },
+    {
+      "Id": 45395,
+      "Title": " Бахши 16 - ифшои рози ишқу маломати авом",
+      "FullUrl": "/helali/shahodarvish/sh16"
+    },
+    {
+      "Id": 45396,
+      "Title": " Бахши 17 - хабардор шудани мардум аз ҳоли дарвешу пайдо шудани рақиби коФркиши бидонадяш",
+      "FullUrl": "/helali/shahodarvish/sh17"
+    },
+    {
+      "Id": 45397,
+      "Title": " Бахши 18 - рондани кўӣўоли гадоро аз мактаб ба рақобати худ",
+      "FullUrl": "/helali/shahodarvish/sh18"
+    },
+    {
+      "Id": 45398,
+      "Title": " Бахши 19 - рафтани гадо ба шаб бар дар шоҳи зода",
+      "FullUrl": "/helali/shahodarvish/sh19"
+    },
+    {
+      "Id": 45399,
+      "Title": " Бахши 20 - нолидани дарвеш дар кӯии шоҳ",
+      "FullUrl": "/helali/shahodarvish/sh20"
+    },
+    {
+      "Id": 45400,
+      "Title": " Бахши 21 - дидори шоҳ аз бом дар шаби моҳи равшан",
+      "FullUrl": "/helali/shahodarvish/sh21"
+    },
+    {
+      "Id": 45401,
+      "Title": " Бахши 22 - дар сифати кабутарбозии шоҳу назора кардани дарвеш",
+      "FullUrl": "/helali/shahodarvish/sh22"
+    },
+    {
+      "Id": 45402,
+      "Title": " Бахши 23 - сари роҳ гирифтани рақиби дарвеш ро",
+      "FullUrl": "/helali/shahodarvish/sh23"
+    },
+    {
+      "Id": 45403,
+      "Title": " Бахши 24 - ҷустани кабӯтари шоҳ бар дарвешу номаи навиштан ба бол ӯ",
+      "FullUrl": "/helali/shahodarvish/sh24"
+    },
+    {
+      "Id": 45404,
+      "Title": " Бахши 25 - рафтани шоҳи зода ба майдон",
+      "FullUrl": "/helali/shahodarvish/sh25"
+    },
+    {
+      "Id": 45405,
+      "Title": " Бахши 26 - дар таърифи камон шоҳ гуяд",
+      "FullUrl": "/helali/shahodarvish/sh26"
+    },
+    {
+      "Id": 45406,
+      "Title": " Бахши 27 - мунозираи тиру камон бо якдигар",
+      "FullUrl": "/helali/shahodarvish/sh27"
+    },
+    {
+      "Id": 45407,
+      "Title": " Бахши 28 - ҷавоб додани камон ба тиру сулҳ кардан",
+      "FullUrl": "/helali/shahodarvish/sh28"
+    },
+    {
+      "Id": 45408,
+      "Title": " Бахши 29 - воқиф шудани мардум аз ишқи бозӣу дилдории дарвешу баҳонаи сохтани рақиби шикорро ба ҷҳтҷдоиии он ҳо",
+      "FullUrl": "/helali/shahodarvish/sh29"
+    },
+    {
+      "Id": 45409,
+      "Title": " Бахши 30 - ҳила кардани рақибу хабардори намӯдани шоҳи гадо ро",
+      "FullUrl": "/helali/shahodarvish/sh30"
+    },
+    {
+      "Id": 45410,
+      "Title": " Бахши 31 - рафтани дарвеш ба саҳроу сокин шуданаш дар кӯҳӣу мунтазири буданаш ба мақдами шоҳ",
+      "FullUrl": "/helali/shahodarvish/sh31"
+    },
+    {
+      "Id": 45411,
+      "Title": " Бахши 32 - васфи ғизоли кӯҳӣ",
+      "FullUrl": "/helali/shahodarvish/sh32"
+    },
+    {
+      "Id": 45412,
+      "Title": " Бахши 33 - базми орои лашкар ба шикор",
+      "FullUrl": "/helali/shahodarvish/sh33"
+    },
+    {
+      "Id": 45413,
+      "Title": " Бахши 34 - тъоқби шоҳзодаи ғизолро ва расӣдан ҳар ду пеши гадо",
+      "FullUrl": "/helali/shahodarvish/sh34"
+    },
+    {
+      "Id": 45414,
+      "Title": " Бахши 35 - базми орои шоҳу назар кардани гадо",
+      "FullUrl": "/helali/shahodarvish/sh35"
+    },
+    {
+      "Id": 45415,
+      "Title": " Бахши 36 - рафтани шоҳи зода ба дидани дарвеш",
+      "FullUrl": "/helali/shahodarvish/sh36"
+    },
+    {
+      "Id": 45416,
+      "Title": " Бахши 37 - ба шаҳр омадани шаҳи зода",
+      "FullUrl": "/helali/shahodarvish/sh37"
+    },
+    {
+      "Id": 45417,
+      "Title": " Бахши 38 - иқомати шоҳи зода бар лаби дарёу кдо бар кӯҳ",
+      "FullUrl": "/helali/shahodarvish/sh38"
+    },
+    {
+      "Id": 45418,
+      "Title": " Бахши 39 - рафтани шоҳи пеши гадоу бишорати тахти нишинӣ",
+      "FullUrl": "/helali/shahodarvish/sh39"
+    },
+    {
+      "Id": 45419,
+      "Title": " Бахши 40 - номаи навиштани хусрав ва хостани шаҳи зодаро аз саёҳати канори дарё",
+      "FullUrl": "/helali/shahodarvish/sh40"
+    },
+    {
+      "Id": 45420,
+      "Title": " Бахши 41 - омадани шаҳи зода ба шаҳру кайфияти истиқбол ӯ",
+      "FullUrl": "/helali/shahodarvish/sh41"
+    },
+    {
+      "Id": 45421,
+      "Title": " Бахши 42 - дар сифати хазону вафот кардани хусрав",
+      "FullUrl": "/helali/shahodarvish/sh42"
+    },
+    {
+      "Id": 45422,
+      "Title": " Бахши 43 - васияти хусраву вафоту таҷҳизу тадфин ӯ",
+      "FullUrl": "/helali/shahodarvish/sh43"
+    },
+    {
+      "Id": 45423,
+      "Title": " Бахши 44 - аизои фии алмўъзаҳи алнсиҳаҳ",
+      "FullUrl": "/helali/shahodarvish/sh44"
+    },
+    {
+      "Id": 45424,
+      "Title": " Бахши 45 - бар тахти нишастани шоҳу тўФиаҳи аҳд бо дарвеш",
+      "FullUrl": "/helali/shahodarvish/sh45"
+    },
+    {
+      "Id": 45425,
+      "Title": " Бахши 46 - омадани гадо ба дарбори шоҳ",
+      "FullUrl": "/helali/shahodarvish/sh46"
+    },
+    {
+      "Id": 45426,
+      "Title": " Бахши 47 - ба васл расӣдани дарвешу даврӣ ӯ бори дигар ба ҷаври рақиб",
+      "FullUrl": "/helali/shahodarvish/sh47"
+    },
+    {
+      "Id": 45427,
+      "Title": " Бахши 48 - азимат кардани шоҳ бар сари хасм ва зафар ёфтан ӯ бар душману кушта шудани рақиб",
+      "FullUrl": "/helali/shahodarvish/sh48"
+    },
+    {
+      "Id": 45428,
+      "Title": " Бахши 49 - умр ба сар кардани шоҳу гадо бо якдигар",
+      "FullUrl": "/helali/shahodarvish/sh49"
+    },
+    {
+      "Id": 45429,
+      "Title": " Бахши 50 - дар бе вафоеи умр",
+      "FullUrl": "/helali/shahodarvish/sh50"
+    },
+    {
+      "Id": 45430,
+      "Title": " Бахши 51 - дар хотима китоб гуяд",
+      "FullUrl": "/helali/shahodarvish/sh51"
+    },
+    {
+      "Id": 45431,
+      "Title": " Бахши 52 - ҳикоят ба тариқи тамсил",
+      "FullUrl": "/helali/shahodarvish/sh52"
+    },
+    {
+      "Id": 45432,
+      "Title": " Бахши 53 - муноҷот",
+      "FullUrl": "/helali/shahodarvish/sh53"
+    }
+  ]
+}

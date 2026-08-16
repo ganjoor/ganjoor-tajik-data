@@ -1,0 +1,19 @@
+{
+  "Id": 372,
+  "PoetId": 35,
+  "TajikTitle": " шаҳриёр",
+  "FullUrl": "/shahriar",
+  "ChildCats": [
+    {
+      "Id": 373,
+      "Title": " Гузидаи ғазалиёт",
+      "FullUrl": "/shahriar/gozidegh"
+    },
+    {
+      "Id": 1735,
+      "Title": " Гузидаи ашъори туркӣ",
+      "FullUrl": "/shahriar/torki"
+    }
+  ],
+  "Poems": []
+}

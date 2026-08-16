@@ -1,0 +1,325 @@
+{
+  "Id": 2205,
+  "PoetId": 79,
+  "ParentId": 2203,
+  "TajikTitle": " Лолии манзӯма",
+  "FullUrl": "/nayyer/laali-manzoome",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84622,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/nayyer/laali-manzoome/sh1"
+    },
+    {
+      "Id": 84623,
+      "Title": " Бахши 2 - дар мросии мавлои алкўнини ҳазрати абии Абдуллоҳи алҳусайн алайҳ ассалом фармоед",
+      "FullUrl": "/nayyer/laali-manzoome/sh2"
+    },
+    {
+      "Id": 84624,
+      "Title": " Бахши 3",
+      "FullUrl": "/nayyer/laali-manzoome/sh3"
+    },
+    {
+      "Id": 84625,
+      "Title": " Бахши 4",
+      "FullUrl": "/nayyer/laali-manzoome/sh4"
+    },
+    {
+      "Id": 84626,
+      "Title": " Бахши 5",
+      "FullUrl": "/nayyer/laali-manzoome/sh5"
+    },
+    {
+      "Id": 84627,
+      "Title": " Бахши 6",
+      "FullUrl": "/nayyer/laali-manzoome/sh6"
+    },
+    {
+      "Id": 84628,
+      "Title": " Бахши 7",
+      "FullUrl": "/nayyer/laali-manzoome/sh7"
+    },
+    {
+      "Id": 84629,
+      "Title": " Бахши 8 - збонҳол аз қавли ҳазрати абии Абдуллоҳ дар қатлгоҳ аст",
+      "FullUrl": "/nayyer/laali-manzoome/sh8"
+    },
+    {
+      "Id": 84630,
+      "Title": " Бахши 9 - муноҷоти збонҳол аз қавли онҳзрт",
+      "FullUrl": "/nayyer/laali-manzoome/sh9"
+    },
+    {
+      "Id": 84631,
+      "Title": " Бахши 10 - аизои муноҷот аз қавли ҳазрати Сайиди алшҳдоءи алайҳи алтҳиаҳу алсноء",
+      "FullUrl": "/nayyer/laali-manzoome/sh10"
+    },
+    {
+      "Id": 84632,
+      "Title": " Бахши 11 - навҳаи туркии забони ҳоли модари ҷаноби қосими алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh11"
+    },
+    {
+      "Id": 84633,
+      "Title": " Бахши 12 - видоъи ҷаноби сакина бо ҷаноби алии Акбар",
+      "FullUrl": "/nayyer/laali-manzoome/sh12"
+    },
+    {
+      "Id": 84634,
+      "Title": " Бахши 13 - забони ҳол аз қавли ҷаноби сакинаи алайҳои саломи бзўолҷноҳ",
+      "FullUrl": "/nayyer/laali-manzoome/sh13"
+    },
+    {
+      "Id": 84635,
+      "Title": " Бахши 14 - аз қавли ҳазрати сакинаи саломи аллоҳи алайҳо бо зўи алҷноҳ",
+      "FullUrl": "/nayyer/laali-manzoome/sh14"
+    },
+    {
+      "Id": 84636,
+      "Title": " Бахши 15 - омадани аҳли байт ба мисраи шуҳадоу забони ҳол аз қавли ҷаноби зайнаб ба ҳазрати сидолшҳдоء",
+      "FullUrl": "/nayyer/laali-manzoome/sh15"
+    },
+    {
+      "Id": 84637,
+      "Title": " Бахши 16 - аизо",
+      "FullUrl": "/nayyer/laali-manzoome/sh16"
+    },
+    {
+      "Id": 84638,
+      "Title": " Бахши 17 - аизо",
+      "FullUrl": "/nayyer/laali-manzoome/sh17"
+    },
+    {
+      "Id": 84639,
+      "Title": " Бахши 18 - аизо",
+      "FullUrl": "/nayyer/laali-manzoome/sh18"
+    },
+    {
+      "Id": 84640,
+      "Title": " Бахши 19 - аизо",
+      "FullUrl": "/nayyer/laali-manzoome/sh19"
+    },
+    {
+      "Id": 84641,
+      "Title": " Бахши 20 - збонҳол аз қавли ҷаноби сакина ба ҷаноби алии Акбар",
+      "FullUrl": "/nayyer/laali-manzoome/sh20"
+    },
+    {
+      "Id": 84642,
+      "Title": " Бахши 21 - аизо",
+      "FullUrl": "/nayyer/laali-manzoome/sh21"
+    },
+    {
+      "Id": 84643,
+      "Title": " Бахши 22 - аизо",
+      "FullUrl": "/nayyer/laali-manzoome/sh22"
+    },
+    {
+      "Id": 84644,
+      "Title": " Бахши 23 - қасидаи Алъарабияи вела",
+      "FullUrl": "/nayyer/laali-manzoome/sh23"
+    },
+    {
+      "Id": 84645,
+      "Title": " Бахши 24 - рубоиёт дар мадҳи ҳазрати хотами алонбёءи слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/nayyer/laali-manzoome/sh24"
+    },
+    {
+      "Id": 84646,
+      "Title": " Бахши 25 - рубоиёт дар мадҳи ҳазрати хотами алонбёءи слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/nayyer/laali-manzoome/sh25"
+    },
+    {
+      "Id": 84647,
+      "Title": " Бахши 26 - рубоиёт дар мадҳи ҳазрати хотами алонбёءи слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/nayyer/laali-manzoome/sh26"
+    },
+    {
+      "Id": 84648,
+      "Title": " Бахши 27 - рубоиёт дар мадҳи ҳазрати хотами алонбёءи слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/nayyer/laali-manzoome/sh27"
+    },
+    {
+      "Id": 84649,
+      "Title": " Бахши 28 - рубоиёт дар мадҳи ҳазрати хотами алонбёءи слии аллоҳи алайҳу ?алау силам",
+      "FullUrl": "/nayyer/laali-manzoome/sh28"
+    },
+    {
+      "Id": 84650,
+      "Title": " Бахши 29",
+      "FullUrl": "/nayyer/laali-manzoome/sh29"
+    },
+    {
+      "Id": 84651,
+      "Title": " Бахши 30 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh30"
+    },
+    {
+      "Id": 84652,
+      "Title": " Бахши 31 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh31"
+    },
+    {
+      "Id": 84653,
+      "Title": " Бахши 32 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh32"
+    },
+    {
+      "Id": 84654,
+      "Title": " Бахши 33 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh33"
+    },
+    {
+      "Id": 84655,
+      "Title": " Бахши 34 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh34"
+    },
+    {
+      "Id": 84656,
+      "Title": " Бахши 35 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh35"
+    },
+    {
+      "Id": 84657,
+      "Title": " Бахши 36 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh36"
+    },
+    {
+      "Id": 84658,
+      "Title": " Бахши 37 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh37"
+    },
+    {
+      "Id": 84659,
+      "Title": " Бахши 38 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh38"
+    },
+    {
+      "Id": 84660,
+      "Title": " Бахши 39 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh39"
+    },
+    {
+      "Id": 84661,
+      "Title": " Бахши 40 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh40"
+    },
+    {
+      "Id": 84662,
+      "Title": " Бахши 41 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh41"
+    },
+    {
+      "Id": 84663,
+      "Title": " Бахши 42 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh42"
+    },
+    {
+      "Id": 84664,
+      "Title": " Бахши 43 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh43"
+    },
+    {
+      "Id": 84665,
+      "Title": " Бахши 44 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh44"
+    },
+    {
+      "Id": 84666,
+      "Title": " Бахши 45 - рубоиёт дар мадҳи ҳазрати амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh45"
+    },
+    {
+      "Id": 84667,
+      "Title": " Бахши 46 - рубоӣ дар остони муқаддаси ҳазрати алии бен Мӯсои алайҳ ассалом гуфта",
+      "FullUrl": "/nayyer/laali-manzoome/sh46"
+    },
+    {
+      "Id": 84668,
+      "Title": " Бахши 47 - рубоӣ дар остони муқаддаси ҳазрати алии бен Мӯсои алайҳ ассалом гуфта",
+      "FullUrl": "/nayyer/laali-manzoome/sh47"
+    },
+    {
+      "Id": 84669,
+      "Title": " Бахши 48 - рубоӣ дар остони муқаддаси ҳазрати алии бен Мӯсои алайҳ ассалом гуфта",
+      "FullUrl": "/nayyer/laali-manzoome/sh48"
+    },
+    {
+      "Id": 84670,
+      "Title": " Бахши 49 - рубоӣ дар остони муқаддаси ҳазрати алии бен Мӯсои алайҳ ассалом гуфта",
+      "FullUrl": "/nayyer/laali-manzoome/sh49"
+    },
+    {
+      "Id": 84671,
+      "Title": " Бахши 50 - дар мадҳи амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/nayyer/laali-manzoome/sh50"
+    },
+    {
+      "Id": 84672,
+      "Title": " Бахши 51 - аизо дар мадҳи ҳазрати асади аллоҳи алғолби амӣралмуъминӣн",
+      "FullUrl": "/nayyer/laali-manzoome/sh51"
+    },
+    {
+      "Id": 84673,
+      "Title": " Бахши 52 - арабӣа",
+      "FullUrl": "/nayyer/laali-manzoome/sh52"
+    },
+    {
+      "Id": 84674,
+      "Title": " Бахши 53 - дар ситоиши айвони мубораки ҳазрати абии Абдуллоҳ",
+      "FullUrl": "/nayyer/laali-manzoome/sh53"
+    },
+    {
+      "Id": 84675,
+      "Title": " Бахши 54 - дар мадҳи ҳазрати алии ибни Мӯсои алрзо",
+      "FullUrl": "/nayyer/laali-manzoome/sh54"
+    },
+    {
+      "Id": 84676,
+      "Title": " Бахши 55 - дар тавассули бҳзрти эмоми сомини алоъма",
+      "FullUrl": "/nayyer/laali-manzoome/sh55"
+    },
+    {
+      "Id": 84677,
+      "Title": " Бахши 56 - аизо",
+      "FullUrl": "/nayyer/laali-manzoome/sh56"
+    },
+    {
+      "Id": 84678,
+      "Title": " Бахши 57 - аизои фии алмдиҳаҳ",
+      "FullUrl": "/nayyer/laali-manzoome/sh57"
+    },
+    {
+      "Id": 84679,
+      "Title": " Бахши 58 - вела аизои раҳмаи аллоҳ",
+      "FullUrl": "/nayyer/laali-manzoome/sh58"
+    },
+    {
+      "Id": 84680,
+      "Title": " Бахши 59 - вела аизои раҳмаи аллоҳ",
+      "FullUrl": "/nayyer/laali-manzoome/sh59"
+    },
+    {
+      "Id": 84681,
+      "Title": " Бахши 60 - марҳӯми охунди муллои Муҳамади ҳаҷаи исломи падари нири тоби сроҳмо",
+      "FullUrl": "/nayyer/laali-manzoome/sh60"
+    },
+    {
+      "Id": 84682,
+      "Title": " Бахши 61 - мадеҳаи ман каломи оқомирзои Исмоили ҳаҷаи алисломи бародари ниртоби сроҳмо",
+      "FullUrl": "/nayyer/laali-manzoome/sh61"
+    },
+    {
+      "Id": 84683,
+      "Title": " Бахши 62 - аизои қасидаи ман каломи оқои мирзои Исмоил , алмтхлс ба нири тоби сроаҳ , дар мадҳи амӣралмуъминӣн",
+      "FullUrl": "/nayyer/laali-manzoome/sh62"
+    },
+    {
+      "Id": 84684,
+      "Title": " Бахши 63 - ман каломи нири раҳмаи аллоҳи алқсидаҳи алмўсўмаҳи болндбаҳи фии мадҳи ҳазрати ҳаҷаи салавоти аллоҳи алайҳ",
+      "FullUrl": "/nayyer/laali-manzoome/sh63"
+    }
+  ]
+}

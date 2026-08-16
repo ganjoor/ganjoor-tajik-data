@@ -1,0 +1,25 @@
+{
+  "Id": 2017,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 112 - сӯраи алохлос - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s112",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67891,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s112/sh1"
+    },
+    {
+      "Id": 67892,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s112/sh2"
+    },
+    {
+      "Id": 67893,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s112/sh3"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "Id": 1138,
+  "PoetId": 40,
+  "ParentId": 1132,
+  "TajikTitle": " Фироқи нома",
+  "FullUrl": "/salman/feraghname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 39175,
+      "Title": " Бахши 1 - Фроқномаҳ",
+      "FullUrl": "/salman/feraghname/sh1"
+    },
+    {
+      "Id": 39176,
+      "Title": " Бахши 2 - муноҷот",
+      "FullUrl": "/salman/feraghname/sh2"
+    },
+    {
+      "Id": 39177,
+      "Title": " Бахши 3 - дар ситоиши паёмбар",
+      "FullUrl": "/salman/feraghname/sh3"
+    },
+    {
+      "Id": 39178,
+      "Title": " Бахши 4 - андарз ба фарзанд",
+      "FullUrl": "/salman/feraghname/sh4"
+    },
+    {
+      "Id": 39179,
+      "Title": " Бахши 5 - оғози достон",
+      "FullUrl": "/salman/feraghname/sh5"
+    },
+    {
+      "Id": 39180,
+      "Title": " Бахши 6 - баҳор",
+      "FullUrl": "/salman/feraghname/sh6"
+    },
+    {
+      "Id": 39181,
+      "Title": " Бахши 7 - тобистон",
+      "FullUrl": "/salman/feraghname/sh7"
+    },
+    {
+      "Id": 39182,
+      "Title": " Бахши 8 - поиз",
+      "FullUrl": "/salman/feraghname/sh8"
+    },
+    {
+      "Id": 39183,
+      "Title": " Бахши 9 - зимистон",
+      "FullUrl": "/salman/feraghname/sh9"
+    },
+    {
+      "Id": 39184,
+      "Title": " Бахши 10 - шаб",
+      "FullUrl": "/salman/feraghname/sh10"
+    },
+    {
+      "Id": 39185,
+      "Title": " Бахши 11 - бӯса бар бод",
+      "FullUrl": "/salman/feraghname/sh11"
+    },
+    {
+      "Id": 39186,
+      "Title": " Бахши 12 - бӯса бар бод ( 2 )",
+      "FullUrl": "/salman/feraghname/sh12"
+    },
+    {
+      "Id": 39187,
+      "Title": " Бахши 13 - бӯса бар бод ( 3 )",
+      "FullUrl": "/salman/feraghname/sh13"
+    },
+    {
+      "Id": 39188,
+      "Title": " Бахши 14 - бӯса бар бод ( 4 )",
+      "FullUrl": "/salman/feraghname/sh14"
+    },
+    {
+      "Id": 39189,
+      "Title": " Бахши 15 - насиҳат",
+      "FullUrl": "/salman/feraghname/sh15"
+    }
+  ]
+}

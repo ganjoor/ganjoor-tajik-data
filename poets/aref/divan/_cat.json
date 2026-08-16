@@ -1,0 +1,25 @@
+{
+  "Id": 2287,
+  "PoetId": 68,
+  "ParentId": 2067,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/aref/divan",
+  "ChildCats": [
+    {
+      "Id": 2288,
+      "Title": " Ғазал ҳо",
+      "FullUrl": "/aref/divan/ghazalha"
+    },
+    {
+      "Id": 2289,
+      "Title": " Дрдрёт ( мутоябаҳо )",
+      "FullUrl": "/aref/divan/dordoriyat"
+    },
+    {
+      "Id": 2290,
+      "Title": " Номаҳоу ашъори мутафарриқа",
+      "FullUrl": "/aref/divan/digar"
+    }
+  ],
+  "Poems": []
+}

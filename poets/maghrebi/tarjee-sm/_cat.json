@@ -1,0 +1,25 @@
+{
+  "Id": 2199,
+  "PoetId": 78,
+  "ParentId": 2197,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/maghrebi/tarjee-sm",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84209,
+      "Title": " Шумораи 1",
+      "FullUrl": "/maghrebi/tarjee-sm/sh1"
+    },
+    {
+      "Id": 84210,
+      "Title": " Шумораи 2",
+      "FullUrl": "/maghrebi/tarjee-sm/sh2"
+    },
+    {
+      "Id": 84211,
+      "Title": " Шумораи 3",
+      "FullUrl": "/maghrebi/tarjee-sm/sh3"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "Id": 2337,
+  "PoetId": 23,
+  "ParentId": 2334,
+  "TajikTitle": " Фасли сеюм",
+  "FullUrl": "/shabestari/saadatname/bab1/fasl3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89553,
+      "Title": " Бахши 1 - алФсли алсолси фии тнзиаҳи зотаи таъолӣу тақаддуси илми алиқин",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh1"
+    },
+    {
+      "Id": 89554,
+      "Title": " Бахши 2 - айни алиқин",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh2"
+    },
+    {
+      "Id": 89555,
+      "Title": " Бахши 3 - ҳақи алиқин",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh3"
+    },
+    {
+      "Id": 89556,
+      "Title": " Бахши 4 - алнсиҳаҳ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh4"
+    },
+    {
+      "Id": 89557,
+      "Title": " Бахши 5 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh5"
+    },
+    {
+      "Id": 89558,
+      "Title": " Бахши 6 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh6"
+    },
+    {
+      "Id": 89559,
+      "Title": " Бахши 7 - алзлоли улмубини алФрқаҳи алаввалӣ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh7"
+    },
+    {
+      "Id": 89560,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh8"
+    },
+    {
+      "Id": 89561,
+      "Title": " Бахши 9 - алмншأ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh9"
+    },
+    {
+      "Id": 89562,
+      "Title": " Бахши 10 - алФрқаҳи ассонӣа",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh10"
+    },
+    {
+      "Id": 89563,
+      "Title": " Бахши 11 - алФрқаҳи алсолсаҳ",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh11"
+    },
+    {
+      "Id": 89564,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh12"
+    },
+    {
+      "Id": 89565,
+      "Title": " Бахши 13 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab1/fasl3/sh13"
+    }
+  ]
+}

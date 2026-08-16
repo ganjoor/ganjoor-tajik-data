@@ -1,0 +1,20 @@
+{
+  "Id": 791,
+  "PoetId": 9,
+  "ParentId": 727,
+  "TajikTitle": " Бахши ҳаждаҳум",
+  "FullUrl": "/attar/asrarname/abkhsh18",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33796,
+      "Title": " Бахши 1 - алмқолаҳи алсомнаҳи ъушр",
+      "FullUrl": "/attar/asrarname/abkhsh18/sh1"
+    },
+    {
+      "Id": 33797,
+      "Title": " Бахши 2 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/asrarname/abkhsh18/sh2"
+    }
+  ]
+}

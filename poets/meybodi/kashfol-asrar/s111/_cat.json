@@ -1,0 +1,25 @@
+{
+  "Id": 2016,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 111 - сӯраи таббат - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s111",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67888,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s111/sh1"
+    },
+    {
+      "Id": 67889,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s111/sh2"
+    },
+    {
+      "Id": 67890,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s111/sh3"
+    }
+  ]
+}

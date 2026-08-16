@@ -1,0 +1,75 @@
+{
+  "Id": 2843,
+  "PoetId": 158,
+  "ParentId": 2837,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/vaez/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 124583,
+      "Title": " Шумораи 1 - сипоси яздон",
+      "FullUrl": "/vaez/divan/masnavi/sh1"
+    },
+    {
+      "Id": 124584,
+      "Title": " Шумораи 2 - муноҷот",
+      "FullUrl": "/vaez/divan/masnavi/sh2"
+    },
+    {
+      "Id": 124585,
+      "Title": " Шумораи 3",
+      "FullUrl": "/vaez/divan/masnavi/sh3"
+    },
+    {
+      "Id": 124586,
+      "Title": " Шумораи 4",
+      "FullUrl": "/vaez/divan/masnavi/sh4"
+    },
+    {
+      "Id": 124587,
+      "Title": " Шумораи 5",
+      "FullUrl": "/vaez/divan/masnavi/sh5"
+    },
+    {
+      "Id": 124588,
+      "Title": " Шумораи 6",
+      "FullUrl": "/vaez/divan/masnavi/sh6"
+    },
+    {
+      "Id": 124589,
+      "Title": " Шумораи 7",
+      "FullUrl": "/vaez/divan/masnavi/sh7"
+    },
+    {
+      "Id": 124590,
+      "Title": " Шумораи 8",
+      "FullUrl": "/vaez/divan/masnavi/sh8"
+    },
+    {
+      "Id": 124591,
+      "Title": " Шумораи 9",
+      "FullUrl": "/vaez/divan/masnavi/sh9"
+    },
+    {
+      "Id": 124592,
+      "Title": " Шумораи 10",
+      "FullUrl": "/vaez/divan/masnavi/sh10"
+    },
+    {
+      "Id": 124593,
+      "Title": " Шумораи 11",
+      "FullUrl": "/vaez/divan/masnavi/sh11"
+    },
+    {
+      "Id": 124594,
+      "Title": " Шумораи 12",
+      "FullUrl": "/vaez/divan/masnavi/sh12"
+    },
+    {
+      "Id": 124595,
+      "Title": " Шумораи 13 - маснавии сафарномаи Мозандарони воъизу таърифи шаҳри ашрафу мадҳи шоҳи аббоси сонӣ",
+      "FullUrl": "/vaez/divan/masnavi/sh13"
+    }
+  ]
+}

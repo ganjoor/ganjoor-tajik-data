@@ -1,0 +1,175 @@
+{
+  "Id": 59,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии Гуштоспи сад ва бист сол буд",
+  "FullUrl": "/ferdousi/shahname/goshtasp",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1527,
+      "Title": " Бахши 1 - ба хоб дидани Фирдавсии дақиқӣ ро",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh1"
+    },
+    {
+      "Id": 1528,
+      "Title": " Бахши 2 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh2"
+    },
+    {
+      "Id": 1529,
+      "Title": " Бахши 3 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh3"
+    },
+    {
+      "Id": 1530,
+      "Title": " Бахши 4 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh4"
+    },
+    {
+      "Id": 1531,
+      "Title": " Бахши 5 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh5"
+    },
+    {
+      "Id": 1532,
+      "Title": " Бахши 6 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh6"
+    },
+    {
+      "Id": 1533,
+      "Title": " Бахши 7 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh7"
+    },
+    {
+      "Id": 1534,
+      "Title": " Бахши 8 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh8"
+    },
+    {
+      "Id": 1535,
+      "Title": " Бахши 9 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh9"
+    },
+    {
+      "Id": 1536,
+      "Title": " Бахши 10 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh10"
+    },
+    {
+      "Id": 1537,
+      "Title": " Бахши 11 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh11"
+    },
+    {
+      "Id": 1538,
+      "Title": " Бахши 12 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh12"
+    },
+    {
+      "Id": 1539,
+      "Title": " Бахши 13 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh13"
+    },
+    {
+      "Id": 1540,
+      "Title": " Бахши 14 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh14"
+    },
+    {
+      "Id": 1541,
+      "Title": " Бахши 15 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh15"
+    },
+    {
+      "Id": 1542,
+      "Title": " Бахши 16 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh16"
+    },
+    {
+      "Id": 1543,
+      "Title": " Бахши 17 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh17"
+    },
+    {
+      "Id": 1544,
+      "Title": " Бахши 18 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh18"
+    },
+    {
+      "Id": 1545,
+      "Title": " Бахши 19 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh19"
+    },
+    {
+      "Id": 1546,
+      "Title": " Бахши 20 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh20"
+    },
+    {
+      "Id": 1547,
+      "Title": " Бахши 21 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh21"
+    },
+    {
+      "Id": 1548,
+      "Title": " Бахши 22 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh22"
+    },
+    {
+      "Id": 1549,
+      "Title": " Бахши 23 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh23"
+    },
+    {
+      "Id": 1550,
+      "Title": " Бахши 24 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh24"
+    },
+    {
+      "Id": 1551,
+      "Title": " Бахши 25 - сухани дақиқӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh25"
+    },
+    {
+      "Id": 1552,
+      "Title": " Бахши 26 - сухани Фирдавсӣ",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh26"
+    },
+    {
+      "Id": 1553,
+      "Title": " Бахши 27",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh27"
+    },
+    {
+      "Id": 1554,
+      "Title": " Бахши 28",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh28"
+    },
+    {
+      "Id": 1555,
+      "Title": " Бахши 29",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh29"
+    },
+    {
+      "Id": 1556,
+      "Title": " Бахши 30",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh30"
+    },
+    {
+      "Id": 1557,
+      "Title": " Бахши 31",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh31"
+    },
+    {
+      "Id": 1558,
+      "Title": " Бахши 32",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh32"
+    },
+    {
+      "Id": 1559,
+      "Title": " Бахши 33",
+      "FullUrl": "/ferdousi/shahname/goshtasp/sh33"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "Id": 219,
+  "PoetId": 14,
+  "ParentId": 217,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/manoochehri/divanm/mosammatm",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 14259,
+      "Title": " Шумораи 1 - дар васфи хазону мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh1"
+    },
+    {
+      "Id": 14260,
+      "Title": " Шумораи 2 - дар васфи баҳору мадҳи Абуҳарби Бахтиёри Муҳамад",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh2"
+    },
+    {
+      "Id": 14261,
+      "Title": " Шумораи 3 - дар таҳнияти иду мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh3"
+    },
+    {
+      "Id": 14262,
+      "Title": " Шумораи 4 - мусаммати чаҳорум",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh4"
+    },
+    {
+      "Id": 14263,
+      "Title": " Шумораи 5 - дар мадҳи хоҷаи халаф , рӯҳи алрсои Абурабиъи бен рабиъ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh5"
+    },
+    {
+      "Id": 14264,
+      "Title": " Шумораи 6 - дар васфи хазону мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh6"
+    },
+    {
+      "Id": 14265,
+      "Title": " Шумораи 7 - дар васфи сабӯҳӣ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh7"
+    },
+    {
+      "Id": 14266,
+      "Title": " Шумораи 8 - дар васфи баҳору мадҳи мҳмдбни насри сипаҳсолори хуросон",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh8"
+    },
+    {
+      "Id": 14267,
+      "Title": " Шумораи 9 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh9"
+    },
+    {
+      "Id": 14268,
+      "Title": " Шумораи 10 - дар васфи хазону мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh10"
+    },
+    {
+      "Id": 14269,
+      "Title": " Шумораи 11 - дар таҳнияти ҷашни меҳргону мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/mosammatm/sh11"
+    }
+  ]
+}

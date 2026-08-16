@@ -1,0 +1,35 @@
+{
+  "Id": 44,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии гршосп",
+  "FullUrl": "/ferdousi/shahname/garshasp",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1420,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/garshasp/sh1"
+    },
+    {
+      "Id": 1421,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/garshasp/sh2"
+    },
+    {
+      "Id": 1422,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/garshasp/sh3"
+    },
+    {
+      "Id": 1423,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/garshasp/sh4"
+    },
+    {
+      "Id": 1424,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/garshasp/sh5"
+    }
+  ]
+}

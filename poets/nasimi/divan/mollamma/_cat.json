@@ -1,0 +1,35 @@
+{
+  "Id": 2715,
+  "PoetId": 146,
+  "ParentId": 2710,
+  "TajikTitle": " Ашъори арабӣу муламмаъ",
+  "FullUrl": "/nasimi/divan/mollamma",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 117690,
+      "Title": " Шумораи 1",
+      "FullUrl": "/nasimi/divan/mollamma/sh1"
+    },
+    {
+      "Id": 117691,
+      "Title": " Шумораи 2",
+      "FullUrl": "/nasimi/divan/mollamma/sh2"
+    },
+    {
+      "Id": 117692,
+      "Title": " Шумораи 3",
+      "FullUrl": "/nasimi/divan/mollamma/sh3"
+    },
+    {
+      "Id": 117693,
+      "Title": " Шумораи 4",
+      "FullUrl": "/nasimi/divan/mollamma/sh4"
+    },
+    {
+      "Id": 117694,
+      "Title": " Шумораи 5",
+      "FullUrl": "/nasimi/divan/mollamma/sh5"
+    }
+  ]
+}

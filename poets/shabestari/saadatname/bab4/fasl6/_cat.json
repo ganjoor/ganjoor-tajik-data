@@ -1,0 +1,25 @@
+{
+  "Id": 2353,
+  "PoetId": 23,
+  "ParentId": 2347,
+  "TajikTitle": " Фасли шашум",
+  "FullUrl": "/shabestari/saadatname/bab4/fasl6",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89659,
+      "Title": " Бахши 1 - алФсли алсодси фии алрзқ",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl6/sh1"
+    },
+    {
+      "Id": 89660,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl6/sh2"
+    },
+    {
+      "Id": 89661,
+      "Title": " Бахши 3 - алзлоли улмубин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl6/sh3"
+    }
+  ]
+}

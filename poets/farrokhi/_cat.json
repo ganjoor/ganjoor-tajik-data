@@ -1,0 +1,14 @@
+{
+  "Id": 222,
+  "PoetId": 15,
+  "TajikTitle": " Фаррухии систонӣ",
+  "FullUrl": "/farrokhi",
+  "ChildCats": [
+    {
+      "Id": 223,
+      "Title": " Девони ашъор",
+      "FullUrl": "/farrokhi/divanf"
+    }
+  ],
+  "Poems": []
+}

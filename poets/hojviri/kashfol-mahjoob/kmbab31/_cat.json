@@ -1,0 +1,20 @@
+{
+  "Id": 1799,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби самоъи алқуръон ва мо итълқ ба",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab31",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49988,
+      "Title": " Бахши 1 - боби самоъи алқуръон ва мо итълқ ба",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab31/sh1"
+    },
+    {
+      "Id": 49989,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab31/sh2"
+    }
+  ]
+}

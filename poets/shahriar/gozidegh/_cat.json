@@ -1,0 +1,810 @@
+{
+  "Id": 373,
+  "PoetId": 35,
+  "ParentId": 372,
+  "TajikTitle": " Гузидаи ғазалиёт",
+  "FullUrl": "/shahriar/gozidegh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 27065,
+      "Title": " Ғазали шумораи 1 - мактаби ҳофиз",
+      "FullUrl": "/shahriar/gozidegh/sh1"
+    },
+    {
+      "Id": 27066,
+      "Title": " Ғазали шумораи 2 - муноҷот",
+      "FullUrl": "/shahriar/gozidegh/sh2"
+    },
+    {
+      "Id": 27067,
+      "Title": " Ғазали шумораи 3 - ғизолаи сабо",
+      "FullUrl": "/shahriar/gozidegh/sh3"
+    },
+    {
+      "Id": 27068,
+      "Title": " Ғазали шумораи 4 - ҳафтод солагӣ",
+      "FullUrl": "/shahriar/gozidegh/sh4"
+    },
+    {
+      "Id": 27069,
+      "Title": " Ғазали шумораи 5 - арбоби зимистон",
+      "FullUrl": "/shahriar/gozidegh/sh5"
+    },
+    {
+      "Id": 27070,
+      "Title": " Ғазали шумораи 6 - доғи лола",
+      "FullUrl": "/shahriar/gozidegh/sh6"
+    },
+    {
+      "Id": 27071,
+      "Title": " Ғазали шумораи 7 - таври таҷаллӣ",
+      "FullUrl": "/shahriar/gozidegh/sh7"
+    },
+    {
+      "Id": 27072,
+      "Title": " Ғазали шумораи 8 - дар роҳи зиндагонӣ",
+      "FullUrl": "/shahriar/gozidegh/sh8"
+    },
+    {
+      "Id": 27073,
+      "Title": " Ғазали шумораи 9 - ҳоло чаро",
+      "FullUrl": "/shahriar/gozidegh/sh9"
+    },
+    {
+      "Id": 27074,
+      "Title": " Ғазали шумораи 10 - нокомӣҳо",
+      "FullUrl": "/shahriar/gozidegh/sh10"
+    },
+    {
+      "Id": 27075,
+      "Title": " Ғазали шумораи 11 - дарёчаи ашк",
+      "FullUrl": "/shahriar/gozidegh/sh11"
+    },
+    {
+      "Id": 27076,
+      "Title": " Ғазали шумораи 12 - ошёни анқо",
+      "FullUrl": "/shahriar/gozidegh/sh12"
+    },
+    {
+      "Id": 27077,
+      "Title": " Ғазали шумораи 13 - сӯзу соз",
+      "FullUrl": "/shahriar/gozidegh/sh13"
+    },
+    {
+      "Id": 27078,
+      "Title": " Ғазали шумораи 14 - сози ҳабиб",
+      "FullUrl": "/shahriar/gozidegh/sh14"
+    },
+    {
+      "Id": 27079,
+      "Title": " Ғазали шумораи 15 - нақши ҳақоиқ",
+      "FullUrl": "/shahriar/gozidegh/sh15"
+    },
+    {
+      "Id": 27080,
+      "Title": " Ғазали шумораи 16 - мурғи захмӣ",
+      "FullUrl": "/shahriar/gozidegh/sh16"
+    },
+    {
+      "Id": 27081,
+      "Title": " Ғазали шумораи 17 - дили дарвеши навозат",
+      "FullUrl": "/shahriar/gozidegh/sh17"
+    },
+    {
+      "Id": 27082,
+      "Title": " Ғазали шумораи 18 - худпарастии худопарастӣ",
+      "FullUrl": "/shahriar/gozidegh/sh18"
+    },
+    {
+      "Id": 27083,
+      "Title": " Ғазали шумораи 19 - дидори ошно",
+      "FullUrl": "/shahriar/gozidegh/sh19"
+    },
+    {
+      "Id": 27084,
+      "Title": " Ғазали шумораи 20 - бар сари хоки Эраҷ",
+      "FullUrl": "/shahriar/gozidegh/sh20"
+    },
+    {
+      "Id": 27085,
+      "Title": " Ғазали шумораи 21 - икшб бо қамар",
+      "FullUrl": "/shahriar/gozidegh/sh21"
+    },
+    {
+      "Id": 27086,
+      "Title": " Ғазали шумораи 22 - ҳиммат эй пер",
+      "FullUrl": "/shahriar/gozidegh/sh22"
+    },
+    {
+      "Id": 27087,
+      "Title": " Ғазали шумораи 23 - закоти зиндагӣ",
+      "FullUrl": "/shahriar/gozidegh/sh23"
+    },
+    {
+      "Id": 27088,
+      "Title": " Ғазали шумораи 24 - сипоҳи ман",
+      "FullUrl": "/shahriar/gozidegh/sh24"
+    },
+    {
+      "Id": 27089,
+      "Title": " Ғазали шумораи 25 - чароғи ҳидоят",
+      "FullUrl": "/shahriar/gozidegh/sh25"
+    },
+    {
+      "Id": 27090,
+      "Title": " Ғазали шумораи 26 - корвон бе хабар",
+      "FullUrl": "/shahriar/gozidegh/sh26"
+    },
+    {
+      "Id": 27091,
+      "Title": " Ғазали шумораи 27 - чашми интизор",
+      "FullUrl": "/shahriar/gozidegh/sh27"
+    },
+    {
+      "Id": 27092,
+      "Title": " Ғазали шумораи 28 - Фарида",
+      "FullUrl": "/shahriar/gozidegh/sh28"
+    },
+    {
+      "Id": 27093,
+      "Title": " Ғазали шумораи 29 - интиҳори тадриҷӣ",
+      "FullUrl": "/shahriar/gozidegh/sh29"
+    },
+    {
+      "Id": 27094,
+      "Title": " Ғазали шумораи 30 - кунҷи фано",
+      "FullUrl": "/shahriar/gozidegh/sh30"
+    },
+    {
+      "Id": 27095,
+      "Title": " Ғазали шумораи 31 - чашми маст",
+      "FullUrl": "/shahriar/gozidegh/sh31"
+    },
+    {
+      "Id": 27096,
+      "Title": " Ғазали шумораи 32 - мусофири маҷнӯн",
+      "FullUrl": "/shahriar/gozidegh/sh32"
+    },
+    {
+      "Id": 27097,
+      "Title": " Ғазали шумораи 33 - ашки шавқ",
+      "FullUrl": "/shahriar/gozidegh/sh33"
+    },
+    {
+      "Id": 27098,
+      "Title": " Ғазали шумораи 34 - малоли муҳаббат",
+      "FullUrl": "/shahriar/gozidegh/sh34"
+    },
+    {
+      "Id": 27099,
+      "Title": " Ғазали шумораи 35 - дастам ба домонат",
+      "FullUrl": "/shahriar/gozidegh/sh35"
+    },
+    {
+      "Id": 27100,
+      "Title": " Ғазали шумораи 36 - виюлони тоҷи бахш",
+      "FullUrl": "/shahriar/gozidegh/sh36"
+    },
+    {
+      "Id": 27101,
+      "Title": " Ғазали шумораи 37 - девону девона",
+      "FullUrl": "/shahriar/gozidegh/sh37"
+    },
+    {
+      "Id": 27102,
+      "Title": " Ғазали шумораи 38 - хазони ҷовдонӣ",
+      "FullUrl": "/shahriar/gozidegh/sh38"
+    },
+    {
+      "Id": 27103,
+      "Title": " Ғазали шумораи 39 - гули пушт ва рӯ надорад",
+      "FullUrl": "/shahriar/gozidegh/sh39"
+    },
+    {
+      "Id": 27104,
+      "Title": " Ғазали шумораи 40 - шитоби шабоб",
+      "FullUrl": "/shahriar/gozidegh/sh40"
+    },
+    {
+      "Id": 27105,
+      "Title": " Ғазали шумораи 41 - видоъи ҷавонӣ",
+      "FullUrl": "/shahriar/gozidegh/sh41"
+    },
+    {
+      "Id": 27106,
+      "Title": " Ғазали шумораи 42 - тғрои амон",
+      "FullUrl": "/shahriar/gozidegh/sh42"
+    },
+    {
+      "Id": 27107,
+      "Title": " Ғазали шумораи 43 - ситораи субҳ",
+      "FullUrl": "/shahriar/gozidegh/sh43"
+    },
+    {
+      "Id": 27108,
+      "Title": " Ғазали шумораи 44 - ман нахоҳад шуд",
+      "FullUrl": "/shahriar/gozidegh/sh44"
+    },
+    {
+      "Id": 27109,
+      "Title": " Ғазали шумораи 45 - рؤёии ҷавонӣ",
+      "FullUrl": "/shahriar/gozidegh/sh45"
+    },
+    {
+      "Id": 27110,
+      "Title": " Ғазали шумораи 46 - баҳори зиндонӣ",
+      "FullUrl": "/shahriar/gozidegh/sh46"
+    },
+    {
+      "Id": 27111,
+      "Title": " Ғазали шумораи 47 - идии ушшоқ",
+      "FullUrl": "/shahriar/gozidegh/sh47"
+    },
+    {
+      "Id": 27112,
+      "Title": " Ғазали шумораи 48 - ёдӣ аз Эраҷ",
+      "FullUrl": "/shahriar/gozidegh/sh48"
+    },
+    {
+      "Id": 27113,
+      "Title": " Ғазали шумораи 49 - афсонаи шаб",
+      "FullUrl": "/shahriar/gozidegh/sh49"
+    },
+    {
+      "Id": 27114,
+      "Title": " Ғазали шумораи 50 - ҷилваи ҷалол",
+      "FullUrl": "/shahriar/gozidegh/sh50"
+    },
+    {
+      "Id": 27115,
+      "Title": " Ғазали шумораи 51 - мусофири Ҳамадон",
+      "FullUrl": "/shahriar/gozidegh/sh51"
+    },
+    {
+      "Id": 27116,
+      "Title": " Ғазали шумораи 52 - сайли рӯзгор",
+      "FullUrl": "/shahriar/gozidegh/sh52"
+    },
+    {
+      "Id": 27117,
+      "Title": " Ғазали шумораи 53 - сурӯди сорибон",
+      "FullUrl": "/shahriar/gozidegh/sh53"
+    },
+    {
+      "Id": 27118,
+      "Title": " Ғазали шумораи 54 - иди хӯн",
+      "FullUrl": "/shahriar/gozidegh/sh54"
+    },
+    {
+      "Id": 27119,
+      "Title": " Ғазали шумораи 55 - дарси муҳаббат",
+      "FullUrl": "/shahriar/gozidegh/sh55"
+    },
+    {
+      "Id": 27120,
+      "Title": " Ғазали шумораи 56 - ҳафт хон ишқ",
+      "FullUrl": "/shahriar/gozidegh/sh56"
+    },
+    {
+      "Id": 27121,
+      "Title": " Ғазали шумораи 57 - боргоҳи ҳофиз",
+      "FullUrl": "/shahriar/gozidegh/sh57"
+    },
+    {
+      "Id": 27122,
+      "Title": " Ғазали шумораи 58 - ҳофизи ҷовидон",
+      "FullUrl": "/shahriar/gozidegh/sh58"
+    },
+    {
+      "Id": 27123,
+      "Title": " Ғазали шумораи 59 - ҷилваи ҷонона",
+      "FullUrl": "/shahriar/gozidegh/sh59"
+    },
+    {
+      "Id": 27124,
+      "Title": " Ғазали шумораи 60 - хобӣу хуморӣ",
+      "FullUrl": "/shahriar/gozidegh/sh60"
+    },
+    {
+      "Id": 27125,
+      "Title": " Ғазали шумораи 61 - бозори шавқ",
+      "FullUrl": "/shahriar/gozidegh/sh61"
+    },
+    {
+      "Id": 27126,
+      "Title": " Ғазали шумораи 62 - ӯ буд ва ӯ набӯд",
+      "FullUrl": "/shahriar/gozidegh/sh62"
+    },
+    {
+      "Id": 27127,
+      "Title": " Ғазали шумораи 63 - ашки надомат",
+      "FullUrl": "/shahriar/gozidegh/sh63"
+    },
+    {
+      "Id": 27128,
+      "Title": " Ғазали шумораи 64 - рӯзаи шикан",
+      "FullUrl": "/shahriar/gozidegh/sh64"
+    },
+    {
+      "Id": 27129,
+      "Title": " Ғазали шумораи 65 - эй Широз",
+      "FullUrl": "/shahriar/gozidegh/sh65"
+    },
+    {
+      "Id": 27130,
+      "Title": " Ғазали шумораи 66 - ба ёди устоди фаррух",
+      "FullUrl": "/shahriar/gozidegh/sh66"
+    },
+    {
+      "Id": 27131,
+      "Title": " Ғазали шумораи 67 - синамои хазон",
+      "FullUrl": "/shahriar/gozidegh/sh67"
+    },
+    {
+      "Id": 27132,
+      "Title": " Ғазали шумораи 68 - ҷамоли каъба",
+      "FullUrl": "/shahriar/gozidegh/sh68"
+    },
+    {
+      "Id": 27133,
+      "Title": " Ғазали шумораи 69 - афсонаи рӯзгор",
+      "FullUrl": "/shahriar/gozidegh/sh69"
+    },
+    {
+      "Id": 27134,
+      "Title": " Ғазали шумораи 70 - гилаи ошиқ",
+      "FullUrl": "/shahriar/gozidegh/sh70"
+    },
+    {
+      "Id": 27135,
+      "Title": " Ғазали шумораи 71 - худои ҳофиз",
+      "FullUrl": "/shahriar/gozidegh/sh71"
+    },
+    {
+      "Id": 27136,
+      "Title": " Ғазали шумораи 72 - шаҳиди ишқ",
+      "FullUrl": "/shahriar/gozidegh/sh72"
+    },
+    {
+      "Id": 27137,
+      "Title": " Ғазали шумораи 73 - Ганаии ғам",
+      "FullUrl": "/shahriar/gozidegh/sh73"
+    },
+    {
+      "Id": 27138,
+      "Title": " Ғазали шумораи 74 - ёрони дағал",
+      "FullUrl": "/shahriar/gozidegh/sh74"
+    },
+    {
+      "Id": 27139,
+      "Title": " Ғазали шумораи 75 - ҳиҷрон кашида ам",
+      "FullUrl": "/shahriar/gozidegh/sh75"
+    },
+    {
+      "Id": 27140,
+      "Title": " Ғазали шумораи 76 - зиндони зиндагӣ",
+      "FullUrl": "/shahriar/gozidegh/sh76"
+    },
+    {
+      "Id": 27141,
+      "Title": " Ғазали шумораи 77 - нолаи нокомӣ",
+      "FullUrl": "/shahriar/gozidegh/sh77"
+    },
+    {
+      "Id": 27142,
+      "Title": " Ғазали шумораи 78 - лолаи сероб",
+      "FullUrl": "/shahriar/gozidegh/sh78"
+    },
+    {
+      "Id": 27143,
+      "Title": " Ғазали шумораи 79 - ҳароҷи ишқ",
+      "FullUrl": "/shahriar/gozidegh/sh79"
+    },
+    {
+      "Id": 27144,
+      "Title": " Ғазали шумораи 80 - бахти хуфтау давлати бедор",
+      "FullUrl": "/shahriar/gozidegh/sh80"
+    },
+    {
+      "Id": 27145,
+      "Title": " Ғазали шумораи 81 - хумори интизор",
+      "FullUrl": "/shahriar/gozidegh/sh81"
+    },
+    {
+      "Id": 27146,
+      "Title": " Ғазали шумораи 82 - дӯст надидам",
+      "FullUrl": "/shahriar/gozidegh/sh82"
+    },
+    {
+      "Id": 27147,
+      "Title": " Ғазали шумораи 83 - гўҳрФрўш",
+      "FullUrl": "/shahriar/gozidegh/sh83"
+    },
+    {
+      "Id": 27148,
+      "Title": " Ғазали шумораи 84 - дар кӯчаи боғоти шимурон",
+      "FullUrl": "/shahriar/gozidegh/sh84"
+    },
+    {
+      "Id": 27149,
+      "Title": " Ғазали шумораи 85 - чаҳ микшм",
+      "FullUrl": "/shahriar/gozidegh/sh85"
+    },
+    {
+      "Id": 27150,
+      "Title": " Ғазали шумораи 86 - нигини гум шуда",
+      "FullUrl": "/shahriar/gozidegh/sh86"
+    },
+    {
+      "Id": 27151,
+      "Title": " Ғазали шумораи 87 - дигҷўш",
+      "FullUrl": "/shahriar/gozidegh/sh87"
+    },
+    {
+      "Id": 27152,
+      "Title": " Ғазали шумораи 88 - ба мурғони чаман",
+      "FullUrl": "/shahriar/gozidegh/sh88"
+    },
+    {
+      "Id": 27153,
+      "Title": " Ғазали шумораи 89 - зиёни шӯҳрат",
+      "FullUrl": "/shahriar/gozidegh/sh89"
+    },
+    {
+      "Id": 27154,
+      "Title": " Ғазали шумораи 90 - чашмаи қоф",
+      "FullUrl": "/shahriar/gozidegh/sh90"
+    },
+    {
+      "Id": 27155,
+      "Title": " Ғазали шумораи 91 - аҳди қадим",
+      "FullUrl": "/shahriar/gozidegh/sh91"
+    },
+    {
+      "Id": 27156,
+      "Title": " Ғазали шумораи 92 - ҳарами қудс",
+      "FullUrl": "/shahriar/gozidegh/sh92"
+    },
+    {
+      "Id": 27157,
+      "Title": " Ғазали шумораи 93 - сози ибодӣ",
+      "FullUrl": "/shahriar/gozidegh/sh93"
+    },
+    {
+      "Id": 27158,
+      "Title": " Ғазали шумораи 94 - ғизолу ғазал",
+      "FullUrl": "/shahriar/gozidegh/sh94"
+    },
+    {
+      "Id": 27159,
+      "Title": " Ғазали шумораи 95 - ман ва мо",
+      "FullUrl": "/shahriar/gozidegh/sh95"
+    },
+    {
+      "Id": 27160,
+      "Title": " Ғазали шумораи 96 - ваҳшии шикор",
+      "FullUrl": "/shahriar/gozidegh/sh96"
+    },
+    {
+      "Id": 27161,
+      "Title": " Ғазали шумораи 97 - таронаи ҷовдон",
+      "FullUrl": "/shahriar/gozidegh/sh97"
+    },
+    {
+      "Id": 27162,
+      "Title": " Ғазали шумораи 98 - ҷараси корвон",
+      "FullUrl": "/shahriar/gozidegh/sh98"
+    },
+    {
+      "Id": 27163,
+      "Title": " Ғазали шумораи 99 - бодаи ваҳдат",
+      "FullUrl": "/shahriar/gozidegh/sh99"
+    },
+    {
+      "Id": 27164,
+      "Title": " Ғазали шумораи 100 - хӯни Сиёвуш",
+      "FullUrl": "/shahriar/gozidegh/sh100"
+    },
+    {
+      "Id": 27165,
+      "Title": " Ғазали шумораи 101 - ғазал ё лғз",
+      "FullUrl": "/shahriar/gozidegh/sh101"
+    },
+    {
+      "Id": 27166,
+      "Title": " Ғазали шумораи 102 - шоири афсона",
+      "FullUrl": "/shahriar/gozidegh/sh102"
+    },
+    {
+      "Id": 27167,
+      "Title": " Ғазали шумораи 103 - ту бимону дгарон",
+      "FullUrl": "/shahriar/gozidegh/sh103"
+    },
+    {
+      "Id": 27168,
+      "Title": " Ғазали шумораи 104 - Юсуф гум гашта",
+      "FullUrl": "/shahriar/gozidegh/sh104"
+    },
+    {
+      "Id": 27169,
+      "Title": " Ғазали шумораи 105 - кунҷи малол",
+      "FullUrl": "/shahriar/gozidegh/sh105"
+    },
+    {
+      "Id": 27170,
+      "Title": " Ғазали шумораи 106 - дарси муҳаббат",
+      "FullUrl": "/shahriar/gozidegh/sh106"
+    },
+    {
+      "Id": 27171,
+      "Title": " Ғазали шумораи 107 - чаҳ хоҳад бӯдан",
+      "FullUrl": "/shahriar/gozidegh/sh107"
+    },
+    {
+      "Id": 27172,
+      "Title": " Ғазали шумораи 108 - ойӣнаи шоҳӣ",
+      "FullUrl": "/shahriar/gozidegh/sh108"
+    },
+    {
+      "Id": 27173,
+      "Title": " Ғазали шумораи 109 - гадо подшоҳ кун",
+      "FullUrl": "/shahriar/gozidegh/sh109"
+    },
+    {
+      "Id": 27174,
+      "Title": " Ғазали шумораи 110 - се тори ман",
+      "FullUrl": "/shahriar/gozidegh/sh110"
+    },
+    {
+      "Id": 27175,
+      "Title": " Ғазали шумораи 111 - нолаҳои зор",
+      "FullUrl": "/shahriar/gozidegh/sh111"
+    },
+    {
+      "Id": 27176,
+      "Title": " Ғазали шумораи 112 - гилаи хомӯш",
+      "FullUrl": "/shahriar/gozidegh/sh112"
+    },
+    {
+      "Id": 27177,
+      "Title": " Ғазали шумораи 113 - иқболи ман",
+      "FullUrl": "/shahriar/gozidegh/sh113"
+    },
+    {
+      "Id": 27178,
+      "Title": " Ғазали шумораи 114 - ҷилваи ҷувола",
+      "FullUrl": "/shahriar/gozidegh/sh114"
+    },
+    {
+      "Id": 27179,
+      "Title": " Ғазали шумораи 115 - ба срўнози Широз",
+      "FullUrl": "/shahriar/gozidegh/sh115"
+    },
+    {
+      "Id": 27180,
+      "Title": " Ғазали шумораи 116 - ба ёди марҳӯми мирзодаи ишқӣ",
+      "FullUrl": "/shahriar/gozidegh/sh116"
+    },
+    {
+      "Id": 27181,
+      "Title": " Ғазали шумораи 117 - ёди қадим",
+      "FullUrl": "/shahriar/gozidegh/sh117"
+    },
+    {
+      "Id": 27182,
+      "Title": " Ғазали шумораи 118 - интизори фараҷ",
+      "FullUrl": "/shahriar/gozidegh/sh118"
+    },
+    {
+      "Id": 27183,
+      "Title": " Ғазали шумораи 119 - бимонем ки чаҳ",
+      "FullUrl": "/shahriar/gozidegh/sh119"
+    },
+    {
+      "Id": 27184,
+      "Title": " Ғазали шумораи 120 - ғизоли рамида",
+      "FullUrl": "/shahriar/gozidegh/sh120"
+    },
+    {
+      "Id": 27185,
+      "Title": " Ғазали шумораи 121 - ёди шҳёр",
+      "FullUrl": "/shahriar/gozidegh/sh121"
+    },
+    {
+      "Id": 27186,
+      "Title": " Ғазали шумораи 122 - ғурубу маҳтоби дарё",
+      "FullUrl": "/shahriar/gozidegh/sh122"
+    },
+    {
+      "Id": 27187,
+      "Title": " Ғазали шумораи 123 - тӯтии хуши лаҳҷа",
+      "FullUrl": "/shahriar/gozidegh/sh123"
+    },
+    {
+      "Id": 27188,
+      "Title": " Ғазали шумораи 124 - шидоӣӣ",
+      "FullUrl": "/shahriar/gozidegh/sh124"
+    },
+    {
+      "Id": 27189,
+      "Title": " Ғазали шумораи 125 - чашмаи абадят",
+      "FullUrl": "/shahriar/gozidegh/sh125"
+    },
+    {
+      "Id": 27190,
+      "Title": " Ғазали шумораи 126 - сози сабо",
+      "FullUrl": "/shahriar/gozidegh/sh126"
+    },
+    {
+      "Id": 27191,
+      "Title": " Ғазали шумораи 127 - шоҳиди гумроҳ",
+      "FullUrl": "/shahriar/gozidegh/sh127"
+    },
+    {
+      "Id": 27192,
+      "Title": " Ғазали шумораи 128 - вои вои ман",
+      "FullUrl": "/shahriar/gozidegh/sh128"
+    },
+    {
+      "Id": 27193,
+      "Title": " Ғазали шумораи 129 - тӯтии қаннод",
+      "FullUrl": "/shahriar/gozidegh/sh129"
+    },
+    {
+      "Id": 27194,
+      "Title": " Ғазали шумораи 130 - мурғи биҳиштӣ",
+      "FullUrl": "/shahriar/gozidegh/sh130"
+    },
+    {
+      "Id": 27195,
+      "Title": " Ғазали шумораи 131 - моҳ бар сари меҳр",
+      "FullUrl": "/shahriar/gozidegh/sh131"
+    },
+    {
+      "Id": 27196,
+      "Title": " Ғазали шумораи 132 - шамшери қалам",
+      "FullUrl": "/shahriar/gozidegh/sh132"
+    },
+    {
+      "Id": 27197,
+      "Title": " Ғазали шумораи 133 - бо рӯҳи сабо",
+      "FullUrl": "/shahriar/gozidegh/sh133"
+    },
+    {
+      "Id": 27198,
+      "Title": " Ғазали шумораи 134 - интизор",
+      "FullUrl": "/shahriar/gozidegh/sh134"
+    },
+    {
+      "Id": 27199,
+      "Title": " Ғазали шумораи 135 - девонау парӣ",
+      "FullUrl": "/shahriar/gozidegh/sh135"
+    },
+    {
+      "Id": 27200,
+      "Title": " Ғазали шумораи 136 - мактаби табиат",
+      "FullUrl": "/shahriar/gozidegh/sh136"
+    },
+    {
+      "Id": 27201,
+      "Title": " Ғазали шумораи 137 - парешони рӯзгорӣ",
+      "FullUrl": "/shahriar/gozidegh/sh137"
+    },
+    {
+      "Id": 27202,
+      "Title": " Ғазали шумораи 138 - моҳи килисо",
+      "FullUrl": "/shahriar/gozidegh/sh138"
+    },
+    {
+      "Id": 27203,
+      "Title": " Ғазали шумораи 139 - парӣу фурӯғ",
+      "FullUrl": "/shahriar/gozidegh/sh139"
+    },
+    {
+      "Id": 27204,
+      "Title": " Ғазали шумораи 140 - холи баранда",
+      "FullUrl": "/shahriar/gozidegh/sh140"
+    },
+    {
+      "Id": 27205,
+      "Title": " Ғазали шумораи 141 - сияҳи чашмони широзӣ",
+      "FullUrl": "/shahriar/gozidegh/sh141"
+    },
+    {
+      "Id": 27206,
+      "Title": " Ғазали шумораи 142 - дарси ҳол",
+      "FullUrl": "/shahriar/gozidegh/sh142"
+    },
+    {
+      "Id": 27207,
+      "Title": " Ғазали шумораи 143 - кош ёрб",
+      "FullUrl": "/shahriar/gozidegh/sh143"
+    },
+    {
+      "Id": 27208,
+      "Title": " Ғазали шумораи 144 - ёри боқии кори боқӣ",
+      "FullUrl": "/shahriar/gozidegh/sh144"
+    },
+    {
+      "Id": 27209,
+      "Title": " Ғазали шумораи 145 - зиндонии хок",
+      "FullUrl": "/shahriar/gozidegh/sh145"
+    },
+    {
+      "Id": 27210,
+      "Title": " Ғазали шумораи 146 - ҷамъу тафреқ",
+      "FullUrl": "/shahriar/gozidegh/sh146"
+    },
+    {
+      "Id": 27211,
+      "Title": " Ғазали шумораи 147 - музди шабоне",
+      "FullUrl": "/shahriar/gozidegh/sh147"
+    },
+    {
+      "Id": 27212,
+      "Title": " Ғазали шумораи 148 - мақоми инсонӣ",
+      "FullUrl": "/shahriar/gozidegh/sh148"
+    },
+    {
+      "Id": 27213,
+      "Title": " Ғазали шумораи 149 - шарму иффат",
+      "FullUrl": "/shahriar/gozidegh/sh149"
+    },
+    {
+      "Id": 27214,
+      "Title": " Ғазали шумораи 150 - ноӣ шубон",
+      "FullUrl": "/shahriar/gozidegh/sh150"
+    },
+    {
+      "Id": 27215,
+      "Title": " Ғазали шумораи 151 - вои ҷавонӣ",
+      "FullUrl": "/shahriar/gozidegh/sh151"
+    },
+    {
+      "Id": 27216,
+      "Title": " Ғазали шумораи 152 - ахгари наҳуфта",
+      "FullUrl": "/shahriar/gozidegh/sh152"
+    },
+    {
+      "Id": 27217,
+      "Title": " Ғазали шумораи 153 - ғавғо ме кунӣ",
+      "FullUrl": "/shahriar/gozidegh/sh153"
+    },
+    {
+      "Id": 27218,
+      "Title": " Ғазали шумораи 154 - неи маҳзун",
+      "FullUrl": "/shahriar/gozidegh/sh154"
+    },
+    {
+      "Id": 27219,
+      "Title": " Ғазали шумораи 155 - нафрин",
+      "FullUrl": "/shahriar/gozidegh/sh155"
+    },
+    {
+      "Id": 27220,
+      "Title": " Ғазали шумораи 156 - долони биҳишт",
+      "FullUrl": "/shahriar/gozidegh/sh156"
+    },
+    {
+      "Id": 27221,
+      "Title": " Ғазали шумораи 157 - моҳи ҳунарпеша",
+      "FullUrl": "/shahriar/gozidegh/sh157"
+    },
+    {
+      "Id": 27222,
+      "Title": " Ғазали шумораи 158 - моҳи сФркрдаҳ",
+      "FullUrl": "/shahriar/gozidegh/sh158"
+    },
+    {
+      "Id": 27223,
+      "Title": " Ғазали шумораи 159 - ҷамоли бақиятаи аллоҳӣ",
+      "FullUrl": "/shahriar/gozidegh/sh159"
+    },
+    {
+      "Id": 27224,
+      "Title": " Ғазали шумораи 160 - дунёии дил",
+      "FullUrl": "/shahriar/gozidegh/sh160"
+    }
+  ]
+}

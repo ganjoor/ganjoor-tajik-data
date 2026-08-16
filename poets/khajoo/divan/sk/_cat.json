@@ -1,0 +1,35 @@
+{
+  "Id": 2921,
+  "PoetId": 20,
+  "ParentId": 2920,
+  "TajikTitle": " Саноеъи алкмол",
+  "FullUrl": "/khajoo/divan/sk",
+  "ChildCats": [
+    {
+      "Id": 2922,
+      "Title": " қасоид",
+      "FullUrl": "/khajoo/divan/sk/ghaside"
+    },
+    {
+      "Id": 2923,
+      "Title": " таркибот",
+      "FullUrl": "/khajoo/divan/sk/tarkib"
+    },
+    {
+      "Id": 2924,
+      "Title": " Алмтоӣботу алмқтъот",
+      "FullUrl": "/khajoo/divan/sk/ghete"
+    },
+    {
+      "Id": 2925,
+      "Title": " ҳзрёт",
+      "FullUrl": "/khajoo/divan/sk/hazar"
+    },
+    {
+      "Id": 2931,
+      "Title": " сФрёт",
+      "FullUrl": "/khajoo/divan/sk/safar"
+    }
+  ],
+  "Poems": []
+}

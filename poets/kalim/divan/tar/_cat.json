@@ -1,0 +1,25 @@
+{
+  "Id": 2381,
+  "PoetId": 100,
+  "ParentId": 2375,
+  "TajikTitle": " Тарҷеъоту таркибот",
+  "FullUrl": "/kalim/divan/tar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 90825,
+      "Title": " Шумораи 1 - соқии нома",
+      "FullUrl": "/kalim/divan/tar/sh1"
+    },
+    {
+      "Id": 90826,
+      "Title": " Шумораи 2 - дар рсоءи ҳоҷи Муҳамади ҷони қудсӣу таърихи фӯт ӯ",
+      "FullUrl": "/kalim/divan/tar/sh2"
+    },
+    {
+      "Id": 90827,
+      "Title": " Шумораи 3 - таркиби банд дар таҳнияти наврӯзу мадҳи шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/tar/sh3"
+    }
+  ]
+}

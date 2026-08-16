@@ -1,0 +1,85 @@
+{
+  "Id": 2433,
+  "PoetId": 106,
+  "ParentId": 2425,
+  "TajikTitle": " мъмёт",
+  "FullUrl": "/ebneyamin/divan/moammiyat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 94418,
+      "Title": " Шумораи 1 - чистон",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh1"
+    },
+    {
+      "Id": 94419,
+      "Title": " Шумораи 2 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh2"
+    },
+    {
+      "Id": 94420,
+      "Title": " Шумораи 3 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh3"
+    },
+    {
+      "Id": 94421,
+      "Title": " Шумораи 4 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh4"
+    },
+    {
+      "Id": 94422,
+      "Title": " Шумораи 5 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh5"
+    },
+    {
+      "Id": 94423,
+      "Title": " Шумораи 6 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh6"
+    },
+    {
+      "Id": 94424,
+      "Title": " Шумораи 7 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh7"
+    },
+    {
+      "Id": 94425,
+      "Title": " Шумораи 8 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh8"
+    },
+    {
+      "Id": 94426,
+      "Title": " Шумораи 9 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh9"
+    },
+    {
+      "Id": 94427,
+      "Title": " Шумораи 10 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh10"
+    },
+    {
+      "Id": 94428,
+      "Title": " Шумораи 11 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh11"
+    },
+    {
+      "Id": 94429,
+      "Title": " Шумораи 12 - чистон",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh12"
+    },
+    {
+      "Id": 94430,
+      "Title": " Шумораи 13 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh13"
+    },
+    {
+      "Id": 94431,
+      "Title": " Шумораи 14 - аизо",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh14"
+    },
+    {
+      "Id": 94432,
+      "Title": " Шумораи 15 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/moammiyat/sh15"
+    }
+  ]
+}

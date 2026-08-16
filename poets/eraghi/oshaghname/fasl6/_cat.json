@@ -1,0 +1,30 @@
+{
+  "Id": 273,
+  "PoetId": 21,
+  "ParentId": 267,
+  "TajikTitle": " Фасли шашум",
+  "FullUrl": "/eraghi/oshaghname/fasl6",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 19762,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/eraghi/oshaghname/fasl6/sh1"
+    },
+    {
+      "Id": 19763,
+      "Title": " Бахши 2 - ғазал",
+      "FullUrl": "/eraghi/oshaghname/fasl6/sh2"
+    },
+    {
+      "Id": 19764,
+      "Title": " Бахши 3 - маснавӣ",
+      "FullUrl": "/eraghi/oshaghname/fasl6/sh3"
+    },
+    {
+      "Id": 19765,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/eraghi/oshaghname/fasl6/sh4"
+    }
+  ]
+}

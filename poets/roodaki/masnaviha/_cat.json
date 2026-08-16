@@ -1,0 +1,35 @@
+{
+  "Id": 368,
+  "PoetId": 12,
+  "ParentId": 209,
+  "TajikTitle": " Маснавӣ ҳо",
+  "FullUrl": "/roodaki/masnaviha",
+  "ChildCats": [
+    {
+      "Id": 366,
+      "Title": " Абёт ба ҷои монда аз Калилау Димнау Синдбоднома",
+      "FullUrl": "/roodaki/masnaviha/kalila-sand"
+    },
+    {
+      "Id": 367,
+      "Title": " Абёт ба ҷои монда аз маснавии баҳри мутақориб",
+      "FullUrl": "/roodaki/masnaviha/motaghareb"
+    },
+    {
+      "Id": 369,
+      "Title": " Абёт ба ҷои монда аз маснавии баҳри хафиф",
+      "FullUrl": "/roodaki/masnaviha/khafeef"
+    },
+    {
+      "Id": 370,
+      "Title": " Абёт ба ҷои монда аз маснавии баҳри ҳзҷ",
+      "FullUrl": "/roodaki/masnaviha/hzj"
+    },
+    {
+      "Id": 371,
+      "Title": " Абёт ба ҷои монда аз дигари маснавӣҳо",
+      "FullUrl": "/roodaki/masnaviha/digar"
+    }
+  ],
+  "Poems": []
+}

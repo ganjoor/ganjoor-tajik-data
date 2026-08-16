@@ -1,0 +1,45 @@
+{
+  "Id": 1699,
+  "PoetId": 49,
+  "ParentId": 1690,
+  "TajikTitle": " Боби алқрду алслҳФоаҳ",
+  "FullUrl": "/monshi/kelile-demni/boozineobakhe",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45190,
+      "Title": " Бахши 1 - боби бузинау бохаҳ",
+      "FullUrl": "/monshi/kelile-demni/boozineobakhe/sh1"
+    },
+    {
+      "Id": 45191,
+      "Title": " Бахши 2",
+      "FullUrl": "/monshi/kelile-demni/boozineobakhe/sh2"
+    },
+    {
+      "Id": 45192,
+      "Title": " Бахши 3",
+      "FullUrl": "/monshi/kelile-demni/boozineobakhe/sh3"
+    },
+    {
+      "Id": 45193,
+      "Title": " Бахши 4",
+      "FullUrl": "/monshi/kelile-demni/boozineobakhe/sh4"
+    },
+    {
+      "Id": 45194,
+      "Title": " Бахши 5",
+      "FullUrl": "/monshi/kelile-demni/boozineobakhe/sh5"
+    },
+    {
+      "Id": 45195,
+      "Title": " Бахши 6 - ҳикояти шеру рӯбоҳу хар",
+      "FullUrl": "/monshi/kelile-demni/boozineobakhe/sh6"
+    },
+    {
+      "Id": 45196,
+      "Title": " Бахши 7",
+      "FullUrl": "/monshi/kelile-demni/boozineobakhe/sh7"
+    }
+  ]
+}

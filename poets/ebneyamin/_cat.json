@@ -1,0 +1,14 @@
+{
+  "Id": 2424,
+  "PoetId": 106,
+  "TajikTitle": " Ибни ямин",
+  "FullUrl": "/ebneyamin",
+  "ChildCats": [
+    {
+      "Id": 2425,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ebneyamin/divan"
+    }
+  ],
+  "Poems": []
+}

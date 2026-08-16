@@ -1,0 +1,55 @@
+{
+  "Id": 2837,
+  "PoetId": 158,
+  "ParentId": 2836,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/vaez/divan",
+  "ChildCats": [
+    {
+      "Id": 2838,
+      "Title": " ғазалиёт",
+      "FullUrl": "/vaez/divan/ghazal"
+    },
+    {
+      "Id": 2839,
+      "Title": " қасоид",
+      "FullUrl": "/vaez/divan/ghaside"
+    },
+    {
+      "Id": 2840,
+      "Title": " мақтаот",
+      "FullUrl": "/vaez/divan/ghete"
+    },
+    {
+      "Id": 2841,
+      "Title": " рубоиёт",
+      "FullUrl": "/vaez/divan/robaee"
+    },
+    {
+      "Id": 2842,
+      "Title": " Модаи таърих",
+      "FullUrl": "/vaez/divan/tarikh"
+    },
+    {
+      "Id": 2843,
+      "Title": " маснавӣот",
+      "FullUrl": "/vaez/divan/masnavi"
+    },
+    {
+      "Id": 2844,
+      "Title": " изофат",
+      "FullUrl": "/vaez/divan/ezafat"
+    },
+    {
+      "Id": 2846,
+      "Title": " Абёти пароканда",
+      "FullUrl": "/vaez/divan/parakande"
+    },
+    {
+      "Id": 2876,
+      "Title": " мъмёт",
+      "FullUrl": "/vaez/divan/moammiyat"
+    }
+  ],
+  "Poems": []
+}

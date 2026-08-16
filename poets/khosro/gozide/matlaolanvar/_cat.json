@@ -1,0 +1,80 @@
+{
+  "Id": 359,
+  "PoetId": 34,
+  "ParentId": 355,
+  "TajikTitle": " Матлаъи алонвор",
+  "FullUrl": "/khosro/gozide/matlaolanvar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 24199,
+      "Title": " Бахши 1 - аз муноҷотҳо",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh1"
+    },
+    {
+      "Id": 24200,
+      "Title": " Бахши 2 - дар улувва мақоми инсон",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh2"
+    },
+    {
+      "Id": 24201,
+      "Title": " Бахши 3 - васфи сухан",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh3"
+    },
+    {
+      "Id": 24202,
+      "Title": " Бахши 4 - ҳикояти зоҳиду музди тоъат",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh4"
+    },
+    {
+      "Id": 24203,
+      "Title": " Бахши 5 - ишқ",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh5"
+    },
+    {
+      "Id": 24204,
+      "Title": " Бахши 6 - гулханӣу оташи ишқ",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh6"
+    },
+    {
+      "Id": 24205,
+      "Title": " Бахши 7 - кӣнаи бародару меҳри дӯст",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh7"
+    },
+    {
+      "Id": 24206,
+      "Title": " Бахши 8 - ҳикояти ҷавони мардони ташна",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh8"
+    },
+    {
+      "Id": 24207,
+      "Title": " Бахши 9 - ҳикояти ҷавони мардии шери худо",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh9"
+    },
+    {
+      "Id": 24208,
+      "Title": " Бахши 10 - ҳикояти шери фуруши мутаққаллиб",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh10"
+    },
+    {
+      "Id": 24209,
+      "Title": " Бахши 11 - ҳикояти дами зиндагонӣ ба ҳақи исо ( ъ )",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh11"
+    },
+    {
+      "Id": 24210,
+      "Title": " Бахши 12 - баҳору хазони табиату шабоҳати табиати одамӣ ба он",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh12"
+    },
+    {
+      "Id": 24211,
+      "Title": " Бахши 13 - хатми китоб",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh13"
+    },
+    {
+      "Id": 24212,
+      "Title": " Бахши 14 - охирин абёт",
+      "FullUrl": "/khosro/gozide/matlaolanvar/sh14"
+    }
+  ]
+}

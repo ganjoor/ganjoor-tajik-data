@@ -1,0 +1,20 @@
+{
+  "Id": 2934,
+  "PoetId": 20,
+  "ParentId": 2931,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/khajoo/divan/sk/safar/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 127759,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khajoo/divan/sk/safar/tarjee/sh1"
+    },
+    {
+      "Id": 127760,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khajoo/divan/sk/safar/tarjee/sh2"
+    }
+  ]
+}

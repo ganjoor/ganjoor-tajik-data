@@ -1,0 +1,25 @@
+{
+  "Id": 2851,
+  "PoetId": 160,
+  "ParentId": 2850,
+  "TajikTitle": " Дебочау феҳрист",
+  "FullUrl": "/ghazzali/kimia/dibache",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 124915,
+      "Title": " Бисмии аллоҳи арраҳмони арраҳим ва ба нстъин",
+      "FullUrl": "/ghazzali/kimia/dibache/sh1"
+    },
+    {
+      "Id": 124916,
+      "Title": " фасл",
+      "FullUrl": "/ghazzali/kimia/dibache/sh2"
+    },
+    {
+      "Id": 124917,
+      "Title": " Феҳристи китоб",
+      "FullUrl": "/ghazzali/kimia/dibache/sh3"
+    }
+  ]
+}

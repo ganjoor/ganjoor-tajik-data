@@ -1,0 +1,25 @@
+{
+  "Id": 2052,
+  "PoetId": 66,
+  "ParentId": 2049,
+  "TajikTitle": " Боби сиўм",
+  "FullUrl": "/varavini/marzbanname/mrbab3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 71262,
+      "Title": " Дар малики Ардашеру донои Меҳрон ба",
+      "FullUrl": "/varavini/marzbanname/mrbab3/sh1"
+    },
+    {
+      "Id": 71263,
+      "Title": " Достони шоҳи Ардашер бо донои Меҳрон ба",
+      "FullUrl": "/varavini/marzbanname/mrbab3/sh2"
+    },
+    {
+      "Id": 71264,
+      "Title": " Достони се анбози роҳзан бо якдигар",
+      "FullUrl": "/varavini/marzbanname/mrbab3/sh3"
+    }
+  ]
+}

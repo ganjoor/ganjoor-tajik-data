@@ -1,0 +1,80 @@
+{
+  "Id": 69,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии Ардашер",
+  "FullUrl": "/ferdousi/shahname/ardeshir",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1708,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh1"
+    },
+    {
+      "Id": 1709,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh2"
+    },
+    {
+      "Id": 1710,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh3"
+    },
+    {
+      "Id": 1711,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh4"
+    },
+    {
+      "Id": 1712,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh5"
+    },
+    {
+      "Id": 1713,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh6"
+    },
+    {
+      "Id": 1714,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh7"
+    },
+    {
+      "Id": 1715,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh8"
+    },
+    {
+      "Id": 1716,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh9"
+    },
+    {
+      "Id": 1717,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh10"
+    },
+    {
+      "Id": 1718,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh11"
+    },
+    {
+      "Id": 1719,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh12"
+    },
+    {
+      "Id": 1720,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh13"
+    },
+    {
+      "Id": 1721,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/ardeshir/sh14"
+    }
+  ]
+}

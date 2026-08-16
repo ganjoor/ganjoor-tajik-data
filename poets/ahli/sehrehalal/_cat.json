@@ -1,0 +1,140 @@
+{
+  "Id": 2559,
+  "PoetId": 122,
+  "ParentId": 2543,
+  "TajikTitle": " Саҳари ҳалол",
+  "FullUrl": "/ahli/sehrehalal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105594,
+      "Title": " Бахши 1 - дебоча",
+      "FullUrl": "/ahli/sehrehalal/sh1"
+    },
+    {
+      "Id": 105595,
+      "Title": " Бахши 2 - саҳари ҳалоли мавлонои аҳлии широзӣ",
+      "FullUrl": "/ahli/sehrehalal/sh2"
+    },
+    {
+      "Id": 105596,
+      "Title": " Бахши 3 - дар тавҳид боритъолӣ гуяд",
+      "FullUrl": "/ahli/sehrehalal/sh3"
+    },
+    {
+      "Id": 105597,
+      "Title": " Бахши 4 - дар муноҷот гуяд",
+      "FullUrl": "/ahli/sehrehalal/sh4"
+    },
+    {
+      "Id": 105598,
+      "Title": " Бахши 5 - наъти Сайиди алмрслин",
+      "FullUrl": "/ahli/sehrehalal/sh5"
+    },
+    {
+      "Id": 105599,
+      "Title": " Бахши 6 - дар хитоби замин бӯс гуяд",
+      "FullUrl": "/ahli/sehrehalal/sh6"
+    },
+    {
+      "Id": 105600,
+      "Title": " Бахши 7 - манқибати амӣралмуъминӣни алии бен абитолб",
+      "FullUrl": "/ahli/sehrehalal/sh7"
+    },
+    {
+      "Id": 105601,
+      "Title": " Бахши 8 - наътема аснои ъушр",
+      "FullUrl": "/ahli/sehrehalal/sh8"
+    },
+    {
+      "Id": 105602,
+      "Title": " Бахши 9 - дар мавъиза ва насиҳат гуяд",
+      "FullUrl": "/ahli/sehrehalal/sh9"
+    },
+    {
+      "Id": 105603,
+      "Title": " Бахши 10 - сабаби назми китоб",
+      "FullUrl": "/ahli/sehrehalal/sh10"
+    },
+    {
+      "Id": 105604,
+      "Title": " Бахши 11 - нукта дар баёни ваҳйу илҳом",
+      "FullUrl": "/ahli/sehrehalal/sh11"
+    },
+    {
+      "Id": 105605,
+      "Title": " Бахши 12 - таърифи мавлонои котибӣу маҷмаъи албҳрин ӯ",
+      "FullUrl": "/ahli/sehrehalal/sh12"
+    },
+    {
+      "Id": 105606,
+      "Title": " Бахши 13 - мадҳи шоҳи Исмоил",
+      "FullUrl": "/ahli/sehrehalal/sh13"
+    },
+    {
+      "Id": 105607,
+      "Title": " Бахши 14 - мадҳи хоҷаи муайяни аддӣни Муҳамади соидӣ",
+      "FullUrl": "/ahli/sehrehalal/sh14"
+    },
+    {
+      "Id": 105608,
+      "Title": " Бахши 15 - оғози достон",
+      "FullUrl": "/ahli/sehrehalal/sh15"
+    },
+    {
+      "Id": 105609,
+      "Title": " Бахши 16 - сифати духтаракӣ ки номаши гул буд",
+      "FullUrl": "/ahli/sehrehalal/sh16"
+    },
+    {
+      "Id": 105610,
+      "Title": " Бахши 17 - сифати малики зода ки номаши ҷам буд",
+      "FullUrl": "/ahli/sehrehalal/sh17"
+    },
+    {
+      "Id": 105611,
+      "Title": " Бахши 18 - рафтани ҷами бшкору ошиқ шудан бар гул",
+      "FullUrl": "/ahli/sehrehalal/sh18"
+    },
+    {
+      "Id": 105612,
+      "Title": " Бахши 19 - номаи навиштани ҷам ба гулу шарҳи ҳоли худ гуфтан",
+      "FullUrl": "/ahli/sehrehalal/sh19"
+    },
+    {
+      "Id": 105613,
+      "Title": " Бахши 20 - расӣдани номаи ҷами бглу тундӣ кардан ӯ",
+      "FullUrl": "/ahli/sehrehalal/sh20"
+    },
+    {
+      "Id": 105614,
+      "Title": " Бахши 21 - навиштани гули ҷавоби номаи ҷам ро",
+      "FullUrl": "/ahli/sehrehalal/sh21"
+    },
+    {
+      "Id": 105615,
+      "Title": " Бахши 22 - расӣдани номаи гул ба ҷаму ҷавоби навиштан ӯ",
+      "FullUrl": "/ahli/sehrehalal/sh22"
+    },
+    {
+      "Id": 105616,
+      "Title": " Бахши 23 - расӣдани номаи ҷам ба гулу номаи навиштан ӯу дояро дар миёни доштан",
+      "FullUrl": "/ahli/sehrehalal/sh23"
+    },
+    {
+      "Id": 105617,
+      "Title": " Бахши 24 - рафтан ҷам бигӯӣ бозӣу афтодан аз асбу ҳалок шудан",
+      "FullUrl": "/ahli/sehrehalal/sh24"
+    },
+    {
+      "Id": 105618,
+      "Title": " Бахши 25 - рафтани гул дар оташ ва сӯхтан бо наъши ҷам",
+      "FullUrl": "/ahli/sehrehalal/sh25"
+    },
+    {
+      "Id": 105619,
+      "Title": " Бахши 26 - дар хотима китоб фармоед",
+      "FullUrl": "/ahli/sehrehalal/sh26"
+    }
+  ]
+}

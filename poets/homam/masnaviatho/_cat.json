@@ -1,0 +1,85 @@
+{
+  "Id": 2118,
+  "PoetId": 75,
+  "ParentId": 2114,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/homam/masnaviatho",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 77966,
+      "Title": " Шумораи 1 - дар ситоиши раби Алъоламин",
+      "FullUrl": "/homam/masnaviatho/sh1"
+    },
+    {
+      "Id": 77967,
+      "Title": " Шумораи 2 - дар наъти сидолмрслин ( с )",
+      "FullUrl": "/homam/masnaviatho/sh2"
+    },
+    {
+      "Id": 77968,
+      "Title": " Шумораи 3 - дар наъти Халифаи аввал",
+      "FullUrl": "/homam/masnaviatho/sh3"
+    },
+    {
+      "Id": 77969,
+      "Title": " Шумораи 4 - дар наъти Халифаи дувум",
+      "FullUrl": "/homam/masnaviatho/sh4"
+    },
+    {
+      "Id": 77970,
+      "Title": " Шумораи 5 - дар наъти Халифаи сеюм",
+      "FullUrl": "/homam/masnaviatho/sh5"
+    },
+    {
+      "Id": 77971,
+      "Title": " Шумораи 6 - дар наъти Халифаи чаҳоруму фарзандон ӯ ва ду ъам паёмбару соири муҳоҷирину ансор",
+      "FullUrl": "/homam/masnaviatho/sh6"
+    },
+    {
+      "Id": 77972,
+      "Title": " Шумораи 7 - дар васфи ишқ",
+      "FullUrl": "/homam/masnaviatho/sh7"
+    },
+    {
+      "Id": 77973,
+      "Title": " Шумораи 8 - дар ситоиши илмӣ ки бидон мстФиз метавон шуд",
+      "FullUrl": "/homam/masnaviatho/sh8"
+    },
+    {
+      "Id": 77974,
+      "Title": " Шумораи 9 - дар мазаммат аз воъизоне ки ба фармӯдаи хеш амал накунанд",
+      "FullUrl": "/homam/masnaviatho/sh9"
+    },
+    {
+      "Id": 77975,
+      "Title": " Шумораи 10 - дар мадҳи воъизони мутадаййин",
+      "FullUrl": "/homam/masnaviatho/sh10"
+    },
+    {
+      "Id": 77976,
+      "Title": " Шумораи 11 - фии алтўозъ",
+      "FullUrl": "/homam/masnaviatho/sh11"
+    },
+    {
+      "Id": 77977,
+      "Title": " Шумораи 12 - фии мзмаҳи алднё",
+      "FullUrl": "/homam/masnaviatho/sh12"
+    },
+    {
+      "Id": 77978,
+      "Title": " Шумораи 13 - фии мзмаҳи алшҳўаҳ",
+      "FullUrl": "/homam/masnaviatho/sh13"
+    },
+    {
+      "Id": 77979,
+      "Title": " Шумораи 14 - фии алмўъзаҳ",
+      "FullUrl": "/homam/masnaviatho/sh14"
+    },
+    {
+      "Id": 77980,
+      "Title": " Шумораи 15 - ҳикоят",
+      "FullUrl": "/homam/masnaviatho/sh15"
+    }
+  ]
+}

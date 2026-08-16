@@ -1,0 +1,50 @@
+{
+  "Id": 2322,
+  "PoetId": 96,
+  "ParentId": 2319,
+  "TajikTitle": " Нома ҳо",
+  "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89156,
+      "Title": " Шумораи 1",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh1"
+    },
+    {
+      "Id": 89157,
+      "Title": " Шумораи 2",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh2"
+    },
+    {
+      "Id": 89158,
+      "Title": " Шумораи 3",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh3"
+    },
+    {
+      "Id": 89159,
+      "Title": " Шумораи 4",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh4"
+    },
+    {
+      "Id": 89160,
+      "Title": " Шумораи 5",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh5"
+    },
+    {
+      "Id": 89161,
+      "Title": " Шумораи 6",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh6"
+    },
+    {
+      "Id": 89162,
+      "Title": " Шумораи 7",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh7"
+    },
+    {
+      "Id": 89163,
+      "Title": " Шумораи 8",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha/sh8"
+    }
+  ]
+}

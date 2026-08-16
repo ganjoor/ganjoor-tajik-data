@@ -1,0 +1,40 @@
+{
+  "Id": 2389,
+  "PoetId": 101,
+  "ParentId": 2388,
+  "TajikTitle": " Баргардони рисолаи қшириаҳ",
+  "FullUrl": "/osmani/qushayriyya",
+  "ChildCats": [
+    {
+      "Id": 2390,
+      "Title": " дебоча",
+      "FullUrl": "/osmani/qushayriyya/dibache"
+    },
+    {
+      "Id": 2391,
+      "Title": " Боби аввал",
+      "FullUrl": "/osmani/qushayriyya/bab1"
+    },
+    {
+      "Id": 2392,
+      "Title": " Боби дувум",
+      "FullUrl": "/osmani/qushayriyya/bab2"
+    },
+    {
+      "Id": 2393,
+      "Title": " Боби сеюм",
+      "FullUrl": "/osmani/qushayriyya/bab3"
+    },
+    {
+      "Id": 2394,
+      "Title": " Боби 4 то 52",
+      "FullUrl": "/osmani/qushayriyya/bab452"
+    },
+    {
+      "Id": 2395,
+      "Title": " Боби 53 то охир",
+      "FullUrl": "/osmani/qushayriyya/bab53a"
+    }
+  ],
+  "Poems": []
+}

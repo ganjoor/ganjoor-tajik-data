@@ -1,0 +1,14 @@
+{
+  "Id": 2828,
+  "PoetId": 157,
+  "TajikTitle": " Назирии Найшобӯрӣ",
+  "FullUrl": "/naziri",
+  "ChildCats": [
+    {
+      "Id": 2829,
+      "Title": " Девони ашъор",
+      "FullUrl": "/naziri/divan"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 252,
+  "PoetId": 19,
+  "ParentId": 249,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/ouhadi/divano/tarjeeato",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 17882,
+      "Title": " Шумораи 1 - ?лаи аизо - ( кончаҳи дили андари талабаш май шитофт - дар пас ин пардаи ниҳон буд , ёфт )",
+      "FullUrl": "/ouhadi/divano/tarjeeato/sh1"
+    },
+    {
+      "Id": 17883,
+      "Title": " Шумораи 2 - вела аизо ( ман ва он дилбари хроботӣ - фии тариқи алҳўии кмоётӣ )",
+      "FullUrl": "/ouhadi/divano/tarjeeato/sh2"
+    }
+  ]
+}

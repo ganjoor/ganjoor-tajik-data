@@ -1,0 +1,55 @@
+{
+  "Id": 277,
+  "PoetId": 21,
+  "ParentId": 267,
+  "TajikTitle": " Фасли даҳум",
+  "FullUrl": "/eraghi/oshaghname/fasl10",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 19782,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh1"
+    },
+    {
+      "Id": 19783,
+      "Title": " Бахши 2 - ғазал",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh2"
+    },
+    {
+      "Id": 19784,
+      "Title": " Бахши 3 - маснавӣ",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh3"
+    },
+    {
+      "Id": 19785,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh4"
+    },
+    {
+      "Id": 19786,
+      "Title": " Бахши 5 - ғазал",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh5"
+    },
+    {
+      "Id": 19787,
+      "Title": " Бахши 6 - маснавӣ",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh6"
+    },
+    {
+      "Id": 19788,
+      "Title": " Бахши 7 - ғазал",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh7"
+    },
+    {
+      "Id": 19789,
+      "Title": " Бахши 8 - маснавӣ",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh8"
+    },
+    {
+      "Id": 19790,
+      "Title": " Бахши 9 - ҳикояти мозӣа",
+      "FullUrl": "/eraghi/oshaghname/fasl10/sh9"
+    }
+  ]
+}

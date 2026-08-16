@@ -1,0 +1,45 @@
+{
+  "Id": 2901,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби сеюм - дар эҳтироми фармони подшоҳи доштан ва ба ризоӣ ӯ таслим бӯдан",
+  "FullUrl": "/nezari/adabname/bab3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126498,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab3/sh1"
+    },
+    {
+      "Id": 126499,
+      "Title": " Бахши 2",
+      "FullUrl": "/nezari/adabname/bab3/sh2"
+    },
+    {
+      "Id": 126500,
+      "Title": " Бахши 3",
+      "FullUrl": "/nezari/adabname/bab3/sh3"
+    },
+    {
+      "Id": 126501,
+      "Title": " Бахши 4",
+      "FullUrl": "/nezari/adabname/bab3/sh4"
+    },
+    {
+      "Id": 126502,
+      "Title": " Бахши 5",
+      "FullUrl": "/nezari/adabname/bab3/sh5"
+    },
+    {
+      "Id": 126503,
+      "Title": " Бахши 6",
+      "FullUrl": "/nezari/adabname/bab3/sh6"
+    },
+    {
+      "Id": 126504,
+      "Title": " Бахши 7 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab3/sh7"
+    }
+  ]
+}

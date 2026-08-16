@@ -1,0 +1,20 @@
+{
+  "Id": 2076,
+  "PoetId": 69,
+  "ParentId": 2070,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/zahir/masnaviz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 73591,
+      "Title": " Шумораи 1",
+      "FullUrl": "/zahir/masnaviz/sh1"
+    },
+    {
+      "Id": 73592,
+      "Title": " Шумораи 2",
+      "FullUrl": "/zahir/masnaviz/sh2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 172,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҳикояти кўФ",
+  "FullUrl": "/attar/manteghotteyr/koof",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11893,
+      "Title": " Ҳикояти кўФ",
+      "FullUrl": "/attar/manteghotteyr/koof/sh1"
+    },
+    {
+      "Id": 11894,
+      "Title": " Ҳикояти мардӣ ки пас аз марги ҳуққае зар ӯ бозмонда буд",
+      "FullUrl": "/attar/manteghotteyr/koof/sh2"
+    }
+  ]
+}

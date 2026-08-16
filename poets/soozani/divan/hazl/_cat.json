@@ -1,0 +1,45 @@
+{
+  "Id": 3033,
+  "PoetId": 177,
+  "ParentId": 3027,
+  "TajikTitle": " ҳзлёт",
+  "FullUrl": "/soozani/divan/hazl",
+  "ChildCats": [
+    {
+      "Id": 3034,
+      "Title": " қасоид",
+      "FullUrl": "/soozani/divan/hazl/ghaside"
+    },
+    {
+      "Id": 3035,
+      "Title": " Бахши дувуми қасоид",
+      "FullUrl": "/soozani/divan/hazl/ghaside2"
+    },
+    {
+      "Id": 3036,
+      "Title": " ғазалиёт",
+      "FullUrl": "/soozani/divan/hazl/ghazal"
+    },
+    {
+      "Id": 3037,
+      "Title": " мусамматот",
+      "FullUrl": "/soozani/divan/hazl/mosammat"
+    },
+    {
+      "Id": 3038,
+      "Title": " қатаъот",
+      "FullUrl": "/soozani/divan/hazl/ghete"
+    },
+    {
+      "Id": 3039,
+      "Title": " Бахши дувуми қатаъот",
+      "FullUrl": "/soozani/divan/hazl/ghete2"
+    },
+    {
+      "Id": 3040,
+      "Title": " рубоиёт",
+      "FullUrl": "/soozani/divan/hazl/robaee"
+    }
+  ],
+  "Poems": []
+}

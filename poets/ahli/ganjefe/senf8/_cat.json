@@ -1,0 +1,70 @@
+{
+  "Id": 2569,
+  "PoetId": 122,
+  "ParentId": 2561,
+  "TajikTitle": " Синфи ҳаштум ки қумошаст ва кам барост",
+  "FullUrl": "/ahli/ganjefe/senf8",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105816,
+      "Title": " Синфи ҳаштум ки қумошаст ва кам барост",
+      "FullUrl": "/ahli/ganjefe/senf8/sh1"
+    },
+    {
+      "Id": 105817,
+      "Title": " Барги дувуми вазири қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh2"
+    },
+    {
+      "Id": 105818,
+      "Title": " Барги сеюм даҳ қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh3"
+    },
+    {
+      "Id": 105819,
+      "Title": " Барги чаҳорум на қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh4"
+    },
+    {
+      "Id": 105820,
+      "Title": " Барги панҷуми ҳашт қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh5"
+    },
+    {
+      "Id": 105821,
+      "Title": " Барги шашуми ҳафт қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh6"
+    },
+    {
+      "Id": 105822,
+      "Title": " Барги ҳафтуми шаш қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh7"
+    },
+    {
+      "Id": 105823,
+      "Title": " Барги ҳаштуми панҷ қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh8"
+    },
+    {
+      "Id": 105824,
+      "Title": " Барги нуҳуми чаҳор қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh9"
+    },
+    {
+      "Id": 105825,
+      "Title": " Барги даҳуми се қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh10"
+    },
+    {
+      "Id": 105826,
+      "Title": " Барги ёздаҳуми ду қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh11"
+    },
+    {
+      "Id": 105827,
+      "Title": " Барги давоздаҳуми як қумош",
+      "FullUrl": "/ahli/ganjefe/senf8/sh12"
+    }
+  ]
+}

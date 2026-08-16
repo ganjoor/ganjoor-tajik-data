@@ -1,0 +1,55 @@
+{
+  "Id": 2762,
+  "PoetId": 150,
+  "ParentId": 2759,
+  "TajikTitle": " мхмсот",
+  "FullUrl": "/toghrol/divan/mokhammas",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 119989,
+      "Title": " Шумораи 1",
+      "FullUrl": "/toghrol/divan/mokhammas/sh1"
+    },
+    {
+      "Id": 119990,
+      "Title": " Шумораи 2",
+      "FullUrl": "/toghrol/divan/mokhammas/sh2"
+    },
+    {
+      "Id": 119991,
+      "Title": " Шумораи 3",
+      "FullUrl": "/toghrol/divan/mokhammas/sh3"
+    },
+    {
+      "Id": 119992,
+      "Title": " Шумораи 4",
+      "FullUrl": "/toghrol/divan/mokhammas/sh4"
+    },
+    {
+      "Id": 119993,
+      "Title": " Шумораи 5 - бар ғазали камоли Хуҷандӣ",
+      "FullUrl": "/toghrol/divan/mokhammas/sh5"
+    },
+    {
+      "Id": 119994,
+      "Title": " Шумораи 6 - бар ғазали бедил",
+      "FullUrl": "/toghrol/divan/mokhammas/sh6"
+    },
+    {
+      "Id": 119995,
+      "Title": " Шумораи 7 - бар ғазали нозим",
+      "FullUrl": "/toghrol/divan/mokhammas/sh7"
+    },
+    {
+      "Id": 119996,
+      "Title": " Шумораи 8 - бар ғазали шамси аддӣни шоҳин",
+      "FullUrl": "/toghrol/divan/mokhammas/sh8"
+    },
+    {
+      "Id": 119997,
+      "Title": " Шумораи 9 - бар ғазали гулшании Бухорое",
+      "FullUrl": "/toghrol/divan/mokhammas/sh9"
+    }
+  ]
+}

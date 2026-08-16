@@ -1,0 +1,125 @@
+{
+  "Id": 143,
+  "PoetId": 7,
+  "ParentId": 135,
+  "TajikTitle": " Қасоиду қатаъоти арабӣ",
+  "FullUrl": "/saadi/mavaez/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10659,
+      "Title": " Шеъри 1 - фии марсияи амӣралмуъминӣни алмстъсми биллоҳу зикри воқеаи Бағдод",
+      "FullUrl": "/saadi/mavaez/arabi/sh1"
+    },
+    {
+      "Id": 10660,
+      "Title": " Шеъри 2 - имдҳи нуриддини бен сайёд",
+      "FullUrl": "/saadi/mavaez/arabi/sh2"
+    },
+    {
+      "Id": 10661,
+      "Title": " Шеъри 3 - имдҳи алсъиди фахриддини алмнҷм",
+      "FullUrl": "/saadi/mavaez/arabi/sh3"
+    },
+    {
+      "Id": 10662,
+      "Title": " Шеъри 4 - фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh4"
+    },
+    {
+      "Id": 10663,
+      "Title": " Шеъри 5 - аизо",
+      "FullUrl": "/saadi/mavaez/arabi/sh5"
+    },
+    {
+      "Id": 10664,
+      "Title": " Шеъри 6 - аизои фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh6"
+    },
+    {
+      "Id": 10665,
+      "Title": " Шеъри 7 - фии алшиб",
+      "FullUrl": "/saadi/mavaez/arabi/sh7"
+    },
+    {
+      "Id": 10666,
+      "Title": " Шеъри 8 - фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh8"
+    },
+    {
+      "Id": 10667,
+      "Title": " Шеъри 9 - аизои фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh9"
+    },
+    {
+      "Id": 10668,
+      "Title": " Шеъри 10 - аизои фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh10"
+    },
+    {
+      "Id": 10669,
+      "Title": " Шеъри 11 -у ?лаи фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh11"
+    },
+    {
+      "Id": 10670,
+      "Title": " Шеъри 12 -у ?лаи аизо",
+      "FullUrl": "/saadi/mavaez/arabi/sh12"
+    },
+    {
+      "Id": 10671,
+      "Title": " Шеъри 13 - аизои фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh13"
+    },
+    {
+      "Id": 10672,
+      "Title": " Шеъри 14 - фии алмўъзаҳ",
+      "FullUrl": "/saadi/mavaez/arabi/sh14"
+    },
+    {
+      "Id": 10673,
+      "Title": " Шеъри 15 - фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh15"
+    },
+    {
+      "Id": 10674,
+      "Title": " Шеъри 16 - аизои фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh16"
+    },
+    {
+      "Id": 10675,
+      "Title": " Шеъри 17 - фии алғзл",
+      "FullUrl": "/saadi/mavaez/arabi/sh17"
+    },
+    {
+      "Id": 10676,
+      "Title": " Шеъри 18 - аизо",
+      "FullUrl": "/saadi/mavaez/arabi/sh18"
+    },
+    {
+      "Id": 10677,
+      "Title": " Шеъри 19 - вела аизо",
+      "FullUrl": "/saadi/mavaez/arabi/sh19"
+    },
+    {
+      "Id": 10678,
+      "Title": " Шеъри 20 -у ?лаи аизо",
+      "FullUrl": "/saadi/mavaez/arabi/sh20"
+    },
+    {
+      "Id": 10679,
+      "Title": " Шеъри 21 - қасида",
+      "FullUrl": "/saadi/mavaez/arabi/sh21"
+    },
+    {
+      "Id": 10680,
+      "Title": " Шеъри 22 - вела аизо",
+      "FullUrl": "/saadi/mavaez/arabi/sh22"
+    },
+    {
+      "Id": 10681,
+      "Title": " Шеъри 23 - фии мадҳи соҳиби девон",
+      "FullUrl": "/saadi/mavaez/arabi/sh23"
+    }
+  ]
+}

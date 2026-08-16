@@ -1,0 +1,20 @@
+{
+  "Id": 3118,
+  "PoetId": 186,
+  "ParentId": 3117,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/mir/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 137956,
+      "Title": " Шумораи 1",
+      "FullUrl": "/mir/divan/ghaside/sh1"
+    },
+    {
+      "Id": 137957,
+      "Title": " Шумораи 2",
+      "FullUrl": "/mir/divan/ghaside/sh2"
+    }
+  ]
+}

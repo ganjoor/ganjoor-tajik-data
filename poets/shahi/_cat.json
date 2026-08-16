@@ -1,0 +1,14 @@
+{
+  "Id": 2405,
+  "PoetId": 103,
+  "TajikTitle": " Амири шоҳӣ",
+  "FullUrl": "/shahi",
+  "ChildCats": [
+    {
+      "Id": 2406,
+      "Title": " Девони ашъор",
+      "FullUrl": "/shahi/divan"
+    }
+  ],
+  "Poems": []
+}

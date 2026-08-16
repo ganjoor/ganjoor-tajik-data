@@ -1,0 +1,50 @@
+{
+  "Id": 2516,
+  "PoetId": 117,
+  "ParentId": 2499,
+  "TajikTitle": " Мисроъҳоу абёти парокандау ноқис",
+  "FullUrl": "/ouhad/robaee/parakande",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 99064,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ouhad/robaee/parakande/sh1"
+    },
+    {
+      "Id": 99065,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ouhad/robaee/parakande/sh2"
+    },
+    {
+      "Id": 99066,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ouhad/robaee/parakande/sh3"
+    },
+    {
+      "Id": 99067,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ouhad/robaee/parakande/sh4"
+    },
+    {
+      "Id": 99068,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ouhad/robaee/parakande/sh5"
+    },
+    {
+      "Id": 99069,
+      "Title": " Шумораи 6",
+      "FullUrl": "/ouhad/robaee/parakande/sh6"
+    },
+    {
+      "Id": 99070,
+      "Title": " Шумораи 7",
+      "FullUrl": "/ouhad/robaee/parakande/sh7"
+    },
+    {
+      "Id": 99071,
+      "Title": " Шумораи 8",
+      "FullUrl": "/ouhad/robaee/parakande/sh8"
+    }
+  ]
+}

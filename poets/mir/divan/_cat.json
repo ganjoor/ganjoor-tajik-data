@@ -1,0 +1,46 @@
+{
+  "Id": 3117,
+  "PoetId": 186,
+  "ParentId": 3116,
+  "TajikTitle": " Девони ишроқ",
+  "FullUrl": "/mir/divan",
+  "ChildCats": [
+    {
+      "Id": 3118,
+      "Title": " қасоид",
+      "FullUrl": "/mir/divan/ghaside"
+    },
+    {
+      "Id": 3119,
+      "Title": " ғазалиёт",
+      "FullUrl": "/mir/divan/ghazal"
+    },
+    {
+      "Id": 3120,
+      "Title": " рубоиёт",
+      "FullUrl": "/mir/divan/robaee"
+    },
+    {
+      "Id": 3121,
+      "Title": " Машриқи алонвор",
+      "FullUrl": "/mir/divan/mashregh"
+    },
+    {
+      "Id": 3122,
+      "Title": " ахўонёт",
+      "FullUrl": "/mir/divan/ekh"
+    },
+    {
+      "Id": 3123,
+      "Title": " Ашъори арабӣ",
+      "FullUrl": "/mir/divan/arabi"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 138361,
+      "Title": " маснавӣ",
+      "FullUrl": "/mir/divan/masnavi"
+    }
+  ]
+}

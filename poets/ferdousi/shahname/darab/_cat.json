@@ -1,0 +1,30 @@
+{
+  "Id": 65,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии дороби дувоздаҳ сол буд",
+  "FullUrl": "/ferdousi/shahname/darab",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1626,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/darab/sh1"
+    },
+    {
+      "Id": 1627,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/darab/sh2"
+    },
+    {
+      "Id": 1628,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/darab/sh3"
+    },
+    {
+      "Id": 1629,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/darab/sh4"
+    }
+  ]
+}

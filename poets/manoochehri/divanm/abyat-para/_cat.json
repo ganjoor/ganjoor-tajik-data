@@ -1,0 +1,75 @@
+{
+  "Id": 221,
+  "PoetId": 14,
+  "ParentId": 217,
+  "TajikTitle": " Абёти пароканда",
+  "FullUrl": "/manoochehri/divanm/abyat-para",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125493,
+      "Title": " Шумораи 1",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh1"
+    },
+    {
+      "Id": 125494,
+      "Title": " Шумораи 2",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh2"
+    },
+    {
+      "Id": 125495,
+      "Title": " Шумораи 3",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh3"
+    },
+    {
+      "Id": 125496,
+      "Title": " Шумораи 4",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh4"
+    },
+    {
+      "Id": 125497,
+      "Title": " Шумораи 5",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh5"
+    },
+    {
+      "Id": 125498,
+      "Title": " Шумораи 6",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh6"
+    },
+    {
+      "Id": 125499,
+      "Title": " Шумораи 7",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh7"
+    },
+    {
+      "Id": 125500,
+      "Title": " Шумораи 8",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh8"
+    },
+    {
+      "Id": 125501,
+      "Title": " Шумораи 9",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh9"
+    },
+    {
+      "Id": 125502,
+      "Title": " Шумораи 10",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh10"
+    },
+    {
+      "Id": 125503,
+      "Title": " Шумораи 11",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh11"
+    },
+    {
+      "Id": 125504,
+      "Title": " Шумораи 12",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh12"
+    },
+    {
+      "Id": 125505,
+      "Title": " Шумораи 13",
+      "FullUrl": "/manoochehri/divanm/abyat-para/sh13"
+    }
+  ]
+}

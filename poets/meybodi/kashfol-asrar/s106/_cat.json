@@ -1,0 +1,25 @@
+{
+  "Id": 2011,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 106 - сӯраи Қурайш - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s106",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67873,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s106/sh1"
+    },
+    {
+      "Id": 67874,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s106/sh2"
+    },
+    {
+      "Id": 67875,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s106/sh3"
+    }
+  ]
+}

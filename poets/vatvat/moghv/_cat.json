@@ -1,0 +1,500 @@
+{
+  "Id": 1886,
+  "PoetId": 58,
+  "ParentId": 1882,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/vatvat/moghv",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 65319,
+      "Title": " Шумораи 1 - дар ҳаҷви адиби собири бен асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh1"
+    },
+    {
+      "Id": 65320,
+      "Title": " Шумораи 2 - дар ҳақи раиси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh2"
+    },
+    {
+      "Id": 65321,
+      "Title": " Шумораи 3 - дар мадҳ амир дод маразӣ",
+      "FullUrl": "/vatvat/moghv/sh3"
+    },
+    {
+      "Id": 65322,
+      "Title": " Шумораи 4 - дар марсияи насраи аддӣни атсз",
+      "FullUrl": "/vatvat/moghv/sh4"
+    },
+    {
+      "Id": 65323,
+      "Title": " Шумораи 5 - дар марсияи ҷамоли аддӣни Юсуф",
+      "FullUrl": "/vatvat/moghv/sh5"
+    },
+    {
+      "Id": 65324,
+      "Title": " Шумораи 6 - дар ҳақи шамси аддӣни вазир",
+      "FullUrl": "/vatvat/moghv/sh6"
+    },
+    {
+      "Id": 65325,
+      "Title": " Шумораи 7 - низ дар ҳақи шамси аддӣни вазир",
+      "FullUrl": "/vatvat/moghv/sh7"
+    },
+    {
+      "Id": 65326,
+      "Title": " Шумораи 8 - дар ҳақи тоҷи алдизи вазир",
+      "FullUrl": "/vatvat/moghv/sh8"
+    },
+    {
+      "Id": 65327,
+      "Title": " Шумораи 9 - дар мадҳи эмоми ҳмидолдини Абубакри бен умри Маҳмӯдӣ",
+      "FullUrl": "/vatvat/moghv/sh9"
+    },
+    {
+      "Id": 65328,
+      "Title": " Шумораи 10 - дар ҳақи малики нимрўз",
+      "FullUrl": "/vatvat/moghv/sh10"
+    },
+    {
+      "Id": 65329,
+      "Title": " Шумораи 11 - дар ҳақи атсзи Хоразмшоҳ",
+      "FullUrl": "/vatvat/moghv/sh11"
+    },
+    {
+      "Id": 65330,
+      "Title": " Шумораи 12 - дар ишқ гуяд",
+      "FullUrl": "/vatvat/moghv/sh12"
+    },
+    {
+      "Id": 65331,
+      "Title": " Шумораи 13 - дарбора адиби собрбни асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh13"
+    },
+    {
+      "Id": 65332,
+      "Title": " Шумораи 14 - тарҷума аз шеъри тозӣ",
+      "FullUrl": "/vatvat/moghv/sh14"
+    },
+    {
+      "Id": 65333,
+      "Title": " Шумораи 15 - қитъаи маснӯъ",
+      "FullUrl": "/vatvat/moghv/sh15"
+    },
+    {
+      "Id": 65334,
+      "Title": " Шумораи 16 - дар ҳақи шамси аддӣни Муҳамади вазир",
+      "FullUrl": "/vatvat/moghv/sh16"
+    },
+    {
+      "Id": 65335,
+      "Title": " Шумораи 17 - дар ҳақи шамси аддӣни абӯи алФтҳ",
+      "FullUrl": "/vatvat/moghv/sh17"
+    },
+    {
+      "Id": 65336,
+      "Title": " Шумораи 18 - дарбора малики атсз",
+      "FullUrl": "/vatvat/moghv/sh18"
+    },
+    {
+      "Id": 65337,
+      "Title": " Шумораи 19 - дар ҳақи маҷди аддӣни соҳиби вазир",
+      "FullUrl": "/vatvat/moghv/sh19"
+    },
+    {
+      "Id": 65338,
+      "Title": " Шумораи 20 - мақта",
+      "FullUrl": "/vatvat/moghv/sh20"
+    },
+    {
+      "Id": 65339,
+      "Title": " Шумораи 21 - хитоби бподшоаҳ",
+      "FullUrl": "/vatvat/moghv/sh21"
+    },
+    {
+      "Id": 65340,
+      "Title": " Шумораи 22 - дар ҳақи ҷамоли аддӣни вазир",
+      "FullUrl": "/vatvat/moghv/sh22"
+    },
+    {
+      "Id": 65341,
+      "Title": " Шумораи 23 - дар мадҳи Аҳмади бен саъд",
+      "FullUrl": "/vatvat/moghv/sh23"
+    },
+    {
+      "Id": 65342,
+      "Title": " Шумораи 24 - дар ҳақи собири бен асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh24"
+    },
+    {
+      "Id": 65343,
+      "Title": " Шумораи 25 - дар ҳақи малики атсз",
+      "FullUrl": "/vatvat/moghv/sh25"
+    },
+    {
+      "Id": 65344,
+      "Title": " Шумораи 26 - низ дар ҳақи малики атсз",
+      "FullUrl": "/vatvat/moghv/sh26"
+    },
+    {
+      "Id": 65345,
+      "Title": " Шумораи 27 - дар ҳақи ҳмидолдин",
+      "FullUrl": "/vatvat/moghv/sh27"
+    },
+    {
+      "Id": 65346,
+      "Title": " Шумораи 28 - дар марсияи рофеъи бен ълоء",
+      "FullUrl": "/vatvat/moghv/sh28"
+    },
+    {
+      "Id": 65347,
+      "Title": " Шумораи 29 - дар ҳақи шаҳоби аддӣн",
+      "FullUrl": "/vatvat/moghv/sh29"
+    },
+    {
+      "Id": 65348,
+      "Title": " Шумораи 30 - дар мутояба",
+      "FullUrl": "/vatvat/moghv/sh30"
+    },
+    {
+      "Id": 65349,
+      "Title": " Шумораи 31 - дар ҳақи ҳосидони хеш",
+      "FullUrl": "/vatvat/moghv/sh31"
+    },
+    {
+      "Id": 65350,
+      "Title": " Шумораи 32 - дар ҳақи камоли аддӣн",
+      "FullUrl": "/vatvat/moghv/sh32"
+    },
+    {
+      "Id": 65351,
+      "Title": " Шумораи 33 - дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh33"
+    },
+    {
+      "Id": 65352,
+      "Title": " Шумораи 34 - дар ҳақи адиби собири бен Исмоили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh34"
+    },
+    {
+      "Id": 65353,
+      "Title": " Шумораи 35 - дар маориф",
+      "FullUrl": "/vatvat/moghv/sh35"
+    },
+    {
+      "Id": 65354,
+      "Title": " Шумораи 36 - дар марсияи фахриддин",
+      "FullUrl": "/vatvat/moghv/sh36"
+    },
+    {
+      "Id": 65355,
+      "Title": " Шумораи 37 - дар ҷавоби адиби собири бен асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh37"
+    },
+    {
+      "Id": 65356,
+      "Title": " Шумораи 38 - дар ҳақи адиби собири бен асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh38"
+    },
+    {
+      "Id": 65357,
+      "Title": " Шумораи 39 - низ дар ҳақи адиби собири бен асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh39"
+    },
+    {
+      "Id": 65358,
+      "Title": " Шумораи 40 - дар ҳақи ҳамиди аддӣн",
+      "FullUrl": "/vatvat/moghv/sh40"
+    },
+    {
+      "Id": 65359,
+      "Title": " Шумораи 41 - лғз дар номи қутб",
+      "FullUrl": "/vatvat/moghv/sh41"
+    },
+    {
+      "Id": 65360,
+      "Title": " Шумораи 42 - дар шикоят аз даврӣ",
+      "FullUrl": "/vatvat/moghv/sh42"
+    },
+    {
+      "Id": 65361,
+      "Title": " Шумораи 43 - дар мутояба",
+      "FullUrl": "/vatvat/moghv/sh43"
+    },
+    {
+      "Id": 65362,
+      "Title": " Шумораи 44 - хитоби бмлки атсз",
+      "FullUrl": "/vatvat/moghv/sh44"
+    },
+    {
+      "Id": 65363,
+      "Title": " Шумораи 45 - дар санъати мқлўб",
+      "FullUrl": "/vatvat/moghv/sh45"
+    },
+    {
+      "Id": 65364,
+      "Title": " Шумораи 46 - дар ҳақи наҷми аддӣн",
+      "FullUrl": "/vatvat/moghv/sh46"
+    },
+    {
+      "Id": 65365,
+      "Title": " Шумораи 47 - дар ҳақи зиёи аддӣни Ироқи вазир",
+      "FullUrl": "/vatvat/moghv/sh47"
+    },
+    {
+      "Id": 65366,
+      "Title": " Шумораи 48 - дар мадеҳа гуяд",
+      "FullUrl": "/vatvat/moghv/sh48"
+    },
+    {
+      "Id": 65367,
+      "Title": " Шумораи 49 - дар ҳақи мؤтмни аддӣни амини алмалик",
+      "FullUrl": "/vatvat/moghv/sh49"
+    },
+    {
+      "Id": 65368,
+      "Title": " Шумораи 50 - дар мадҳи умри бен абдулазиз",
+      "FullUrl": "/vatvat/moghv/sh50"
+    },
+    {
+      "Id": 65369,
+      "Title": " Шумораи 51 - дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh51"
+    },
+    {
+      "Id": 65370,
+      "Title": " Шумораи 52 - дар ҳақи амири зангии ҳабаш",
+      "FullUrl": "/vatvat/moghv/sh52"
+    },
+    {
+      "Id": 65371,
+      "Title": " Шумораи 53 - дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh53"
+    },
+    {
+      "Id": 65372,
+      "Title": " Шумораи 54 - дар маориф",
+      "FullUrl": "/vatvat/moghv/sh54"
+    },
+    {
+      "Id": 65373,
+      "Title": " Шумораи 55 - дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh55"
+    },
+    {
+      "Id": 65374,
+      "Title": " Шумораи 56 - низ дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh56"
+    },
+    {
+      "Id": 65375,
+      "Title": " Шумораи 57 - ҳам дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh57"
+    },
+    {
+      "Id": 65376,
+      "Title": " Шумораи 58 - набуз дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh58"
+    },
+    {
+      "Id": 65377,
+      "Title": " Шумораи 59 - ҳам дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh59"
+    },
+    {
+      "Id": 65378,
+      "Title": " Шумораи 60 - ҳам дар ҳақи мҷдолдини наҷиби алмалики Юсуф",
+      "FullUrl": "/vatvat/moghv/sh60"
+    },
+    {
+      "Id": 65379,
+      "Title": " Шумораи 61 - ди рҳқи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh61"
+    },
+    {
+      "Id": 65380,
+      "Title": " Шумораи 62 - низ дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh62"
+    },
+    {
+      "Id": 65381,
+      "Title": " Шумораи 63 - дар ҳақи ҷамоли аддӣн",
+      "FullUrl": "/vatvat/moghv/sh63"
+    },
+    {
+      "Id": 65382,
+      "Title": " Шумораи 64 - дар ҳақи атсз",
+      "FullUrl": "/vatvat/moghv/sh64"
+    },
+    {
+      "Id": 65383,
+      "Title": " Шумораи 65 - хитоби бшоаҳ",
+      "FullUrl": "/vatvat/moghv/sh65"
+    },
+    {
+      "Id": 65384,
+      "Title": " Шумораи 66 - дар хостани шароб",
+      "FullUrl": "/vatvat/moghv/sh66"
+    },
+    {
+      "Id": 65385,
+      "Title": " Шумораи 67 - дар мадеҳа",
+      "FullUrl": "/vatvat/moghv/sh67"
+    },
+    {
+      "Id": 65386,
+      "Title": " Шумораи 68 - ди рҳқи фахриддин",
+      "FullUrl": "/vatvat/moghv/sh68"
+    },
+    {
+      "Id": 65387,
+      "Title": " Шумораи 69 - дар ҳикмат",
+      "FullUrl": "/vatvat/moghv/sh69"
+    },
+    {
+      "Id": 65388,
+      "Title": " Шумораи 70 - дар ҳақи шаҳоби аддӣни собири бен асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh70"
+    },
+    {
+      "Id": 65389,
+      "Title": " Шумораи 71 - дар ҳақи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh71"
+    },
+    {
+      "Id": 65390,
+      "Title": " Шумораи 72 - дар мадҳи тоҷи аддавла",
+      "FullUrl": "/vatvat/moghv/sh72"
+    },
+    {
+      "Id": 65391,
+      "Title": " Шумораи 73 - дар ҳақи собири бен асмъили тирмизӣ",
+      "FullUrl": "/vatvat/moghv/sh73"
+    },
+    {
+      "Id": 65392,
+      "Title": " Шумораи 74 - дар таҳнияти вазорат",
+      "FullUrl": "/vatvat/moghv/sh74"
+    },
+    {
+      "Id": 65393,
+      "Title": " Шумораи 75 - дар шукри гузорӣ аз подшоҳ",
+      "FullUrl": "/vatvat/moghv/sh75"
+    },
+    {
+      "Id": 65394,
+      "Title": " Шумораи 76 - дар васфи қасри Хоразмшоҳи атсз",
+      "FullUrl": "/vatvat/moghv/sh76"
+    },
+    {
+      "Id": 65395,
+      "Title": " Шумораи 77 - дар марсияи рофеъи бен ълоء",
+      "FullUrl": "/vatvat/moghv/sh77"
+    },
+    {
+      "Id": 65396,
+      "Title": " Шумораи 78 - ди рҳқи шамси аддӣн",
+      "FullUrl": "/vatvat/moghv/sh78"
+    },
+    {
+      "Id": 65397,
+      "Title": " Шумораи 79 - дар мадеҳа",
+      "FullUrl": "/vatvat/moghv/sh79"
+    },
+    {
+      "Id": 65398,
+      "Title": " Шумораи 80 - дар ҳақи малики атсз",
+      "FullUrl": "/vatvat/moghv/sh80"
+    },
+    {
+      "Id": 65399,
+      "Title": " Шумораи 81 - дар мадҳи подшоҳ",
+      "FullUrl": "/vatvat/moghv/sh81"
+    },
+    {
+      "Id": 65400,
+      "Title": " Шумораи 82 - дар ҳақи ҷамоли аддавлаи ҳурӣ",
+      "FullUrl": "/vatvat/moghv/sh82"
+    },
+    {
+      "Id": 65401,
+      "Title": " Шумораи 83 - дар ҳақи фахри аддӣн",
+      "FullUrl": "/vatvat/moghv/sh83"
+    },
+    {
+      "Id": 65402,
+      "Title": " Шумораи 84 - дар ҳақи ҷамоли аддӣн",
+      "FullUrl": "/vatvat/moghv/sh84"
+    },
+    {
+      "Id": 65403,
+      "Title": " Шумораи 85 - дар санъати мақта",
+      "FullUrl": "/vatvat/moghv/sh85"
+    },
+    {
+      "Id": 65404,
+      "Title": " Шумораи 86 - дар ҳақи ҳамиди аддӣн",
+      "FullUrl": "/vatvat/moghv/sh86"
+    },
+    {
+      "Id": 65405,
+      "Title": " Шумораи 87 - дар шикоят",
+      "FullUrl": "/vatvat/moghv/sh87"
+    },
+    {
+      "Id": 65406,
+      "Title": " Шумораи 88 - дар мадеҳа",
+      "FullUrl": "/vatvat/moghv/sh88"
+    },
+    {
+      "Id": 65407,
+      "Title": " Шумораи 89 - дар ҳақи амири масъӯд",
+      "FullUrl": "/vatvat/moghv/sh89"
+    },
+    {
+      "Id": 65408,
+      "Title": " Шумораи 90 - дар ҳақи Фариди аддӣн",
+      "FullUrl": "/vatvat/moghv/sh90"
+    },
+    {
+      "Id": 65409,
+      "Title": " Шумораи 91 - низ дар маориф",
+      "FullUrl": "/vatvat/moghv/sh91"
+    },
+    {
+      "Id": 65410,
+      "Title": " Шумораи 92 - низ дар мадҳи маориф",
+      "FullUrl": "/vatvat/moghv/sh92"
+    },
+    {
+      "Id": 65411,
+      "Title": " Шумораи 93 - дар марсияи насраи аддӣн",
+      "FullUrl": "/vatvat/moghv/sh93"
+    },
+    {
+      "Id": 65412,
+      "Title": " Шумораи 94 - дар тарҷума аз шеъри тозӣ",
+      "FullUrl": "/vatvat/moghv/sh94"
+    },
+    {
+      "Id": 65413,
+      "Title": " Шумораи 95 - низ дар тарҷумаи шеъри тозӣ",
+      "FullUrl": "/vatvat/moghv/sh95"
+    },
+    {
+      "Id": 65414,
+      "Title": " Шумораи 96 - дар ҳақи мҷдолдин",
+      "FullUrl": "/vatvat/moghv/sh96"
+    },
+    {
+      "Id": 65415,
+      "Title": " Шумораи 97 - дар ҳақи тоҷи аддӣн",
+      "FullUrl": "/vatvat/moghv/sh97"
+    },
+    {
+      "Id": 65416,
+      "Title": " Шумораи 98 - дар ҳақи малики атсз",
+      "FullUrl": "/vatvat/moghv/sh98"
+    }
+  ]
+}

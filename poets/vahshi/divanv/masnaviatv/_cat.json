@@ -1,0 +1,50 @@
+{
+  "Id": 202,
+  "PoetId": 11,
+  "ParentId": 198,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/vahshi/divanv/masnaviatv",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 13653,
+      "Title": " сароғоз",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh1"
+    },
+    {
+      "Id": 13654,
+      "Title": " Дар гилаи гузорӣу ситоиш",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh2"
+    },
+    {
+      "Id": 13655,
+      "Title": " Дар ситоиш вале султону бктоши бегу қосими бег",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh3"
+    },
+    {
+      "Id": 13656,
+      "Title": " Дар ситоиши кохи мирмирон",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh4"
+    },
+    {
+      "Id": 13657,
+      "Title": " Дар таърихи баннои гармоба",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh5"
+    },
+    {
+      "Id": 13658,
+      "Title": " Аз номаи пурсӯзу гудозӣ ки шоири шӯридаи дил ба дилдор сафар карда худ нигошта аст",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh6"
+    },
+    {
+      "Id": 13659,
+      "Title": " Дар ҳаҷви кидӣ ( ёрӣ ) шоири намо",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh7"
+    },
+    {
+      "Id": 13660,
+      "Title": " Дар ҳаҷви кидӣ",
+      "FullUrl": "/vahshi/divanv/masnaviatv/sh8"
+    }
+  ]
+}

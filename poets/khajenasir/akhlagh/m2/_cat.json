@@ -1,0 +1,40 @@
+{
+  "Id": 2868,
+  "PoetId": 161,
+  "ParentId": 2863,
+  "TajikTitle": " Мақолати дувум дар тадбири манозил",
+  "FullUrl": "/khajenasir/akhlagh/m2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125398,
+      "Title": " Фасли аввал",
+      "FullUrl": "/khajenasir/akhlagh/m2/sh1"
+    },
+    {
+      "Id": 125399,
+      "Title": " Фасли дувум",
+      "FullUrl": "/khajenasir/akhlagh/m2/sh2"
+    },
+    {
+      "Id": 125400,
+      "Title": " Фасли сим",
+      "FullUrl": "/khajenasir/akhlagh/m2/sh3"
+    },
+    {
+      "Id": 125401,
+      "Title": " Фасли чаҳорум",
+      "FullUrl": "/khajenasir/akhlagh/m2/sh4"
+    },
+    {
+      "Id": 125402,
+      "Title": " Фаслӣ ки баъд аз таълӣф китоб бидон илҳоқ карда шуд",
+      "FullUrl": "/khajenasir/akhlagh/m2/sh5"
+    },
+    {
+      "Id": 125403,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/khajenasir/akhlagh/m2/sh6"
+    }
+  ]
+}

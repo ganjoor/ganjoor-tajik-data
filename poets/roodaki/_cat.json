@@ -1,0 +1,29 @@
+{
+  "Id": 209,
+  "PoetId": 12,
+  "TajikTitle": " рӯдакӣ",
+  "FullUrl": "/roodaki",
+  "ChildCats": [
+    {
+      "Id": 210,
+      "Title": " Қасоиду қатаъот",
+      "FullUrl": "/roodaki/baghimande"
+    },
+    {
+      "Id": 211,
+      "Title": " рубоиёт",
+      "FullUrl": "/roodaki/robaeer"
+    },
+    {
+      "Id": 365,
+      "Title": " Абёти пароканда",
+      "FullUrl": "/roodaki/parakande"
+    },
+    {
+      "Id": 368,
+      "Title": " Маснавӣ ҳо",
+      "FullUrl": "/roodaki/masnaviha"
+    }
+  ],
+  "Poems": []
+}

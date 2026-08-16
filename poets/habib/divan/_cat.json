@@ -1,0 +1,20 @@
+{
+  "Id": 2978,
+  "PoetId": 170,
+  "ParentId": 2977,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/habib/divan",
+  "ChildCats": [
+    {
+      "Id": 2979,
+      "Title": " Бахши як",
+      "FullUrl": "/habib/divan/b1"
+    },
+    {
+      "Id": 2982,
+      "Title": " Бахши ду",
+      "FullUrl": "/habib/divan/b2"
+    }
+  ],
+  "Poems": []
+}

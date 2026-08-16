@@ -1,0 +1,405 @@
+{
+  "Id": 2434,
+  "PoetId": 106,
+  "ParentId": 2425,
+  "TajikTitle": " Ашъори арабӣ",
+  "FullUrl": "/ebneyamin/divan/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 94434,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ebneyamin/divan/arabi/sh1"
+    },
+    {
+      "Id": 94435,
+      "Title": " Шумораи 2 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh2"
+    },
+    {
+      "Id": 94436,
+      "Title": " Шумораи 3 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh3"
+    },
+    {
+      "Id": 94437,
+      "Title": " Шумораи 4 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh4"
+    },
+    {
+      "Id": 94438,
+      "Title": " Шумораи 5 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh5"
+    },
+    {
+      "Id": 94439,
+      "Title": " Шумораи 6 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh6"
+    },
+    {
+      "Id": 94440,
+      "Title": " Шумораи 7 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh7"
+    },
+    {
+      "Id": 94441,
+      "Title": " Шумораи 8 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh8"
+    },
+    {
+      "Id": 94442,
+      "Title": " Шумораи 9 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh9"
+    },
+    {
+      "Id": 94443,
+      "Title": " Шумораи 10 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh10"
+    },
+    {
+      "Id": 94444,
+      "Title": " Шумораи 11 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh11"
+    },
+    {
+      "Id": 94445,
+      "Title": " Шумораи 12 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh12"
+    },
+    {
+      "Id": 94446,
+      "Title": " Шумораи 13 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh13"
+    },
+    {
+      "Id": 94447,
+      "Title": " Шумораи 1۴ - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh14"
+    },
+    {
+      "Id": 94448,
+      "Title": " Шумораи 1۵ - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh15"
+    },
+    {
+      "Id": 94449,
+      "Title": " Шумораи 1۶ - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh16"
+    },
+    {
+      "Id": 94450,
+      "Title": " Шумораи 17 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh17"
+    },
+    {
+      "Id": 94451,
+      "Title": " Шумораи 18 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh18"
+    },
+    {
+      "Id": 94452,
+      "Title": " Шумораи 19 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh19"
+    },
+    {
+      "Id": 94453,
+      "Title": " Шумораи 20 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh20"
+    },
+    {
+      "Id": 94454,
+      "Title": " Шумораи 21 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh21"
+    },
+    {
+      "Id": 94455,
+      "Title": " Шумораи 22 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh22"
+    },
+    {
+      "Id": 94456,
+      "Title": " Шумораи 23 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh23"
+    },
+    {
+      "Id": 94457,
+      "Title": " Шумораи 2۴ - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh24"
+    },
+    {
+      "Id": 94458,
+      "Title": " Шумораи 2۵ - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh25"
+    },
+    {
+      "Id": 94459,
+      "Title": " Шумораи 2۶ - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh26"
+    },
+    {
+      "Id": 94460,
+      "Title": " Шумораи 27 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh27"
+    },
+    {
+      "Id": 94461,
+      "Title": " Шумораи 28 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh28"
+    },
+    {
+      "Id": 94462,
+      "Title": " Шумораи 29 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh29"
+    },
+    {
+      "Id": 94463,
+      "Title": " Шумораи 30 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh30"
+    },
+    {
+      "Id": 94464,
+      "Title": " Шумораи 31 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh31"
+    },
+    {
+      "Id": 94465,
+      "Title": " Шумораи 32 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh32"
+    },
+    {
+      "Id": 94466,
+      "Title": " Шумораи 33 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh33"
+    },
+    {
+      "Id": 94467,
+      "Title": " Шумораи 3۴ - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh34"
+    },
+    {
+      "Id": 94468,
+      "Title": " Шумораи 3۵ - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh35"
+    },
+    {
+      "Id": 94469,
+      "Title": " Шумораи 3۶ - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh36"
+    },
+    {
+      "Id": 94470,
+      "Title": " Шумораи 37 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh37"
+    },
+    {
+      "Id": 94471,
+      "Title": " Шумораи 38 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh38"
+    },
+    {
+      "Id": 94472,
+      "Title": " Шумораи 39 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh39"
+    },
+    {
+      "Id": 94473,
+      "Title": " Шумораи ۴0 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh40"
+    },
+    {
+      "Id": 94474,
+      "Title": " Шумораи ۴1 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh41"
+    },
+    {
+      "Id": 94475,
+      "Title": " Шумораи ۴2 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh42"
+    },
+    {
+      "Id": 94476,
+      "Title": " Шумораи ۴3 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh43"
+    },
+    {
+      "Id": 94477,
+      "Title": " Шумораи 44 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh44"
+    },
+    {
+      "Id": 94478,
+      "Title": " Шумораи 45 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh45"
+    },
+    {
+      "Id": 94479,
+      "Title": " Шумораи 46 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh46"
+    },
+    {
+      "Id": 94480,
+      "Title": " Шумораи ۴7 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh47"
+    },
+    {
+      "Id": 94481,
+      "Title": " Шумораи ۴8 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh48"
+    },
+    {
+      "Id": 94482,
+      "Title": " Шумораи ۴9 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh49"
+    },
+    {
+      "Id": 94483,
+      "Title": " Шумораи ۵0 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh50"
+    },
+    {
+      "Id": 94484,
+      "Title": " Шумораи ۵1 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh51"
+    },
+    {
+      "Id": 94485,
+      "Title": " Шумораи ۵2 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh52"
+    },
+    {
+      "Id": 94486,
+      "Title": " Шумораи ۵3 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh53"
+    },
+    {
+      "Id": 94487,
+      "Title": " Шумораи 54 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh54"
+    },
+    {
+      "Id": 94488,
+      "Title": " Шумораи 55 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh55"
+    },
+    {
+      "Id": 94489,
+      "Title": " Шумораи 56 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh56"
+    },
+    {
+      "Id": 94490,
+      "Title": " Шумораи ۵7 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh57"
+    },
+    {
+      "Id": 94491,
+      "Title": " Шумораи ۵8 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh58"
+    },
+    {
+      "Id": 94492,
+      "Title": " Шумораи ۵9 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh59"
+    },
+    {
+      "Id": 94493,
+      "Title": " Шумораи ۶0 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh60"
+    },
+    {
+      "Id": 94494,
+      "Title": " Шумораи ۶1 - муламмаъ",
+      "FullUrl": "/ebneyamin/divan/arabi/sh61"
+    },
+    {
+      "Id": 94495,
+      "Title": " Шумораи ۶2 - қитъа",
+      "FullUrl": "/ebneyamin/divan/arabi/sh62"
+    },
+    {
+      "Id": 94496,
+      "Title": " Шумораи ۶3 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh63"
+    },
+    {
+      "Id": 94497,
+      "Title": " Шумораи 64 - қитъа",
+      "FullUrl": "/ebneyamin/divan/arabi/sh64"
+    },
+    {
+      "Id": 94498,
+      "Title": " Шумораи 65 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh65"
+    },
+    {
+      "Id": 94499,
+      "Title": " Шумораи 66 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh66"
+    },
+    {
+      "Id": 94500,
+      "Title": " Шумораи ۶7 - муламмаъ",
+      "FullUrl": "/ebneyamin/divan/arabi/sh67"
+    },
+    {
+      "Id": 94501,
+      "Title": " Шумораи ۶8 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh68"
+    },
+    {
+      "Id": 94502,
+      "Title": " Шумораи ۶9 - аизои қитъа",
+      "FullUrl": "/ebneyamin/divan/arabi/sh69"
+    },
+    {
+      "Id": 94503,
+      "Title": " Шумораи 70 - тарҷума",
+      "FullUrl": "/ebneyamin/divan/arabi/sh70"
+    },
+    {
+      "Id": 94504,
+      "Title": " Шумораи 71 - муламмаъ",
+      "FullUrl": "/ebneyamin/divan/arabi/sh71"
+    },
+    {
+      "Id": 94505,
+      "Title": " Шумораи 72 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh72"
+    },
+    {
+      "Id": 94506,
+      "Title": " Шумораи 73 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh73"
+    },
+    {
+      "Id": 94507,
+      "Title": " Шумораи 7۴ - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh74"
+    },
+    {
+      "Id": 94508,
+      "Title": " Шумораи 7۵ - қитъаи муламмаъ",
+      "FullUrl": "/ebneyamin/divan/arabi/sh75"
+    },
+    {
+      "Id": 94509,
+      "Title": " Шумораи 7۶ - қитъа",
+      "FullUrl": "/ebneyamin/divan/arabi/sh76"
+    },
+    {
+      "Id": 94510,
+      "Title": " Шумораи 77 - аизои муламмаъ",
+      "FullUrl": "/ebneyamin/divan/arabi/sh77"
+    },
+    {
+      "Id": 94511,
+      "Title": " Шумораи 78 - аизо",
+      "FullUrl": "/ebneyamin/divan/arabi/sh78"
+    },
+    {
+      "Id": 94512,
+      "Title": " Шумораи 79 - қитъа",
+      "FullUrl": "/ebneyamin/divan/arabi/sh79"
+    }
+  ]
+}

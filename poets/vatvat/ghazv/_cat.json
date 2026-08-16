@@ -1,0 +1,60 @@
+{
+  "Id": 1888,
+  "PoetId": 58,
+  "ParentId": 1882,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/vatvat/ghazv",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 65467,
+      "Title": " Шумораи 1",
+      "FullUrl": "/vatvat/ghazv/sh1"
+    },
+    {
+      "Id": 65468,
+      "Title": " Шумораи 2",
+      "FullUrl": "/vatvat/ghazv/sh2"
+    },
+    {
+      "Id": 65469,
+      "Title": " Шумораи 3",
+      "FullUrl": "/vatvat/ghazv/sh3"
+    },
+    {
+      "Id": 65470,
+      "Title": " Шумораи 4",
+      "FullUrl": "/vatvat/ghazv/sh4"
+    },
+    {
+      "Id": 65471,
+      "Title": " Шумораи 5",
+      "FullUrl": "/vatvat/ghazv/sh5"
+    },
+    {
+      "Id": 65472,
+      "Title": " Шумораи 6",
+      "FullUrl": "/vatvat/ghazv/sh6"
+    },
+    {
+      "Id": 65473,
+      "Title": " Шумораи 7",
+      "FullUrl": "/vatvat/ghazv/sh7"
+    },
+    {
+      "Id": 65474,
+      "Title": " Шумораи 8",
+      "FullUrl": "/vatvat/ghazv/sh8"
+    },
+    {
+      "Id": 65475,
+      "Title": " Шумораи 9",
+      "FullUrl": "/vatvat/ghazv/sh9"
+    },
+    {
+      "Id": 65476,
+      "Title": " Шумораи 10",
+      "FullUrl": "/vatvat/ghazv/sh10"
+    }
+  ]
+}

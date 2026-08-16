@@ -1,0 +1,45 @@
+{
+  "Id": 1828,
+  "PoetId": 56,
+  "ParentId": 1826,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/babaafzal/ghazalba",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 50993,
+      "Title": " Ғазали шумораи 1",
+      "FullUrl": "/babaafzal/ghazalba/sh1"
+    },
+    {
+      "Id": 50994,
+      "Title": " Ғазали шумораи 2",
+      "FullUrl": "/babaafzal/ghazalba/sh2"
+    },
+    {
+      "Id": 50995,
+      "Title": " Ғазали шумораи 3",
+      "FullUrl": "/babaafzal/ghazalba/sh3"
+    },
+    {
+      "Id": 50996,
+      "Title": " Ғазали шумораи 4",
+      "FullUrl": "/babaafzal/ghazalba/sh4"
+    },
+    {
+      "Id": 50997,
+      "Title": " Ғазали шумораи 5",
+      "FullUrl": "/babaafzal/ghazalba/sh5"
+    },
+    {
+      "Id": 50998,
+      "Title": " Ғазали шумораи 6",
+      "FullUrl": "/babaafzal/ghazalba/sh6"
+    },
+    {
+      "Id": 50999,
+      "Title": " Ғазали шумораи 7",
+      "FullUrl": "/babaafzal/ghazalba/sh7"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "Id": 2157,
+  "PoetId": 3,
+  "ParentId": 30,
+  "TajikTitle": " нўрўзномаҳ",
+  "FullUrl": "/khayyam/nouroozname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 81016,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/khayyam/nouroozname/sh1"
+    },
+    {
+      "Id": 81017,
+      "Title": " Бахши 2 - оғози китоби наврӯзи нома",
+      "FullUrl": "/khayyam/nouroozname/sh2"
+    },
+    {
+      "Id": 81018,
+      "Title": " Бахши 3 - андари ойини подшоҳони аҷам",
+      "FullUrl": "/khayyam/nouroozname/sh3"
+    },
+    {
+      "Id": 81019,
+      "Title": " Бахши 4 - омадани мӯбади мӯбадону наврӯзӣ овардан",
+      "FullUrl": "/khayyam/nouroozname/sh4"
+    },
+    {
+      "Id": 81020,
+      "Title": " Бахши 5 - офарини мӯбади мӯбадони бъборти эшон",
+      "FullUrl": "/khayyam/nouroozname/sh5"
+    },
+    {
+      "Id": 81021,
+      "Title": " Бахши 6 - андари ёд кардани зару ончии воҷиб буд дарбора ӯ",
+      "FullUrl": "/khayyam/nouroozname/sh6"
+    },
+    {
+      "Id": 81022,
+      "Title": " Бахши 7 - андари аломати дФинҳо",
+      "FullUrl": "/khayyam/nouroozname/sh7"
+    },
+    {
+      "Id": 81023,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh8"
+    },
+    {
+      "Id": 81024,
+      "Title": " Бахши 9 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh9"
+    },
+    {
+      "Id": 81025,
+      "Title": " Бахши 10 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh10"
+    },
+    {
+      "Id": 81026,
+      "Title": " Бахши 11 - ёд кардани ангуштарӣу ончӣ воҷиб ояд дарбора ӯ",
+      "FullUrl": "/khayyam/nouroozname/sh11"
+    },
+    {
+      "Id": 81027,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh12"
+    },
+    {
+      "Id": 81028,
+      "Title": " Бахши 13 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh13"
+    },
+    {
+      "Id": 81029,
+      "Title": " Бахши 14 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh14"
+    },
+    {
+      "Id": 81030,
+      "Title": " Бахши 15 - ёд кардан хуеду ончӣ воҷиб ояд дарбора ӯ",
+      "FullUrl": "/khayyam/nouroozname/sh15"
+    },
+    {
+      "Id": 81031,
+      "Title": " Бахши 16 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh16"
+    },
+    {
+      "Id": 81032,
+      "Title": " Бахши 17 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh17"
+    },
+    {
+      "Id": 81033,
+      "Title": " Бахши 18 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh18"
+    },
+    {
+      "Id": 81034,
+      "Title": " Бахши 19 - ёд кардани шамшеру ончӣ воҷиб ояд дарбора ӯ",
+      "FullUrl": "/khayyam/nouroozname/sh19"
+    },
+    {
+      "Id": 81035,
+      "Title": " Бахши 20 - ёд кардани тиру камону ончии воҷиб буд дарбора эшон",
+      "FullUrl": "/khayyam/nouroozname/sh20"
+    },
+    {
+      "Id": 81036,
+      "Title": " Бахши 21 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh21"
+    },
+    {
+      "Id": 81037,
+      "Title": " Бахши 22 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh22"
+    },
+    {
+      "Id": 81038,
+      "Title": " Бахши 23 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh23"
+    },
+    {
+      "Id": 81039,
+      "Title": " Бахши 24 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh24"
+    },
+    {
+      "Id": 81040,
+      "Title": " Бахши 25 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh25"
+    },
+    {
+      "Id": 81041,
+      "Title": " Бахши 26 - ёд кардани қаламу хосият ӯу ончӣ воҷиб ояд дарбора ӯ",
+      "FullUrl": "/khayyam/nouroozname/sh26"
+    },
+    {
+      "Id": 81042,
+      "Title": " Бахши 27 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh27"
+    },
+    {
+      "Id": 81043,
+      "Title": " Бахши 28 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh28"
+    },
+    {
+      "Id": 81044,
+      "Title": " Бахши 29 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh29"
+    },
+    {
+      "Id": 81045,
+      "Title": " Бахши 30 - ёд кардани аспу ҳунар ӯу ончӣ воҷиб ояд дарбора ӯ",
+      "FullUrl": "/khayyam/nouroozname/sh30"
+    },
+    {
+      "Id": 81046,
+      "Title": " Бахши 31 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh31"
+    },
+    {
+      "Id": 81047,
+      "Title": " Бахши 32 - номҳои аспони бзбони порсӣ",
+      "FullUrl": "/khayyam/nouroozname/sh32"
+    },
+    {
+      "Id": 81048,
+      "Title": " Бахши 33 - андари зикри бозу ҳунар ӯу ончӣ воҷиб ояд дарбора ӯ",
+      "FullUrl": "/khayyam/nouroozname/sh33"
+    },
+    {
+      "Id": 81049,
+      "Title": " Бахши 34 - андар гузидани боз",
+      "FullUrl": "/khayyam/nouroozname/sh34"
+    },
+    {
+      "Id": 81050,
+      "Title": " Бахши 35 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh35"
+    },
+    {
+      "Id": 81051,
+      "Title": " Бахши 36 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh36"
+    },
+    {
+      "Id": 81052,
+      "Title": " Бахши 37 - гуфтори андари манфиати шароб",
+      "FullUrl": "/khayyam/nouroozname/sh37"
+    },
+    {
+      "Id": 81053,
+      "Title": " Бахши 38 - шароби мамзуҷу мрўқ",
+      "FullUrl": "/khayyam/nouroozname/sh38"
+    },
+    {
+      "Id": 81054,
+      "Title": " Бахши 39 - ҳикояти андари маънии падед омадани шароб",
+      "FullUrl": "/khayyam/nouroozname/sh39"
+    },
+    {
+      "Id": 81055,
+      "Title": " Бахши 40 - гуфтори андари хосият рӯй некӯ",
+      "FullUrl": "/khayyam/nouroozname/sh40"
+    },
+    {
+      "Id": 81056,
+      "Title": " Бахши 41 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh41"
+    },
+    {
+      "Id": 81057,
+      "Title": " Бахши 42 - ҳикоят",
+      "FullUrl": "/khayyam/nouroozname/sh42"
+    }
+  ]
+}

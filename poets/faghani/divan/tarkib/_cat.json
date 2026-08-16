@@ -1,0 +1,30 @@
+{
+  "Id": 2485,
+  "PoetId": 115,
+  "ParentId": 2482,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/faghani/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 97058,
+      "Title": " Таркиби банд дар мадҳи рустами беги бен мақсӯди беги оқи қўинлў",
+      "FullUrl": "/faghani/divan/tarkib/sh1"
+    },
+    {
+      "Id": 97059,
+      "Title": " Дар манқибати ҳазрати эмоми ҳусайну аъиммаи атҳори алайҳими ассалом",
+      "FullUrl": "/faghani/divan/tarkib/sh2"
+    },
+    {
+      "Id": 97060,
+      "Title": " Таркиби банд дар рсоءи султони ёқӯб",
+      "FullUrl": "/faghani/divan/tarkib/sh3"
+    },
+    {
+      "Id": 97061,
+      "Title": " Тарҷеъи банд",
+      "FullUrl": "/faghani/divan/tarkib/sh4"
+    }
+  ]
+}

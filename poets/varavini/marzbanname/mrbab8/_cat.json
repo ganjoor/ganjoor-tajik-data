@@ -1,0 +1,50 @@
+{
+  "Id": 2057,
+  "PoetId": 66,
+  "ParentId": 2049,
+  "TajikTitle": " Боби ҳаштум",
+  "FullUrl": "/varavini/marzbanname/mrbab8",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 71298,
+      "Title": " Дар шутуру шери парҳезгор",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh1"
+    },
+    {
+      "Id": 71299,
+      "Title": " Достони хусрав бо марди зишт рӯй",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh2"
+    },
+    {
+      "Id": 71300,
+      "Title": " Оғози мкоидтӣ ки хирс бо уштур кард",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh3"
+    },
+    {
+      "Id": 71301,
+      "Title": " Достони ҷўлоҳаҳ бо мор",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh4"
+    },
+    {
+      "Id": 71302,
+      "Title": " Достони мори аФсоӣу мор",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh5"
+    },
+    {
+      "Id": 71303,
+      "Title": " Достони барзигар бо гургу мор",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh6"
+    },
+    {
+      "Id": 71304,
+      "Title": " Достони дурудгар бо зани хеш",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh7"
+    },
+    {
+      "Id": 71305,
+      "Title": " Достони аироҷстаҳ бо хусрав",
+      "FullUrl": "/varavini/marzbanname/mrbab8/sh8"
+    }
+  ]
+}

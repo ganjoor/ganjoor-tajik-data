@@ -1,0 +1,85 @@
+{
+  "Id": 1812,
+  "PoetId": 3,
+  "ParentId": 1811,
+  "TajikTitle": " Рози офариниш [ 15 - 1 ]",
+  "FullUrl": "/khayyam/tarane/tkh1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 50256,
+      "Title": " Рубои 1",
+      "FullUrl": "/khayyam/tarane/tkh1/sh1"
+    },
+    {
+      "Id": 50257,
+      "Title": " Рубои 2",
+      "FullUrl": "/khayyam/tarane/tkh1/sh2"
+    },
+    {
+      "Id": 50258,
+      "Title": " Рубои 3",
+      "FullUrl": "/khayyam/tarane/tkh1/sh3"
+    },
+    {
+      "Id": 50259,
+      "Title": " Рубои 4",
+      "FullUrl": "/khayyam/tarane/tkh1/sh4"
+    },
+    {
+      "Id": 50260,
+      "Title": " Рубои 5",
+      "FullUrl": "/khayyam/tarane/tkh1/sh5"
+    },
+    {
+      "Id": 50261,
+      "Title": " Рубои 6",
+      "FullUrl": "/khayyam/tarane/tkh1/sh6"
+    },
+    {
+      "Id": 50262,
+      "Title": " Рубои 7",
+      "FullUrl": "/khayyam/tarane/tkh1/sh7"
+    },
+    {
+      "Id": 50263,
+      "Title": " Рубои 8",
+      "FullUrl": "/khayyam/tarane/tkh1/sh8"
+    },
+    {
+      "Id": 50264,
+      "Title": " Рубои 9",
+      "FullUrl": "/khayyam/tarane/tkh1/sh9"
+    },
+    {
+      "Id": 50265,
+      "Title": " Рубои 10",
+      "FullUrl": "/khayyam/tarane/tkh1/sh10"
+    },
+    {
+      "Id": 50266,
+      "Title": " Рубои 11",
+      "FullUrl": "/khayyam/tarane/tkh1/sh11"
+    },
+    {
+      "Id": 50267,
+      "Title": " Рубои 12",
+      "FullUrl": "/khayyam/tarane/tkh1/sh12"
+    },
+    {
+      "Id": 50268,
+      "Title": " Рубои 13",
+      "FullUrl": "/khayyam/tarane/tkh1/sh13"
+    },
+    {
+      "Id": 50269,
+      "Title": " Рубои 14",
+      "FullUrl": "/khayyam/tarane/tkh1/sh14"
+    },
+    {
+      "Id": 50270,
+      "Title": " Рубои 15",
+      "FullUrl": "/khayyam/tarane/tkh1/sh15"
+    }
+  ]
+}

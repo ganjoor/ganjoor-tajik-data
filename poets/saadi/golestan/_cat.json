@@ -1,0 +1,56 @@
+{
+  "Id": 1665,
+  "PoetId": 7,
+  "ParentId": 118,
+  "TajikTitle": " гулистон",
+  "FullUrl": "/saadi/golestan",
+  "ChildCats": [
+    {
+      "Id": 1666,
+      "Title": " Боби аввал дар сирати подшоҳон",
+      "FullUrl": "/saadi/golestan/gbab1"
+    },
+    {
+      "Id": 1667,
+      "Title": " Боби дувум дар ахлоқи даравишон",
+      "FullUrl": "/saadi/golestan/gbab2"
+    },
+    {
+      "Id": 1668,
+      "Title": " Боби сеюм дар фазилати қаноат",
+      "FullUrl": "/saadi/golestan/gbab3"
+    },
+    {
+      "Id": 1669,
+      "Title": " Боби чаҳорум дар фавойиди хомӯшӣ",
+      "FullUrl": "/saadi/golestan/gbab4"
+    },
+    {
+      "Id": 1670,
+      "Title": " Боби панҷум дар ишқу ҷавонӣ",
+      "FullUrl": "/saadi/golestan/gbab5"
+    },
+    {
+      "Id": 1671,
+      "Title": " Боби шашум дар заъфу перӣ",
+      "FullUrl": "/saadi/golestan/gbab6"
+    },
+    {
+      "Id": 1672,
+      "Title": " Боби ҳафтум дар таъсири тарбият",
+      "FullUrl": "/saadi/golestan/gbab7"
+    },
+    {
+      "Id": 1673,
+      "Title": " Боби ҳаштум дар одоби суҳбат",
+      "FullUrl": "/saadi/golestan/gbab8"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 41293,
+      "Title": " дебоча",
+      "FullUrl": "/saadi/golestan/dibache"
+    }
+  ]
+}

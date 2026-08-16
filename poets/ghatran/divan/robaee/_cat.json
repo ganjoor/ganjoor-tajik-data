@@ -1,0 +1,765 @@
+{
+  "Id": 2685,
+  "PoetId": 142,
+  "ParentId": 2679,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/ghatran/divan/robaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115586,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghatran/divan/robaee/sh1"
+    },
+    {
+      "Id": 115587,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghatran/divan/robaee/sh2"
+    },
+    {
+      "Id": 115588,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ghatran/divan/robaee/sh3"
+    },
+    {
+      "Id": 115589,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghatran/divan/robaee/sh4"
+    },
+    {
+      "Id": 115590,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghatran/divan/robaee/sh5"
+    },
+    {
+      "Id": 115591,
+      "Title": " Шумораи 6",
+      "FullUrl": "/ghatran/divan/robaee/sh6"
+    },
+    {
+      "Id": 115592,
+      "Title": " Шумораи 7",
+      "FullUrl": "/ghatran/divan/robaee/sh7"
+    },
+    {
+      "Id": 115593,
+      "Title": " Шумораи 8",
+      "FullUrl": "/ghatran/divan/robaee/sh8"
+    },
+    {
+      "Id": 115594,
+      "Title": " Шумораи 9",
+      "FullUrl": "/ghatran/divan/robaee/sh9"
+    },
+    {
+      "Id": 115595,
+      "Title": " Шумораи 10",
+      "FullUrl": "/ghatran/divan/robaee/sh10"
+    },
+    {
+      "Id": 115596,
+      "Title": " Шумораи 11",
+      "FullUrl": "/ghatran/divan/robaee/sh11"
+    },
+    {
+      "Id": 115597,
+      "Title": " Шумораи 12",
+      "FullUrl": "/ghatran/divan/robaee/sh12"
+    },
+    {
+      "Id": 115598,
+      "Title": " Шумораи 13",
+      "FullUrl": "/ghatran/divan/robaee/sh13"
+    },
+    {
+      "Id": 115599,
+      "Title": " Шумораи 14",
+      "FullUrl": "/ghatran/divan/robaee/sh14"
+    },
+    {
+      "Id": 115600,
+      "Title": " Шумораи 15",
+      "FullUrl": "/ghatran/divan/robaee/sh15"
+    },
+    {
+      "Id": 115601,
+      "Title": " Шумораи 16",
+      "FullUrl": "/ghatran/divan/robaee/sh16"
+    },
+    {
+      "Id": 115602,
+      "Title": " Шумораи 17",
+      "FullUrl": "/ghatran/divan/robaee/sh17"
+    },
+    {
+      "Id": 115603,
+      "Title": " Шумораи 18",
+      "FullUrl": "/ghatran/divan/robaee/sh18"
+    },
+    {
+      "Id": 115604,
+      "Title": " Шумораи 19",
+      "FullUrl": "/ghatran/divan/robaee/sh19"
+    },
+    {
+      "Id": 115605,
+      "Title": " Шумораи 20",
+      "FullUrl": "/ghatran/divan/robaee/sh20"
+    },
+    {
+      "Id": 115606,
+      "Title": " Шумораи 21",
+      "FullUrl": "/ghatran/divan/robaee/sh21"
+    },
+    {
+      "Id": 115607,
+      "Title": " Шумораи 22",
+      "FullUrl": "/ghatran/divan/robaee/sh22"
+    },
+    {
+      "Id": 115608,
+      "Title": " Шумораи 23",
+      "FullUrl": "/ghatran/divan/robaee/sh23"
+    },
+    {
+      "Id": 115609,
+      "Title": " Шумораи 24",
+      "FullUrl": "/ghatran/divan/robaee/sh24"
+    },
+    {
+      "Id": 115610,
+      "Title": " Шумораи 25",
+      "FullUrl": "/ghatran/divan/robaee/sh25"
+    },
+    {
+      "Id": 115611,
+      "Title": " Шумораи 26",
+      "FullUrl": "/ghatran/divan/robaee/sh26"
+    },
+    {
+      "Id": 115612,
+      "Title": " Шумораи 27",
+      "FullUrl": "/ghatran/divan/robaee/sh27"
+    },
+    {
+      "Id": 115613,
+      "Title": " Шумораи 28",
+      "FullUrl": "/ghatran/divan/robaee/sh28"
+    },
+    {
+      "Id": 115614,
+      "Title": " Шумораи 29",
+      "FullUrl": "/ghatran/divan/robaee/sh29"
+    },
+    {
+      "Id": 115615,
+      "Title": " Шумораи 30",
+      "FullUrl": "/ghatran/divan/robaee/sh30"
+    },
+    {
+      "Id": 115616,
+      "Title": " Шумораи 31",
+      "FullUrl": "/ghatran/divan/robaee/sh31"
+    },
+    {
+      "Id": 115617,
+      "Title": " Шумораи 32",
+      "FullUrl": "/ghatran/divan/robaee/sh32"
+    },
+    {
+      "Id": 115618,
+      "Title": " Шумораи 33",
+      "FullUrl": "/ghatran/divan/robaee/sh33"
+    },
+    {
+      "Id": 115619,
+      "Title": " Шумораи 34",
+      "FullUrl": "/ghatran/divan/robaee/sh34"
+    },
+    {
+      "Id": 115620,
+      "Title": " Шумораи 35",
+      "FullUrl": "/ghatran/divan/robaee/sh35"
+    },
+    {
+      "Id": 115621,
+      "Title": " Шумораи 36",
+      "FullUrl": "/ghatran/divan/robaee/sh36"
+    },
+    {
+      "Id": 115622,
+      "Title": " Шумораи 37",
+      "FullUrl": "/ghatran/divan/robaee/sh37"
+    },
+    {
+      "Id": 115623,
+      "Title": " Шумораи 38",
+      "FullUrl": "/ghatran/divan/robaee/sh38"
+    },
+    {
+      "Id": 115624,
+      "Title": " Шумораи 39",
+      "FullUrl": "/ghatran/divan/robaee/sh39"
+    },
+    {
+      "Id": 115625,
+      "Title": " Шумораи 40",
+      "FullUrl": "/ghatran/divan/robaee/sh40"
+    },
+    {
+      "Id": 115626,
+      "Title": " Шумораи 41",
+      "FullUrl": "/ghatran/divan/robaee/sh41"
+    },
+    {
+      "Id": 115627,
+      "Title": " Шумораи 42",
+      "FullUrl": "/ghatran/divan/robaee/sh42"
+    },
+    {
+      "Id": 115628,
+      "Title": " Шумораи 43",
+      "FullUrl": "/ghatran/divan/robaee/sh43"
+    },
+    {
+      "Id": 115629,
+      "Title": " Шумораи 44",
+      "FullUrl": "/ghatran/divan/robaee/sh44"
+    },
+    {
+      "Id": 115630,
+      "Title": " Шумораи 45",
+      "FullUrl": "/ghatran/divan/robaee/sh45"
+    },
+    {
+      "Id": 115631,
+      "Title": " Шумораи 46",
+      "FullUrl": "/ghatran/divan/robaee/sh46"
+    },
+    {
+      "Id": 115632,
+      "Title": " Шумораи 47",
+      "FullUrl": "/ghatran/divan/robaee/sh47"
+    },
+    {
+      "Id": 115633,
+      "Title": " Шумораи 48",
+      "FullUrl": "/ghatran/divan/robaee/sh48"
+    },
+    {
+      "Id": 115634,
+      "Title": " Шумораи 49",
+      "FullUrl": "/ghatran/divan/robaee/sh49"
+    },
+    {
+      "Id": 115635,
+      "Title": " Шумораи 50",
+      "FullUrl": "/ghatran/divan/robaee/sh50"
+    },
+    {
+      "Id": 115636,
+      "Title": " Шумораи 51",
+      "FullUrl": "/ghatran/divan/robaee/sh51"
+    },
+    {
+      "Id": 115637,
+      "Title": " Шумораи 52",
+      "FullUrl": "/ghatran/divan/robaee/sh52"
+    },
+    {
+      "Id": 115638,
+      "Title": " Шумораи 53",
+      "FullUrl": "/ghatran/divan/robaee/sh53"
+    },
+    {
+      "Id": 115639,
+      "Title": " Шумораи 54",
+      "FullUrl": "/ghatran/divan/robaee/sh54"
+    },
+    {
+      "Id": 115640,
+      "Title": " Шумораи 55",
+      "FullUrl": "/ghatran/divan/robaee/sh55"
+    },
+    {
+      "Id": 115641,
+      "Title": " Шумораи 56",
+      "FullUrl": "/ghatran/divan/robaee/sh56"
+    },
+    {
+      "Id": 115642,
+      "Title": " Шумораи 57",
+      "FullUrl": "/ghatran/divan/robaee/sh57"
+    },
+    {
+      "Id": 115643,
+      "Title": " Шумораи 58",
+      "FullUrl": "/ghatran/divan/robaee/sh58"
+    },
+    {
+      "Id": 115644,
+      "Title": " Шумораи 59",
+      "FullUrl": "/ghatran/divan/robaee/sh59"
+    },
+    {
+      "Id": 115645,
+      "Title": " Шумораи 60",
+      "FullUrl": "/ghatran/divan/robaee/sh60"
+    },
+    {
+      "Id": 115646,
+      "Title": " Шумораи 61",
+      "FullUrl": "/ghatran/divan/robaee/sh61"
+    },
+    {
+      "Id": 115647,
+      "Title": " Шумораи 62",
+      "FullUrl": "/ghatran/divan/robaee/sh62"
+    },
+    {
+      "Id": 115648,
+      "Title": " Шумораи 63",
+      "FullUrl": "/ghatran/divan/robaee/sh63"
+    },
+    {
+      "Id": 115649,
+      "Title": " Шумораи 64",
+      "FullUrl": "/ghatran/divan/robaee/sh64"
+    },
+    {
+      "Id": 115650,
+      "Title": " Шумораи 65",
+      "FullUrl": "/ghatran/divan/robaee/sh65"
+    },
+    {
+      "Id": 115651,
+      "Title": " Шумораи 66",
+      "FullUrl": "/ghatran/divan/robaee/sh66"
+    },
+    {
+      "Id": 115652,
+      "Title": " Шумораи 67",
+      "FullUrl": "/ghatran/divan/robaee/sh67"
+    },
+    {
+      "Id": 115653,
+      "Title": " Шумораи 68",
+      "FullUrl": "/ghatran/divan/robaee/sh68"
+    },
+    {
+      "Id": 115654,
+      "Title": " Шумораи 69",
+      "FullUrl": "/ghatran/divan/robaee/sh69"
+    },
+    {
+      "Id": 115655,
+      "Title": " Шумораи 70",
+      "FullUrl": "/ghatran/divan/robaee/sh70"
+    },
+    {
+      "Id": 115656,
+      "Title": " Шумораи 71",
+      "FullUrl": "/ghatran/divan/robaee/sh71"
+    },
+    {
+      "Id": 115657,
+      "Title": " Шумораи 72",
+      "FullUrl": "/ghatran/divan/robaee/sh72"
+    },
+    {
+      "Id": 115658,
+      "Title": " Шумораи 73",
+      "FullUrl": "/ghatran/divan/robaee/sh73"
+    },
+    {
+      "Id": 115659,
+      "Title": " Шумораи 74",
+      "FullUrl": "/ghatran/divan/robaee/sh74"
+    },
+    {
+      "Id": 115660,
+      "Title": " Шумораи 75",
+      "FullUrl": "/ghatran/divan/robaee/sh75"
+    },
+    {
+      "Id": 115661,
+      "Title": " Шумораи 76",
+      "FullUrl": "/ghatran/divan/robaee/sh76"
+    },
+    {
+      "Id": 115662,
+      "Title": " Шумораи 77",
+      "FullUrl": "/ghatran/divan/robaee/sh77"
+    },
+    {
+      "Id": 115663,
+      "Title": " Шумораи 78",
+      "FullUrl": "/ghatran/divan/robaee/sh78"
+    },
+    {
+      "Id": 115664,
+      "Title": " Шумораи 79",
+      "FullUrl": "/ghatran/divan/robaee/sh79"
+    },
+    {
+      "Id": 115665,
+      "Title": " Шумораи 80",
+      "FullUrl": "/ghatran/divan/robaee/sh80"
+    },
+    {
+      "Id": 115666,
+      "Title": " Шумораи 81",
+      "FullUrl": "/ghatran/divan/robaee/sh81"
+    },
+    {
+      "Id": 115667,
+      "Title": " Шумораи 82",
+      "FullUrl": "/ghatran/divan/robaee/sh82"
+    },
+    {
+      "Id": 115668,
+      "Title": " Шумораи 83",
+      "FullUrl": "/ghatran/divan/robaee/sh83"
+    },
+    {
+      "Id": 115669,
+      "Title": " Шумораи 84",
+      "FullUrl": "/ghatran/divan/robaee/sh84"
+    },
+    {
+      "Id": 115670,
+      "Title": " Шумораи 85",
+      "FullUrl": "/ghatran/divan/robaee/sh85"
+    },
+    {
+      "Id": 115671,
+      "Title": " Шумораи 86",
+      "FullUrl": "/ghatran/divan/robaee/sh86"
+    },
+    {
+      "Id": 115672,
+      "Title": " Шумораи 87",
+      "FullUrl": "/ghatran/divan/robaee/sh87"
+    },
+    {
+      "Id": 115673,
+      "Title": " Шумораи 88",
+      "FullUrl": "/ghatran/divan/robaee/sh88"
+    },
+    {
+      "Id": 115674,
+      "Title": " Шумораи 89",
+      "FullUrl": "/ghatran/divan/robaee/sh89"
+    },
+    {
+      "Id": 115675,
+      "Title": " Шумораи 90",
+      "FullUrl": "/ghatran/divan/robaee/sh90"
+    },
+    {
+      "Id": 115676,
+      "Title": " Шумораи 91",
+      "FullUrl": "/ghatran/divan/robaee/sh91"
+    },
+    {
+      "Id": 115677,
+      "Title": " Шумораи 92",
+      "FullUrl": "/ghatran/divan/robaee/sh92"
+    },
+    {
+      "Id": 115678,
+      "Title": " Шумораи 93",
+      "FullUrl": "/ghatran/divan/robaee/sh93"
+    },
+    {
+      "Id": 115679,
+      "Title": " Шумораи 94",
+      "FullUrl": "/ghatran/divan/robaee/sh94"
+    },
+    {
+      "Id": 115680,
+      "Title": " Шумораи 95",
+      "FullUrl": "/ghatran/divan/robaee/sh95"
+    },
+    {
+      "Id": 115681,
+      "Title": " Шумораи 96",
+      "FullUrl": "/ghatran/divan/robaee/sh96"
+    },
+    {
+      "Id": 115682,
+      "Title": " Шумораи 97",
+      "FullUrl": "/ghatran/divan/robaee/sh97"
+    },
+    {
+      "Id": 115683,
+      "Title": " Шумораи 98",
+      "FullUrl": "/ghatran/divan/robaee/sh98"
+    },
+    {
+      "Id": 115684,
+      "Title": " Шумораи 99",
+      "FullUrl": "/ghatran/divan/robaee/sh99"
+    },
+    {
+      "Id": 115685,
+      "Title": " Шумораи 100",
+      "FullUrl": "/ghatran/divan/robaee/sh100"
+    },
+    {
+      "Id": 115686,
+      "Title": " Шумораи 101",
+      "FullUrl": "/ghatran/divan/robaee/sh101"
+    },
+    {
+      "Id": 115687,
+      "Title": " Шумораи 102",
+      "FullUrl": "/ghatran/divan/robaee/sh102"
+    },
+    {
+      "Id": 115688,
+      "Title": " Шумораи 103",
+      "FullUrl": "/ghatran/divan/robaee/sh103"
+    },
+    {
+      "Id": 115689,
+      "Title": " Шумораи 104",
+      "FullUrl": "/ghatran/divan/robaee/sh104"
+    },
+    {
+      "Id": 115690,
+      "Title": " Шумораи 105",
+      "FullUrl": "/ghatran/divan/robaee/sh105"
+    },
+    {
+      "Id": 115691,
+      "Title": " Шумораи 106",
+      "FullUrl": "/ghatran/divan/robaee/sh106"
+    },
+    {
+      "Id": 115692,
+      "Title": " Шумораи 107",
+      "FullUrl": "/ghatran/divan/robaee/sh107"
+    },
+    {
+      "Id": 115693,
+      "Title": " Шумораи 108",
+      "FullUrl": "/ghatran/divan/robaee/sh108"
+    },
+    {
+      "Id": 115694,
+      "Title": " Шумораи 109",
+      "FullUrl": "/ghatran/divan/robaee/sh109"
+    },
+    {
+      "Id": 115695,
+      "Title": " Шумораи 110",
+      "FullUrl": "/ghatran/divan/robaee/sh110"
+    },
+    {
+      "Id": 115696,
+      "Title": " Шумораи 111",
+      "FullUrl": "/ghatran/divan/robaee/sh111"
+    },
+    {
+      "Id": 115697,
+      "Title": " Шумораи 112",
+      "FullUrl": "/ghatran/divan/robaee/sh112"
+    },
+    {
+      "Id": 115698,
+      "Title": " Шумораи 113",
+      "FullUrl": "/ghatran/divan/robaee/sh113"
+    },
+    {
+      "Id": 115699,
+      "Title": " Шумораи 114",
+      "FullUrl": "/ghatran/divan/robaee/sh114"
+    },
+    {
+      "Id": 115700,
+      "Title": " Шумораи 115",
+      "FullUrl": "/ghatran/divan/robaee/sh115"
+    },
+    {
+      "Id": 115701,
+      "Title": " Шумораи 116",
+      "FullUrl": "/ghatran/divan/robaee/sh116"
+    },
+    {
+      "Id": 115702,
+      "Title": " Шумораи 117",
+      "FullUrl": "/ghatran/divan/robaee/sh117"
+    },
+    {
+      "Id": 115703,
+      "Title": " Шумораи 118",
+      "FullUrl": "/ghatran/divan/robaee/sh118"
+    },
+    {
+      "Id": 115704,
+      "Title": " Шумораи 119",
+      "FullUrl": "/ghatran/divan/robaee/sh119"
+    },
+    {
+      "Id": 115705,
+      "Title": " Шумораи 120",
+      "FullUrl": "/ghatran/divan/robaee/sh120"
+    },
+    {
+      "Id": 115706,
+      "Title": " Шумораи 121",
+      "FullUrl": "/ghatran/divan/robaee/sh121"
+    },
+    {
+      "Id": 115707,
+      "Title": " Шумораи 122",
+      "FullUrl": "/ghatran/divan/robaee/sh122"
+    },
+    {
+      "Id": 115708,
+      "Title": " Шумораи 123",
+      "FullUrl": "/ghatran/divan/robaee/sh123"
+    },
+    {
+      "Id": 115709,
+      "Title": " Шумораи 124",
+      "FullUrl": "/ghatran/divan/robaee/sh124"
+    },
+    {
+      "Id": 115710,
+      "Title": " Шумораи 125",
+      "FullUrl": "/ghatran/divan/robaee/sh125"
+    },
+    {
+      "Id": 115711,
+      "Title": " Шумораи 126",
+      "FullUrl": "/ghatran/divan/robaee/sh126"
+    },
+    {
+      "Id": 115712,
+      "Title": " Шумораи 127",
+      "FullUrl": "/ghatran/divan/robaee/sh127"
+    },
+    {
+      "Id": 115713,
+      "Title": " Шумораи 128",
+      "FullUrl": "/ghatran/divan/robaee/sh128"
+    },
+    {
+      "Id": 115714,
+      "Title": " Шумораи 129",
+      "FullUrl": "/ghatran/divan/robaee/sh129"
+    },
+    {
+      "Id": 115715,
+      "Title": " Шумораи 130",
+      "FullUrl": "/ghatran/divan/robaee/sh130"
+    },
+    {
+      "Id": 115716,
+      "Title": " Шумораи 131",
+      "FullUrl": "/ghatran/divan/robaee/sh131"
+    },
+    {
+      "Id": 115717,
+      "Title": " Шумораи 132",
+      "FullUrl": "/ghatran/divan/robaee/sh132"
+    },
+    {
+      "Id": 115718,
+      "Title": " Шумораи 133",
+      "FullUrl": "/ghatran/divan/robaee/sh133"
+    },
+    {
+      "Id": 115719,
+      "Title": " Шумораи 134",
+      "FullUrl": "/ghatran/divan/robaee/sh134"
+    },
+    {
+      "Id": 115720,
+      "Title": " Шумораи 135",
+      "FullUrl": "/ghatran/divan/robaee/sh135"
+    },
+    {
+      "Id": 115721,
+      "Title": " Шумораи 136",
+      "FullUrl": "/ghatran/divan/robaee/sh136"
+    },
+    {
+      "Id": 115722,
+      "Title": " Шумораи 137",
+      "FullUrl": "/ghatran/divan/robaee/sh137"
+    },
+    {
+      "Id": 115723,
+      "Title": " Шумораи 138",
+      "FullUrl": "/ghatran/divan/robaee/sh138"
+    },
+    {
+      "Id": 115724,
+      "Title": " Шумораи 139",
+      "FullUrl": "/ghatran/divan/robaee/sh139"
+    },
+    {
+      "Id": 115725,
+      "Title": " Шумораи 140",
+      "FullUrl": "/ghatran/divan/robaee/sh140"
+    },
+    {
+      "Id": 115726,
+      "Title": " Шумораи 141",
+      "FullUrl": "/ghatran/divan/robaee/sh141"
+    },
+    {
+      "Id": 115727,
+      "Title": " Шумораи 142",
+      "FullUrl": "/ghatran/divan/robaee/sh142"
+    },
+    {
+      "Id": 115728,
+      "Title": " Шумораи 143",
+      "FullUrl": "/ghatran/divan/robaee/sh143"
+    },
+    {
+      "Id": 115729,
+      "Title": " Шумораи 144",
+      "FullUrl": "/ghatran/divan/robaee/sh144"
+    },
+    {
+      "Id": 115730,
+      "Title": " Шумораи 145",
+      "FullUrl": "/ghatran/divan/robaee/sh145"
+    },
+    {
+      "Id": 115731,
+      "Title": " Шумораи 146",
+      "FullUrl": "/ghatran/divan/robaee/sh146"
+    },
+    {
+      "Id": 115732,
+      "Title": " Шумораи 147",
+      "FullUrl": "/ghatran/divan/robaee/sh147"
+    },
+    {
+      "Id": 115733,
+      "Title": " Шумораи 148",
+      "FullUrl": "/ghatran/divan/robaee/sh148"
+    },
+    {
+      "Id": 115734,
+      "Title": " Шумораи 149",
+      "FullUrl": "/ghatran/divan/robaee/sh149"
+    },
+    {
+      "Id": 115735,
+      "Title": " Шумораи 150",
+      "FullUrl": "/ghatran/divan/robaee/sh150"
+    },
+    {
+      "Id": 115736,
+      "Title": " Шумораи 151",
+      "FullUrl": "/ghatran/divan/robaee/sh151"
+    }
+  ]
+}

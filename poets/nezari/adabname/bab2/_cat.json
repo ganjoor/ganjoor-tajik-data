@@ -1,0 +1,20 @@
+{
+  "Id": 2900,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби дувум - дар одоби содиқу эҳтимол бар муҷоҳида",
+  "FullUrl": "/nezari/adabname/bab2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126495,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab2/sh1"
+    },
+    {
+      "Id": 126496,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab2/sh2"
+    }
+  ]
+}

@@ -1,0 +1,3850 @@
+{
+  "Id": 3100,
+  "PoetId": 184,
+  "ParentId": 3099,
+  "TajikTitle": " Абёти баргузӣда аз ғазалиёт",
+  "FullUrl": "/toghra/gozide/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 136555,
+      "Title": " Шумораи 1",
+      "FullUrl": "/toghra/gozide/ghazal/sh1"
+    },
+    {
+      "Id": 136556,
+      "Title": " Шумораи 2",
+      "FullUrl": "/toghra/gozide/ghazal/sh2"
+    },
+    {
+      "Id": 136557,
+      "Title": " Шумораи 3",
+      "FullUrl": "/toghra/gozide/ghazal/sh3"
+    },
+    {
+      "Id": 136558,
+      "Title": " Шумораи 4",
+      "FullUrl": "/toghra/gozide/ghazal/sh4"
+    },
+    {
+      "Id": 136559,
+      "Title": " Шумораи 5",
+      "FullUrl": "/toghra/gozide/ghazal/sh5"
+    },
+    {
+      "Id": 136560,
+      "Title": " Шумораи 6",
+      "FullUrl": "/toghra/gozide/ghazal/sh6"
+    },
+    {
+      "Id": 136561,
+      "Title": " Шумораи 7",
+      "FullUrl": "/toghra/gozide/ghazal/sh7"
+    },
+    {
+      "Id": 136562,
+      "Title": " Шумораи 8",
+      "FullUrl": "/toghra/gozide/ghazal/sh8"
+    },
+    {
+      "Id": 136563,
+      "Title": " Шумораи 9",
+      "FullUrl": "/toghra/gozide/ghazal/sh9"
+    },
+    {
+      "Id": 136564,
+      "Title": " Шумораи 10",
+      "FullUrl": "/toghra/gozide/ghazal/sh10"
+    },
+    {
+      "Id": 136565,
+      "Title": " Шумораи 11",
+      "FullUrl": "/toghra/gozide/ghazal/sh11"
+    },
+    {
+      "Id": 136566,
+      "Title": " Шумораи 12",
+      "FullUrl": "/toghra/gozide/ghazal/sh12"
+    },
+    {
+      "Id": 136567,
+      "Title": " Шумораи 13",
+      "FullUrl": "/toghra/gozide/ghazal/sh13"
+    },
+    {
+      "Id": 136568,
+      "Title": " Шумораи 14",
+      "FullUrl": "/toghra/gozide/ghazal/sh14"
+    },
+    {
+      "Id": 136569,
+      "Title": " Шумораи 15",
+      "FullUrl": "/toghra/gozide/ghazal/sh15"
+    },
+    {
+      "Id": 136570,
+      "Title": " Шумораи 16",
+      "FullUrl": "/toghra/gozide/ghazal/sh16"
+    },
+    {
+      "Id": 136571,
+      "Title": " Шумораи 17",
+      "FullUrl": "/toghra/gozide/ghazal/sh17"
+    },
+    {
+      "Id": 136572,
+      "Title": " Шумораи 18",
+      "FullUrl": "/toghra/gozide/ghazal/sh18"
+    },
+    {
+      "Id": 136573,
+      "Title": " Шумораи 19",
+      "FullUrl": "/toghra/gozide/ghazal/sh19"
+    },
+    {
+      "Id": 136574,
+      "Title": " Шумораи 20",
+      "FullUrl": "/toghra/gozide/ghazal/sh20"
+    },
+    {
+      "Id": 136575,
+      "Title": " Шумораи 21",
+      "FullUrl": "/toghra/gozide/ghazal/sh21"
+    },
+    {
+      "Id": 136576,
+      "Title": " Шумораи 22",
+      "FullUrl": "/toghra/gozide/ghazal/sh22"
+    },
+    {
+      "Id": 136577,
+      "Title": " Шумораи 23",
+      "FullUrl": "/toghra/gozide/ghazal/sh23"
+    },
+    {
+      "Id": 136578,
+      "Title": " Шумораи 24",
+      "FullUrl": "/toghra/gozide/ghazal/sh24"
+    },
+    {
+      "Id": 136579,
+      "Title": " Шумораи 25",
+      "FullUrl": "/toghra/gozide/ghazal/sh25"
+    },
+    {
+      "Id": 136580,
+      "Title": " Шумораи 26",
+      "FullUrl": "/toghra/gozide/ghazal/sh26"
+    },
+    {
+      "Id": 136581,
+      "Title": " Шумораи 27",
+      "FullUrl": "/toghra/gozide/ghazal/sh27"
+    },
+    {
+      "Id": 136582,
+      "Title": " Шумораи 28",
+      "FullUrl": "/toghra/gozide/ghazal/sh28"
+    },
+    {
+      "Id": 136583,
+      "Title": " Шумораи 29",
+      "FullUrl": "/toghra/gozide/ghazal/sh29"
+    },
+    {
+      "Id": 136584,
+      "Title": " Шумораи 30",
+      "FullUrl": "/toghra/gozide/ghazal/sh30"
+    },
+    {
+      "Id": 136585,
+      "Title": " Шумораи 31",
+      "FullUrl": "/toghra/gozide/ghazal/sh31"
+    },
+    {
+      "Id": 136586,
+      "Title": " Шумораи 32",
+      "FullUrl": "/toghra/gozide/ghazal/sh32"
+    },
+    {
+      "Id": 136587,
+      "Title": " Шумораи 33",
+      "FullUrl": "/toghra/gozide/ghazal/sh33"
+    },
+    {
+      "Id": 136588,
+      "Title": " Шумораи 34",
+      "FullUrl": "/toghra/gozide/ghazal/sh34"
+    },
+    {
+      "Id": 136589,
+      "Title": " Шумораи 35",
+      "FullUrl": "/toghra/gozide/ghazal/sh35"
+    },
+    {
+      "Id": 136590,
+      "Title": " Шумораи 36",
+      "FullUrl": "/toghra/gozide/ghazal/sh36"
+    },
+    {
+      "Id": 136591,
+      "Title": " Шумораи 37",
+      "FullUrl": "/toghra/gozide/ghazal/sh37"
+    },
+    {
+      "Id": 136592,
+      "Title": " Шумораи 38",
+      "FullUrl": "/toghra/gozide/ghazal/sh38"
+    },
+    {
+      "Id": 136593,
+      "Title": " Шумораи 39",
+      "FullUrl": "/toghra/gozide/ghazal/sh39"
+    },
+    {
+      "Id": 136594,
+      "Title": " Шумораи 40",
+      "FullUrl": "/toghra/gozide/ghazal/sh40"
+    },
+    {
+      "Id": 136595,
+      "Title": " Шумораи 41",
+      "FullUrl": "/toghra/gozide/ghazal/sh41"
+    },
+    {
+      "Id": 136596,
+      "Title": " Шумораи 42",
+      "FullUrl": "/toghra/gozide/ghazal/sh42"
+    },
+    {
+      "Id": 136597,
+      "Title": " Шумораи 43",
+      "FullUrl": "/toghra/gozide/ghazal/sh43"
+    },
+    {
+      "Id": 136598,
+      "Title": " Шумораи 44",
+      "FullUrl": "/toghra/gozide/ghazal/sh44"
+    },
+    {
+      "Id": 136599,
+      "Title": " Шумораи 45",
+      "FullUrl": "/toghra/gozide/ghazal/sh45"
+    },
+    {
+      "Id": 136600,
+      "Title": " Шумораи 46",
+      "FullUrl": "/toghra/gozide/ghazal/sh46"
+    },
+    {
+      "Id": 136601,
+      "Title": " Шумораи 47",
+      "FullUrl": "/toghra/gozide/ghazal/sh47"
+    },
+    {
+      "Id": 136602,
+      "Title": " Шумораи 48",
+      "FullUrl": "/toghra/gozide/ghazal/sh48"
+    },
+    {
+      "Id": 136603,
+      "Title": " Шумораи 49",
+      "FullUrl": "/toghra/gozide/ghazal/sh49"
+    },
+    {
+      "Id": 136604,
+      "Title": " Шумораи 50",
+      "FullUrl": "/toghra/gozide/ghazal/sh50"
+    },
+    {
+      "Id": 136605,
+      "Title": " Шумораи 51",
+      "FullUrl": "/toghra/gozide/ghazal/sh51"
+    },
+    {
+      "Id": 136606,
+      "Title": " Шумораи 52",
+      "FullUrl": "/toghra/gozide/ghazal/sh52"
+    },
+    {
+      "Id": 136607,
+      "Title": " Шумораи 53",
+      "FullUrl": "/toghra/gozide/ghazal/sh53"
+    },
+    {
+      "Id": 136608,
+      "Title": " Шумораи 54",
+      "FullUrl": "/toghra/gozide/ghazal/sh54"
+    },
+    {
+      "Id": 136609,
+      "Title": " Шумораи 55",
+      "FullUrl": "/toghra/gozide/ghazal/sh55"
+    },
+    {
+      "Id": 136610,
+      "Title": " Шумораи 56",
+      "FullUrl": "/toghra/gozide/ghazal/sh56"
+    },
+    {
+      "Id": 136611,
+      "Title": " Шумораи 57",
+      "FullUrl": "/toghra/gozide/ghazal/sh57"
+    },
+    {
+      "Id": 136612,
+      "Title": " Шумораи 58",
+      "FullUrl": "/toghra/gozide/ghazal/sh58"
+    },
+    {
+      "Id": 136613,
+      "Title": " Шумораи 59",
+      "FullUrl": "/toghra/gozide/ghazal/sh59"
+    },
+    {
+      "Id": 136614,
+      "Title": " Шумораи 60",
+      "FullUrl": "/toghra/gozide/ghazal/sh60"
+    },
+    {
+      "Id": 136615,
+      "Title": " Шумораи 61",
+      "FullUrl": "/toghra/gozide/ghazal/sh61"
+    },
+    {
+      "Id": 136616,
+      "Title": " Шумораи 62",
+      "FullUrl": "/toghra/gozide/ghazal/sh62"
+    },
+    {
+      "Id": 136617,
+      "Title": " Шумораи 63",
+      "FullUrl": "/toghra/gozide/ghazal/sh63"
+    },
+    {
+      "Id": 136618,
+      "Title": " Шумораи 64",
+      "FullUrl": "/toghra/gozide/ghazal/sh64"
+    },
+    {
+      "Id": 136619,
+      "Title": " Шумораи 65",
+      "FullUrl": "/toghra/gozide/ghazal/sh65"
+    },
+    {
+      "Id": 136620,
+      "Title": " Шумораи 66",
+      "FullUrl": "/toghra/gozide/ghazal/sh66"
+    },
+    {
+      "Id": 136621,
+      "Title": " Шумораи 67",
+      "FullUrl": "/toghra/gozide/ghazal/sh67"
+    },
+    {
+      "Id": 136622,
+      "Title": " Шумораи 68",
+      "FullUrl": "/toghra/gozide/ghazal/sh68"
+    },
+    {
+      "Id": 136623,
+      "Title": " Шумораи 69",
+      "FullUrl": "/toghra/gozide/ghazal/sh69"
+    },
+    {
+      "Id": 136624,
+      "Title": " Шумораи 70",
+      "FullUrl": "/toghra/gozide/ghazal/sh70"
+    },
+    {
+      "Id": 136625,
+      "Title": " Шумораи 71",
+      "FullUrl": "/toghra/gozide/ghazal/sh71"
+    },
+    {
+      "Id": 136626,
+      "Title": " Шумораи 72",
+      "FullUrl": "/toghra/gozide/ghazal/sh72"
+    },
+    {
+      "Id": 136627,
+      "Title": " Шумораи 73",
+      "FullUrl": "/toghra/gozide/ghazal/sh73"
+    },
+    {
+      "Id": 136628,
+      "Title": " Шумораи 74",
+      "FullUrl": "/toghra/gozide/ghazal/sh74"
+    },
+    {
+      "Id": 136629,
+      "Title": " Шумораи 75",
+      "FullUrl": "/toghra/gozide/ghazal/sh75"
+    },
+    {
+      "Id": 136630,
+      "Title": " Шумораи 76",
+      "FullUrl": "/toghra/gozide/ghazal/sh76"
+    },
+    {
+      "Id": 136631,
+      "Title": " Шумораи 77",
+      "FullUrl": "/toghra/gozide/ghazal/sh77"
+    },
+    {
+      "Id": 136632,
+      "Title": " Шумораи 78",
+      "FullUrl": "/toghra/gozide/ghazal/sh78"
+    },
+    {
+      "Id": 136633,
+      "Title": " Шумораи 79",
+      "FullUrl": "/toghra/gozide/ghazal/sh79"
+    },
+    {
+      "Id": 136634,
+      "Title": " Шумораи 80",
+      "FullUrl": "/toghra/gozide/ghazal/sh80"
+    },
+    {
+      "Id": 136635,
+      "Title": " Шумораи 81",
+      "FullUrl": "/toghra/gozide/ghazal/sh81"
+    },
+    {
+      "Id": 136636,
+      "Title": " Шумораи 82",
+      "FullUrl": "/toghra/gozide/ghazal/sh82"
+    },
+    {
+      "Id": 136637,
+      "Title": " Шумораи 83",
+      "FullUrl": "/toghra/gozide/ghazal/sh83"
+    },
+    {
+      "Id": 136638,
+      "Title": " Шумораи 84",
+      "FullUrl": "/toghra/gozide/ghazal/sh84"
+    },
+    {
+      "Id": 136639,
+      "Title": " Шумораи 85",
+      "FullUrl": "/toghra/gozide/ghazal/sh85"
+    },
+    {
+      "Id": 136640,
+      "Title": " Шумораи 86",
+      "FullUrl": "/toghra/gozide/ghazal/sh86"
+    },
+    {
+      "Id": 136641,
+      "Title": " Шумораи 87",
+      "FullUrl": "/toghra/gozide/ghazal/sh87"
+    },
+    {
+      "Id": 136642,
+      "Title": " Шумораи 88",
+      "FullUrl": "/toghra/gozide/ghazal/sh88"
+    },
+    {
+      "Id": 136643,
+      "Title": " Шумораи 89",
+      "FullUrl": "/toghra/gozide/ghazal/sh89"
+    },
+    {
+      "Id": 136644,
+      "Title": " Шумораи 90",
+      "FullUrl": "/toghra/gozide/ghazal/sh90"
+    },
+    {
+      "Id": 136645,
+      "Title": " Шумораи 91",
+      "FullUrl": "/toghra/gozide/ghazal/sh91"
+    },
+    {
+      "Id": 136646,
+      "Title": " Шумораи 92",
+      "FullUrl": "/toghra/gozide/ghazal/sh92"
+    },
+    {
+      "Id": 136647,
+      "Title": " Шумораи 93",
+      "FullUrl": "/toghra/gozide/ghazal/sh93"
+    },
+    {
+      "Id": 136648,
+      "Title": " Шумораи 94",
+      "FullUrl": "/toghra/gozide/ghazal/sh94"
+    },
+    {
+      "Id": 136649,
+      "Title": " Шумораи 95",
+      "FullUrl": "/toghra/gozide/ghazal/sh95"
+    },
+    {
+      "Id": 136650,
+      "Title": " Шумораи 96",
+      "FullUrl": "/toghra/gozide/ghazal/sh96"
+    },
+    {
+      "Id": 136651,
+      "Title": " Шумораи 97",
+      "FullUrl": "/toghra/gozide/ghazal/sh97"
+    },
+    {
+      "Id": 136652,
+      "Title": " Шумораи 98",
+      "FullUrl": "/toghra/gozide/ghazal/sh98"
+    },
+    {
+      "Id": 136653,
+      "Title": " Шумораи 99",
+      "FullUrl": "/toghra/gozide/ghazal/sh99"
+    },
+    {
+      "Id": 136654,
+      "Title": " Шумораи 100",
+      "FullUrl": "/toghra/gozide/ghazal/sh100"
+    },
+    {
+      "Id": 136655,
+      "Title": " Шумораи 101",
+      "FullUrl": "/toghra/gozide/ghazal/sh101"
+    },
+    {
+      "Id": 136656,
+      "Title": " Шумораи 102",
+      "FullUrl": "/toghra/gozide/ghazal/sh102"
+    },
+    {
+      "Id": 136657,
+      "Title": " Шумораи 103",
+      "FullUrl": "/toghra/gozide/ghazal/sh103"
+    },
+    {
+      "Id": 136658,
+      "Title": " Шумораи 104",
+      "FullUrl": "/toghra/gozide/ghazal/sh104"
+    },
+    {
+      "Id": 136659,
+      "Title": " Шумораи 105",
+      "FullUrl": "/toghra/gozide/ghazal/sh105"
+    },
+    {
+      "Id": 136660,
+      "Title": " Шумораи 106",
+      "FullUrl": "/toghra/gozide/ghazal/sh106"
+    },
+    {
+      "Id": 136661,
+      "Title": " Шумораи 107",
+      "FullUrl": "/toghra/gozide/ghazal/sh107"
+    },
+    {
+      "Id": 136662,
+      "Title": " Шумораи 108",
+      "FullUrl": "/toghra/gozide/ghazal/sh108"
+    },
+    {
+      "Id": 136663,
+      "Title": " Шумораи 109",
+      "FullUrl": "/toghra/gozide/ghazal/sh109"
+    },
+    {
+      "Id": 136664,
+      "Title": " Шумораи 110",
+      "FullUrl": "/toghra/gozide/ghazal/sh110"
+    },
+    {
+      "Id": 136665,
+      "Title": " Шумораи 111",
+      "FullUrl": "/toghra/gozide/ghazal/sh111"
+    },
+    {
+      "Id": 136666,
+      "Title": " Шумораи 112",
+      "FullUrl": "/toghra/gozide/ghazal/sh112"
+    },
+    {
+      "Id": 136667,
+      "Title": " Шумораи 113",
+      "FullUrl": "/toghra/gozide/ghazal/sh113"
+    },
+    {
+      "Id": 136668,
+      "Title": " Шумораи 114",
+      "FullUrl": "/toghra/gozide/ghazal/sh114"
+    },
+    {
+      "Id": 136669,
+      "Title": " Шумораи 115",
+      "FullUrl": "/toghra/gozide/ghazal/sh115"
+    },
+    {
+      "Id": 136670,
+      "Title": " Шумораи 116",
+      "FullUrl": "/toghra/gozide/ghazal/sh116"
+    },
+    {
+      "Id": 136671,
+      "Title": " Шумораи 117",
+      "FullUrl": "/toghra/gozide/ghazal/sh117"
+    },
+    {
+      "Id": 136672,
+      "Title": " Шумораи 118",
+      "FullUrl": "/toghra/gozide/ghazal/sh118"
+    },
+    {
+      "Id": 136673,
+      "Title": " Шумораи 119",
+      "FullUrl": "/toghra/gozide/ghazal/sh119"
+    },
+    {
+      "Id": 136674,
+      "Title": " Шумораи 120",
+      "FullUrl": "/toghra/gozide/ghazal/sh120"
+    },
+    {
+      "Id": 136675,
+      "Title": " Шумораи 121",
+      "FullUrl": "/toghra/gozide/ghazal/sh121"
+    },
+    {
+      "Id": 136676,
+      "Title": " Шумораи 122",
+      "FullUrl": "/toghra/gozide/ghazal/sh122"
+    },
+    {
+      "Id": 136677,
+      "Title": " Шумораи 123",
+      "FullUrl": "/toghra/gozide/ghazal/sh123"
+    },
+    {
+      "Id": 136678,
+      "Title": " Шумораи 124",
+      "FullUrl": "/toghra/gozide/ghazal/sh124"
+    },
+    {
+      "Id": 136679,
+      "Title": " Шумораи 125",
+      "FullUrl": "/toghra/gozide/ghazal/sh125"
+    },
+    {
+      "Id": 136680,
+      "Title": " Шумораи 126",
+      "FullUrl": "/toghra/gozide/ghazal/sh126"
+    },
+    {
+      "Id": 136681,
+      "Title": " Шумораи 127",
+      "FullUrl": "/toghra/gozide/ghazal/sh127"
+    },
+    {
+      "Id": 136682,
+      "Title": " Шумораи 128",
+      "FullUrl": "/toghra/gozide/ghazal/sh128"
+    },
+    {
+      "Id": 136683,
+      "Title": " Шумораи 129",
+      "FullUrl": "/toghra/gozide/ghazal/sh129"
+    },
+    {
+      "Id": 136684,
+      "Title": " Шумораи 130",
+      "FullUrl": "/toghra/gozide/ghazal/sh130"
+    },
+    {
+      "Id": 136685,
+      "Title": " Шумораи 131",
+      "FullUrl": "/toghra/gozide/ghazal/sh131"
+    },
+    {
+      "Id": 136686,
+      "Title": " Шумораи 132",
+      "FullUrl": "/toghra/gozide/ghazal/sh132"
+    },
+    {
+      "Id": 136687,
+      "Title": " Шумораи 133",
+      "FullUrl": "/toghra/gozide/ghazal/sh133"
+    },
+    {
+      "Id": 136688,
+      "Title": " Шумораи 134",
+      "FullUrl": "/toghra/gozide/ghazal/sh134"
+    },
+    {
+      "Id": 136689,
+      "Title": " Шумораи 135",
+      "FullUrl": "/toghra/gozide/ghazal/sh135"
+    },
+    {
+      "Id": 136690,
+      "Title": " Шумораи 136",
+      "FullUrl": "/toghra/gozide/ghazal/sh136"
+    },
+    {
+      "Id": 136691,
+      "Title": " Шумораи 137",
+      "FullUrl": "/toghra/gozide/ghazal/sh137"
+    },
+    {
+      "Id": 136692,
+      "Title": " Шумораи 138",
+      "FullUrl": "/toghra/gozide/ghazal/sh138"
+    },
+    {
+      "Id": 136693,
+      "Title": " Шумораи 139",
+      "FullUrl": "/toghra/gozide/ghazal/sh139"
+    },
+    {
+      "Id": 136694,
+      "Title": " Шумораи 140",
+      "FullUrl": "/toghra/gozide/ghazal/sh140"
+    },
+    {
+      "Id": 136695,
+      "Title": " Шумораи 141",
+      "FullUrl": "/toghra/gozide/ghazal/sh141"
+    },
+    {
+      "Id": 136696,
+      "Title": " Шумораи 142",
+      "FullUrl": "/toghra/gozide/ghazal/sh142"
+    },
+    {
+      "Id": 136697,
+      "Title": " Шумораи 143",
+      "FullUrl": "/toghra/gozide/ghazal/sh143"
+    },
+    {
+      "Id": 136698,
+      "Title": " Шумораи 144",
+      "FullUrl": "/toghra/gozide/ghazal/sh144"
+    },
+    {
+      "Id": 136699,
+      "Title": " Шумораи 145",
+      "FullUrl": "/toghra/gozide/ghazal/sh145"
+    },
+    {
+      "Id": 136700,
+      "Title": " Шумораи 146",
+      "FullUrl": "/toghra/gozide/ghazal/sh146"
+    },
+    {
+      "Id": 136701,
+      "Title": " Шумораи 147",
+      "FullUrl": "/toghra/gozide/ghazal/sh147"
+    },
+    {
+      "Id": 136702,
+      "Title": " Шумораи 148",
+      "FullUrl": "/toghra/gozide/ghazal/sh148"
+    },
+    {
+      "Id": 136703,
+      "Title": " Шумораи 149",
+      "FullUrl": "/toghra/gozide/ghazal/sh149"
+    },
+    {
+      "Id": 136704,
+      "Title": " Шумораи 150",
+      "FullUrl": "/toghra/gozide/ghazal/sh150"
+    },
+    {
+      "Id": 136705,
+      "Title": " Шумораи 151",
+      "FullUrl": "/toghra/gozide/ghazal/sh151"
+    },
+    {
+      "Id": 136706,
+      "Title": " Шумораи 152",
+      "FullUrl": "/toghra/gozide/ghazal/sh152"
+    },
+    {
+      "Id": 136707,
+      "Title": " Шумораи 153",
+      "FullUrl": "/toghra/gozide/ghazal/sh153"
+    },
+    {
+      "Id": 136708,
+      "Title": " Шумораи 154",
+      "FullUrl": "/toghra/gozide/ghazal/sh154"
+    },
+    {
+      "Id": 136709,
+      "Title": " Шумораи 155",
+      "FullUrl": "/toghra/gozide/ghazal/sh155"
+    },
+    {
+      "Id": 136710,
+      "Title": " Шумораи 156",
+      "FullUrl": "/toghra/gozide/ghazal/sh156"
+    },
+    {
+      "Id": 136711,
+      "Title": " Шумораи 157",
+      "FullUrl": "/toghra/gozide/ghazal/sh157"
+    },
+    {
+      "Id": 136712,
+      "Title": " Шумораи 158",
+      "FullUrl": "/toghra/gozide/ghazal/sh158"
+    },
+    {
+      "Id": 136713,
+      "Title": " Шумораи 159",
+      "FullUrl": "/toghra/gozide/ghazal/sh159"
+    },
+    {
+      "Id": 136715,
+      "Title": " Шумораи 160",
+      "FullUrl": "/toghra/gozide/ghazal/sh160"
+    },
+    {
+      "Id": 136716,
+      "Title": " Шумораи 161",
+      "FullUrl": "/toghra/gozide/ghazal/sh161"
+    },
+    {
+      "Id": 136717,
+      "Title": " Шумораи 162",
+      "FullUrl": "/toghra/gozide/ghazal/sh162"
+    },
+    {
+      "Id": 136718,
+      "Title": " Шумораи 163",
+      "FullUrl": "/toghra/gozide/ghazal/sh163"
+    },
+    {
+      "Id": 136719,
+      "Title": " Шумораи 164",
+      "FullUrl": "/toghra/gozide/ghazal/sh164"
+    },
+    {
+      "Id": 136720,
+      "Title": " Шумораи 165",
+      "FullUrl": "/toghra/gozide/ghazal/sh165"
+    },
+    {
+      "Id": 136721,
+      "Title": " Шумораи 166",
+      "FullUrl": "/toghra/gozide/ghazal/sh166"
+    },
+    {
+      "Id": 136722,
+      "Title": " Шумораи 167",
+      "FullUrl": "/toghra/gozide/ghazal/sh167"
+    },
+    {
+      "Id": 136723,
+      "Title": " Шумораи 168",
+      "FullUrl": "/toghra/gozide/ghazal/sh168"
+    },
+    {
+      "Id": 136724,
+      "Title": " Шумораи 169",
+      "FullUrl": "/toghra/gozide/ghazal/sh169"
+    },
+    {
+      "Id": 136725,
+      "Title": " Шумораи 170",
+      "FullUrl": "/toghra/gozide/ghazal/sh170"
+    },
+    {
+      "Id": 136726,
+      "Title": " Шумораи 171",
+      "FullUrl": "/toghra/gozide/ghazal/sh171"
+    },
+    {
+      "Id": 136727,
+      "Title": " Шумораи 172",
+      "FullUrl": "/toghra/gozide/ghazal/sh172"
+    },
+    {
+      "Id": 136728,
+      "Title": " Шумораи 173",
+      "FullUrl": "/toghra/gozide/ghazal/sh173"
+    },
+    {
+      "Id": 136729,
+      "Title": " Шумораи 174",
+      "FullUrl": "/toghra/gozide/ghazal/sh174"
+    },
+    {
+      "Id": 136730,
+      "Title": " Шумораи 175",
+      "FullUrl": "/toghra/gozide/ghazal/sh175"
+    },
+    {
+      "Id": 136731,
+      "Title": " Шумораи 176",
+      "FullUrl": "/toghra/gozide/ghazal/sh176"
+    },
+    {
+      "Id": 136732,
+      "Title": " Шумораи 177",
+      "FullUrl": "/toghra/gozide/ghazal/sh177"
+    },
+    {
+      "Id": 136733,
+      "Title": " Шумораи 178",
+      "FullUrl": "/toghra/gozide/ghazal/sh178"
+    },
+    {
+      "Id": 136734,
+      "Title": " Шумораи 179",
+      "FullUrl": "/toghra/gozide/ghazal/sh179"
+    },
+    {
+      "Id": 136735,
+      "Title": " Шумораи 180",
+      "FullUrl": "/toghra/gozide/ghazal/sh180"
+    },
+    {
+      "Id": 136736,
+      "Title": " Шумораи 181",
+      "FullUrl": "/toghra/gozide/ghazal/sh181"
+    },
+    {
+      "Id": 136737,
+      "Title": " Шумораи 182",
+      "FullUrl": "/toghra/gozide/ghazal/sh182"
+    },
+    {
+      "Id": 136738,
+      "Title": " Шумораи 183",
+      "FullUrl": "/toghra/gozide/ghazal/sh183"
+    },
+    {
+      "Id": 136739,
+      "Title": " Шумораи 184",
+      "FullUrl": "/toghra/gozide/ghazal/sh184"
+    },
+    {
+      "Id": 136740,
+      "Title": " Шумораи 185",
+      "FullUrl": "/toghra/gozide/ghazal/sh185"
+    },
+    {
+      "Id": 136741,
+      "Title": " Шумораи 186",
+      "FullUrl": "/toghra/gozide/ghazal/sh186"
+    },
+    {
+      "Id": 136742,
+      "Title": " Шумораи 187",
+      "FullUrl": "/toghra/gozide/ghazal/sh187"
+    },
+    {
+      "Id": 136743,
+      "Title": " Шумораи 188",
+      "FullUrl": "/toghra/gozide/ghazal/sh188"
+    },
+    {
+      "Id": 136744,
+      "Title": " Шумораи 189",
+      "FullUrl": "/toghra/gozide/ghazal/sh189"
+    },
+    {
+      "Id": 136745,
+      "Title": " Шумораи 190",
+      "FullUrl": "/toghra/gozide/ghazal/sh190"
+    },
+    {
+      "Id": 136746,
+      "Title": " Шумораи 191",
+      "FullUrl": "/toghra/gozide/ghazal/sh191"
+    },
+    {
+      "Id": 136747,
+      "Title": " Шумораи 192",
+      "FullUrl": "/toghra/gozide/ghazal/sh192"
+    },
+    {
+      "Id": 136748,
+      "Title": " Шумораи 193",
+      "FullUrl": "/toghra/gozide/ghazal/sh193"
+    },
+    {
+      "Id": 136749,
+      "Title": " Шумораи 194",
+      "FullUrl": "/toghra/gozide/ghazal/sh194"
+    },
+    {
+      "Id": 136750,
+      "Title": " Шумораи 195",
+      "FullUrl": "/toghra/gozide/ghazal/sh195"
+    },
+    {
+      "Id": 136751,
+      "Title": " Шумораи 196",
+      "FullUrl": "/toghra/gozide/ghazal/sh196"
+    },
+    {
+      "Id": 136752,
+      "Title": " Шумораи 197",
+      "FullUrl": "/toghra/gozide/ghazal/sh197"
+    },
+    {
+      "Id": 136753,
+      "Title": " Шумораи 198",
+      "FullUrl": "/toghra/gozide/ghazal/sh198"
+    },
+    {
+      "Id": 136754,
+      "Title": " Шумораи 199",
+      "FullUrl": "/toghra/gozide/ghazal/sh199"
+    },
+    {
+      "Id": 136755,
+      "Title": " Шумораи 200",
+      "FullUrl": "/toghra/gozide/ghazal/sh200"
+    },
+    {
+      "Id": 136756,
+      "Title": " Шумораи 201",
+      "FullUrl": "/toghra/gozide/ghazal/sh201"
+    },
+    {
+      "Id": 136757,
+      "Title": " Шумораи 202",
+      "FullUrl": "/toghra/gozide/ghazal/sh202"
+    },
+    {
+      "Id": 136758,
+      "Title": " Шумораи 203",
+      "FullUrl": "/toghra/gozide/ghazal/sh203"
+    },
+    {
+      "Id": 136759,
+      "Title": " Шумораи 204",
+      "FullUrl": "/toghra/gozide/ghazal/sh204"
+    },
+    {
+      "Id": 136760,
+      "Title": " Шумораи 205",
+      "FullUrl": "/toghra/gozide/ghazal/sh205"
+    },
+    {
+      "Id": 136761,
+      "Title": " Шумораи 206",
+      "FullUrl": "/toghra/gozide/ghazal/sh206"
+    },
+    {
+      "Id": 136762,
+      "Title": " Шумораи 207",
+      "FullUrl": "/toghra/gozide/ghazal/sh207"
+    },
+    {
+      "Id": 136763,
+      "Title": " Шумораи 208",
+      "FullUrl": "/toghra/gozide/ghazal/sh208"
+    },
+    {
+      "Id": 136764,
+      "Title": " Шумораи 209",
+      "FullUrl": "/toghra/gozide/ghazal/sh209"
+    },
+    {
+      "Id": 136765,
+      "Title": " Шумораи 210",
+      "FullUrl": "/toghra/gozide/ghazal/sh210"
+    },
+    {
+      "Id": 136766,
+      "Title": " Шумораи 211",
+      "FullUrl": "/toghra/gozide/ghazal/sh211"
+    },
+    {
+      "Id": 136767,
+      "Title": " Шумораи 212",
+      "FullUrl": "/toghra/gozide/ghazal/sh212"
+    },
+    {
+      "Id": 136768,
+      "Title": " Шумораи 213",
+      "FullUrl": "/toghra/gozide/ghazal/sh213"
+    },
+    {
+      "Id": 136769,
+      "Title": " Шумораи 214",
+      "FullUrl": "/toghra/gozide/ghazal/sh214"
+    },
+    {
+      "Id": 136770,
+      "Title": " Шумораи 215",
+      "FullUrl": "/toghra/gozide/ghazal/sh215"
+    },
+    {
+      "Id": 136771,
+      "Title": " Шумораи 216",
+      "FullUrl": "/toghra/gozide/ghazal/sh216"
+    },
+    {
+      "Id": 136772,
+      "Title": " Шумораи 217",
+      "FullUrl": "/toghra/gozide/ghazal/sh217"
+    },
+    {
+      "Id": 136773,
+      "Title": " Шумораи 218",
+      "FullUrl": "/toghra/gozide/ghazal/sh218"
+    },
+    {
+      "Id": 136774,
+      "Title": " Шумораи 219",
+      "FullUrl": "/toghra/gozide/ghazal/sh219"
+    },
+    {
+      "Id": 136775,
+      "Title": " Шумораи 220",
+      "FullUrl": "/toghra/gozide/ghazal/sh220"
+    },
+    {
+      "Id": 136776,
+      "Title": " Шумораи 221",
+      "FullUrl": "/toghra/gozide/ghazal/sh221"
+    },
+    {
+      "Id": 136777,
+      "Title": " Шумораи 222",
+      "FullUrl": "/toghra/gozide/ghazal/sh222"
+    },
+    {
+      "Id": 136778,
+      "Title": " Шумораи 223",
+      "FullUrl": "/toghra/gozide/ghazal/sh223"
+    },
+    {
+      "Id": 136779,
+      "Title": " Шумораи 224",
+      "FullUrl": "/toghra/gozide/ghazal/sh224"
+    },
+    {
+      "Id": 136780,
+      "Title": " Шумораи 225",
+      "FullUrl": "/toghra/gozide/ghazal/sh225"
+    },
+    {
+      "Id": 136781,
+      "Title": " Шумораи 226",
+      "FullUrl": "/toghra/gozide/ghazal/sh226"
+    },
+    {
+      "Id": 136782,
+      "Title": " Шумораи 227",
+      "FullUrl": "/toghra/gozide/ghazal/sh227"
+    },
+    {
+      "Id": 136783,
+      "Title": " Шумораи 228",
+      "FullUrl": "/toghra/gozide/ghazal/sh228"
+    },
+    {
+      "Id": 136784,
+      "Title": " Шумораи 229",
+      "FullUrl": "/toghra/gozide/ghazal/sh229"
+    },
+    {
+      "Id": 136785,
+      "Title": " Шумораи 230",
+      "FullUrl": "/toghra/gozide/ghazal/sh230"
+    },
+    {
+      "Id": 136786,
+      "Title": " Шумораи 231",
+      "FullUrl": "/toghra/gozide/ghazal/sh231"
+    },
+    {
+      "Id": 136787,
+      "Title": " Шумораи 232",
+      "FullUrl": "/toghra/gozide/ghazal/sh232"
+    },
+    {
+      "Id": 136788,
+      "Title": " Шумораи 233",
+      "FullUrl": "/toghra/gozide/ghazal/sh233"
+    },
+    {
+      "Id": 136789,
+      "Title": " Шумораи 234",
+      "FullUrl": "/toghra/gozide/ghazal/sh234"
+    },
+    {
+      "Id": 136790,
+      "Title": " Шумораи 235",
+      "FullUrl": "/toghra/gozide/ghazal/sh235"
+    },
+    {
+      "Id": 136791,
+      "Title": " Шумораи 236",
+      "FullUrl": "/toghra/gozide/ghazal/sh236"
+    },
+    {
+      "Id": 136792,
+      "Title": " Шумораи 237",
+      "FullUrl": "/toghra/gozide/ghazal/sh237"
+    },
+    {
+      "Id": 136793,
+      "Title": " Шумораи 238",
+      "FullUrl": "/toghra/gozide/ghazal/sh238"
+    },
+    {
+      "Id": 136794,
+      "Title": " Шумораи 239",
+      "FullUrl": "/toghra/gozide/ghazal/sh239"
+    },
+    {
+      "Id": 136795,
+      "Title": " Шумораи 240",
+      "FullUrl": "/toghra/gozide/ghazal/sh240"
+    },
+    {
+      "Id": 136796,
+      "Title": " Шумораи 241",
+      "FullUrl": "/toghra/gozide/ghazal/sh241"
+    },
+    {
+      "Id": 136797,
+      "Title": " Шумораи 242",
+      "FullUrl": "/toghra/gozide/ghazal/sh242"
+    },
+    {
+      "Id": 136798,
+      "Title": " Шумораи 243",
+      "FullUrl": "/toghra/gozide/ghazal/sh243"
+    },
+    {
+      "Id": 136799,
+      "Title": " Шумораи 244",
+      "FullUrl": "/toghra/gozide/ghazal/sh244"
+    },
+    {
+      "Id": 136800,
+      "Title": " Шумораи 245",
+      "FullUrl": "/toghra/gozide/ghazal/sh245"
+    },
+    {
+      "Id": 136801,
+      "Title": " Шумораи 246",
+      "FullUrl": "/toghra/gozide/ghazal/sh246"
+    },
+    {
+      "Id": 136802,
+      "Title": " Шумораи 247",
+      "FullUrl": "/toghra/gozide/ghazal/sh247"
+    },
+    {
+      "Id": 136803,
+      "Title": " Шумораи 248",
+      "FullUrl": "/toghra/gozide/ghazal/sh248"
+    },
+    {
+      "Id": 136804,
+      "Title": " Шумораи 249",
+      "FullUrl": "/toghra/gozide/ghazal/sh249"
+    },
+    {
+      "Id": 136805,
+      "Title": " Шумораи 250",
+      "FullUrl": "/toghra/gozide/ghazal/sh250"
+    },
+    {
+      "Id": 136806,
+      "Title": " Шумораи 251",
+      "FullUrl": "/toghra/gozide/ghazal/sh251"
+    },
+    {
+      "Id": 136807,
+      "Title": " Шумораи 252",
+      "FullUrl": "/toghra/gozide/ghazal/sh252"
+    },
+    {
+      "Id": 136808,
+      "Title": " Шумораи 253",
+      "FullUrl": "/toghra/gozide/ghazal/sh253"
+    },
+    {
+      "Id": 136809,
+      "Title": " Шумораи 254",
+      "FullUrl": "/toghra/gozide/ghazal/sh254"
+    },
+    {
+      "Id": 136810,
+      "Title": " Шумораи 255",
+      "FullUrl": "/toghra/gozide/ghazal/sh255"
+    },
+    {
+      "Id": 136811,
+      "Title": " Шумораи 256",
+      "FullUrl": "/toghra/gozide/ghazal/sh256"
+    },
+    {
+      "Id": 136812,
+      "Title": " Шумораи 257",
+      "FullUrl": "/toghra/gozide/ghazal/sh257"
+    },
+    {
+      "Id": 136813,
+      "Title": " Шумораи 258",
+      "FullUrl": "/toghra/gozide/ghazal/sh258"
+    },
+    {
+      "Id": 136814,
+      "Title": " Шумораи 259",
+      "FullUrl": "/toghra/gozide/ghazal/sh259"
+    },
+    {
+      "Id": 136815,
+      "Title": " Шумораи 260",
+      "FullUrl": "/toghra/gozide/ghazal/sh260"
+    },
+    {
+      "Id": 136816,
+      "Title": " Шумораи 261",
+      "FullUrl": "/toghra/gozide/ghazal/sh261"
+    },
+    {
+      "Id": 136817,
+      "Title": " Шумораи 262",
+      "FullUrl": "/toghra/gozide/ghazal/sh262"
+    },
+    {
+      "Id": 136818,
+      "Title": " Шумораи 263",
+      "FullUrl": "/toghra/gozide/ghazal/sh263"
+    },
+    {
+      "Id": 136819,
+      "Title": " Шумораи 264",
+      "FullUrl": "/toghra/gozide/ghazal/sh264"
+    },
+    {
+      "Id": 136820,
+      "Title": " Шумораи 265",
+      "FullUrl": "/toghra/gozide/ghazal/sh265"
+    },
+    {
+      "Id": 136821,
+      "Title": " Шумораи 266",
+      "FullUrl": "/toghra/gozide/ghazal/sh266"
+    },
+    {
+      "Id": 136822,
+      "Title": " Шумораи 267",
+      "FullUrl": "/toghra/gozide/ghazal/sh267"
+    },
+    {
+      "Id": 136823,
+      "Title": " Шумораи 268",
+      "FullUrl": "/toghra/gozide/ghazal/sh268"
+    },
+    {
+      "Id": 136824,
+      "Title": " Шумораи 269",
+      "FullUrl": "/toghra/gozide/ghazal/sh269"
+    },
+    {
+      "Id": 136825,
+      "Title": " Шумораи 270",
+      "FullUrl": "/toghra/gozide/ghazal/sh270"
+    },
+    {
+      "Id": 136826,
+      "Title": " Шумораи 271",
+      "FullUrl": "/toghra/gozide/ghazal/sh271"
+    },
+    {
+      "Id": 136827,
+      "Title": " Шумораи 272",
+      "FullUrl": "/toghra/gozide/ghazal/sh272"
+    },
+    {
+      "Id": 136828,
+      "Title": " Шумораи 273",
+      "FullUrl": "/toghra/gozide/ghazal/sh273"
+    },
+    {
+      "Id": 136829,
+      "Title": " Шумораи 274",
+      "FullUrl": "/toghra/gozide/ghazal/sh274"
+    },
+    {
+      "Id": 136830,
+      "Title": " Шумораи 275",
+      "FullUrl": "/toghra/gozide/ghazal/sh275"
+    },
+    {
+      "Id": 136831,
+      "Title": " Шумораи 276",
+      "FullUrl": "/toghra/gozide/ghazal/sh276"
+    },
+    {
+      "Id": 136832,
+      "Title": " Шумораи 277",
+      "FullUrl": "/toghra/gozide/ghazal/sh277"
+    },
+    {
+      "Id": 136833,
+      "Title": " Шумораи 278",
+      "FullUrl": "/toghra/gozide/ghazal/sh278"
+    },
+    {
+      "Id": 136834,
+      "Title": " Шумораи 279",
+      "FullUrl": "/toghra/gozide/ghazal/sh279"
+    },
+    {
+      "Id": 136835,
+      "Title": " Шумораи 280",
+      "FullUrl": "/toghra/gozide/ghazal/sh280"
+    },
+    {
+      "Id": 136836,
+      "Title": " Шумораи 281",
+      "FullUrl": "/toghra/gozide/ghazal/sh281"
+    },
+    {
+      "Id": 136837,
+      "Title": " Шумораи 282",
+      "FullUrl": "/toghra/gozide/ghazal/sh282"
+    },
+    {
+      "Id": 136838,
+      "Title": " Шумораи 283",
+      "FullUrl": "/toghra/gozide/ghazal/sh283"
+    },
+    {
+      "Id": 136839,
+      "Title": " Шумораи 284",
+      "FullUrl": "/toghra/gozide/ghazal/sh284"
+    },
+    {
+      "Id": 136840,
+      "Title": " Шумораи 285",
+      "FullUrl": "/toghra/gozide/ghazal/sh285"
+    },
+    {
+      "Id": 136841,
+      "Title": " Шумораи 286",
+      "FullUrl": "/toghra/gozide/ghazal/sh286"
+    },
+    {
+      "Id": 136842,
+      "Title": " Шумораи 287",
+      "FullUrl": "/toghra/gozide/ghazal/sh287"
+    },
+    {
+      "Id": 136843,
+      "Title": " Шумораи 288",
+      "FullUrl": "/toghra/gozide/ghazal/sh288"
+    },
+    {
+      "Id": 136844,
+      "Title": " Шумораи 289",
+      "FullUrl": "/toghra/gozide/ghazal/sh289"
+    },
+    {
+      "Id": 136845,
+      "Title": " Шумораи 290",
+      "FullUrl": "/toghra/gozide/ghazal/sh290"
+    },
+    {
+      "Id": 136846,
+      "Title": " Шумораи 291",
+      "FullUrl": "/toghra/gozide/ghazal/sh291"
+    },
+    {
+      "Id": 136847,
+      "Title": " Шумораи 292",
+      "FullUrl": "/toghra/gozide/ghazal/sh292"
+    },
+    {
+      "Id": 136848,
+      "Title": " Шумораи 293",
+      "FullUrl": "/toghra/gozide/ghazal/sh293"
+    },
+    {
+      "Id": 136849,
+      "Title": " Шумораи 294",
+      "FullUrl": "/toghra/gozide/ghazal/sh294"
+    },
+    {
+      "Id": 136850,
+      "Title": " Шумораи 295",
+      "FullUrl": "/toghra/gozide/ghazal/sh295"
+    },
+    {
+      "Id": 136851,
+      "Title": " Шумораи 296",
+      "FullUrl": "/toghra/gozide/ghazal/sh296"
+    },
+    {
+      "Id": 136852,
+      "Title": " Шумораи 297",
+      "FullUrl": "/toghra/gozide/ghazal/sh297"
+    },
+    {
+      "Id": 136853,
+      "Title": " Шумораи 298",
+      "FullUrl": "/toghra/gozide/ghazal/sh298"
+    },
+    {
+      "Id": 136854,
+      "Title": " Шумораи 299",
+      "FullUrl": "/toghra/gozide/ghazal/sh299"
+    },
+    {
+      "Id": 136855,
+      "Title": " Шумораи 300",
+      "FullUrl": "/toghra/gozide/ghazal/sh300"
+    },
+    {
+      "Id": 136856,
+      "Title": " Шумораи 301",
+      "FullUrl": "/toghra/gozide/ghazal/sh301"
+    },
+    {
+      "Id": 136857,
+      "Title": " Шумораи 302",
+      "FullUrl": "/toghra/gozide/ghazal/sh302"
+    },
+    {
+      "Id": 136858,
+      "Title": " Шумораи 303",
+      "FullUrl": "/toghra/gozide/ghazal/sh303"
+    },
+    {
+      "Id": 136859,
+      "Title": " Шумораи 304",
+      "FullUrl": "/toghra/gozide/ghazal/sh304"
+    },
+    {
+      "Id": 136860,
+      "Title": " Шумораи 305",
+      "FullUrl": "/toghra/gozide/ghazal/sh305"
+    },
+    {
+      "Id": 136861,
+      "Title": " Шумораи 306",
+      "FullUrl": "/toghra/gozide/ghazal/sh306"
+    },
+    {
+      "Id": 136862,
+      "Title": " Шумораи 307",
+      "FullUrl": "/toghra/gozide/ghazal/sh307"
+    },
+    {
+      "Id": 136863,
+      "Title": " Шумораи 308",
+      "FullUrl": "/toghra/gozide/ghazal/sh308"
+    },
+    {
+      "Id": 136864,
+      "Title": " Шумораи 309",
+      "FullUrl": "/toghra/gozide/ghazal/sh309"
+    },
+    {
+      "Id": 136865,
+      "Title": " Шумораи 310",
+      "FullUrl": "/toghra/gozide/ghazal/sh310"
+    },
+    {
+      "Id": 136866,
+      "Title": " Шумораи 311",
+      "FullUrl": "/toghra/gozide/ghazal/sh311"
+    },
+    {
+      "Id": 136867,
+      "Title": " Шумораи 312",
+      "FullUrl": "/toghra/gozide/ghazal/sh312"
+    },
+    {
+      "Id": 136868,
+      "Title": " Шумораи 313",
+      "FullUrl": "/toghra/gozide/ghazal/sh313"
+    },
+    {
+      "Id": 136869,
+      "Title": " Шумораи 314",
+      "FullUrl": "/toghra/gozide/ghazal/sh314"
+    },
+    {
+      "Id": 136870,
+      "Title": " Шумораи 315",
+      "FullUrl": "/toghra/gozide/ghazal/sh315"
+    },
+    {
+      "Id": 136871,
+      "Title": " Шумораи 316",
+      "FullUrl": "/toghra/gozide/ghazal/sh316"
+    },
+    {
+      "Id": 136872,
+      "Title": " Шумораи 317",
+      "FullUrl": "/toghra/gozide/ghazal/sh317"
+    },
+    {
+      "Id": 136873,
+      "Title": " Шумораи 318",
+      "FullUrl": "/toghra/gozide/ghazal/sh318"
+    },
+    {
+      "Id": 136874,
+      "Title": " Шумораи 319",
+      "FullUrl": "/toghra/gozide/ghazal/sh319"
+    },
+    {
+      "Id": 136875,
+      "Title": " Шумораи 320",
+      "FullUrl": "/toghra/gozide/ghazal/sh320"
+    },
+    {
+      "Id": 136876,
+      "Title": " Шумораи 321",
+      "FullUrl": "/toghra/gozide/ghazal/sh321"
+    },
+    {
+      "Id": 136877,
+      "Title": " Шумораи 322",
+      "FullUrl": "/toghra/gozide/ghazal/sh322"
+    },
+    {
+      "Id": 136878,
+      "Title": " Шумораи 323",
+      "FullUrl": "/toghra/gozide/ghazal/sh323"
+    },
+    {
+      "Id": 136879,
+      "Title": " Шумораи 324",
+      "FullUrl": "/toghra/gozide/ghazal/sh324"
+    },
+    {
+      "Id": 136880,
+      "Title": " Шумораи 325",
+      "FullUrl": "/toghra/gozide/ghazal/sh325"
+    },
+    {
+      "Id": 136881,
+      "Title": " Шумораи 326",
+      "FullUrl": "/toghra/gozide/ghazal/sh326"
+    },
+    {
+      "Id": 136882,
+      "Title": " Шумораи 327",
+      "FullUrl": "/toghra/gozide/ghazal/sh327"
+    },
+    {
+      "Id": 136883,
+      "Title": " Шумораи 328",
+      "FullUrl": "/toghra/gozide/ghazal/sh328"
+    },
+    {
+      "Id": 136884,
+      "Title": " Шумораи 329",
+      "FullUrl": "/toghra/gozide/ghazal/sh329"
+    },
+    {
+      "Id": 136885,
+      "Title": " Шумораи 330",
+      "FullUrl": "/toghra/gozide/ghazal/sh330"
+    },
+    {
+      "Id": 136886,
+      "Title": " Шумораи 331",
+      "FullUrl": "/toghra/gozide/ghazal/sh331"
+    },
+    {
+      "Id": 136887,
+      "Title": " Шумораи 332",
+      "FullUrl": "/toghra/gozide/ghazal/sh332"
+    },
+    {
+      "Id": 136888,
+      "Title": " Шумораи 333",
+      "FullUrl": "/toghra/gozide/ghazal/sh333"
+    },
+    {
+      "Id": 136889,
+      "Title": " Шумораи 334",
+      "FullUrl": "/toghra/gozide/ghazal/sh334"
+    },
+    {
+      "Id": 136890,
+      "Title": " Шумораи 335",
+      "FullUrl": "/toghra/gozide/ghazal/sh335"
+    },
+    {
+      "Id": 136891,
+      "Title": " Шумораи 336",
+      "FullUrl": "/toghra/gozide/ghazal/sh336"
+    },
+    {
+      "Id": 136892,
+      "Title": " Шумораи 337",
+      "FullUrl": "/toghra/gozide/ghazal/sh337"
+    },
+    {
+      "Id": 136893,
+      "Title": " Шумораи 338",
+      "FullUrl": "/toghra/gozide/ghazal/sh338"
+    },
+    {
+      "Id": 136894,
+      "Title": " Шумораи 339",
+      "FullUrl": "/toghra/gozide/ghazal/sh339"
+    },
+    {
+      "Id": 136895,
+      "Title": " Шумораи 340",
+      "FullUrl": "/toghra/gozide/ghazal/sh340"
+    },
+    {
+      "Id": 136896,
+      "Title": " Шумораи 341",
+      "FullUrl": "/toghra/gozide/ghazal/sh341"
+    },
+    {
+      "Id": 136897,
+      "Title": " Шумораи 342",
+      "FullUrl": "/toghra/gozide/ghazal/sh342"
+    },
+    {
+      "Id": 136898,
+      "Title": " Шумораи 343",
+      "FullUrl": "/toghra/gozide/ghazal/sh343"
+    },
+    {
+      "Id": 136899,
+      "Title": " Шумораи 344",
+      "FullUrl": "/toghra/gozide/ghazal/sh344"
+    },
+    {
+      "Id": 136900,
+      "Title": " Шумораи 345",
+      "FullUrl": "/toghra/gozide/ghazal/sh345"
+    },
+    {
+      "Id": 136901,
+      "Title": " Шумораи 346",
+      "FullUrl": "/toghra/gozide/ghazal/sh346"
+    },
+    {
+      "Id": 136902,
+      "Title": " Шумораи 347",
+      "FullUrl": "/toghra/gozide/ghazal/sh347"
+    },
+    {
+      "Id": 136903,
+      "Title": " Шумораи 348",
+      "FullUrl": "/toghra/gozide/ghazal/sh348"
+    },
+    {
+      "Id": 136904,
+      "Title": " Шумораи 349",
+      "FullUrl": "/toghra/gozide/ghazal/sh349"
+    },
+    {
+      "Id": 136905,
+      "Title": " Шумораи 350",
+      "FullUrl": "/toghra/gozide/ghazal/sh350"
+    },
+    {
+      "Id": 136906,
+      "Title": " Шумораи 351",
+      "FullUrl": "/toghra/gozide/ghazal/sh351"
+    },
+    {
+      "Id": 136907,
+      "Title": " Шумораи 352",
+      "FullUrl": "/toghra/gozide/ghazal/sh352"
+    },
+    {
+      "Id": 136908,
+      "Title": " Шумораи 353",
+      "FullUrl": "/toghra/gozide/ghazal/sh353"
+    },
+    {
+      "Id": 136909,
+      "Title": " Шумораи 354",
+      "FullUrl": "/toghra/gozide/ghazal/sh354"
+    },
+    {
+      "Id": 136910,
+      "Title": " Шумораи 355",
+      "FullUrl": "/toghra/gozide/ghazal/sh355"
+    },
+    {
+      "Id": 136911,
+      "Title": " Шумораи 356",
+      "FullUrl": "/toghra/gozide/ghazal/sh356"
+    },
+    {
+      "Id": 136912,
+      "Title": " Шумораи 357",
+      "FullUrl": "/toghra/gozide/ghazal/sh357"
+    },
+    {
+      "Id": 136913,
+      "Title": " Шумораи 358",
+      "FullUrl": "/toghra/gozide/ghazal/sh358"
+    },
+    {
+      "Id": 136914,
+      "Title": " Шумораи 359",
+      "FullUrl": "/toghra/gozide/ghazal/sh359"
+    },
+    {
+      "Id": 136915,
+      "Title": " Шумораи 360",
+      "FullUrl": "/toghra/gozide/ghazal/sh360"
+    },
+    {
+      "Id": 136916,
+      "Title": " Шумораи 361",
+      "FullUrl": "/toghra/gozide/ghazal/sh361"
+    },
+    {
+      "Id": 136917,
+      "Title": " Шумораи 362",
+      "FullUrl": "/toghra/gozide/ghazal/sh362"
+    },
+    {
+      "Id": 136918,
+      "Title": " Шумораи 363",
+      "FullUrl": "/toghra/gozide/ghazal/sh363"
+    },
+    {
+      "Id": 136919,
+      "Title": " Шумораи 364",
+      "FullUrl": "/toghra/gozide/ghazal/sh364"
+    },
+    {
+      "Id": 136920,
+      "Title": " Шумораи 365",
+      "FullUrl": "/toghra/gozide/ghazal/sh365"
+    },
+    {
+      "Id": 136921,
+      "Title": " Шумораи 366",
+      "FullUrl": "/toghra/gozide/ghazal/sh366"
+    },
+    {
+      "Id": 136922,
+      "Title": " Шумораи 367",
+      "FullUrl": "/toghra/gozide/ghazal/sh367"
+    },
+    {
+      "Id": 136923,
+      "Title": " Шумораи 368",
+      "FullUrl": "/toghra/gozide/ghazal/sh368"
+    },
+    {
+      "Id": 136924,
+      "Title": " Шумораи 369",
+      "FullUrl": "/toghra/gozide/ghazal/sh369"
+    },
+    {
+      "Id": 136925,
+      "Title": " Шумораи 370",
+      "FullUrl": "/toghra/gozide/ghazal/sh370"
+    },
+    {
+      "Id": 136926,
+      "Title": " Шумораи 371",
+      "FullUrl": "/toghra/gozide/ghazal/sh371"
+    },
+    {
+      "Id": 136927,
+      "Title": " Шумораи 372",
+      "FullUrl": "/toghra/gozide/ghazal/sh372"
+    },
+    {
+      "Id": 136928,
+      "Title": " Шумораи 373",
+      "FullUrl": "/toghra/gozide/ghazal/sh373"
+    },
+    {
+      "Id": 136929,
+      "Title": " Шумораи 374",
+      "FullUrl": "/toghra/gozide/ghazal/sh374"
+    },
+    {
+      "Id": 136930,
+      "Title": " Шумораи 375",
+      "FullUrl": "/toghra/gozide/ghazal/sh375"
+    },
+    {
+      "Id": 136931,
+      "Title": " Шумораи 376",
+      "FullUrl": "/toghra/gozide/ghazal/sh376"
+    },
+    {
+      "Id": 136932,
+      "Title": " Шумораи 377",
+      "FullUrl": "/toghra/gozide/ghazal/sh377"
+    },
+    {
+      "Id": 136933,
+      "Title": " Шумораи 378",
+      "FullUrl": "/toghra/gozide/ghazal/sh378"
+    },
+    {
+      "Id": 136934,
+      "Title": " Шумораи 379",
+      "FullUrl": "/toghra/gozide/ghazal/sh379"
+    },
+    {
+      "Id": 136935,
+      "Title": " Шумораи 380",
+      "FullUrl": "/toghra/gozide/ghazal/sh380"
+    },
+    {
+      "Id": 136936,
+      "Title": " Шумораи 381",
+      "FullUrl": "/toghra/gozide/ghazal/sh381"
+    },
+    {
+      "Id": 136937,
+      "Title": " Шумораи 382",
+      "FullUrl": "/toghra/gozide/ghazal/sh382"
+    },
+    {
+      "Id": 136938,
+      "Title": " Шумораи 383",
+      "FullUrl": "/toghra/gozide/ghazal/sh383"
+    },
+    {
+      "Id": 136939,
+      "Title": " Шумораи 384",
+      "FullUrl": "/toghra/gozide/ghazal/sh384"
+    },
+    {
+      "Id": 136940,
+      "Title": " Шумораи 385",
+      "FullUrl": "/toghra/gozide/ghazal/sh385"
+    },
+    {
+      "Id": 136941,
+      "Title": " Шумораи 386",
+      "FullUrl": "/toghra/gozide/ghazal/sh386"
+    },
+    {
+      "Id": 136942,
+      "Title": " Шумораи 387",
+      "FullUrl": "/toghra/gozide/ghazal/sh387"
+    },
+    {
+      "Id": 136943,
+      "Title": " Шумораи 388",
+      "FullUrl": "/toghra/gozide/ghazal/sh388"
+    },
+    {
+      "Id": 136944,
+      "Title": " Шумораи 389",
+      "FullUrl": "/toghra/gozide/ghazal/sh389"
+    },
+    {
+      "Id": 136945,
+      "Title": " Шумораи 390",
+      "FullUrl": "/toghra/gozide/ghazal/sh390"
+    },
+    {
+      "Id": 136946,
+      "Title": " Шумораи 391",
+      "FullUrl": "/toghra/gozide/ghazal/sh391"
+    },
+    {
+      "Id": 136947,
+      "Title": " Шумораи 392",
+      "FullUrl": "/toghra/gozide/ghazal/sh392"
+    },
+    {
+      "Id": 136948,
+      "Title": " Шумораи 393",
+      "FullUrl": "/toghra/gozide/ghazal/sh393"
+    },
+    {
+      "Id": 136949,
+      "Title": " Шумораи 394",
+      "FullUrl": "/toghra/gozide/ghazal/sh394"
+    },
+    {
+      "Id": 136950,
+      "Title": " Шумораи 395",
+      "FullUrl": "/toghra/gozide/ghazal/sh395"
+    },
+    {
+      "Id": 136951,
+      "Title": " Шумораи 396",
+      "FullUrl": "/toghra/gozide/ghazal/sh396"
+    },
+    {
+      "Id": 136952,
+      "Title": " Шумораи 397",
+      "FullUrl": "/toghra/gozide/ghazal/sh397"
+    },
+    {
+      "Id": 136953,
+      "Title": " Шумораи 398",
+      "FullUrl": "/toghra/gozide/ghazal/sh398"
+    },
+    {
+      "Id": 136954,
+      "Title": " Шумораи 399",
+      "FullUrl": "/toghra/gozide/ghazal/sh399"
+    },
+    {
+      "Id": 136955,
+      "Title": " Шумораи 400",
+      "FullUrl": "/toghra/gozide/ghazal/sh400"
+    },
+    {
+      "Id": 136956,
+      "Title": " Шумораи 401",
+      "FullUrl": "/toghra/gozide/ghazal/sh401"
+    },
+    {
+      "Id": 136957,
+      "Title": " Шумораи 402",
+      "FullUrl": "/toghra/gozide/ghazal/sh402"
+    },
+    {
+      "Id": 136958,
+      "Title": " Шумораи 403",
+      "FullUrl": "/toghra/gozide/ghazal/sh403"
+    },
+    {
+      "Id": 136959,
+      "Title": " Шумораи 404",
+      "FullUrl": "/toghra/gozide/ghazal/sh404"
+    },
+    {
+      "Id": 136960,
+      "Title": " Шумораи 405",
+      "FullUrl": "/toghra/gozide/ghazal/sh405"
+    },
+    {
+      "Id": 136961,
+      "Title": " Шумораи 406",
+      "FullUrl": "/toghra/gozide/ghazal/sh406"
+    },
+    {
+      "Id": 136962,
+      "Title": " Шумораи 407",
+      "FullUrl": "/toghra/gozide/ghazal/sh407"
+    },
+    {
+      "Id": 136963,
+      "Title": " Шумораи 408",
+      "FullUrl": "/toghra/gozide/ghazal/sh408"
+    },
+    {
+      "Id": 136964,
+      "Title": " Шумораи 409",
+      "FullUrl": "/toghra/gozide/ghazal/sh409"
+    },
+    {
+      "Id": 136965,
+      "Title": " Шумораи 410",
+      "FullUrl": "/toghra/gozide/ghazal/sh410"
+    },
+    {
+      "Id": 136966,
+      "Title": " Шумораи 411",
+      "FullUrl": "/toghra/gozide/ghazal/sh411"
+    },
+    {
+      "Id": 136967,
+      "Title": " Шумораи 412",
+      "FullUrl": "/toghra/gozide/ghazal/sh412"
+    },
+    {
+      "Id": 136968,
+      "Title": " Шумораи 413",
+      "FullUrl": "/toghra/gozide/ghazal/sh413"
+    },
+    {
+      "Id": 136969,
+      "Title": " Шумораи 414",
+      "FullUrl": "/toghra/gozide/ghazal/sh414"
+    },
+    {
+      "Id": 136970,
+      "Title": " Шумораи 415",
+      "FullUrl": "/toghra/gozide/ghazal/sh415"
+    },
+    {
+      "Id": 136971,
+      "Title": " Шумораи 416",
+      "FullUrl": "/toghra/gozide/ghazal/sh416"
+    },
+    {
+      "Id": 136972,
+      "Title": " Шумораи 417",
+      "FullUrl": "/toghra/gozide/ghazal/sh417"
+    },
+    {
+      "Id": 136973,
+      "Title": " Шумораи 418",
+      "FullUrl": "/toghra/gozide/ghazal/sh418"
+    },
+    {
+      "Id": 136974,
+      "Title": " Шумораи 419",
+      "FullUrl": "/toghra/gozide/ghazal/sh419"
+    },
+    {
+      "Id": 136975,
+      "Title": " Шумораи 420",
+      "FullUrl": "/toghra/gozide/ghazal/sh420"
+    },
+    {
+      "Id": 136976,
+      "Title": " Шумораи 421",
+      "FullUrl": "/toghra/gozide/ghazal/sh421"
+    },
+    {
+      "Id": 136977,
+      "Title": " Шумораи 422",
+      "FullUrl": "/toghra/gozide/ghazal/sh422"
+    },
+    {
+      "Id": 136978,
+      "Title": " Шумораи 423",
+      "FullUrl": "/toghra/gozide/ghazal/sh423"
+    },
+    {
+      "Id": 136979,
+      "Title": " Шумораи 424",
+      "FullUrl": "/toghra/gozide/ghazal/sh424"
+    },
+    {
+      "Id": 136980,
+      "Title": " Шумораи 425",
+      "FullUrl": "/toghra/gozide/ghazal/sh425"
+    },
+    {
+      "Id": 136981,
+      "Title": " Шумораи 426",
+      "FullUrl": "/toghra/gozide/ghazal/sh426"
+    },
+    {
+      "Id": 136982,
+      "Title": " Шумораи 427",
+      "FullUrl": "/toghra/gozide/ghazal/sh427"
+    },
+    {
+      "Id": 136983,
+      "Title": " Шумораи 428",
+      "FullUrl": "/toghra/gozide/ghazal/sh428"
+    },
+    {
+      "Id": 136984,
+      "Title": " Шумораи 429",
+      "FullUrl": "/toghra/gozide/ghazal/sh429"
+    },
+    {
+      "Id": 136985,
+      "Title": " Шумораи 430",
+      "FullUrl": "/toghra/gozide/ghazal/sh430"
+    },
+    {
+      "Id": 136986,
+      "Title": " Шумораи 431",
+      "FullUrl": "/toghra/gozide/ghazal/sh431"
+    },
+    {
+      "Id": 136987,
+      "Title": " Шумораи 432",
+      "FullUrl": "/toghra/gozide/ghazal/sh432"
+    },
+    {
+      "Id": 136988,
+      "Title": " Шумораи 433",
+      "FullUrl": "/toghra/gozide/ghazal/sh433"
+    },
+    {
+      "Id": 136989,
+      "Title": " Шумораи 434",
+      "FullUrl": "/toghra/gozide/ghazal/sh434"
+    },
+    {
+      "Id": 136990,
+      "Title": " Шумораи 435",
+      "FullUrl": "/toghra/gozide/ghazal/sh435"
+    },
+    {
+      "Id": 136991,
+      "Title": " Шумораи 436",
+      "FullUrl": "/toghra/gozide/ghazal/sh436"
+    },
+    {
+      "Id": 136992,
+      "Title": " Шумораи 437",
+      "FullUrl": "/toghra/gozide/ghazal/sh437"
+    },
+    {
+      "Id": 136993,
+      "Title": " Шумораи 438",
+      "FullUrl": "/toghra/gozide/ghazal/sh438"
+    },
+    {
+      "Id": 136994,
+      "Title": " Шумораи 439",
+      "FullUrl": "/toghra/gozide/ghazal/sh439"
+    },
+    {
+      "Id": 136995,
+      "Title": " Шумораи 440",
+      "FullUrl": "/toghra/gozide/ghazal/sh440"
+    },
+    {
+      "Id": 136996,
+      "Title": " Шумораи 441",
+      "FullUrl": "/toghra/gozide/ghazal/sh441"
+    },
+    {
+      "Id": 136997,
+      "Title": " Шумораи 442",
+      "FullUrl": "/toghra/gozide/ghazal/sh442"
+    },
+    {
+      "Id": 136998,
+      "Title": " Шумораи 443",
+      "FullUrl": "/toghra/gozide/ghazal/sh443"
+    },
+    {
+      "Id": 136999,
+      "Title": " Шумораи 444",
+      "FullUrl": "/toghra/gozide/ghazal/sh444"
+    },
+    {
+      "Id": 137000,
+      "Title": " Шумораи 445",
+      "FullUrl": "/toghra/gozide/ghazal/sh445"
+    },
+    {
+      "Id": 137001,
+      "Title": " Шумораи 446",
+      "FullUrl": "/toghra/gozide/ghazal/sh446"
+    },
+    {
+      "Id": 137002,
+      "Title": " Шумораи 447",
+      "FullUrl": "/toghra/gozide/ghazal/sh447"
+    },
+    {
+      "Id": 137003,
+      "Title": " Шумораи 448",
+      "FullUrl": "/toghra/gozide/ghazal/sh448"
+    },
+    {
+      "Id": 137004,
+      "Title": " Шумораи 449",
+      "FullUrl": "/toghra/gozide/ghazal/sh449"
+    },
+    {
+      "Id": 137005,
+      "Title": " Шумораи 450",
+      "FullUrl": "/toghra/gozide/ghazal/sh450"
+    },
+    {
+      "Id": 137006,
+      "Title": " Шумораи 451",
+      "FullUrl": "/toghra/gozide/ghazal/sh451"
+    },
+    {
+      "Id": 137007,
+      "Title": " Шумораи 452",
+      "FullUrl": "/toghra/gozide/ghazal/sh452"
+    },
+    {
+      "Id": 137008,
+      "Title": " Шумораи 453",
+      "FullUrl": "/toghra/gozide/ghazal/sh453"
+    },
+    {
+      "Id": 137009,
+      "Title": " Шумораи 454",
+      "FullUrl": "/toghra/gozide/ghazal/sh454"
+    },
+    {
+      "Id": 137010,
+      "Title": " Шумораи 455",
+      "FullUrl": "/toghra/gozide/ghazal/sh455"
+    },
+    {
+      "Id": 137011,
+      "Title": " Шумораи 456",
+      "FullUrl": "/toghra/gozide/ghazal/sh456"
+    },
+    {
+      "Id": 137012,
+      "Title": " Шумораи 457",
+      "FullUrl": "/toghra/gozide/ghazal/sh457"
+    },
+    {
+      "Id": 137013,
+      "Title": " Шумораи 458",
+      "FullUrl": "/toghra/gozide/ghazal/sh458"
+    },
+    {
+      "Id": 137014,
+      "Title": " Шумораи 459",
+      "FullUrl": "/toghra/gozide/ghazal/sh459"
+    },
+    {
+      "Id": 137015,
+      "Title": " Шумораи 460",
+      "FullUrl": "/toghra/gozide/ghazal/sh460"
+    },
+    {
+      "Id": 137016,
+      "Title": " Шумораи 461",
+      "FullUrl": "/toghra/gozide/ghazal/sh461"
+    },
+    {
+      "Id": 137017,
+      "Title": " Шумораи 462",
+      "FullUrl": "/toghra/gozide/ghazal/sh462"
+    },
+    {
+      "Id": 137018,
+      "Title": " Шумораи 463",
+      "FullUrl": "/toghra/gozide/ghazal/sh463"
+    },
+    {
+      "Id": 137019,
+      "Title": " Шумораи 464",
+      "FullUrl": "/toghra/gozide/ghazal/sh464"
+    },
+    {
+      "Id": 137020,
+      "Title": " Шумораи 465",
+      "FullUrl": "/toghra/gozide/ghazal/sh465"
+    },
+    {
+      "Id": 137021,
+      "Title": " Шумораи 466",
+      "FullUrl": "/toghra/gozide/ghazal/sh466"
+    },
+    {
+      "Id": 137022,
+      "Title": " Шумораи 467",
+      "FullUrl": "/toghra/gozide/ghazal/sh467"
+    },
+    {
+      "Id": 137023,
+      "Title": " Шумораи 468",
+      "FullUrl": "/toghra/gozide/ghazal/sh468"
+    },
+    {
+      "Id": 137024,
+      "Title": " Шумораи 469",
+      "FullUrl": "/toghra/gozide/ghazal/sh469"
+    },
+    {
+      "Id": 137025,
+      "Title": " Шумораи 470",
+      "FullUrl": "/toghra/gozide/ghazal/sh470"
+    },
+    {
+      "Id": 137026,
+      "Title": " Шумораи 471",
+      "FullUrl": "/toghra/gozide/ghazal/sh471"
+    },
+    {
+      "Id": 137027,
+      "Title": " Шумораи 472",
+      "FullUrl": "/toghra/gozide/ghazal/sh472"
+    },
+    {
+      "Id": 137028,
+      "Title": " Шумораи 473",
+      "FullUrl": "/toghra/gozide/ghazal/sh473"
+    },
+    {
+      "Id": 137029,
+      "Title": " Шумораи 474",
+      "FullUrl": "/toghra/gozide/ghazal/sh474"
+    },
+    {
+      "Id": 137030,
+      "Title": " Шумораи 475",
+      "FullUrl": "/toghra/gozide/ghazal/sh475"
+    },
+    {
+      "Id": 137031,
+      "Title": " Шумораи 476",
+      "FullUrl": "/toghra/gozide/ghazal/sh476"
+    },
+    {
+      "Id": 137032,
+      "Title": " Шумораи 477",
+      "FullUrl": "/toghra/gozide/ghazal/sh477"
+    },
+    {
+      "Id": 137033,
+      "Title": " Шумораи 478",
+      "FullUrl": "/toghra/gozide/ghazal/sh478"
+    },
+    {
+      "Id": 137034,
+      "Title": " Шумораи 479",
+      "FullUrl": "/toghra/gozide/ghazal/sh479"
+    },
+    {
+      "Id": 137035,
+      "Title": " Шумораи 480",
+      "FullUrl": "/toghra/gozide/ghazal/sh480"
+    },
+    {
+      "Id": 137036,
+      "Title": " Шумораи 481",
+      "FullUrl": "/toghra/gozide/ghazal/sh481"
+    },
+    {
+      "Id": 137037,
+      "Title": " Шумораи 482",
+      "FullUrl": "/toghra/gozide/ghazal/sh482"
+    },
+    {
+      "Id": 137038,
+      "Title": " Шумораи 483",
+      "FullUrl": "/toghra/gozide/ghazal/sh483"
+    },
+    {
+      "Id": 137039,
+      "Title": " Шумораи 484",
+      "FullUrl": "/toghra/gozide/ghazal/sh484"
+    },
+    {
+      "Id": 137040,
+      "Title": " Шумораи 485",
+      "FullUrl": "/toghra/gozide/ghazal/sh485"
+    },
+    {
+      "Id": 137041,
+      "Title": " Шумораи 486",
+      "FullUrl": "/toghra/gozide/ghazal/sh486"
+    },
+    {
+      "Id": 137042,
+      "Title": " Шумораи 487",
+      "FullUrl": "/toghra/gozide/ghazal/sh487"
+    },
+    {
+      "Id": 137043,
+      "Title": " Шумораи 488",
+      "FullUrl": "/toghra/gozide/ghazal/sh488"
+    },
+    {
+      "Id": 137044,
+      "Title": " Шумораи 489",
+      "FullUrl": "/toghra/gozide/ghazal/sh489"
+    },
+    {
+      "Id": 137045,
+      "Title": " Шумораи 490",
+      "FullUrl": "/toghra/gozide/ghazal/sh490"
+    },
+    {
+      "Id": 137046,
+      "Title": " Шумораи 491",
+      "FullUrl": "/toghra/gozide/ghazal/sh491"
+    },
+    {
+      "Id": 137047,
+      "Title": " Шумораи 492",
+      "FullUrl": "/toghra/gozide/ghazal/sh492"
+    },
+    {
+      "Id": 137048,
+      "Title": " Шумораи 493",
+      "FullUrl": "/toghra/gozide/ghazal/sh493"
+    },
+    {
+      "Id": 137049,
+      "Title": " Шумораи 494",
+      "FullUrl": "/toghra/gozide/ghazal/sh494"
+    },
+    {
+      "Id": 137050,
+      "Title": " Шумораи 495",
+      "FullUrl": "/toghra/gozide/ghazal/sh495"
+    },
+    {
+      "Id": 137051,
+      "Title": " Шумораи 496",
+      "FullUrl": "/toghra/gozide/ghazal/sh496"
+    },
+    {
+      "Id": 137052,
+      "Title": " Шумораи 497",
+      "FullUrl": "/toghra/gozide/ghazal/sh497"
+    },
+    {
+      "Id": 137053,
+      "Title": " Шумораи 498",
+      "FullUrl": "/toghra/gozide/ghazal/sh498"
+    },
+    {
+      "Id": 137054,
+      "Title": " Шумораи 499",
+      "FullUrl": "/toghra/gozide/ghazal/sh499"
+    },
+    {
+      "Id": 137055,
+      "Title": " Шумораи 500",
+      "FullUrl": "/toghra/gozide/ghazal/sh500"
+    },
+    {
+      "Id": 137056,
+      "Title": " Шумораи 501",
+      "FullUrl": "/toghra/gozide/ghazal/sh501"
+    },
+    {
+      "Id": 137057,
+      "Title": " Шумораи 502",
+      "FullUrl": "/toghra/gozide/ghazal/sh502"
+    },
+    {
+      "Id": 137058,
+      "Title": " Шумораи 503",
+      "FullUrl": "/toghra/gozide/ghazal/sh503"
+    },
+    {
+      "Id": 137059,
+      "Title": " Шумораи 504",
+      "FullUrl": "/toghra/gozide/ghazal/sh504"
+    },
+    {
+      "Id": 137060,
+      "Title": " Шумораи 505",
+      "FullUrl": "/toghra/gozide/ghazal/sh505"
+    },
+    {
+      "Id": 137061,
+      "Title": " Шумораи 506",
+      "FullUrl": "/toghra/gozide/ghazal/sh506"
+    },
+    {
+      "Id": 137062,
+      "Title": " Шумораи 507",
+      "FullUrl": "/toghra/gozide/ghazal/sh507"
+    },
+    {
+      "Id": 137063,
+      "Title": " Шумораи 508",
+      "FullUrl": "/toghra/gozide/ghazal/sh508"
+    },
+    {
+      "Id": 137064,
+      "Title": " Шумораи 509",
+      "FullUrl": "/toghra/gozide/ghazal/sh509"
+    },
+    {
+      "Id": 137065,
+      "Title": " Шумораи 510",
+      "FullUrl": "/toghra/gozide/ghazal/sh510"
+    },
+    {
+      "Id": 137066,
+      "Title": " Шумораи 511",
+      "FullUrl": "/toghra/gozide/ghazal/sh511"
+    },
+    {
+      "Id": 137067,
+      "Title": " Шумораи 512",
+      "FullUrl": "/toghra/gozide/ghazal/sh512"
+    },
+    {
+      "Id": 137068,
+      "Title": " Шумораи 513",
+      "FullUrl": "/toghra/gozide/ghazal/sh513"
+    },
+    {
+      "Id": 137069,
+      "Title": " Шумораи 514",
+      "FullUrl": "/toghra/gozide/ghazal/sh514"
+    },
+    {
+      "Id": 137070,
+      "Title": " Шумораи 515",
+      "FullUrl": "/toghra/gozide/ghazal/sh515"
+    },
+    {
+      "Id": 137071,
+      "Title": " Шумораи 516",
+      "FullUrl": "/toghra/gozide/ghazal/sh516"
+    },
+    {
+      "Id": 137072,
+      "Title": " Шумораи 517",
+      "FullUrl": "/toghra/gozide/ghazal/sh517"
+    },
+    {
+      "Id": 137073,
+      "Title": " Шумораи 518",
+      "FullUrl": "/toghra/gozide/ghazal/sh518"
+    },
+    {
+      "Id": 137074,
+      "Title": " Шумораи 519",
+      "FullUrl": "/toghra/gozide/ghazal/sh519"
+    },
+    {
+      "Id": 137075,
+      "Title": " Шумораи 520",
+      "FullUrl": "/toghra/gozide/ghazal/sh520"
+    },
+    {
+      "Id": 137076,
+      "Title": " Шумораи 521",
+      "FullUrl": "/toghra/gozide/ghazal/sh521"
+    },
+    {
+      "Id": 137077,
+      "Title": " Шумораи 522",
+      "FullUrl": "/toghra/gozide/ghazal/sh522"
+    },
+    {
+      "Id": 137078,
+      "Title": " Шумораи 523",
+      "FullUrl": "/toghra/gozide/ghazal/sh523"
+    },
+    {
+      "Id": 137079,
+      "Title": " Шумораи 524",
+      "FullUrl": "/toghra/gozide/ghazal/sh524"
+    },
+    {
+      "Id": 137080,
+      "Title": " Шумораи 525",
+      "FullUrl": "/toghra/gozide/ghazal/sh525"
+    },
+    {
+      "Id": 137081,
+      "Title": " Шумораи 526",
+      "FullUrl": "/toghra/gozide/ghazal/sh526"
+    },
+    {
+      "Id": 137082,
+      "Title": " Шумораи 527",
+      "FullUrl": "/toghra/gozide/ghazal/sh527"
+    },
+    {
+      "Id": 137083,
+      "Title": " Шумораи 528",
+      "FullUrl": "/toghra/gozide/ghazal/sh528"
+    },
+    {
+      "Id": 137084,
+      "Title": " Шумораи 529",
+      "FullUrl": "/toghra/gozide/ghazal/sh529"
+    },
+    {
+      "Id": 137085,
+      "Title": " Шумораи 530",
+      "FullUrl": "/toghra/gozide/ghazal/sh530"
+    },
+    {
+      "Id": 137086,
+      "Title": " Шумораи 531",
+      "FullUrl": "/toghra/gozide/ghazal/sh531"
+    },
+    {
+      "Id": 137087,
+      "Title": " Шумораи 532",
+      "FullUrl": "/toghra/gozide/ghazal/sh532"
+    },
+    {
+      "Id": 137088,
+      "Title": " Шумораи 533",
+      "FullUrl": "/toghra/gozide/ghazal/sh533"
+    },
+    {
+      "Id": 137089,
+      "Title": " Шумораи 534",
+      "FullUrl": "/toghra/gozide/ghazal/sh534"
+    },
+    {
+      "Id": 137090,
+      "Title": " Шумораи 535",
+      "FullUrl": "/toghra/gozide/ghazal/sh535"
+    },
+    {
+      "Id": 137091,
+      "Title": " Шумораи 536",
+      "FullUrl": "/toghra/gozide/ghazal/sh536"
+    },
+    {
+      "Id": 137092,
+      "Title": " Шумораи 537",
+      "FullUrl": "/toghra/gozide/ghazal/sh537"
+    },
+    {
+      "Id": 137093,
+      "Title": " Шумораи 538",
+      "FullUrl": "/toghra/gozide/ghazal/sh538"
+    },
+    {
+      "Id": 137094,
+      "Title": " Шумораи 539",
+      "FullUrl": "/toghra/gozide/ghazal/sh539"
+    },
+    {
+      "Id": 137095,
+      "Title": " Шумораи 540",
+      "FullUrl": "/toghra/gozide/ghazal/sh540"
+    },
+    {
+      "Id": 137096,
+      "Title": " Шумораи 541",
+      "FullUrl": "/toghra/gozide/ghazal/sh541"
+    },
+    {
+      "Id": 137097,
+      "Title": " Шумораи 542",
+      "FullUrl": "/toghra/gozide/ghazal/sh542"
+    },
+    {
+      "Id": 137098,
+      "Title": " Шумораи 543",
+      "FullUrl": "/toghra/gozide/ghazal/sh543"
+    },
+    {
+      "Id": 137099,
+      "Title": " Шумораи 544",
+      "FullUrl": "/toghra/gozide/ghazal/sh544"
+    },
+    {
+      "Id": 137100,
+      "Title": " Шумораи 545",
+      "FullUrl": "/toghra/gozide/ghazal/sh545"
+    },
+    {
+      "Id": 137101,
+      "Title": " Шумораи 546",
+      "FullUrl": "/toghra/gozide/ghazal/sh546"
+    },
+    {
+      "Id": 137102,
+      "Title": " Шумораи 547",
+      "FullUrl": "/toghra/gozide/ghazal/sh547"
+    },
+    {
+      "Id": 137103,
+      "Title": " Шумораи 548",
+      "FullUrl": "/toghra/gozide/ghazal/sh548"
+    },
+    {
+      "Id": 137104,
+      "Title": " Шумораи 549",
+      "FullUrl": "/toghra/gozide/ghazal/sh549"
+    },
+    {
+      "Id": 137105,
+      "Title": " Шумораи 550",
+      "FullUrl": "/toghra/gozide/ghazal/sh550"
+    },
+    {
+      "Id": 137106,
+      "Title": " Шумораи 551",
+      "FullUrl": "/toghra/gozide/ghazal/sh551"
+    },
+    {
+      "Id": 137107,
+      "Title": " Шумораи 552",
+      "FullUrl": "/toghra/gozide/ghazal/sh552"
+    },
+    {
+      "Id": 137108,
+      "Title": " Шумораи 553",
+      "FullUrl": "/toghra/gozide/ghazal/sh553"
+    },
+    {
+      "Id": 137109,
+      "Title": " Шумораи 554",
+      "FullUrl": "/toghra/gozide/ghazal/sh554"
+    },
+    {
+      "Id": 137110,
+      "Title": " Шумораи 555",
+      "FullUrl": "/toghra/gozide/ghazal/sh555"
+    },
+    {
+      "Id": 137111,
+      "Title": " Шумораи 556",
+      "FullUrl": "/toghra/gozide/ghazal/sh556"
+    },
+    {
+      "Id": 137112,
+      "Title": " Шумораи 557",
+      "FullUrl": "/toghra/gozide/ghazal/sh557"
+    },
+    {
+      "Id": 137113,
+      "Title": " Шумораи 558",
+      "FullUrl": "/toghra/gozide/ghazal/sh558"
+    },
+    {
+      "Id": 137114,
+      "Title": " Шумораи 559",
+      "FullUrl": "/toghra/gozide/ghazal/sh559"
+    },
+    {
+      "Id": 137115,
+      "Title": " Шумораи 560",
+      "FullUrl": "/toghra/gozide/ghazal/sh560"
+    },
+    {
+      "Id": 137116,
+      "Title": " Шумораи 561",
+      "FullUrl": "/toghra/gozide/ghazal/sh561"
+    },
+    {
+      "Id": 137117,
+      "Title": " Шумораи 562",
+      "FullUrl": "/toghra/gozide/ghazal/sh562"
+    },
+    {
+      "Id": 137118,
+      "Title": " Шумораи 563",
+      "FullUrl": "/toghra/gozide/ghazal/sh563"
+    },
+    {
+      "Id": 137119,
+      "Title": " Шумораи 564",
+      "FullUrl": "/toghra/gozide/ghazal/sh564"
+    },
+    {
+      "Id": 137120,
+      "Title": " Шумораи 565",
+      "FullUrl": "/toghra/gozide/ghazal/sh565"
+    },
+    {
+      "Id": 137121,
+      "Title": " Шумораи 566",
+      "FullUrl": "/toghra/gozide/ghazal/sh566"
+    },
+    {
+      "Id": 137122,
+      "Title": " Шумораи 567",
+      "FullUrl": "/toghra/gozide/ghazal/sh567"
+    },
+    {
+      "Id": 137123,
+      "Title": " Шумораи 568",
+      "FullUrl": "/toghra/gozide/ghazal/sh568"
+    },
+    {
+      "Id": 137124,
+      "Title": " Шумораи 569",
+      "FullUrl": "/toghra/gozide/ghazal/sh569"
+    },
+    {
+      "Id": 137125,
+      "Title": " Шумораи 570",
+      "FullUrl": "/toghra/gozide/ghazal/sh570"
+    },
+    {
+      "Id": 137126,
+      "Title": " Шумораи 571",
+      "FullUrl": "/toghra/gozide/ghazal/sh571"
+    },
+    {
+      "Id": 137127,
+      "Title": " Шумораи 572",
+      "FullUrl": "/toghra/gozide/ghazal/sh572"
+    },
+    {
+      "Id": 137128,
+      "Title": " Шумораи 573",
+      "FullUrl": "/toghra/gozide/ghazal/sh573"
+    },
+    {
+      "Id": 137129,
+      "Title": " Шумораи 574",
+      "FullUrl": "/toghra/gozide/ghazal/sh574"
+    },
+    {
+      "Id": 137130,
+      "Title": " Шумораи 575",
+      "FullUrl": "/toghra/gozide/ghazal/sh575"
+    },
+    {
+      "Id": 137131,
+      "Title": " Шумораи 576",
+      "FullUrl": "/toghra/gozide/ghazal/sh576"
+    },
+    {
+      "Id": 137132,
+      "Title": " Шумораи 577",
+      "FullUrl": "/toghra/gozide/ghazal/sh577"
+    },
+    {
+      "Id": 137133,
+      "Title": " Шумораи 578",
+      "FullUrl": "/toghra/gozide/ghazal/sh578"
+    },
+    {
+      "Id": 137134,
+      "Title": " Шумораи 579",
+      "FullUrl": "/toghra/gozide/ghazal/sh579"
+    },
+    {
+      "Id": 137135,
+      "Title": " Шумораи 580",
+      "FullUrl": "/toghra/gozide/ghazal/sh580"
+    },
+    {
+      "Id": 137136,
+      "Title": " Шумораи 581",
+      "FullUrl": "/toghra/gozide/ghazal/sh581"
+    },
+    {
+      "Id": 137137,
+      "Title": " Шумораи 582",
+      "FullUrl": "/toghra/gozide/ghazal/sh582"
+    },
+    {
+      "Id": 137138,
+      "Title": " Шумораи 583",
+      "FullUrl": "/toghra/gozide/ghazal/sh583"
+    },
+    {
+      "Id": 137139,
+      "Title": " Шумораи 584",
+      "FullUrl": "/toghra/gozide/ghazal/sh584"
+    },
+    {
+      "Id": 137140,
+      "Title": " Шумораи 585",
+      "FullUrl": "/toghra/gozide/ghazal/sh585"
+    },
+    {
+      "Id": 137141,
+      "Title": " Шумораи 586",
+      "FullUrl": "/toghra/gozide/ghazal/sh586"
+    },
+    {
+      "Id": 137142,
+      "Title": " Шумораи 587",
+      "FullUrl": "/toghra/gozide/ghazal/sh587"
+    },
+    {
+      "Id": 137143,
+      "Title": " Шумораи 588",
+      "FullUrl": "/toghra/gozide/ghazal/sh588"
+    },
+    {
+      "Id": 137144,
+      "Title": " Шумораи 589",
+      "FullUrl": "/toghra/gozide/ghazal/sh589"
+    },
+    {
+      "Id": 137145,
+      "Title": " Шумораи 590",
+      "FullUrl": "/toghra/gozide/ghazal/sh590"
+    },
+    {
+      "Id": 137146,
+      "Title": " Шумораи 591",
+      "FullUrl": "/toghra/gozide/ghazal/sh591"
+    },
+    {
+      "Id": 137147,
+      "Title": " Шумораи 592",
+      "FullUrl": "/toghra/gozide/ghazal/sh592"
+    },
+    {
+      "Id": 137148,
+      "Title": " Шумораи 593",
+      "FullUrl": "/toghra/gozide/ghazal/sh593"
+    },
+    {
+      "Id": 137149,
+      "Title": " Шумораи 594",
+      "FullUrl": "/toghra/gozide/ghazal/sh594"
+    },
+    {
+      "Id": 137150,
+      "Title": " Шумораи 595",
+      "FullUrl": "/toghra/gozide/ghazal/sh595"
+    },
+    {
+      "Id": 137151,
+      "Title": " Шумораи 596",
+      "FullUrl": "/toghra/gozide/ghazal/sh596"
+    },
+    {
+      "Id": 137152,
+      "Title": " Шумораи 597",
+      "FullUrl": "/toghra/gozide/ghazal/sh597"
+    },
+    {
+      "Id": 137153,
+      "Title": " Шумораи 598",
+      "FullUrl": "/toghra/gozide/ghazal/sh598"
+    },
+    {
+      "Id": 137154,
+      "Title": " Шумораи 599",
+      "FullUrl": "/toghra/gozide/ghazal/sh599"
+    },
+    {
+      "Id": 137155,
+      "Title": " Шумораи 600",
+      "FullUrl": "/toghra/gozide/ghazal/sh600"
+    },
+    {
+      "Id": 137156,
+      "Title": " Шумораи 601",
+      "FullUrl": "/toghra/gozide/ghazal/sh601"
+    },
+    {
+      "Id": 137157,
+      "Title": " Шумораи 602",
+      "FullUrl": "/toghra/gozide/ghazal/sh602"
+    },
+    {
+      "Id": 137158,
+      "Title": " Шумораи 603",
+      "FullUrl": "/toghra/gozide/ghazal/sh603"
+    },
+    {
+      "Id": 137159,
+      "Title": " Шумораи 604",
+      "FullUrl": "/toghra/gozide/ghazal/sh604"
+    },
+    {
+      "Id": 137160,
+      "Title": " Шумораи 605",
+      "FullUrl": "/toghra/gozide/ghazal/sh605"
+    },
+    {
+      "Id": 137161,
+      "Title": " Шумораи 606",
+      "FullUrl": "/toghra/gozide/ghazal/sh606"
+    },
+    {
+      "Id": 137162,
+      "Title": " Шумораи 607",
+      "FullUrl": "/toghra/gozide/ghazal/sh607"
+    },
+    {
+      "Id": 137163,
+      "Title": " Шумораи 608",
+      "FullUrl": "/toghra/gozide/ghazal/sh608"
+    },
+    {
+      "Id": 137164,
+      "Title": " Шумораи 609",
+      "FullUrl": "/toghra/gozide/ghazal/sh609"
+    },
+    {
+      "Id": 137165,
+      "Title": " Шумораи 610",
+      "FullUrl": "/toghra/gozide/ghazal/sh610"
+    },
+    {
+      "Id": 137166,
+      "Title": " Шумораи 611",
+      "FullUrl": "/toghra/gozide/ghazal/sh611"
+    },
+    {
+      "Id": 137167,
+      "Title": " Шумораи 612",
+      "FullUrl": "/toghra/gozide/ghazal/sh612"
+    },
+    {
+      "Id": 137168,
+      "Title": " Шумораи 613",
+      "FullUrl": "/toghra/gozide/ghazal/sh613"
+    },
+    {
+      "Id": 137169,
+      "Title": " Шумораи 614",
+      "FullUrl": "/toghra/gozide/ghazal/sh614"
+    },
+    {
+      "Id": 137170,
+      "Title": " Шумораи 615",
+      "FullUrl": "/toghra/gozide/ghazal/sh615"
+    },
+    {
+      "Id": 137171,
+      "Title": " Шумораи 616",
+      "FullUrl": "/toghra/gozide/ghazal/sh616"
+    },
+    {
+      "Id": 137172,
+      "Title": " Шумораи 617",
+      "FullUrl": "/toghra/gozide/ghazal/sh617"
+    },
+    {
+      "Id": 137173,
+      "Title": " Шумораи 618",
+      "FullUrl": "/toghra/gozide/ghazal/sh618"
+    },
+    {
+      "Id": 137174,
+      "Title": " Шумораи 619",
+      "FullUrl": "/toghra/gozide/ghazal/sh619"
+    },
+    {
+      "Id": 137175,
+      "Title": " Шумораи 620",
+      "FullUrl": "/toghra/gozide/ghazal/sh620"
+    },
+    {
+      "Id": 137176,
+      "Title": " Шумораи 621",
+      "FullUrl": "/toghra/gozide/ghazal/sh621"
+    },
+    {
+      "Id": 137177,
+      "Title": " Шумораи 622",
+      "FullUrl": "/toghra/gozide/ghazal/sh622"
+    },
+    {
+      "Id": 137178,
+      "Title": " Шумораи 623",
+      "FullUrl": "/toghra/gozide/ghazal/sh623"
+    },
+    {
+      "Id": 137179,
+      "Title": " Шумораи 624",
+      "FullUrl": "/toghra/gozide/ghazal/sh624"
+    },
+    {
+      "Id": 137180,
+      "Title": " Шумораи 625",
+      "FullUrl": "/toghra/gozide/ghazal/sh625"
+    },
+    {
+      "Id": 137181,
+      "Title": " Шумораи 626",
+      "FullUrl": "/toghra/gozide/ghazal/sh626"
+    },
+    {
+      "Id": 137182,
+      "Title": " Шумораи 627",
+      "FullUrl": "/toghra/gozide/ghazal/sh627"
+    },
+    {
+      "Id": 137183,
+      "Title": " Шумораи 628",
+      "FullUrl": "/toghra/gozide/ghazal/sh628"
+    },
+    {
+      "Id": 137184,
+      "Title": " Шумораи 629",
+      "FullUrl": "/toghra/gozide/ghazal/sh629"
+    },
+    {
+      "Id": 137185,
+      "Title": " Шумораи 630",
+      "FullUrl": "/toghra/gozide/ghazal/sh630"
+    },
+    {
+      "Id": 137186,
+      "Title": " Шумораи 631",
+      "FullUrl": "/toghra/gozide/ghazal/sh631"
+    },
+    {
+      "Id": 137187,
+      "Title": " Шумораи 632",
+      "FullUrl": "/toghra/gozide/ghazal/sh632"
+    },
+    {
+      "Id": 137188,
+      "Title": " Шумораи 633",
+      "FullUrl": "/toghra/gozide/ghazal/sh633"
+    },
+    {
+      "Id": 137189,
+      "Title": " Шумораи 634",
+      "FullUrl": "/toghra/gozide/ghazal/sh634"
+    },
+    {
+      "Id": 137190,
+      "Title": " Шумораи 635",
+      "FullUrl": "/toghra/gozide/ghazal/sh635"
+    },
+    {
+      "Id": 137191,
+      "Title": " Шумораи 636",
+      "FullUrl": "/toghra/gozide/ghazal/sh636"
+    },
+    {
+      "Id": 137192,
+      "Title": " Шумораи 637",
+      "FullUrl": "/toghra/gozide/ghazal/sh637"
+    },
+    {
+      "Id": 137193,
+      "Title": " Шумораи 638",
+      "FullUrl": "/toghra/gozide/ghazal/sh638"
+    },
+    {
+      "Id": 137194,
+      "Title": " Шумораи 639",
+      "FullUrl": "/toghra/gozide/ghazal/sh639"
+    },
+    {
+      "Id": 137195,
+      "Title": " Шумораи 640",
+      "FullUrl": "/toghra/gozide/ghazal/sh640"
+    },
+    {
+      "Id": 137196,
+      "Title": " Шумораи 641",
+      "FullUrl": "/toghra/gozide/ghazal/sh641"
+    },
+    {
+      "Id": 137197,
+      "Title": " Шумораи 642",
+      "FullUrl": "/toghra/gozide/ghazal/sh642"
+    },
+    {
+      "Id": 137198,
+      "Title": " Шумораи 643",
+      "FullUrl": "/toghra/gozide/ghazal/sh643"
+    },
+    {
+      "Id": 137199,
+      "Title": " Шумораи 644",
+      "FullUrl": "/toghra/gozide/ghazal/sh644"
+    },
+    {
+      "Id": 137200,
+      "Title": " Шумораи 645",
+      "FullUrl": "/toghra/gozide/ghazal/sh645"
+    },
+    {
+      "Id": 137201,
+      "Title": " Шумораи 646",
+      "FullUrl": "/toghra/gozide/ghazal/sh646"
+    },
+    {
+      "Id": 137202,
+      "Title": " Шумораи 647",
+      "FullUrl": "/toghra/gozide/ghazal/sh647"
+    },
+    {
+      "Id": 137203,
+      "Title": " Шумораи 648",
+      "FullUrl": "/toghra/gozide/ghazal/sh648"
+    },
+    {
+      "Id": 137204,
+      "Title": " Шумораи 649",
+      "FullUrl": "/toghra/gozide/ghazal/sh649"
+    },
+    {
+      "Id": 137205,
+      "Title": " Шумораи 650",
+      "FullUrl": "/toghra/gozide/ghazal/sh650"
+    },
+    {
+      "Id": 137206,
+      "Title": " Шумораи 651",
+      "FullUrl": "/toghra/gozide/ghazal/sh651"
+    },
+    {
+      "Id": 137207,
+      "Title": " Шумораи 652",
+      "FullUrl": "/toghra/gozide/ghazal/sh652"
+    },
+    {
+      "Id": 137208,
+      "Title": " Шумораи 653",
+      "FullUrl": "/toghra/gozide/ghazal/sh653"
+    },
+    {
+      "Id": 137209,
+      "Title": " Шумораи 654",
+      "FullUrl": "/toghra/gozide/ghazal/sh654"
+    },
+    {
+      "Id": 137210,
+      "Title": " Шумораи 655",
+      "FullUrl": "/toghra/gozide/ghazal/sh655"
+    },
+    {
+      "Id": 137211,
+      "Title": " Шумораи 656",
+      "FullUrl": "/toghra/gozide/ghazal/sh656"
+    },
+    {
+      "Id": 137212,
+      "Title": " Шумораи 657",
+      "FullUrl": "/toghra/gozide/ghazal/sh657"
+    },
+    {
+      "Id": 137213,
+      "Title": " Шумораи 658",
+      "FullUrl": "/toghra/gozide/ghazal/sh658"
+    },
+    {
+      "Id": 137214,
+      "Title": " Шумораи 659",
+      "FullUrl": "/toghra/gozide/ghazal/sh659"
+    },
+    {
+      "Id": 137215,
+      "Title": " Шумораи 660",
+      "FullUrl": "/toghra/gozide/ghazal/sh660"
+    },
+    {
+      "Id": 137216,
+      "Title": " Шумораи 661",
+      "FullUrl": "/toghra/gozide/ghazal/sh661"
+    },
+    {
+      "Id": 137217,
+      "Title": " Шумораи 662",
+      "FullUrl": "/toghra/gozide/ghazal/sh662"
+    },
+    {
+      "Id": 137218,
+      "Title": " Шумораи 663",
+      "FullUrl": "/toghra/gozide/ghazal/sh663"
+    },
+    {
+      "Id": 137219,
+      "Title": " Шумораи 664",
+      "FullUrl": "/toghra/gozide/ghazal/sh664"
+    },
+    {
+      "Id": 137220,
+      "Title": " Шумораи 665",
+      "FullUrl": "/toghra/gozide/ghazal/sh665"
+    },
+    {
+      "Id": 137221,
+      "Title": " Шумораи 666",
+      "FullUrl": "/toghra/gozide/ghazal/sh666"
+    },
+    {
+      "Id": 137222,
+      "Title": " Шумораи 667",
+      "FullUrl": "/toghra/gozide/ghazal/sh667"
+    },
+    {
+      "Id": 137223,
+      "Title": " Шумораи 668",
+      "FullUrl": "/toghra/gozide/ghazal/sh668"
+    },
+    {
+      "Id": 137224,
+      "Title": " Шумораи 669",
+      "FullUrl": "/toghra/gozide/ghazal/sh669"
+    },
+    {
+      "Id": 137225,
+      "Title": " Шумораи 670",
+      "FullUrl": "/toghra/gozide/ghazal/sh670"
+    },
+    {
+      "Id": 137226,
+      "Title": " Шумораи 671",
+      "FullUrl": "/toghra/gozide/ghazal/sh671"
+    },
+    {
+      "Id": 137227,
+      "Title": " Шумораи 672",
+      "FullUrl": "/toghra/gozide/ghazal/sh672"
+    },
+    {
+      "Id": 137228,
+      "Title": " Шумораи 673",
+      "FullUrl": "/toghra/gozide/ghazal/sh673"
+    },
+    {
+      "Id": 137229,
+      "Title": " Шумораи 674",
+      "FullUrl": "/toghra/gozide/ghazal/sh674"
+    },
+    {
+      "Id": 137230,
+      "Title": " Шумораи 675",
+      "FullUrl": "/toghra/gozide/ghazal/sh675"
+    },
+    {
+      "Id": 137231,
+      "Title": " Шумораи 676",
+      "FullUrl": "/toghra/gozide/ghazal/sh676"
+    },
+    {
+      "Id": 137232,
+      "Title": " Шумораи 677",
+      "FullUrl": "/toghra/gozide/ghazal/sh677"
+    },
+    {
+      "Id": 137233,
+      "Title": " Шумораи 678",
+      "FullUrl": "/toghra/gozide/ghazal/sh678"
+    },
+    {
+      "Id": 137234,
+      "Title": " Шумораи 679",
+      "FullUrl": "/toghra/gozide/ghazal/sh679"
+    },
+    {
+      "Id": 137235,
+      "Title": " Шумораи 680",
+      "FullUrl": "/toghra/gozide/ghazal/sh680"
+    },
+    {
+      "Id": 137236,
+      "Title": " Шумораи 681",
+      "FullUrl": "/toghra/gozide/ghazal/sh681"
+    },
+    {
+      "Id": 137237,
+      "Title": " Шумораи 682",
+      "FullUrl": "/toghra/gozide/ghazal/sh682"
+    },
+    {
+      "Id": 137238,
+      "Title": " Шумораи 683",
+      "FullUrl": "/toghra/gozide/ghazal/sh683"
+    },
+    {
+      "Id": 137239,
+      "Title": " Шумораи 684",
+      "FullUrl": "/toghra/gozide/ghazal/sh684"
+    },
+    {
+      "Id": 137240,
+      "Title": " Шумораи 685",
+      "FullUrl": "/toghra/gozide/ghazal/sh685"
+    },
+    {
+      "Id": 137241,
+      "Title": " Шумораи 686",
+      "FullUrl": "/toghra/gozide/ghazal/sh686"
+    },
+    {
+      "Id": 137242,
+      "Title": " Шумораи 687",
+      "FullUrl": "/toghra/gozide/ghazal/sh687"
+    },
+    {
+      "Id": 137243,
+      "Title": " Шумораи 688",
+      "FullUrl": "/toghra/gozide/ghazal/sh688"
+    },
+    {
+      "Id": 137244,
+      "Title": " Шумораи 689",
+      "FullUrl": "/toghra/gozide/ghazal/sh689"
+    },
+    {
+      "Id": 137245,
+      "Title": " Шумораи 690",
+      "FullUrl": "/toghra/gozide/ghazal/sh690"
+    },
+    {
+      "Id": 137246,
+      "Title": " Шумораи 691",
+      "FullUrl": "/toghra/gozide/ghazal/sh691"
+    },
+    {
+      "Id": 137247,
+      "Title": " Шумораи 692",
+      "FullUrl": "/toghra/gozide/ghazal/sh692"
+    },
+    {
+      "Id": 137248,
+      "Title": " Шумораи 693",
+      "FullUrl": "/toghra/gozide/ghazal/sh693"
+    },
+    {
+      "Id": 137249,
+      "Title": " Шумораи 694",
+      "FullUrl": "/toghra/gozide/ghazal/sh694"
+    },
+    {
+      "Id": 137250,
+      "Title": " Шумораи 695",
+      "FullUrl": "/toghra/gozide/ghazal/sh695"
+    },
+    {
+      "Id": 137251,
+      "Title": " Шумораи 696",
+      "FullUrl": "/toghra/gozide/ghazal/sh696"
+    },
+    {
+      "Id": 137252,
+      "Title": " Шумораи 697",
+      "FullUrl": "/toghra/gozide/ghazal/sh697"
+    },
+    {
+      "Id": 137253,
+      "Title": " Шумораи 698",
+      "FullUrl": "/toghra/gozide/ghazal/sh698"
+    },
+    {
+      "Id": 137254,
+      "Title": " Шумораи 699",
+      "FullUrl": "/toghra/gozide/ghazal/sh699"
+    },
+    {
+      "Id": 137255,
+      "Title": " Шумораи 700",
+      "FullUrl": "/toghra/gozide/ghazal/sh700"
+    },
+    {
+      "Id": 137256,
+      "Title": " Шумораи 701",
+      "FullUrl": "/toghra/gozide/ghazal/sh701"
+    },
+    {
+      "Id": 137257,
+      "Title": " Шумораи 702",
+      "FullUrl": "/toghra/gozide/ghazal/sh702"
+    },
+    {
+      "Id": 137258,
+      "Title": " Шумораи 703",
+      "FullUrl": "/toghra/gozide/ghazal/sh703"
+    },
+    {
+      "Id": 137259,
+      "Title": " Шумораи 704",
+      "FullUrl": "/toghra/gozide/ghazal/sh704"
+    },
+    {
+      "Id": 137260,
+      "Title": " Шумораи 705",
+      "FullUrl": "/toghra/gozide/ghazal/sh705"
+    },
+    {
+      "Id": 137261,
+      "Title": " Шумораи 706",
+      "FullUrl": "/toghra/gozide/ghazal/sh706"
+    },
+    {
+      "Id": 137262,
+      "Title": " Шумораи 707",
+      "FullUrl": "/toghra/gozide/ghazal/sh707"
+    },
+    {
+      "Id": 137263,
+      "Title": " Шумораи 708",
+      "FullUrl": "/toghra/gozide/ghazal/sh708"
+    },
+    {
+      "Id": 137264,
+      "Title": " Шумораи 709",
+      "FullUrl": "/toghra/gozide/ghazal/sh709"
+    },
+    {
+      "Id": 137265,
+      "Title": " Шумораи 710",
+      "FullUrl": "/toghra/gozide/ghazal/sh710"
+    },
+    {
+      "Id": 137266,
+      "Title": " Шумораи 711",
+      "FullUrl": "/toghra/gozide/ghazal/sh711"
+    },
+    {
+      "Id": 137267,
+      "Title": " Шумораи 712",
+      "FullUrl": "/toghra/gozide/ghazal/sh712"
+    },
+    {
+      "Id": 137268,
+      "Title": " Шумораи 713",
+      "FullUrl": "/toghra/gozide/ghazal/sh713"
+    },
+    {
+      "Id": 137269,
+      "Title": " Шумораи 714",
+      "FullUrl": "/toghra/gozide/ghazal/sh714"
+    },
+    {
+      "Id": 137270,
+      "Title": " Шумораи 715",
+      "FullUrl": "/toghra/gozide/ghazal/sh715"
+    },
+    {
+      "Id": 137271,
+      "Title": " Шумораи 716",
+      "FullUrl": "/toghra/gozide/ghazal/sh716"
+    },
+    {
+      "Id": 137272,
+      "Title": " Шумораи 717",
+      "FullUrl": "/toghra/gozide/ghazal/sh717"
+    },
+    {
+      "Id": 137273,
+      "Title": " Шумораи 718",
+      "FullUrl": "/toghra/gozide/ghazal/sh718"
+    },
+    {
+      "Id": 137274,
+      "Title": " Шумораи 719",
+      "FullUrl": "/toghra/gozide/ghazal/sh719"
+    },
+    {
+      "Id": 137275,
+      "Title": " Шумораи 720",
+      "FullUrl": "/toghra/gozide/ghazal/sh720"
+    },
+    {
+      "Id": 137276,
+      "Title": " Шумораи 721",
+      "FullUrl": "/toghra/gozide/ghazal/sh721"
+    },
+    {
+      "Id": 137277,
+      "Title": " Шумораи 722",
+      "FullUrl": "/toghra/gozide/ghazal/sh722"
+    },
+    {
+      "Id": 137278,
+      "Title": " Шумораи 723",
+      "FullUrl": "/toghra/gozide/ghazal/sh723"
+    },
+    {
+      "Id": 137279,
+      "Title": " Шумораи 724",
+      "FullUrl": "/toghra/gozide/ghazal/sh724"
+    },
+    {
+      "Id": 137280,
+      "Title": " Шумораи 725",
+      "FullUrl": "/toghra/gozide/ghazal/sh725"
+    },
+    {
+      "Id": 137281,
+      "Title": " Шумораи 726",
+      "FullUrl": "/toghra/gozide/ghazal/sh726"
+    },
+    {
+      "Id": 137282,
+      "Title": " Шумораи 727",
+      "FullUrl": "/toghra/gozide/ghazal/sh727"
+    },
+    {
+      "Id": 137283,
+      "Title": " Шумораи 728",
+      "FullUrl": "/toghra/gozide/ghazal/sh728"
+    },
+    {
+      "Id": 137284,
+      "Title": " Шумораи 729",
+      "FullUrl": "/toghra/gozide/ghazal/sh729"
+    },
+    {
+      "Id": 137285,
+      "Title": " Шумораи 730",
+      "FullUrl": "/toghra/gozide/ghazal/sh730"
+    },
+    {
+      "Id": 137286,
+      "Title": " Шумораи 731",
+      "FullUrl": "/toghra/gozide/ghazal/sh731"
+    },
+    {
+      "Id": 137287,
+      "Title": " Шумораи 732",
+      "FullUrl": "/toghra/gozide/ghazal/sh732"
+    },
+    {
+      "Id": 137288,
+      "Title": " Шумораи 733",
+      "FullUrl": "/toghra/gozide/ghazal/sh733"
+    },
+    {
+      "Id": 137289,
+      "Title": " Шумораи 734",
+      "FullUrl": "/toghra/gozide/ghazal/sh734"
+    },
+    {
+      "Id": 137290,
+      "Title": " Шумораи 735",
+      "FullUrl": "/toghra/gozide/ghazal/sh735"
+    },
+    {
+      "Id": 137291,
+      "Title": " Шумораи 736",
+      "FullUrl": "/toghra/gozide/ghazal/sh736"
+    },
+    {
+      "Id": 137292,
+      "Title": " Шумораи 737",
+      "FullUrl": "/toghra/gozide/ghazal/sh737"
+    },
+    {
+      "Id": 137293,
+      "Title": " Шумораи 738",
+      "FullUrl": "/toghra/gozide/ghazal/sh738"
+    },
+    {
+      "Id": 137294,
+      "Title": " Шумораи 739",
+      "FullUrl": "/toghra/gozide/ghazal/sh739"
+    },
+    {
+      "Id": 137295,
+      "Title": " Шумораи 740",
+      "FullUrl": "/toghra/gozide/ghazal/sh740"
+    },
+    {
+      "Id": 137296,
+      "Title": " Шумораи 741",
+      "FullUrl": "/toghra/gozide/ghazal/sh741"
+    },
+    {
+      "Id": 137297,
+      "Title": " Шумораи 742",
+      "FullUrl": "/toghra/gozide/ghazal/sh742"
+    },
+    {
+      "Id": 137298,
+      "Title": " Шумораи 743",
+      "FullUrl": "/toghra/gozide/ghazal/sh743"
+    },
+    {
+      "Id": 137299,
+      "Title": " Шумораи 744",
+      "FullUrl": "/toghra/gozide/ghazal/sh744"
+    },
+    {
+      "Id": 137300,
+      "Title": " Шумораи 745",
+      "FullUrl": "/toghra/gozide/ghazal/sh745"
+    },
+    {
+      "Id": 137301,
+      "Title": " Шумораи 746",
+      "FullUrl": "/toghra/gozide/ghazal/sh746"
+    },
+    {
+      "Id": 137302,
+      "Title": " Шумораи 747",
+      "FullUrl": "/toghra/gozide/ghazal/sh747"
+    },
+    {
+      "Id": 137303,
+      "Title": " Шумораи 748",
+      "FullUrl": "/toghra/gozide/ghazal/sh748"
+    },
+    {
+      "Id": 137304,
+      "Title": " Шумораи 749",
+      "FullUrl": "/toghra/gozide/ghazal/sh749"
+    },
+    {
+      "Id": 137305,
+      "Title": " Шумораи 750",
+      "FullUrl": "/toghra/gozide/ghazal/sh750"
+    },
+    {
+      "Id": 137306,
+      "Title": " Шумораи 751",
+      "FullUrl": "/toghra/gozide/ghazal/sh751"
+    },
+    {
+      "Id": 137307,
+      "Title": " Шумораи 752",
+      "FullUrl": "/toghra/gozide/ghazal/sh752"
+    },
+    {
+      "Id": 137308,
+      "Title": " Шумораи 753",
+      "FullUrl": "/toghra/gozide/ghazal/sh753"
+    },
+    {
+      "Id": 137309,
+      "Title": " Шумораи 754",
+      "FullUrl": "/toghra/gozide/ghazal/sh754"
+    },
+    {
+      "Id": 137310,
+      "Title": " Шумораи 755",
+      "FullUrl": "/toghra/gozide/ghazal/sh755"
+    },
+    {
+      "Id": 137311,
+      "Title": " Шумораи 756",
+      "FullUrl": "/toghra/gozide/ghazal/sh756"
+    },
+    {
+      "Id": 137312,
+      "Title": " Шумораи 757",
+      "FullUrl": "/toghra/gozide/ghazal/sh757"
+    },
+    {
+      "Id": 137313,
+      "Title": " Шумораи 758",
+      "FullUrl": "/toghra/gozide/ghazal/sh758"
+    },
+    {
+      "Id": 137314,
+      "Title": " Шумораи 759",
+      "FullUrl": "/toghra/gozide/ghazal/sh759"
+    },
+    {
+      "Id": 137315,
+      "Title": " Шумораи 760",
+      "FullUrl": "/toghra/gozide/ghazal/sh760"
+    },
+    {
+      "Id": 137316,
+      "Title": " Шумораи 761",
+      "FullUrl": "/toghra/gozide/ghazal/sh761"
+    },
+    {
+      "Id": 137317,
+      "Title": " Шумораи 762",
+      "FullUrl": "/toghra/gozide/ghazal/sh762"
+    },
+    {
+      "Id": 137318,
+      "Title": " Шумораи 763",
+      "FullUrl": "/toghra/gozide/ghazal/sh763"
+    },
+    {
+      "Id": 137319,
+      "Title": " Шумораи 764",
+      "FullUrl": "/toghra/gozide/ghazal/sh764"
+    },
+    {
+      "Id": 137320,
+      "Title": " Шумораи 765",
+      "FullUrl": "/toghra/gozide/ghazal/sh765"
+    },
+    {
+      "Id": 137321,
+      "Title": " Шумораи 766",
+      "FullUrl": "/toghra/gozide/ghazal/sh766"
+    },
+    {
+      "Id": 140636,
+      "Title": " Шумораи 767",
+      "FullUrl": "/toghra/gozide/ghazal/sh767"
+    },
+    {
+      "Id": 140637,
+      "Title": " Шумораи 768",
+      "FullUrl": "/toghra/gozide/ghazal/sh768"
+    }
+  ]
+}

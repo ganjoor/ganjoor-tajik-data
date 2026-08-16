@@ -1,0 +1,24 @@
+{
+  "Id": 344,
+  "PoetId": 33,
+  "TajikTitle": " Убайди зоконӣ",
+  "FullUrl": "/obeyd",
+  "ChildCats": [
+    {
+      "Id": 346,
+      "Title": " Девони ашъор",
+      "FullUrl": "/obeyd/divan-obeyd"
+    },
+    {
+      "Id": 353,
+      "Title": " Ушшоқи нома",
+      "FullUrl": "/obeyd/oshaghname-obeyd"
+    },
+    {
+      "Id": 2156,
+      "Title": " Ахлоқи алошроФ",
+      "FullUrl": "/obeyd/aa"
+    }
+  ],
+  "Poems": []
+}

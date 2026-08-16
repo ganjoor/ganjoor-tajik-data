@@ -1,0 +1,14 @@
+{
+  "Id": 2293,
+  "PoetId": 91,
+  "TajikTitle": " Султони валад",
+  "FullUrl": "/valad",
+  "ChildCats": [
+    {
+      "Id": 2294,
+      "Title": " влдномаҳ",
+      "FullUrl": "/valad/valadname"
+    }
+  ],
+  "Poems": []
+}

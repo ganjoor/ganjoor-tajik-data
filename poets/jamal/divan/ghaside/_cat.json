@@ -1,0 +1,690 @@
+{
+  "Id": 2437,
+  "PoetId": 107,
+  "ParentId": 2436,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/jamal/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 94520,
+      "Title": " Шумораи 1 - тавсифи рабиъу мадҳи вазири оди ҷалоли аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh1"
+    },
+    {
+      "Id": 94521,
+      "Title": " Шумораи 2 - лғзи босами об",
+      "FullUrl": "/jamal/divan/ghaside/sh2"
+    },
+    {
+      "Id": 94522,
+      "Title": " Шумораи 3 - дар мадҳи абўолғноӣми саъди алмалик",
+      "FullUrl": "/jamal/divan/ghaside/sh3"
+    },
+    {
+      "Id": 94523,
+      "Title": " Шумораи 4 - шикоят аз рӯзгор",
+      "FullUrl": "/jamal/divan/ghaside/sh4"
+    },
+    {
+      "Id": 94524,
+      "Title": " Шумораи 5 - дар мадҳи Ардашери бен ҳасани аспаҳбуди Мозандарон",
+      "FullUrl": "/jamal/divan/ghaside/sh5"
+    },
+    {
+      "Id": 94525,
+      "Title": " Шумораи 6 - дар таҳнияти бозгашти рукни аддӣни соид аз ҳаҷ",
+      "FullUrl": "/jamal/divan/ghaside/sh6"
+    },
+    {
+      "Id": 94526,
+      "Title": " Шумораи 7 - дар мадҳи шамси аддӣни абўолФтҳи Натанзӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh7"
+    },
+    {
+      "Id": 94527,
+      "Title": " Шумораи 8 - дар мдиҳи Музаффариддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh8"
+    },
+    {
+      "Id": 94528,
+      "Title": " Шумораи 9 - шикояти азрнҷи сафар",
+      "FullUrl": "/jamal/divan/ghaside/sh9"
+    },
+    {
+      "Id": 94529,
+      "Title": " Шумораи 10 - бо радифи оташу об",
+      "FullUrl": "/jamal/divan/ghaside/sh10"
+    },
+    {
+      "Id": 94530,
+      "Title": " Шумораи 11 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh11"
+    },
+    {
+      "Id": 94531,
+      "Title": " Шумораи 12 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh12"
+    },
+    {
+      "Id": 94532,
+      "Title": " Шумораи 13 - дар ҷулуси тғрлшоаҳи салҷӯқӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh13"
+    },
+    {
+      "Id": 94533,
+      "Title": " Шумораи 14 - шикоят аз рӯзгор",
+      "FullUrl": "/jamal/divan/ghaside/sh14"
+    },
+    {
+      "Id": 94534,
+      "Title": " Шумораи 15 - мадҳи малики аъзами аспаҳбуди Мозандарон",
+      "FullUrl": "/jamal/divan/ghaside/sh15"
+    },
+    {
+      "Id": 94535,
+      "Title": " Шумораи 16 - дар мадҳи садриддини хнҷндӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh16"
+    },
+    {
+      "Id": 94536,
+      "Title": " Шумораи 17 - дар мдиҳи хоҷаи рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh17"
+    },
+    {
+      "Id": 94537,
+      "Title": " Шумораи 18 - дар тавсифи баҳру мадҳи рукни аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh18"
+    },
+    {
+      "Id": 94538,
+      "Title": " Шумораи 19 - дар мадҳи садри Мансури хоҷаи қавоми аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh19"
+    },
+    {
+      "Id": 94539,
+      "Title": " Шумораи 20 - дар мадҳи ъзолосломи муайяни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh20"
+    },
+    {
+      "Id": 94540,
+      "Title": " Шумораи 21 - накӯҳиши зрўсим",
+      "FullUrl": "/jamal/divan/ghaside/sh21"
+    },
+    {
+      "Id": 94541,
+      "Title": " Шумораи 22 - дар мадҳи садри аҷали шаҳоби аддӣни холис",
+      "FullUrl": "/jamal/divan/ghaside/sh22"
+    },
+    {
+      "Id": 94542,
+      "Title": " Шумораи 23 - мрсити Фўоми аддӣну тазҳиби садриддин",
+      "FullUrl": "/jamal/divan/ghaside/sh23"
+    },
+    {
+      "Id": 94543,
+      "Title": " Шумораи 24 - шикоят аз рӯзгор",
+      "FullUrl": "/jamal/divan/ghaside/sh24"
+    },
+    {
+      "Id": 94544,
+      "Title": " Шумораи 25 - дар таҳнияти фирӯзӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh25"
+    },
+    {
+      "Id": 94545,
+      "Title": " Шумораи 26 - пайғоми бхоқонии ширвонӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh26"
+    },
+    {
+      "Id": 94546,
+      "Title": " Шумораи 27 - дар мадҳи низоми алмалики вазир",
+      "FullUrl": "/jamal/divan/ghaside/sh27"
+    },
+    {
+      "Id": 94547,
+      "Title": " Шумораи 28 - имдҳи алсдри алсъиди амини аддӣни солеҳи алмстўФӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh28"
+    },
+    {
+      "Id": 94548,
+      "Title": " Шумораи 29 - дар мадҳи малики аъзами ҳисоми аддӣни аспаҳбуди Мозандарон",
+      "FullUrl": "/jamal/divan/ghaside/sh29"
+    },
+    {
+      "Id": 94549,
+      "Title": " Шумораи 30 - дар мадҳи амири иззуддин",
+      "FullUrl": "/jamal/divan/ghaside/sh30"
+    },
+    {
+      "Id": 94550,
+      "Title": " Шумораи 31 - дар мадҳи Фхролмўки бародари подшоҳ",
+      "FullUrl": "/jamal/divan/ghaside/sh31"
+    },
+    {
+      "Id": 94551,
+      "Title": " Шумораи 32 - дар мадҳи амири ямини аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh32"
+    },
+    {
+      "Id": 94552,
+      "Title": " Шумораи 33 - дар мадҳи ақсои алқзоаҳи рукни аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh33"
+    },
+    {
+      "Id": 94553,
+      "Title": " Шумораи 34 - дар мадҳи Арсалони бен туғрул",
+      "FullUrl": "/jamal/divan/ghaside/sh34"
+    },
+    {
+      "Id": 94554,
+      "Title": " Шумораи 35 - дар мадҳи подшоҳи Арсалони бен туғрул",
+      "FullUrl": "/jamal/divan/ghaside/sh35"
+    },
+    {
+      "Id": 94555,
+      "Title": " Шумораи 36 - дар мадҳи рукни аддӣни соиду тавсифи қалам",
+      "FullUrl": "/jamal/divan/ghaside/sh36"
+    },
+    {
+      "Id": 94556,
+      "Title": " Шумораи 37 - дар мадҳи хоҷаи садриддин",
+      "FullUrl": "/jamal/divan/ghaside/sh37"
+    },
+    {
+      "Id": 94557,
+      "Title": " Шумораи 38 - дар мадҳи садри аҷали шарафи аддӣни алӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh38"
+    },
+    {
+      "Id": 94558,
+      "Title": " Шумораи 39 - гуё мадҳи мҷиролдин билқонӣ бошад баъд аз зм",
+      "FullUrl": "/jamal/divan/ghaside/sh39"
+    },
+    {
+      "Id": 94559,
+      "Title": " Шумораи 40 - дар мадҳи қавоми аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh40"
+    },
+    {
+      "Id": 94560,
+      "Title": " Шумораи 41 - дар мдиҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh41"
+    },
+    {
+      "Id": 94561,
+      "Title": " Шумораи 42 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh42"
+    },
+    {
+      "Id": 94562,
+      "Title": " Шумораи 43 - дар мадҳи бдролини умр",
+      "FullUrl": "/jamal/divan/ghaside/sh43"
+    },
+    {
+      "Id": 94563,
+      "Title": " Шумораи 44 - дрмдҳи эмоми аҷали ъзолосломи муайяни аддӣни ҳусайн",
+      "FullUrl": "/jamal/divan/ghaside/sh44"
+    },
+    {
+      "Id": 94564,
+      "Title": " Шумораи 45 - дар мадҳи муайяни аддӣни ҳусайни ҳангоми адои ҳаҷ",
+      "FullUrl": "/jamal/divan/ghaside/sh45"
+    },
+    {
+      "Id": 94565,
+      "Title": " Шумораи 46 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh46"
+    },
+    {
+      "Id": 94566,
+      "Title": " Шумораи 47 - кутуби илайҳи рашиди аддӣни алўтўот",
+      "FullUrl": "/jamal/divan/ghaside/sh47"
+    },
+    {
+      "Id": 94567,
+      "Title": " Шумораи 48 - асиролдини Абҳарӣ дар мадҳ ҷмолдин гуяд",
+      "FullUrl": "/jamal/divan/ghaside/sh48"
+    },
+    {
+      "Id": 94568,
+      "Title": " Шумораи 49 - бикӣ аз бузургон ки ӯрои басӯии худ хонда нигошта аст",
+      "FullUrl": "/jamal/divan/ghaside/sh49"
+    },
+    {
+      "Id": 94569,
+      "Title": " Шумораи 50 - дар мадҳи садри аҷали аўҳдолдин",
+      "FullUrl": "/jamal/divan/ghaside/sh50"
+    },
+    {
+      "Id": 94570,
+      "Title": " Шумораи 51 - дар шикоят аз рӯзгору мрсит",
+      "FullUrl": "/jamal/divan/ghaside/sh51"
+    },
+    {
+      "Id": 94571,
+      "Title": " Шумораи 52 - дар мадҳи туғрули шоҳи салҷӯқӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh52"
+    },
+    {
+      "Id": 94572,
+      "Title": " Шумораи 53 - дар накӯҳиши дунё",
+      "FullUrl": "/jamal/divan/ghaside/sh53"
+    },
+    {
+      "Id": 94573,
+      "Title": " Шумораи 54 - ман каломаи ғФрлаҳ",
+      "FullUrl": "/jamal/divan/ghaside/sh54"
+    },
+    {
+      "Id": 94574,
+      "Title": " Шумораи 55 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh55"
+    },
+    {
+      "Id": 94575,
+      "Title": " Шумораи 56 - дар мадҳи рукни аддӣни масъӯд",
+      "FullUrl": "/jamal/divan/ghaside/sh56"
+    },
+    {
+      "Id": 94576,
+      "Title": " Шумораи 57 - дар мадҳи ақзии алқазти садриддини соиди масъӯд",
+      "FullUrl": "/jamal/divan/ghaside/sh57"
+    },
+    {
+      "Id": 94577,
+      "Title": " Шумораи 58 - дар васфи баннои мадрисаи садри Мансури низоми аддӣну мадҳи амири нури аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh58"
+    },
+    {
+      "Id": 94578,
+      "Title": " Шумораи 59 - дар мадҳи эмоми фозили шамси аддӣни абўоФтҳи алнтнзӣ",
+      "FullUrl": "/jamal/divan/ghaside/sh59"
+    },
+    {
+      "Id": 94579,
+      "Title": " Шумораи 60 - хитоби бчнди дӯсти мусофири худ",
+      "FullUrl": "/jamal/divan/ghaside/sh60"
+    },
+    {
+      "Id": 94580,
+      "Title": " Шумораи 61 - хитоби бҷмоли аддӣн ки яке аз дӯстон ӯст",
+      "FullUrl": "/jamal/divan/ghaside/sh61"
+    },
+    {
+      "Id": 94581,
+      "Title": " Шумораи 62 - хитоби бшҳоби аддӣн ки яке дигар аз дӯстон ӯст",
+      "FullUrl": "/jamal/divan/ghaside/sh62"
+    },
+    {
+      "Id": 94582,
+      "Title": " Шумораи 63 - хитоби бФхри аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh63"
+    },
+    {
+      "Id": 94583,
+      "Title": " Шумораи 64 - хитоби бмнтҷби аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh64"
+    },
+    {
+      "Id": 94584,
+      "Title": " Шумораи 65 - хитоби бъФиФи аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh65"
+    },
+    {
+      "Id": 94585,
+      "Title": " Шумораи 66 - хитоби бзёءи аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh66"
+    },
+    {
+      "Id": 94586,
+      "Title": " Шумораи 67 - хитоби бнҷиби аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh67"
+    },
+    {
+      "Id": 94587,
+      "Title": " Шумораи 68 - ҳоҷии салом аз чокарон бояд бошад",
+      "FullUrl": "/jamal/divan/ghaside/sh68"
+    },
+    {
+      "Id": 94588,
+      "Title": " Шумораи 69 - лғзи ҳаммом",
+      "FullUrl": "/jamal/divan/ghaside/sh69"
+    },
+    {
+      "Id": 94589,
+      "Title": " Шумораи 70 - дар мадҳи шаҳоби аддӣни холису шикоят аз қаҳтии Исфаҳон",
+      "FullUrl": "/jamal/divan/ghaside/sh70"
+    },
+    {
+      "Id": 94590,
+      "Title": " Шумораи 71 - ман ғрри қсоӣдаҳи фии алҳкмаҳу алмўъзаҳу ллаҳи дарра",
+      "FullUrl": "/jamal/divan/ghaside/sh71"
+    },
+    {
+      "Id": 94591,
+      "Title": " Шумораи 72 - дар мадҳи хоҷаи бҳоءи аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh72"
+    },
+    {
+      "Id": 94592,
+      "Title": " Шумораи 73 - дар васфи банноу мадҳи хоҷаи рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh73"
+    },
+    {
+      "Id": 94593,
+      "Title": " Шумораи 74 - дрмдҳи рукни аддӣни масъӯд",
+      "FullUrl": "/jamal/divan/ghaside/sh74"
+    },
+    {
+      "Id": 94594,
+      "Title": " Шумораи 75 - дар мадҳи ақзии алқзоаҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh75"
+    },
+    {
+      "Id": 94595,
+      "Title": " Шумораи 76 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh76"
+    },
+    {
+      "Id": 94596,
+      "Title": " Шумораи 77 - дар мадҳи рукни аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh77"
+    },
+    {
+      "Id": 94597,
+      "Title": " Шумораи 78 - хитоби бмўФқи аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh78"
+    },
+    {
+      "Id": 94598,
+      "Title": " Шумораи 79 - дар мадҳи ақсои алқзоаҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh79"
+    },
+    {
+      "Id": 94599,
+      "Title": " Шумораи 80 - дар мавъизаи ҳасана",
+      "FullUrl": "/jamal/divan/ghaside/sh80"
+    },
+    {
+      "Id": 94600,
+      "Title": " Шумораи 81 - дар мадҳи шаҳоби аддӣни холис",
+      "FullUrl": "/jamal/divan/ghaside/sh81"
+    },
+    {
+      "Id": 94601,
+      "Title": " Шумораи 82 - дар тҳмиди борӣу наъти пайғамбар",
+      "FullUrl": "/jamal/divan/ghaside/sh82"
+    },
+    {
+      "Id": 94602,
+      "Title": " Шумораи 83 - дар мадҳи малики аъзами ардширбни ҳасани аспаҳбуди Мозандарон",
+      "FullUrl": "/jamal/divan/ghaside/sh83"
+    },
+    {
+      "Id": 94603,
+      "Title": " Шумораи 84 - дар мадҳи эмоми олами садриддин",
+      "FullUrl": "/jamal/divan/ghaside/sh84"
+    },
+    {
+      "Id": 94604,
+      "Title": " Шумораи 85 - дар мадҳи қозии низоми аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh85"
+    },
+    {
+      "Id": 94605,
+      "Title": " Шумораи 86 - дар мадҳи садри аҷали Абуалфутуҳ Муҳамади қавоми аддӣни ҳангоми мусофирати ҳаҷ",
+      "FullUrl": "/jamal/divan/ghaside/sh86"
+    },
+    {
+      "Id": 94606,
+      "Title": " Шумораи 87 - дар мадҳи атобаки Муҳамади бен маликшоҳ",
+      "FullUrl": "/jamal/divan/ghaside/sh87"
+    },
+    {
+      "Id": 94607,
+      "Title": " Шумораи 88 - дар мадҳи садри аҷали рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh88"
+    },
+    {
+      "Id": 94608,
+      "Title": " Шумораи 89 - дар мадҳи садри Саиди қавоми аддӣни Абуалфутуҳ",
+      "FullUrl": "/jamal/divan/ghaside/sh89"
+    },
+    {
+      "Id": 94609,
+      "Title": " Шумораи 90 - дрмдҳи садриддин",
+      "FullUrl": "/jamal/divan/ghaside/sh90"
+    },
+    {
+      "Id": 94610,
+      "Title": " Шумораи 91 - дар мдиҳи қавоми аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh91"
+    },
+    {
+      "Id": 94611,
+      "Title": " Шумораи 92 - дар ситоиши худу мадҳи рукни аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh92"
+    },
+    {
+      "Id": 94612,
+      "Title": " Шумораи 93 - дар мдиҳ",
+      "FullUrl": "/jamal/divan/ghaside/sh93"
+    },
+    {
+      "Id": 94613,
+      "Title": " Шумораи 94 - дар шикоят",
+      "FullUrl": "/jamal/divan/ghaside/sh94"
+    },
+    {
+      "Id": 94614,
+      "Title": " Шумораи 95 - дар мадҳи ақзии алқзоаҳи рукни аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh95"
+    },
+    {
+      "Id": 94615,
+      "Title": " Шумораи 96 - дрмдҳи эмоми зини аддӣни тоҷи алислом",
+      "FullUrl": "/jamal/divan/ghaside/sh96"
+    },
+    {
+      "Id": 94616,
+      "Title": " Шумораи 97 - қитъа",
+      "FullUrl": "/jamal/divan/ghaside/sh97"
+    },
+    {
+      "Id": 94617,
+      "Title": " Шумораи 98 - дар шикоят аз рӯзгор",
+      "FullUrl": "/jamal/divan/ghaside/sh98"
+    },
+    {
+      "Id": 94618,
+      "Title": " Шумораи 99 - дрмдҳи эмоми аҷали муайяни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh99"
+    },
+    {
+      "Id": 94619,
+      "Title": " Шумораи 100 - дар марсияи эмоми Саиди ҷамоли аддӣни Маҳмӯд",
+      "FullUrl": "/jamal/divan/ghaside/sh100"
+    },
+    {
+      "Id": 94620,
+      "Title": " Шумораи 101 - дртҳнити ҳаҷ",
+      "FullUrl": "/jamal/divan/ghaside/sh101"
+    },
+    {
+      "Id": 94621,
+      "Title": " Шумораи 102 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh102"
+    },
+    {
+      "Id": 94622,
+      "Title": " Шумораи 103 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh103"
+    },
+    {
+      "Id": 94623,
+      "Title": " Шумораи 104 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh104"
+    },
+    {
+      "Id": 94624,
+      "Title": " Шумораи 105 - дртўсиФи оташу мадҳи рукни аддӣни масъӯд",
+      "FullUrl": "/jamal/divan/ghaside/sh105"
+    },
+    {
+      "Id": 94625,
+      "Title": " Шумораи 106 - дрмдҳи насраи аддӣни ҷаҳони паҳлавон",
+      "FullUrl": "/jamal/divan/ghaside/sh106"
+    },
+    {
+      "Id": 94626,
+      "Title": " Шумораи 107 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh107"
+    },
+    {
+      "Id": 94627,
+      "Title": " Шумораи 108 - қиёмату ҳашару нашр",
+      "FullUrl": "/jamal/divan/ghaside/sh108"
+    },
+    {
+      "Id": 94628,
+      "Title": " Шумораи 109 - дар мадҳи эмоми Алъолами ақзии алқзоаҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh109"
+    },
+    {
+      "Id": 94629,
+      "Title": " Шумораи 110 - дар тақозои афв аз рукни аддӣни масъӯди соид",
+      "FullUrl": "/jamal/divan/ghaside/sh110"
+    },
+    {
+      "Id": 94630,
+      "Title": " Шумораи 111 - дар мадҳи амири шаҳоби аддӣни холиси раҳмаи аллоҳ",
+      "FullUrl": "/jamal/divan/ghaside/sh111"
+    },
+    {
+      "Id": 94631,
+      "Title": " Шумораи 112 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh112"
+    },
+    {
+      "Id": 94632,
+      "Title": " Шумораи 113 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh113"
+    },
+    {
+      "Id": 94633,
+      "Title": " Шумораи 114 - ин қитъаи мутавасситро яке аз бузургони аср аз табъи худ боситоди ҷамоли аддӣни навишта ва ӯро назд худ хонда",
+      "FullUrl": "/jamal/divan/ghaside/sh114"
+    },
+    {
+      "Id": 94634,
+      "Title": " Шумораи 115 - устоди ҷамоли аддӣн дар ҷавоби нигошта",
+      "FullUrl": "/jamal/divan/ghaside/sh115"
+    },
+    {
+      "Id": 94635,
+      "Title": " Шумораи 116 - чистони баноми шамшеру тахаллуси бмдҳи малики ъзи аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh116"
+    },
+    {
+      "Id": 94636,
+      "Title": " Шумораи 117 - дар баёни мақомот худ фармоед",
+      "FullUrl": "/jamal/divan/ghaside/sh117"
+    },
+    {
+      "Id": 94637,
+      "Title": " Шумораи 118 - дар мрсити қавоми аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh118"
+    },
+    {
+      "Id": 94638,
+      "Title": " Шумораи 119 - дар мрсити қавоми аддӣну таҳнияти рукни аддӣн барои брءи мараз",
+      "FullUrl": "/jamal/divan/ghaside/sh119"
+    },
+    {
+      "Id": 94639,
+      "Title": " Шумораи 120 - чистони баноми шамшеру мадҳи аспаҳбуди Мозандарон",
+      "FullUrl": "/jamal/divan/ghaside/sh120"
+    },
+    {
+      "Id": 94640,
+      "Title": " Шумораи 121 - дар мадҳи хоҷаи рукни аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh121"
+    },
+    {
+      "Id": 94641,
+      "Title": " Шумораи 122 - вллаҳ дар қоила",
+      "FullUrl": "/jamal/divan/ghaside/sh122"
+    },
+    {
+      "Id": 94642,
+      "Title": " Шумораи 123 - дар мадҳи ҳисоми аддавлаи волидайни аспаҳбуди малики Мозандарон",
+      "FullUrl": "/jamal/divan/ghaside/sh123"
+    },
+    {
+      "Id": 94643,
+      "Title": " Шумораи 124 - дар накӯҳиши рӯзгор",
+      "FullUrl": "/jamal/divan/ghaside/sh124"
+    },
+    {
+      "Id": 94644,
+      "Title": " Шумораи 125 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh125"
+    },
+    {
+      "Id": 94645,
+      "Title": " Шумораи 126 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh126"
+    },
+    {
+      "Id": 94646,
+      "Title": " Шумораи 127 - дар васфи қозии алқзоаҳи рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh127"
+    },
+    {
+      "Id": 94647,
+      "Title": " Шумораи 128 - дар мадҳи садри Саиди Абуалфутуҳ қавоми аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh128"
+    },
+    {
+      "Id": 94648,
+      "Title": " Шумораи 129 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh129"
+    },
+    {
+      "Id": 94649,
+      "Title": " Шумораи 130 - қасида",
+      "FullUrl": "/jamal/divan/ghaside/sh130"
+    },
+    {
+      "Id": 94650,
+      "Title": " Шумораи 131 - дар мадҳи қавоми аддӣни соид",
+      "FullUrl": "/jamal/divan/ghaside/sh131"
+    },
+    {
+      "Id": 94651,
+      "Title": " Шумораи 132 - дар васфи баҳору мадҳи низоми аддӣни бўолълои соиди бародари рукни аддӣн",
+      "FullUrl": "/jamal/divan/ghaside/sh132"
+    },
+    {
+      "Id": 94652,
+      "Title": " Шумораи 133 - дар мадҳи рукни аддӣни масъӯди нуруллои қабра",
+      "FullUrl": "/jamal/divan/ghaside/sh133"
+    },
+    {
+      "Id": 94653,
+      "Title": " Шумораи 134 - дар мадҳи рукни аддӣни масъӯд",
+      "FullUrl": "/jamal/divan/ghaside/sh134"
+    },
+    {
+      "Id": 94654,
+      "Title": " Шумораи 135 - дар васфи кох",
+      "FullUrl": "/jamal/divan/ghaside/sh135"
+    },
+    {
+      "Id": 94655,
+      "Title": " Шумораи 136 - дар мадҳи қавоми аддӣни Абуалфутуҳ",
+      "FullUrl": "/jamal/divan/ghaside/sh136"
+    }
+  ]
+}

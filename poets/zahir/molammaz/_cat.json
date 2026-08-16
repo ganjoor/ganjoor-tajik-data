@@ -1,0 +1,20 @@
+{
+  "Id": 2074,
+  "PoetId": 69,
+  "ParentId": 2070,
+  "TajikTitle": " муламмаъот",
+  "FullUrl": "/zahir/molammaz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 73579,
+      "Title": " Шумораи 1",
+      "FullUrl": "/zahir/molammaz/sh1"
+    },
+    {
+      "Id": 73580,
+      "Title": " Шумораи 2",
+      "FullUrl": "/zahir/molammaz/sh2"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "Id": 2874,
+  "PoetId": 110,
+  "ParentId": 2453,
+  "TajikTitle": " Рубоиёти илҳоқӣ",
+  "FullUrl": "/rooni/divan/elhaghi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125507,
+      "Title": " Шумораи 1",
+      "FullUrl": "/rooni/divan/elhaghi/sh1"
+    },
+    {
+      "Id": 125508,
+      "Title": " Шумораи 2",
+      "FullUrl": "/rooni/divan/elhaghi/sh2"
+    },
+    {
+      "Id": 125509,
+      "Title": " Шумораи 3",
+      "FullUrl": "/rooni/divan/elhaghi/sh3"
+    },
+    {
+      "Id": 125510,
+      "Title": " Шумораи 4",
+      "FullUrl": "/rooni/divan/elhaghi/sh4"
+    },
+    {
+      "Id": 125511,
+      "Title": " Шумораи 5",
+      "FullUrl": "/rooni/divan/elhaghi/sh5"
+    },
+    {
+      "Id": 125512,
+      "Title": " Шумораи 6",
+      "FullUrl": "/rooni/divan/elhaghi/sh6"
+    },
+    {
+      "Id": 125513,
+      "Title": " Шумораи 7",
+      "FullUrl": "/rooni/divan/elhaghi/sh7"
+    },
+    {
+      "Id": 125514,
+      "Title": " Шумораи 8",
+      "FullUrl": "/rooni/divan/elhaghi/sh8"
+    },
+    {
+      "Id": 125515,
+      "Title": " Шумораи 9",
+      "FullUrl": "/rooni/divan/elhaghi/sh9"
+    },
+    {
+      "Id": 125516,
+      "Title": " Шумораи 10",
+      "FullUrl": "/rooni/divan/elhaghi/sh10"
+    },
+    {
+      "Id": 125517,
+      "Title": " Шумораи 11",
+      "FullUrl": "/rooni/divan/elhaghi/sh11"
+    },
+    {
+      "Id": 125518,
+      "Title": " Шумораи 12",
+      "FullUrl": "/rooni/divan/elhaghi/sh12"
+    }
+  ]
+}

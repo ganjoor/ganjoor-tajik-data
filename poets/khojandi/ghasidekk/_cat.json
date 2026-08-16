@@ -1,0 +1,30 @@
+{
+  "Id": 2093,
+  "PoetId": 73,
+  "ParentId": 2091,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/khojandi/ghasidekk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76370,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khojandi/ghasidekk/sh1"
+    },
+    {
+      "Id": 76371,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khojandi/ghasidekk/sh2"
+    },
+    {
+      "Id": 76372,
+      "Title": " Шумораи 3",
+      "FullUrl": "/khojandi/ghasidekk/sh3"
+    },
+    {
+      "Id": 76373,
+      "Title": " Шумораи 4",
+      "FullUrl": "/khojandi/ghasidekk/sh4"
+    }
+  ]
+}

@@ -1,0 +1,1415 @@
+{
+  "Id": 2769,
+  "PoetId": 151,
+  "ParentId": 2768,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/fani/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 120026,
+      "Title": " Шумораи 1",
+      "FullUrl": "/fani/divan/ghazal/sh1"
+    },
+    {
+      "Id": 120027,
+      "Title": " Шумораи 2",
+      "FullUrl": "/fani/divan/ghazal/sh2"
+    },
+    {
+      "Id": 120028,
+      "Title": " Шумораи 3 - татаббуъи хоҷаи ҳофиз",
+      "FullUrl": "/fani/divan/ghazal/sh3"
+    },
+    {
+      "Id": 120029,
+      "Title": " Шумораи 4 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh4"
+    },
+    {
+      "Id": 120030,
+      "Title": " Шумораи 5",
+      "FullUrl": "/fani/divan/ghazal/sh5"
+    },
+    {
+      "Id": 120031,
+      "Title": " Шумораи 6",
+      "FullUrl": "/fani/divan/ghazal/sh6"
+    },
+    {
+      "Id": 120032,
+      "Title": " Шумораи 7",
+      "FullUrl": "/fani/divan/ghazal/sh7"
+    },
+    {
+      "Id": 120033,
+      "Title": " Шумораи 8",
+      "FullUrl": "/fani/divan/ghazal/sh8"
+    },
+    {
+      "Id": 120034,
+      "Title": " Шумораи 9",
+      "FullUrl": "/fani/divan/ghazal/sh9"
+    },
+    {
+      "Id": 120035,
+      "Title": " Шумораи 10 - татаббуъи хоҷаи ҳофиз",
+      "FullUrl": "/fani/divan/ghazal/sh10"
+    },
+    {
+      "Id": 120036,
+      "Title": " Шумораи 11 - татаббуъи амири хусрав дар таври хоҷаи ҳофиз",
+      "FullUrl": "/fani/divan/ghazal/sh11"
+    },
+    {
+      "Id": 120037,
+      "Title": " Шумораи 12 - татаббуъи махдумии ҷомӣ",
+      "FullUrl": "/fani/divan/ghazal/sh12"
+    },
+    {
+      "Id": 120038,
+      "Title": " Шумораи 13 - татаббуъи махдумии нуро",
+      "FullUrl": "/fani/divan/ghazal/sh13"
+    },
+    {
+      "Id": 120039,
+      "Title": " Шумораи 14 - татаббуъи ҳазрати махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh14"
+    },
+    {
+      "Id": 120040,
+      "Title": " Шумораи 15 - татаббуъи махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh15"
+    },
+    {
+      "Id": 120041,
+      "Title": " Шумораи 16 - татаббуъи махдумии ҷомӣ",
+      "FullUrl": "/fani/divan/ghazal/sh16"
+    },
+    {
+      "Id": 120042,
+      "Title": " Шумораи 17 - татаббуъи махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh17"
+    },
+    {
+      "Id": 120043,
+      "Title": " Шумораи 18 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh18"
+    },
+    {
+      "Id": 120044,
+      "Title": " Шумораи 19 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh19"
+    },
+    {
+      "Id": 120045,
+      "Title": " Шумораи 20 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh20"
+    },
+    {
+      "Id": 120046,
+      "Title": " Шумораи 21 - татаббуъи махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh21"
+    },
+    {
+      "Id": 120047,
+      "Title": " Шумораи 22 - татаббуъи хоҷа дар таври саъдӣ",
+      "FullUrl": "/fani/divan/ghazal/sh22"
+    },
+    {
+      "Id": 120048,
+      "Title": " Шумораи 23 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh23"
+    },
+    {
+      "Id": 120049,
+      "Title": " Шумораи 24 - татаббуъи ёри азиз",
+      "FullUrl": "/fani/divan/ghazal/sh24"
+    },
+    {
+      "Id": 120050,
+      "Title": " Шумораи 25 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh25"
+    },
+    {
+      "Id": 120051,
+      "Title": " Шумораи 26 - татаббуъи мавлонои шоҳӣ",
+      "FullUrl": "/fani/divan/ghazal/sh26"
+    },
+    {
+      "Id": 120052,
+      "Title": " Шумораи 27 - ҷавоб худ гуяд",
+      "FullUrl": "/fani/divan/ghazal/sh27"
+    },
+    {
+      "Id": 120053,
+      "Title": " Шумораи 28 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh28"
+    },
+    {
+      "Id": 120054,
+      "Title": " Шумораи 29 - татаббуъи мейри Суҳайлӣ",
+      "FullUrl": "/fani/divan/ghazal/sh29"
+    },
+    {
+      "Id": 120055,
+      "Title": " Шумораи 30 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh30"
+    },
+    {
+      "Id": 120056,
+      "Title": " Шумораи 31 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh31"
+    },
+    {
+      "Id": 120057,
+      "Title": " Шумораи 32 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh32"
+    },
+    {
+      "Id": 120058,
+      "Title": " Шумораи 33 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh33"
+    },
+    {
+      "Id": 120059,
+      "Title": " Шумораи 34 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh34"
+    },
+    {
+      "Id": 120060,
+      "Title": " Шумораи 35 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh35"
+    },
+    {
+      "Id": 120061,
+      "Title": " Шумораи 36 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh36"
+    },
+    {
+      "Id": 120062,
+      "Title": " Шумораи 37 - татаббуъи хоҷаи салмон",
+      "FullUrl": "/fani/divan/ghazal/sh37"
+    },
+    {
+      "Id": 120063,
+      "Title": " Шумораи 38 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh38"
+    },
+    {
+      "Id": 120064,
+      "Title": " Шумораи 39 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh39"
+    },
+    {
+      "Id": 120065,
+      "Title": " Шумораи 40",
+      "FullUrl": "/fani/divan/ghazal/sh40"
+    },
+    {
+      "Id": 120066,
+      "Title": " Шумораи 41 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh41"
+    },
+    {
+      "Id": 120067,
+      "Title": " Шумораи 42 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh42"
+    },
+    {
+      "Id": 120068,
+      "Title": " Шумораи 43 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh43"
+    },
+    {
+      "Id": 120069,
+      "Title": " Шумораи 44 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh44"
+    },
+    {
+      "Id": 120070,
+      "Title": " Шумораи 45 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh45"
+    },
+    {
+      "Id": 120071,
+      "Title": " Шумораи 46 - дар таври махдумии нуро",
+      "FullUrl": "/fani/divan/ghazal/sh46"
+    },
+    {
+      "Id": 120072,
+      "Title": " Шумораи 47 - дар таври махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh47"
+    },
+    {
+      "Id": 120073,
+      "Title": " Шумораи 48 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh48"
+    },
+    {
+      "Id": 120074,
+      "Title": " Шумораи 49 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh49"
+    },
+    {
+      "Id": 120075,
+      "Title": " Шумораи 50 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh50"
+    },
+    {
+      "Id": 120076,
+      "Title": " Шумораи 51 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh51"
+    },
+    {
+      "Id": 120077,
+      "Title": " Шумораи 52 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh52"
+    },
+    {
+      "Id": 120078,
+      "Title": " Шумораи 53 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh53"
+    },
+    {
+      "Id": 120079,
+      "Title": " Шумораи 54 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh54"
+    },
+    {
+      "Id": 120080,
+      "Title": " Шумораи 55 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh55"
+    },
+    {
+      "Id": 120081,
+      "Title": " Шумораи 56 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh56"
+    },
+    {
+      "Id": 120082,
+      "Title": " Шумораи 57 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh57"
+    },
+    {
+      "Id": 120083,
+      "Title": " Шумораи 58 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh58"
+    },
+    {
+      "Id": 120084,
+      "Title": " Шумораи 59 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh59"
+    },
+    {
+      "Id": 120085,
+      "Title": " Шумораи 60 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh60"
+    },
+    {
+      "Id": 120086,
+      "Title": " Шумораи 61 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh61"
+    },
+    {
+      "Id": 120087,
+      "Title": " Шумораи 62 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh62"
+    },
+    {
+      "Id": 120088,
+      "Title": " Шумораи 63 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh63"
+    },
+    {
+      "Id": 120089,
+      "Title": " Шумораи 64 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh64"
+    },
+    {
+      "Id": 120090,
+      "Title": " Шумораи 65 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh65"
+    },
+    {
+      "Id": 120091,
+      "Title": " Шумораи 66 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh66"
+    },
+    {
+      "Id": 120092,
+      "Title": " Шумораи 67 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh67"
+    },
+    {
+      "Id": 120093,
+      "Title": " Шумораи 68 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh68"
+    },
+    {
+      "Id": 120094,
+      "Title": " Шумораи 69 - татаббуъи мавлонои шоҳӣ",
+      "FullUrl": "/fani/divan/ghazal/sh69"
+    },
+    {
+      "Id": 120095,
+      "Title": " Шумораи 70 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh70"
+    },
+    {
+      "Id": 120096,
+      "Title": " Шумораи 71 - татаббуъи махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh71"
+    },
+    {
+      "Id": 120097,
+      "Title": " Шумораи 72 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh72"
+    },
+    {
+      "Id": 120098,
+      "Title": " Шумораи 73 - татаббуъи махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh73"
+    },
+    {
+      "Id": 120099,
+      "Title": " Шумораи 74 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh74"
+    },
+    {
+      "Id": 120100,
+      "Title": " Шумораи 75 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh75"
+    },
+    {
+      "Id": 120101,
+      "Title": " Шумораи 76 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh76"
+    },
+    {
+      "Id": 120102,
+      "Title": " Шумораи 77 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh77"
+    },
+    {
+      "Id": 120103,
+      "Title": " Шумораи 78 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh78"
+    },
+    {
+      "Id": 120104,
+      "Title": " Шумораи 79 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh79"
+    },
+    {
+      "Id": 120105,
+      "Title": " Шумораи 80 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh80"
+    },
+    {
+      "Id": 120106,
+      "Title": " Шумораи 81 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh81"
+    },
+    {
+      "Id": 120107,
+      "Title": " Шумораи 82 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh82"
+    },
+    {
+      "Id": 120108,
+      "Title": " Шумораи 83 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh83"
+    },
+    {
+      "Id": 120109,
+      "Title": " Шумораи 84 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh84"
+    },
+    {
+      "Id": 120110,
+      "Title": " Шумораи 85 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh85"
+    },
+    {
+      "Id": 120111,
+      "Title": " Шумораи 86 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh86"
+    },
+    {
+      "Id": 120112,
+      "Title": " Шумораи 87 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh87"
+    },
+    {
+      "Id": 120113,
+      "Title": " Шумораи 88 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh88"
+    },
+    {
+      "Id": 120114,
+      "Title": " Шумораи 89 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh89"
+    },
+    {
+      "Id": 120115,
+      "Title": " Шумораи 90 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh90"
+    },
+    {
+      "Id": 120116,
+      "Title": " Шумораи 91 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh91"
+    },
+    {
+      "Id": 120117,
+      "Title": " Шумораи 92 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh92"
+    },
+    {
+      "Id": 120118,
+      "Title": " Шумораи 93 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh93"
+    },
+    {
+      "Id": 120119,
+      "Title": " Шумораи 94 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh94"
+    },
+    {
+      "Id": 120120,
+      "Title": " Шумораи 95 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh95"
+    },
+    {
+      "Id": 120121,
+      "Title": " Шумораи 96 - наът",
+      "FullUrl": "/fani/divan/ghazal/sh96"
+    },
+    {
+      "Id": 120122,
+      "Title": " Шумораи 97 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh97"
+    },
+    {
+      "Id": 120123,
+      "Title": " Шумораи 98 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh98"
+    },
+    {
+      "Id": 120124,
+      "Title": " Шумораи 99 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh99"
+    },
+    {
+      "Id": 120125,
+      "Title": " Шумораи 100 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh100"
+    },
+    {
+      "Id": 120126,
+      "Title": " Шумораи 101 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh101"
+    },
+    {
+      "Id": 120127,
+      "Title": " Шумораи 102 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh102"
+    },
+    {
+      "Id": 120128,
+      "Title": " Шумораи 103 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh103"
+    },
+    {
+      "Id": 120129,
+      "Title": " Шумораи 104 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh104"
+    },
+    {
+      "Id": 120130,
+      "Title": " Шумораи 105 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh105"
+    },
+    {
+      "Id": 120131,
+      "Title": " Шумораи 106 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh106"
+    },
+    {
+      "Id": 120132,
+      "Title": " Шумораи 107 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh107"
+    },
+    {
+      "Id": 120133,
+      "Title": " Шумораи 108 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh108"
+    },
+    {
+      "Id": 120134,
+      "Title": " Шумораи 109 - татаббуъи баъзе ёрон",
+      "FullUrl": "/fani/divan/ghazal/sh109"
+    },
+    {
+      "Id": 120135,
+      "Title": " Шумораи 110 - аизои ?ла",
+      "FullUrl": "/fani/divan/ghazal/sh110"
+    },
+    {
+      "Id": 120136,
+      "Title": " Шумораи 111 - татаббуъи махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh111"
+    },
+    {
+      "Id": 120137,
+      "Title": " Шумораи 112 - татаббуъи махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh112"
+    },
+    {
+      "Id": 120138,
+      "Title": " Шумораи 113 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh113"
+    },
+    {
+      "Id": 120139,
+      "Title": " Шумораи 114 - татаббуъи махдум дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh114"
+    },
+    {
+      "Id": 120140,
+      "Title": " Шумораи 115 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh115"
+    },
+    {
+      "Id": 120141,
+      "Title": " Шумораи 116 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh116"
+    },
+    {
+      "Id": 120142,
+      "Title": " Шумораи 117 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh117"
+    },
+    {
+      "Id": 120143,
+      "Title": " Шумораи 118 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh118"
+    },
+    {
+      "Id": 120144,
+      "Title": " Шумораи 119 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh119"
+    },
+    {
+      "Id": 120145,
+      "Title": " Шумораи 120 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh120"
+    },
+    {
+      "Id": 120146,
+      "Title": " Шумораи 121",
+      "FullUrl": "/fani/divan/ghazal/sh121"
+    },
+    {
+      "Id": 120147,
+      "Title": " Шумораи 122 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh122"
+    },
+    {
+      "Id": 120148,
+      "Title": " Шумораи 123 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh123"
+    },
+    {
+      "Id": 120149,
+      "Title": " Шумораи 124 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh124"
+    },
+    {
+      "Id": 120150,
+      "Title": " Шумораи 125 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh125"
+    },
+    {
+      "Id": 120151,
+      "Title": " Шумораи 126 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh126"
+    },
+    {
+      "Id": 120152,
+      "Title": " Шумораи 127 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh127"
+    },
+    {
+      "Id": 120153,
+      "Title": " Шумораи 128 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh128"
+    },
+    {
+      "Id": 120154,
+      "Title": " Шумораи 129 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh129"
+    },
+    {
+      "Id": 120155,
+      "Title": " Шумораи 130 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh130"
+    },
+    {
+      "Id": 120156,
+      "Title": " Шумораи 131 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh131"
+    },
+    {
+      "Id": 120157,
+      "Title": " Шумораи 132 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh132"
+    },
+    {
+      "Id": 120158,
+      "Title": " Шумораи 133 - дар таври шайхи камол",
+      "FullUrl": "/fani/divan/ghazal/sh133"
+    },
+    {
+      "Id": 120159,
+      "Title": " Шумораи 134 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh134"
+    },
+    {
+      "Id": 120160,
+      "Title": " Шумораи 135 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh135"
+    },
+    {
+      "Id": 120161,
+      "Title": " Шумораи 136 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh136"
+    },
+    {
+      "Id": 120162,
+      "Title": " Шумораи 137 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh137"
+    },
+    {
+      "Id": 120163,
+      "Title": " Шумораи 138",
+      "FullUrl": "/fani/divan/ghazal/sh138"
+    },
+    {
+      "Id": 120164,
+      "Title": " Шумораи 139 - татаббуъи хоҷаи салмон",
+      "FullUrl": "/fani/divan/ghazal/sh139"
+    },
+    {
+      "Id": 120165,
+      "Title": " Шумораи 140 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh140"
+    },
+    {
+      "Id": 120166,
+      "Title": " Шумораи 141 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh141"
+    },
+    {
+      "Id": 120167,
+      "Title": " Шумораи 142 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh142"
+    },
+    {
+      "Id": 120168,
+      "Title": " Шумораи 143 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh143"
+    },
+    {
+      "Id": 120169,
+      "Title": " Шумораи 144 - татаббуъи мавлонои соҳиби балхӣ",
+      "FullUrl": "/fani/divan/ghazal/sh144"
+    },
+    {
+      "Id": 120170,
+      "Title": " Шумораи 145 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh145"
+    },
+    {
+      "Id": 120171,
+      "Title": " Шумораи 146 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh146"
+    },
+    {
+      "Id": 120172,
+      "Title": " Шумораи 147 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh147"
+    },
+    {
+      "Id": 120173,
+      "Title": " Шумораи 148 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh148"
+    },
+    {
+      "Id": 120174,
+      "Title": " Шумораи 149 - татаббуъи баъзе азизон",
+      "FullUrl": "/fani/divan/ghazal/sh149"
+    },
+    {
+      "Id": 120175,
+      "Title": " Шумораи 150 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh150"
+    },
+    {
+      "Id": 120176,
+      "Title": " Шумораи 151 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh151"
+    },
+    {
+      "Id": 120177,
+      "Title": " Шумораи 152 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh152"
+    },
+    {
+      "Id": 120178,
+      "Title": " Шумораи 153 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh153"
+    },
+    {
+      "Id": 120179,
+      "Title": " Шумораи 154 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh154"
+    },
+    {
+      "Id": 120180,
+      "Title": " Шумораи 155 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh155"
+    },
+    {
+      "Id": 120181,
+      "Title": " Шумораи 156 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh156"
+    },
+    {
+      "Id": 120182,
+      "Title": " Шумораи 157 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh157"
+    },
+    {
+      "Id": 120183,
+      "Title": " Шумораи 158 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh158"
+    },
+    {
+      "Id": 120184,
+      "Title": " Шумораи 159 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh159"
+    },
+    {
+      "Id": 120185,
+      "Title": " Шумораи 160 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh160"
+    },
+    {
+      "Id": 120186,
+      "Title": " Шумораи 161 - дар таври шайх",
+      "FullUrl": "/fani/divan/ghazal/sh161"
+    },
+    {
+      "Id": 120187,
+      "Title": " Шумораи 162 - татаббуъи ҳазрати шайх",
+      "FullUrl": "/fani/divan/ghazal/sh162"
+    },
+    {
+      "Id": 120188,
+      "Title": " Шумораи 163 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh163"
+    },
+    {
+      "Id": 120189,
+      "Title": " Шумораи 164 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh164"
+    },
+    {
+      "Id": 120190,
+      "Title": " Шумораи 165 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh165"
+    },
+    {
+      "Id": 120191,
+      "Title": " Шумораи 166 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh166"
+    },
+    {
+      "Id": 120192,
+      "Title": " Шумораи 167 - дар таври махдумӣ",
+      "FullUrl": "/fani/divan/ghazal/sh167"
+    },
+    {
+      "Id": 120193,
+      "Title": " Шумораи 168 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh168"
+    },
+    {
+      "Id": 120194,
+      "Title": " Шумораи 169 - татаббуъи мейр дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh169"
+    },
+    {
+      "Id": 120195,
+      "Title": " Шумораи 170 - татаббуъи мейр дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh170"
+    },
+    {
+      "Id": 120196,
+      "Title": " Шумораи 171 - дар таври шайх",
+      "FullUrl": "/fani/divan/ghazal/sh171"
+    },
+    {
+      "Id": 120197,
+      "Title": " Шумораи 172 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh172"
+    },
+    {
+      "Id": 120198,
+      "Title": " Шумораи 173 - дар таври мейр",
+      "FullUrl": "/fani/divan/ghazal/sh173"
+    },
+    {
+      "Id": 120199,
+      "Title": " Шумораи 174 - татаббуъи мейри хусрав",
+      "FullUrl": "/fani/divan/ghazal/sh174"
+    },
+    {
+      "Id": 120200,
+      "Title": " Шумораи 175 - татаббуъи мавлонои коҳӣ",
+      "FullUrl": "/fani/divan/ghazal/sh175"
+    },
+    {
+      "Id": 120201,
+      "Title": " Шумораи 176 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh176"
+    },
+    {
+      "Id": 120202,
+      "Title": " Шумораи 177 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh177"
+    },
+    {
+      "Id": 120203,
+      "Title": " Шумораи 178 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh178"
+    },
+    {
+      "Id": 120204,
+      "Title": " Шумораи 179 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh179"
+    },
+    {
+      "Id": 120205,
+      "Title": " Шумораи 180 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh180"
+    },
+    {
+      "Id": 120206,
+      "Title": " Шумораи 181 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh181"
+    },
+    {
+      "Id": 120207,
+      "Title": " Шумораи 182 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh182"
+    },
+    {
+      "Id": 120208,
+      "Title": " Шумораи 183 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh183"
+    },
+    {
+      "Id": 120209,
+      "Title": " Шумораи 184 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh184"
+    },
+    {
+      "Id": 120210,
+      "Title": " Шумораи 185 - татаббуъи мавлонои котибӣ",
+      "FullUrl": "/fani/divan/ghazal/sh185"
+    },
+    {
+      "Id": 120211,
+      "Title": " Шумораи 186 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh186"
+    },
+    {
+      "Id": 120212,
+      "Title": " Шумораи 187 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh187"
+    },
+    {
+      "Id": 120213,
+      "Title": " Шумораи 188 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh188"
+    },
+    {
+      "Id": 120214,
+      "Title": " Шумораи 189 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh189"
+    },
+    {
+      "Id": 120215,
+      "Title": " Шумораи 190 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh190"
+    },
+    {
+      "Id": 120216,
+      "Title": " Шумораи 191 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh191"
+    },
+    {
+      "Id": 120217,
+      "Title": " Шумораи 192 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh192"
+    },
+    {
+      "Id": 120218,
+      "Title": " Шумораи 193 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh193"
+    },
+    {
+      "Id": 120219,
+      "Title": " Шумораи 194 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh194"
+    },
+    {
+      "Id": 120220,
+      "Title": " Шумораи 195 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh195"
+    },
+    {
+      "Id": 120221,
+      "Title": " Шумораи 196 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh196"
+    },
+    {
+      "Id": 120222,
+      "Title": " Шумораи 197 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh197"
+    },
+    {
+      "Id": 120223,
+      "Title": " Шумораи 198 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh198"
+    },
+    {
+      "Id": 120224,
+      "Title": " Шумораи 199 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh199"
+    },
+    {
+      "Id": 120225,
+      "Title": " Шумораи 200 - татаббуъи миршоҳӣ",
+      "FullUrl": "/fani/divan/ghazal/sh200"
+    },
+    {
+      "Id": 120226,
+      "Title": " Шумораи 201 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh201"
+    },
+    {
+      "Id": 120227,
+      "Title": " Шумораи 202 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh202"
+    },
+    {
+      "Id": 120228,
+      "Title": " Шумораи 203 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh203"
+    },
+    {
+      "Id": 120229,
+      "Title": " Шумораи 204 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh204"
+    },
+    {
+      "Id": 120230,
+      "Title": " Шумораи 205 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh205"
+    },
+    {
+      "Id": 120231,
+      "Title": " Шумораи 206 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh206"
+    },
+    {
+      "Id": 120232,
+      "Title": " Шумораи 207 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh207"
+    },
+    {
+      "Id": 120233,
+      "Title": " Шумораи 208",
+      "FullUrl": "/fani/divan/ghazal/sh208"
+    },
+    {
+      "Id": 120234,
+      "Title": " Шумораи 209 - дар тариқи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh209"
+    },
+    {
+      "Id": 120235,
+      "Title": " Шумораи 210 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh210"
+    },
+    {
+      "Id": 120236,
+      "Title": " Шумораи 211 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh211"
+    },
+    {
+      "Id": 120237,
+      "Title": " Шумораи 212 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh212"
+    },
+    {
+      "Id": 120238,
+      "Title": " Шумораи 213 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh213"
+    },
+    {
+      "Id": 120239,
+      "Title": " Шумораи 214 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh214"
+    },
+    {
+      "Id": 120240,
+      "Title": " Шумораи 215",
+      "FullUrl": "/fani/divan/ghazal/sh215"
+    },
+    {
+      "Id": 120241,
+      "Title": " Шумораи 216 - дар таври махдум",
+      "FullUrl": "/fani/divan/ghazal/sh216"
+    },
+    {
+      "Id": 120242,
+      "Title": " Шумораи 217 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh217"
+    },
+    {
+      "Id": 120243,
+      "Title": " Шумораи 218 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh218"
+    },
+    {
+      "Id": 120244,
+      "Title": " Шумораи 219 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh219"
+    },
+    {
+      "Id": 120245,
+      "Title": " Шумораи 220 - татаббуъи баъзе азизон",
+      "FullUrl": "/fani/divan/ghazal/sh220"
+    },
+    {
+      "Id": 120246,
+      "Title": " Шумораи 221 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh221"
+    },
+    {
+      "Id": 120247,
+      "Title": " Шумораи 222 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh222"
+    },
+    {
+      "Id": 120248,
+      "Title": " Шумораи 223 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh223"
+    },
+    {
+      "Id": 120249,
+      "Title": " Шумораи 224 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh224"
+    },
+    {
+      "Id": 120250,
+      "Title": " Шумораи 225 - татаббуъи мейр дар ранги хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh225"
+    },
+    {
+      "Id": 120251,
+      "Title": " Шумораи 226 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh226"
+    },
+    {
+      "Id": 120252,
+      "Title": " Шумораи 227 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh227"
+    },
+    {
+      "Id": 120253,
+      "Title": " Шумораи 228 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh228"
+    },
+    {
+      "Id": 120254,
+      "Title": " Шумораи 229 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh229"
+    },
+    {
+      "Id": 120255,
+      "Title": " Шумораи 230 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh230"
+    },
+    {
+      "Id": 120256,
+      "Title": " Шумораи 231 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh231"
+    },
+    {
+      "Id": 120257,
+      "Title": " Шумораи 232 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh232"
+    },
+    {
+      "Id": 120258,
+      "Title": " Шумораи 233",
+      "FullUrl": "/fani/divan/ghazal/sh233"
+    },
+    {
+      "Id": 120259,
+      "Title": " Шумораи 234 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh234"
+    },
+    {
+      "Id": 120260,
+      "Title": " Шумораи 235 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh235"
+    },
+    {
+      "Id": 120261,
+      "Title": " Шумораи 236 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh236"
+    },
+    {
+      "Id": 120262,
+      "Title": " Шумораи 237 - татаббуъи шайхи камол",
+      "FullUrl": "/fani/divan/ghazal/sh237"
+    },
+    {
+      "Id": 120263,
+      "Title": " Шумораи 238 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh238"
+    },
+    {
+      "Id": 120264,
+      "Title": " Шумораи 239 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh239"
+    },
+    {
+      "Id": 120265,
+      "Title": " Шумораи 240 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh240"
+    },
+    {
+      "Id": 120266,
+      "Title": " Шумораи 241 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh241"
+    },
+    {
+      "Id": 120267,
+      "Title": " Шумораи 242 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh242"
+    },
+    {
+      "Id": 120268,
+      "Title": " Шумораи 243 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh243"
+    },
+    {
+      "Id": 120269,
+      "Title": " Шумораи 244 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh244"
+    },
+    {
+      "Id": 120270,
+      "Title": " Шумораи 245 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh245"
+    },
+    {
+      "Id": 120271,
+      "Title": " Шумораи 246 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh246"
+    },
+    {
+      "Id": 120272,
+      "Title": " Шумораи 247 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh247"
+    },
+    {
+      "Id": 120273,
+      "Title": " Шумораи 248 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh248"
+    },
+    {
+      "Id": 120274,
+      "Title": " Шумораи 249 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh249"
+    },
+    {
+      "Id": 120275,
+      "Title": " Шумораи 250 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh250"
+    },
+    {
+      "Id": 120276,
+      "Title": " Шумораи 251 - татаббуъи амири Суҳайлӣ",
+      "FullUrl": "/fani/divan/ghazal/sh251"
+    },
+    {
+      "Id": 120277,
+      "Title": " Шумораи 252 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh252"
+    },
+    {
+      "Id": 120278,
+      "Title": " Шумораи 253 - татаббуъи шайх",
+      "FullUrl": "/fani/divan/ghazal/sh253"
+    },
+    {
+      "Id": 120279,
+      "Title": " Шумораи 254 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh254"
+    },
+    {
+      "Id": 120280,
+      "Title": " Шумораи 255 - татаббуъи хоҷаи ҳасан",
+      "FullUrl": "/fani/divan/ghazal/sh255"
+    },
+    {
+      "Id": 120281,
+      "Title": " Шумораи 256 - дар таври махдум",
+      "FullUrl": "/fani/divan/ghazal/sh256"
+    },
+    {
+      "Id": 120282,
+      "Title": " Шумораи 257 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh257"
+    },
+    {
+      "Id": 120283,
+      "Title": " Шумораи 258 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh258"
+    },
+    {
+      "Id": 120284,
+      "Title": " Шумораи 259 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh259"
+    },
+    {
+      "Id": 120285,
+      "Title": " Шумораи 260 - татаббуъи махдум",
+      "FullUrl": "/fani/divan/ghazal/sh260"
+    },
+    {
+      "Id": 120286,
+      "Title": " Шумораи 261 - татаббуъи хоҷаи исмат",
+      "FullUrl": "/fani/divan/ghazal/sh261"
+    },
+    {
+      "Id": 120287,
+      "Title": " Шумораи 262 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh262"
+    },
+    {
+      "Id": 120288,
+      "Title": " Шумораи 263 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh263"
+    },
+    {
+      "Id": 120289,
+      "Title": " Шумораи 264 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh264"
+    },
+    {
+      "Id": 120290,
+      "Title": " Шумораи 265 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh265"
+    },
+    {
+      "Id": 120291,
+      "Title": " Шумораи 266 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh266"
+    },
+    {
+      "Id": 120292,
+      "Title": " Шумораи 267 - дар таври хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh267"
+    },
+    {
+      "Id": 120293,
+      "Title": " Шумораи 268 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh268"
+    },
+    {
+      "Id": 120294,
+      "Title": " Шумораи 269 - татаббуъи хоҷаи ҳасан",
+      "FullUrl": "/fani/divan/ghazal/sh269"
+    },
+    {
+      "Id": 120295,
+      "Title": " Шумораи 270 - татаббуъи мейри вафое",
+      "FullUrl": "/fani/divan/ghazal/sh270"
+    },
+    {
+      "Id": 120296,
+      "Title": " Шумораи 271 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh271"
+    },
+    {
+      "Id": 120297,
+      "Title": " Шумораи 272 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh272"
+    },
+    {
+      "Id": 120298,
+      "Title": " Шумораи 273 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh273"
+    },
+    {
+      "Id": 120299,
+      "Title": " Шумораи 274 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh274"
+    },
+    {
+      "Id": 120300,
+      "Title": " Шумораи 275 - ихтироъ",
+      "FullUrl": "/fani/divan/ghazal/sh275"
+    },
+    {
+      "Id": 120301,
+      "Title": " Шумораи 276 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh276"
+    },
+    {
+      "Id": 120302,
+      "Title": " Шумораи 277 - татаббуъи султони ҳусайнӣ",
+      "FullUrl": "/fani/divan/ghazal/sh277"
+    },
+    {
+      "Id": 120303,
+      "Title": " Шумораи 278 - татаббуъи шайхи камол",
+      "FullUrl": "/fani/divan/ghazal/sh278"
+    },
+    {
+      "Id": 120304,
+      "Title": " Шумораи 279 - мухтареъ",
+      "FullUrl": "/fani/divan/ghazal/sh279"
+    },
+    {
+      "Id": 120305,
+      "Title": " Шумораи 280 - татаббуъи хоҷа",
+      "FullUrl": "/fani/divan/ghazal/sh280"
+    },
+    {
+      "Id": 125542,
+      "Title": " Шумораи 281 - татаббуъи мейр",
+      "FullUrl": "/fani/divan/ghazal/sh281"
+    }
+  ]
+}

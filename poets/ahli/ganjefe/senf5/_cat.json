@@ -1,0 +1,70 @@
+{
+  "Id": 2566,
+  "PoetId": 122,
+  "ParentId": 2561,
+  "TajikTitle": " Синфи панҷум ки чангаст ва кам бар аст",
+  "FullUrl": "/ahli/ganjefe/senf5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105777,
+      "Title": " Синфи панҷум ки чангаст ва кам бар аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh1"
+    },
+    {
+      "Id": 105778,
+      "Title": " Барги дувуми вазир чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh2"
+    },
+    {
+      "Id": 105779,
+      "Title": " Барги сими даҳ чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh3"
+    },
+    {
+      "Id": 105780,
+      "Title": " Барги чаҳорум на чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh4"
+    },
+    {
+      "Id": 105781,
+      "Title": " Барги панҷуми ҳашт чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh5"
+    },
+    {
+      "Id": 105782,
+      "Title": " Барги шашуми ҳафт чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh6"
+    },
+    {
+      "Id": 105783,
+      "Title": " Барги ҳафтуми шаш чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh7"
+    },
+    {
+      "Id": 105784,
+      "Title": " Барги ҳаштуми панҷ чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh8"
+    },
+    {
+      "Id": 105785,
+      "Title": " Барги нуҳуми чаҳор чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh9"
+    },
+    {
+      "Id": 105786,
+      "Title": " Барги даҳуми се чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh10"
+    },
+    {
+      "Id": 105787,
+      "Title": " Барги ёздаҳуми ду чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh11"
+    },
+    {
+      "Id": 105788,
+      "Title": " Барги давоздаҳуми як чанг аст",
+      "FullUrl": "/ahli/ganjefe/senf5/sh12"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 2316,
+  "PoetId": 96,
+  "ParentId": 2313,
+  "TajikTitle": " Боби дувум - дар васати ҳолати шайх",
+  "FullUrl": "/mmon/asrar-ot-touhid/bab2",
+  "ChildCats": [
+    {
+      "Id": 2317,
+      "Title": " Фасли аввал - ҳикоёти каромоти шайх",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl1"
+    },
+    {
+      "Id": 2318,
+      "Title": " Фасли дувум - ҳикоётӣ ки бар забони шайхи рафта",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl2"
+    },
+    {
+      "Id": 2319,
+      "Title": " Фасли сеюм",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 193,
+  "PoetId": 10,
+  "ParentId": 189,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/sanaee/divans/tarjeeat-sanaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12727,
+      "Title": " Шумораи 1 - тарҷеъ дар мадҳи тоҷи аддӣни абўбкрбни Муҳамад",
+      "FullUrl": "/sanaee/divans/tarjeeat-sanaee/sh1"
+    },
+    {
+      "Id": 12728,
+      "Title": " Шумораи 2 - тарҷеъ дар мусӣбати зиёи аддӣни Муҳамади машҳур ба сайфи алмнозрин",
+      "FullUrl": "/sanaee/divans/tarjeeat-sanaee/sh2"
+    }
+  ]
+}

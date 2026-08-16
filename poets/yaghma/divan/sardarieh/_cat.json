@@ -1,0 +1,30 @@
+{
+  "Id": 2887,
+  "PoetId": 163,
+  "ParentId": 2879,
+  "TajikTitle": " срдориаҳ",
+  "FullUrl": "/yaghma/divan/sardarieh",
+  "ChildCats": [
+    {
+      "Id": 2888,
+      "Title": " ғазалиёт",
+      "FullUrl": "/yaghma/divan/sardarieh/ghazal"
+    },
+    {
+      "Id": 2889,
+      "Title": " Ғазалиёти нотамом",
+      "FullUrl": "/yaghma/divan/sardarieh/natamam"
+    },
+    {
+      "Id": 2890,
+      "Title": " рубоиёт",
+      "FullUrl": "/yaghma/divan/sardarieh/robaee"
+    },
+    {
+      "Id": 2891,
+      "Title": " Ғазалиёти илҳоқӣ",
+      "FullUrl": "/yaghma/divan/sardarieh/elhaghi"
+    }
+  ],
+  "Poems": []
+}

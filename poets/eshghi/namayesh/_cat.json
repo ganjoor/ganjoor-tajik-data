@@ -1,0 +1,20 @@
+{
+  "Id": 2791,
+  "PoetId": 153,
+  "ParentId": 2784,
+  "TajikTitle": " намойишнома",
+  "FullUrl": "/eshghi/namayesh",
+  "ChildCats": [
+    {
+      "Id": 2792,
+      "Title": " Намойишномаи аидоли пермарди дҳгонӣ ё се таблуии Марям",
+      "FullUrl": "/eshghi/namayesh/3maryam"
+    },
+    {
+      "Id": 2793,
+      "Title": " Кафани сиёҳ",
+      "FullUrl": "/eshghi/namayesh/ksiyah"
+    }
+  ],
+  "Poems": []
+}

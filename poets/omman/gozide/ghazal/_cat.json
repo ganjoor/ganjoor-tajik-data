@@ -1,0 +1,45 @@
+{
+  "Id": 3095,
+  "PoetId": 59,
+  "ParentId": 3093,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/omman/gozide/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 136528,
+      "Title": " Шумораи 1 : касе ки гуфт ба гул нисбатӣаст рӯй ту ро",
+      "FullUrl": "/omman/gozide/ghazal/sh1"
+    },
+    {
+      "Id": 136529,
+      "Title": " Шумораи 2 : эй ки ҷузи инкорати андари кор соҳбкор нест",
+      "FullUrl": "/omman/gozide/ghazal/sh2"
+    },
+    {
+      "Id": 136530,
+      "Title": " Шумораи 3 : онро ки ба сари шӯр ва ба дил кайфиятӣ нест",
+      "FullUrl": "/omman/gozide/ghazal/sh3"
+    },
+    {
+      "Id": 136531,
+      "Title": " Шумораи 4 : бурун намекунам аз сари ҳавои суҳбати дӯст",
+      "FullUrl": "/omman/gozide/ghazal/sh4"
+    },
+    {
+      "Id": 136532,
+      "Title": " Шумораи 5 : имшаб дар ин бисот ба мо ъушрат шаҳӣ аст",
+      "FullUrl": "/omman/gozide/ghazal/sh5"
+    },
+    {
+      "Id": 136533,
+      "Title": " Шумораи 6 :гар сайри каъбау дайри вар хонақоҳ кардам",
+      "FullUrl": "/omman/gozide/ghazal/sh6"
+    },
+    {
+      "Id": 136534,
+      "Title": " Шумораи 7 : чу дасти шонаи кушояди зи зулфи ёри гиреҳ",
+      "FullUrl": "/omman/gozide/ghazal/sh7"
+    }
+  ]
+}

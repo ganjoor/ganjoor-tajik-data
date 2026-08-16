@@ -1,0 +1,19 @@
+{
+  "Id": 2020,
+  "PoetId": 61,
+  "TajikTitle": " Фоиз",
+  "FullUrl": "/fayez",
+  "ChildCats": [
+    {
+      "Id": 2021,
+      "Title": " Дубайтӣ ҳо",
+      "FullUrl": "/fayez/dobeytiha"
+    },
+    {
+      "Id": 2295,
+      "Title": " Таронаҳои Фоиз бар асоси нусхае дигар",
+      "FullUrl": "/fayez/taraneha"
+    }
+  ],
+  "Poems": []
+}

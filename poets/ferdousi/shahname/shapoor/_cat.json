@@ -1,0 +1,25 @@
+{
+  "Id": 70,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии шопӯри писари Ардашери сӣ ва як сол буд",
+  "FullUrl": "/ferdousi/shahname/shapoor",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1722,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/shapoor/sh1"
+    },
+    {
+      "Id": 1723,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/shapoor/sh2"
+    },
+    {
+      "Id": 1724,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/shapoor/sh3"
+    }
+  ]
+}

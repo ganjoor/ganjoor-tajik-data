@@ -1,0 +1,55 @@
+{
+  "Id": 1814,
+  "PoetId": 3,
+  "ParentId": 1811,
+  "TajikTitle": " Аз азали навишта [ 34 - 26 ]",
+  "FullUrl": "/khayyam/tarane/tkh3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 50281,
+      "Title": " Рубои 26",
+      "FullUrl": "/khayyam/tarane/tkh3/sh1"
+    },
+    {
+      "Id": 50282,
+      "Title": " Рубои 27",
+      "FullUrl": "/khayyam/tarane/tkh3/sh2"
+    },
+    {
+      "Id": 50283,
+      "Title": " Рубои 28",
+      "FullUrl": "/khayyam/tarane/tkh3/sh3"
+    },
+    {
+      "Id": 50284,
+      "Title": " Рубои 29",
+      "FullUrl": "/khayyam/tarane/tkh3/sh4"
+    },
+    {
+      "Id": 50285,
+      "Title": " Рубои 30",
+      "FullUrl": "/khayyam/tarane/tkh3/sh5"
+    },
+    {
+      "Id": 50286,
+      "Title": " Рубои 31",
+      "FullUrl": "/khayyam/tarane/tkh3/sh6"
+    },
+    {
+      "Id": 50287,
+      "Title": " Рубои 32",
+      "FullUrl": "/khayyam/tarane/tkh3/sh7"
+    },
+    {
+      "Id": 50288,
+      "Title": " Рубои 33",
+      "FullUrl": "/khayyam/tarane/tkh3/sh8"
+    },
+    {
+      "Id": 50289,
+      "Title": " Рубои 34",
+      "FullUrl": "/khayyam/tarane/tkh3/sh9"
+    }
+  ]
+}

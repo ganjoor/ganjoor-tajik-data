@@ -1,0 +1,450 @@
+{
+  "Id": 2914,
+  "PoetId": 164,
+  "ParentId": 2913,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/kermani/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126588,
+      "Title": " Шумораи 1 - дар тавҳиди бории ъзи шаъна",
+      "FullUrl": "/kermani/divan/ghaside/sh1"
+    },
+    {
+      "Id": 126589,
+      "Title": " Шумораи 2 - ойӣнаи пок",
+      "FullUrl": "/kermani/divan/ghaside/sh2"
+    },
+    {
+      "Id": 126590,
+      "Title": " Шумораи 3 - ойӣнаи яздон",
+      "FullUrl": "/kermani/divan/ghaside/sh3"
+    },
+    {
+      "Id": 126591,
+      "Title": " Шумораи 4 - меҳри дурахшон",
+      "FullUrl": "/kermani/divan/ghaside/sh4"
+    },
+    {
+      "Id": 126592,
+      "Title": " Шумораи 5 - ҷҳонбони малики набувват",
+      "FullUrl": "/kermani/divan/ghaside/sh5"
+    },
+    {
+      "Id": 126593,
+      "Title": " Шумораи 6 - офтоби бурҷи футувват",
+      "FullUrl": "/kermani/divan/ghaside/sh6"
+    },
+    {
+      "Id": 126594,
+      "Title": " Шумораи 7 - гули гулзори алӣин",
+      "FullUrl": "/kermani/divan/ghaside/sh7"
+    },
+    {
+      "Id": 126595,
+      "Title": " Шумораи 8 - манзур ҳар манзар",
+      "FullUrl": "/kermani/divan/ghaside/sh8"
+    },
+    {
+      "Id": 126596,
+      "Title": " Шумораи 9 - ҷоми ҷаҳони байн",
+      "FullUrl": "/kermani/divan/ghaside/sh9"
+    },
+    {
+      "Id": 126597,
+      "Title": " Шумораи 10 - расвои ишқ",
+      "FullUrl": "/kermani/divan/ghaside/sh10"
+    },
+    {
+      "Id": 126598,
+      "Title": " Шумораи 11 - султони аўоднии қбоб",
+      "FullUrl": "/kermani/divan/ghaside/sh11"
+    },
+    {
+      "Id": 126599,
+      "Title": " Шумораи 12 - мунҷии даври замон",
+      "FullUrl": "/kermani/divan/ghaside/sh12"
+    },
+    {
+      "Id": 126600,
+      "Title": " Шумораи 13 - шуълаи дӯзах гул ояд",
+      "FullUrl": "/kermani/divan/ghaside/sh13"
+    },
+    {
+      "Id": 126601,
+      "Title": " Шумораи 14 - ҷинати кӯй ӯ",
+      "FullUrl": "/kermani/divan/ghaside/sh14"
+    },
+    {
+      "Id": 126602,
+      "Title": " Шумораи 15 - довари кишвари ҷон",
+      "FullUrl": "/kermani/divan/ghaside/sh15"
+    },
+    {
+      "Id": 126603,
+      "Title": " Шумораи 16 - фаршу арш",
+      "FullUrl": "/kermani/divan/ghaside/sh16"
+    },
+    {
+      "Id": 126604,
+      "Title": " Шумораи 17 - доманӣ аз ахтркон",
+      "FullUrl": "/kermani/divan/ghaside/sh17"
+    },
+    {
+      "Id": 126605,
+      "Title": " Шумораи 18 - равзаи хулд",
+      "FullUrl": "/kermani/divan/ghaside/sh18"
+    },
+    {
+      "Id": 126606,
+      "Title": " Шумораи 19 - мазҳари авсофи ҳақ",
+      "FullUrl": "/kermani/divan/ghaside/sh19"
+    },
+    {
+      "Id": 126607,
+      "Title": " Шумораи 20 - адолати ҷовид",
+      "FullUrl": "/kermani/divan/ghaside/sh20"
+    },
+    {
+      "Id": 126608,
+      "Title": " Шумораи 21 - деҳқону султон",
+      "FullUrl": "/kermani/divan/ghaside/sh21"
+    },
+    {
+      "Id": 126609,
+      "Title": " Шумораи 22 - афсари сулаймон",
+      "FullUrl": "/kermani/divan/ghaside/sh22"
+    },
+    {
+      "Id": 126610,
+      "Title": " Шумораи 23 - субҳи сармад",
+      "FullUrl": "/kermani/divan/ghaside/sh23"
+    },
+    {
+      "Id": 126611,
+      "Title": " Шумораи 24 - айши  мухиллад",
+      "FullUrl": "/kermani/divan/ghaside/sh24"
+    },
+    {
+      "Id": 126612,
+      "Title": " Шумораи 25 - навбаҳор омад",
+      "FullUrl": "/kermani/divan/ghaside/sh25"
+    },
+    {
+      "Id": 126613,
+      "Title": " Шумораи 26 - саҷдаи гоҳи ошиқон",
+      "FullUrl": "/kermani/divan/ghaside/sh26"
+    },
+    {
+      "Id": 126614,
+      "Title": " Шумораи 27 - Искандари гул",
+      "FullUrl": "/kermani/divan/ghaside/sh27"
+    },
+    {
+      "Id": 126615,
+      "Title": " Шумораи 28 - ойӣнаи офтоб",
+      "FullUrl": "/kermani/divan/ghaside/sh28"
+    },
+    {
+      "Id": 126616,
+      "Title": " Шумораи 29 - баҳору ёр",
+      "FullUrl": "/kermani/divan/ghaside/sh29"
+    },
+    {
+      "Id": 126617,
+      "Title": " Шумораи 30 - мирғзнФрФр",
+      "FullUrl": "/kermani/divan/ghaside/sh30"
+    },
+    {
+      "Id": 126618,
+      "Title": " Шумораи 31 - эмоми аволим",
+      "FullUrl": "/kermani/divan/ghaside/sh31"
+    },
+    {
+      "Id": 126619,
+      "Title": " Шумораи 32 - довари фаррухи рух",
+      "FullUrl": "/kermani/divan/ghaside/sh32"
+    },
+    {
+      "Id": 126620,
+      "Title": " Шумораи 33 - як ҷаҳони хуршед",
+      "FullUrl": "/kermani/divan/ghaside/sh33"
+    },
+    {
+      "Id": 126621,
+      "Title": " Шумораи 34 - кошифи ғайб",
+      "FullUrl": "/kermani/divan/ghaside/sh34"
+    },
+    {
+      "Id": 126622,
+      "Title": " Шумораи 35 - ойӣнаи субҳ",
+      "FullUrl": "/kermani/divan/ghaside/sh35"
+    },
+    {
+      "Id": 126623,
+      "Title": " Шумораи 36 - Нидои сурӯш",
+      "FullUrl": "/kermani/divan/ghaside/sh36"
+    },
+    {
+      "Id": 126624,
+      "Title": " Шумораи 37 - шоҳиди ғайб",
+      "FullUrl": "/kermani/divan/ghaside/sh37"
+    },
+    {
+      "Id": 126625,
+      "Title": " Шумораи 38 - ҳилоли ид",
+      "FullUrl": "/kermani/divan/ghaside/sh38"
+    },
+    {
+      "Id": 126626,
+      "Title": " Шумораи 39 - ҷилваи парвардгор",
+      "FullUrl": "/kermani/divan/ghaside/sh39"
+    },
+    {
+      "Id": 126627,
+      "Title": " Шумораи 40 - дорои ҷаҳондор",
+      "FullUrl": "/kermani/divan/ghaside/sh40"
+    },
+    {
+      "Id": 126628,
+      "Title": " Шумораи 41 - зиндаи ҷовид",
+      "FullUrl": "/kermani/divan/ghaside/sh41"
+    },
+    {
+      "Id": 126629,
+      "Title": " Шумораи 42 - арӯси гулзор",
+      "FullUrl": "/kermani/divan/ghaside/sh42"
+    },
+    {
+      "Id": 126630,
+      "Title": " Шумораи 43 - дар сӯги ҳамсари худ",
+      "FullUrl": "/kermani/divan/ghaside/sh43"
+    },
+    {
+      "Id": 126631,
+      "Title": " Шумораи 44 - субҳи содиқ",
+      "FullUrl": "/kermani/divan/ghaside/sh44"
+    },
+    {
+      "Id": 126632,
+      "Title": " Шумораи 45 - хаймаи симгун",
+      "FullUrl": "/kermani/divan/ghaside/sh45"
+    },
+    {
+      "Id": 126633,
+      "Title": " Шумораи 46 - меҳри мунир",
+      "FullUrl": "/kermani/divan/ghaside/sh46"
+    },
+    {
+      "Id": 126634,
+      "Title": " Шумораи 47 - кимиёии меҳр",
+      "FullUrl": "/kermani/divan/ghaside/sh47"
+    },
+    {
+      "Id": 126635,
+      "Title": " Шумораи 48 - муштоқи ризои ҳақ",
+      "FullUrl": "/kermani/divan/ghaside/sh48"
+    },
+    {
+      "Id": 126636,
+      "Title": " Шумораи 49 - каломи аллоҳи нотиқ",
+      "FullUrl": "/kermani/divan/ghaside/sh49"
+    },
+    {
+      "Id": 126637,
+      "Title": " Шумораи 50 - дар водии сулӯк",
+      "FullUrl": "/kermani/divan/ghaside/sh50"
+    },
+    {
+      "Id": 126638,
+      "Title": " Шумораи 51 - оби ҳаёт",
+      "FullUrl": "/kermani/divan/ghaside/sh51"
+    },
+    {
+      "Id": 126639,
+      "Title": " Шумораи 52 - хусрави гулбун",
+      "FullUrl": "/kermani/divan/ghaside/sh52"
+    },
+    {
+      "Id": 126640,
+      "Title": " Шумораи 53 - ганҷи ҳақиқат",
+      "FullUrl": "/kermani/divan/ghaside/sh53"
+    },
+    {
+      "Id": 126641,
+      "Title": " Шумораи 54 - мейри малики оро",
+      "FullUrl": "/kermani/divan/ghaside/sh54"
+    },
+    {
+      "Id": 126642,
+      "Title": " Шумораи 55 - ҷилваи дӯст",
+      "FullUrl": "/kermani/divan/ghaside/sh55"
+    },
+    {
+      "Id": 126643,
+      "Title": " Шумораи 56 - давлати бедор",
+      "FullUrl": "/kermani/divan/ghaside/sh56"
+    },
+    {
+      "Id": 126644,
+      "Title": " Шумораи 57 - дрсўги ҳамсари худ",
+      "FullUrl": "/kermani/divan/ghaside/sh57"
+    },
+    {
+      "Id": 126645,
+      "Title": " Шумораи 58 - дар кӯии ишқ",
+      "FullUrl": "/kermani/divan/ghaside/sh58"
+    },
+    {
+      "Id": 126646,
+      "Title": " Шумораи 59 - волии вилояти мутлақ",
+      "FullUrl": "/kermani/divan/ghaside/sh59"
+    },
+    {
+      "Id": 126647,
+      "Title": " Шумораи 60 - он сарви сими тан",
+      "FullUrl": "/kermani/divan/ghaside/sh60"
+    },
+    {
+      "Id": 126648,
+      "Title": " Шумораи 61 - шоҳи авранги имомат",
+      "FullUrl": "/kermani/divan/ghaside/sh61"
+    },
+    {
+      "Id": 126649,
+      "Title": " Шумораи 62 - ҷоми офтоб",
+      "FullUrl": "/kermani/divan/ghaside/sh62"
+    },
+    {
+      "Id": 126650,
+      "Title": " Шумораи 63 - равзаи ризвон",
+      "FullUrl": "/kermani/divan/ghaside/sh63"
+    },
+    {
+      "Id": 126651,
+      "Title": " Шумораи 64 - офтоби кишвари хубон",
+      "FullUrl": "/kermani/divan/ghaside/sh64"
+    },
+    {
+      "Id": 126652,
+      "Title": " Шумораи 65 - бо корвони нур",
+      "FullUrl": "/kermani/divan/ghaside/sh65"
+    },
+    {
+      "Id": 126653,
+      "Title": " Шумораи 66 - дили эмин",
+      "FullUrl": "/kermani/divan/ghaside/sh66"
+    },
+    {
+      "Id": 126654,
+      "Title": " Шумораи 67 - нуқтаи паргор",
+      "FullUrl": "/kermani/divan/ghaside/sh67"
+    },
+    {
+      "Id": 126655,
+      "Title": " Шумораи 68 - эй зулфи бутам",
+      "FullUrl": "/kermani/divan/ghaside/sh68"
+    },
+    {
+      "Id": 126656,
+      "Title": " Шумораи 69 - шабии шабаҳи сон",
+      "FullUrl": "/kermani/divan/ghaside/sh69"
+    },
+    {
+      "Id": 126657,
+      "Title": " Шумораи 70 - армағон",
+      "FullUrl": "/kermani/divan/ghaside/sh70"
+    },
+    {
+      "Id": 126658,
+      "Title": " Шумораи 71 - меҳри сипеҳри ҷалол",
+      "FullUrl": "/kermani/divan/ghaside/sh71"
+    },
+    {
+      "Id": 126659,
+      "Title": " Шумораи 72 - ахтари бурҷи ҷамол",
+      "FullUrl": "/kermani/divan/ghaside/sh72"
+    },
+    {
+      "Id": 126660,
+      "Title": " Шумораи 73 - хдиўи кишвари тавҳид",
+      "FullUrl": "/kermani/divan/ghaside/sh73"
+    },
+    {
+      "Id": 126661,
+      "Title": " Шумораи 74 - шоҳиди базми азал",
+      "FullUrl": "/kermani/divan/ghaside/sh74"
+    },
+    {
+      "Id": 126662,
+      "Title": " Шумораи 75 - пайки сабо",
+      "FullUrl": "/kermani/divan/ghaside/sh75"
+    },
+    {
+      "Id": 126663,
+      "Title": " Шумораи 76 - ояти ҳасан",
+      "FullUrl": "/kermani/divan/ghaside/sh76"
+    },
+    {
+      "Id": 126664,
+      "Title": " Шумораи 77 - навбаҳор",
+      "FullUrl": "/kermani/divan/ghaside/sh77"
+    },
+    {
+      "Id": 126665,
+      "Title": " Шумораи 78 - зилзилаи Кирмон",
+      "FullUrl": "/kermani/divan/ghaside/sh78"
+    },
+    {
+      "Id": 126666,
+      "Title": " Шумораи 79 - иди ошиқон",
+      "FullUrl": "/kermani/divan/ghaside/sh79"
+    },
+    {
+      "Id": 126667,
+      "Title": " Шумораи 80 - дидори офтоб",
+      "FullUrl": "/kermani/divan/ghaside/sh80"
+    },
+    {
+      "Id": 126668,
+      "Title": " Шумораи 81 - бо соликони кӯии дӯст",
+      "FullUrl": "/kermani/divan/ghaside/sh81"
+    },
+    {
+      "Id": 126669,
+      "Title": " Шумораи 82 - товуси ҷинат",
+      "FullUrl": "/kermani/divan/ghaside/sh82"
+    },
+    {
+      "Id": 126670,
+      "Title": " Шумораи 83 - нақши чилипо",
+      "FullUrl": "/kermani/divan/ghaside/sh83"
+    },
+    {
+      "Id": 126671,
+      "Title": " Шумораи 84 - ояти адл",
+      "FullUrl": "/kermani/divan/ghaside/sh84"
+    },
+    {
+      "Id": 126672,
+      "Title": " Шумораи 85 - баҳор бе хазон",
+      "FullUrl": "/kermani/divan/ghaside/sh85"
+    },
+    {
+      "Id": 126673,
+      "Title": " Шумораи 86 - хусрави хубон",
+      "FullUrl": "/kermani/divan/ghaside/sh86"
+    },
+    {
+      "Id": 126674,
+      "Title": " Шумораи 87 - хазони ошиқон",
+      "FullUrl": "/kermani/divan/ghaside/sh87"
+    },
+    {
+      "Id": 126675,
+      "Title": " Шумораи 88 - тарҳии нав",
+      "FullUrl": "/kermani/divan/ghaside/sh88"
+    }
+  ]
+}

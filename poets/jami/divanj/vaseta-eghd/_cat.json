@@ -1,0 +1,35 @@
+{
+  "Id": 2134,
+  "PoetId": 24,
+  "ParentId": 2124,
+  "TajikTitle": " Воситаи алъқд",
+  "FullUrl": "/jami/divanj/vaseta-eghd",
+  "ChildCats": [
+    {
+      "Id": 2135,
+      "Title": " ғазалиёт",
+      "FullUrl": "/jami/divanj/vaseta-eghd/ghazal-jv"
+    },
+    {
+      "Id": 2136,
+      "Title": " қасоид",
+      "FullUrl": "/jami/divanj/vaseta-eghd/ghaside-vj"
+    },
+    {
+      "Id": 2137,
+      "Title": " қатаъот",
+      "FullUrl": "/jami/divanj/vaseta-eghd/ghete-jv"
+    },
+    {
+      "Id": 2142,
+      "Title": " рубоиёт",
+      "FullUrl": "/jami/divanj/vaseta-eghd/robaee-jv"
+    },
+    {
+      "Id": 2144,
+      "Title": " Ашъори пароканда",
+      "FullUrl": "/jami/divanj/vaseta-eghd/parakande-jv"
+    }
+  ],
+  "Poems": []
+}

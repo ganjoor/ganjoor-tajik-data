@@ -1,0 +1,40 @@
+{
+  "Id": 1683,
+  "PoetId": 47,
+  "ParentId": 1681,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/razi/ghasidear",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 43072,
+      "Title": " Шумораи 1 - кӯии ишқ",
+      "FullUrl": "/razi/ghasidear/sh1"
+    },
+    {
+      "Id": 43073,
+      "Title": " Шумораи 2 - дар мадҳи мавлои муттақеони алии алайҳи ассалом",
+      "FullUrl": "/razi/ghasidear/sh2"
+    },
+    {
+      "Id": 43074,
+      "Title": " Шумораи 3 - чашми ту",
+      "FullUrl": "/razi/ghasidear/sh3"
+    },
+    {
+      "Id": 43075,
+      "Title": " Шумораи 4 - дар банди тақдир",
+      "FullUrl": "/razi/ghasidear/sh4"
+    },
+    {
+      "Id": 43076,
+      "Title": " Шумораи 5 - қасида",
+      "FullUrl": "/razi/ghasidear/sh5"
+    },
+    {
+      "Id": 43077,
+      "Title": " Шумораи 6 - қасида",
+      "FullUrl": "/razi/ghasidear/sh6"
+    }
+  ]
+}

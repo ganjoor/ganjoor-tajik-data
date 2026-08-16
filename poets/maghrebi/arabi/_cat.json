@@ -1,0 +1,45 @@
+{
+  "Id": 3195,
+  "PoetId": 78,
+  "ParentId": 2197,
+  "TajikTitle": " Ашъори арабӣ",
+  "FullUrl": "/maghrebi/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 142546,
+      "Title": " Шумораи 1 - мағрибӣ",
+      "FullUrl": "/maghrebi/arabi/sh1"
+    },
+    {
+      "Id": 142547,
+      "Title": " Шумораи 2 - аизо",
+      "FullUrl": "/maghrebi/arabi/sh2"
+    },
+    {
+      "Id": 142548,
+      "Title": " Шумораи 3 - аизо",
+      "FullUrl": "/maghrebi/arabi/sh3"
+    },
+    {
+      "Id": 142549,
+      "Title": " Шумораи 4 - аизо",
+      "FullUrl": "/maghrebi/arabi/sh4"
+    },
+    {
+      "Id": 142550,
+      "Title": " Шумораи 5 - фард",
+      "FullUrl": "/maghrebi/arabi/sh5"
+    },
+    {
+      "Id": 142551,
+      "Title": " Шумораи 6 - фард",
+      "FullUrl": "/maghrebi/arabi/sh6"
+    },
+    {
+      "Id": 142552,
+      "Title": " Шумораи 7 - ғазал",
+      "FullUrl": "/maghrebi/arabi/sh7"
+    }
+  ]
+}

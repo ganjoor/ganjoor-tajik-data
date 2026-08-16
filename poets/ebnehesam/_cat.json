@@ -1,0 +1,29 @@
+{
+  "Id": 1870,
+  "PoetId": 57,
+  "TajikTitle": " Ибни ҳисоми хусфӣ",
+  "FullUrl": "/ebnehesam",
+  "ChildCats": [
+    {
+      "Id": 1871,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ebnehesam/ghazalebn"
+    },
+    {
+      "Id": 1872,
+      "Title": " рубоиёт",
+      "FullUrl": "/ebnehesam/robaeebn"
+    },
+    {
+      "Id": 2047,
+      "Title": " таркибот",
+      "FullUrl": "/ebnehesam/tarebn"
+    },
+    {
+      "Id": 2122,
+      "Title": " тарҷеъот",
+      "FullUrl": "/ebnehesam/tarjeebnh"
+    }
+  ],
+  "Poems": []
+}

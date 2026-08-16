@@ -1,0 +1,55 @@
+{
+  "Id": 3059,
+  "PoetId": 54,
+  "ParentId": 3057,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/mahsati/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 133895,
+      "Title": " Шумораи 1",
+      "FullUrl": "/mahsati/divan/ghazal/sh1"
+    },
+    {
+      "Id": 133896,
+      "Title": " Шумораи 2",
+      "FullUrl": "/mahsati/divan/ghazal/sh2"
+    },
+    {
+      "Id": 133897,
+      "Title": " Шумораи 3",
+      "FullUrl": "/mahsati/divan/ghazal/sh3"
+    },
+    {
+      "Id": 133898,
+      "Title": " Шумораи 4",
+      "FullUrl": "/mahsati/divan/ghazal/sh4"
+    },
+    {
+      "Id": 133899,
+      "Title": " Шумораи 5",
+      "FullUrl": "/mahsati/divan/ghazal/sh5"
+    },
+    {
+      "Id": 133900,
+      "Title": " Шумораи 6",
+      "FullUrl": "/mahsati/divan/ghazal/sh6"
+    },
+    {
+      "Id": 133901,
+      "Title": " Шумораи 7",
+      "FullUrl": "/mahsati/divan/ghazal/sh7"
+    },
+    {
+      "Id": 133902,
+      "Title": " Шумораи 8",
+      "FullUrl": "/mahsati/divan/ghazal/sh8"
+    },
+    {
+      "Id": 133903,
+      "Title": " Шумораи 9",
+      "FullUrl": "/mahsati/divan/ghazal/sh9"
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "Id": 2277,
+  "PoetId": 88,
+  "ParentId": 2271,
+  "TajikTitle": " Қитъа ҳо",
+  "FullUrl": "/iraj/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86474,
+      "Title": " Шумораи 1 - модаи таърихи вафоти ҷъФрқлии мирзо ъам шоири 1307 ҳиқ",
+      "FullUrl": "/iraj/ghete/sh1"
+    },
+    {
+      "Id": 86475,
+      "Title": " Шумораи 2 - дар ҳаҷви нусрати аддавла",
+      "FullUrl": "/iraj/ghete/sh2"
+    },
+    {
+      "Id": 86476,
+      "Title": " Шумораи 3 - шароб",
+      "FullUrl": "/iraj/ghete/sh3"
+    },
+    {
+      "Id": 86477,
+      "Title": " Шумораи 4 - коргару корфармо",
+      "FullUrl": "/iraj/ghete/sh4"
+    },
+    {
+      "Id": 86478,
+      "Title": " Шумораи 5 - дарбора рафтани муставфии алмамолик ва омадани самсоми ассалтана",
+      "FullUrl": "/iraj/ghete/sh5"
+    },
+    {
+      "Id": 86479,
+      "Title": " Шумораи 6 - барои тасвирӣ ки ба марҳӯми абдулҳусайн баёт дода сурӯда аст",
+      "FullUrl": "/iraj/ghete/sh6"
+    },
+    {
+      "Id": 86480,
+      "Title": " Шумораи 7 - марсия",
+      "FullUrl": "/iraj/ghete/sh7"
+    },
+    {
+      "Id": 86481,
+      "Title": " Шумораи 8 - кӯдаки давраи тиллоӣ",
+      "FullUrl": "/iraj/ghete/sh8"
+    },
+    {
+      "Id": 86482,
+      "Title": " Шумораи 9 - марсия",
+      "FullUrl": "/iraj/ghete/sh9"
+    },
+    {
+      "Id": 86483,
+      "Title": " Шумораи 10 - модар",
+      "FullUrl": "/iraj/ghete/sh10"
+    },
+    {
+      "Id": 86484,
+      "Title": " Шумораи 11 - ҷоҳу ҷалоли алӣ ( ъ )",
+      "FullUrl": "/iraj/ghete/sh11"
+    },
+    {
+      "Id": 86485,
+      "Title": " Шумораи 12 - тақозои ваҷҳи қабз",
+      "FullUrl": "/iraj/ghete/sh12"
+    },
+    {
+      "Id": 86486,
+      "Title": " Шумораи 13 - ба сари клнли Муҳамади тақии хони пасён",
+      "FullUrl": "/iraj/ghete/sh13"
+    },
+    {
+      "Id": 86487,
+      "Title": " Шумораи 14 - Аҳмади лоинсрФ",
+      "FullUrl": "/iraj/ghete/sh14"
+    },
+    {
+      "Id": 86488,
+      "Title": " Шумораи 15 - иллат бе тобии навзод",
+      "FullUrl": "/iraj/ghete/sh15"
+    },
+    {
+      "Id": 86489,
+      "Title": " Шумораи 16 - дузд нагирифта",
+      "FullUrl": "/iraj/ghete/sh16"
+    },
+    {
+      "Id": 86490,
+      "Title": " Шумораи 17 - афкори ханда овар",
+      "FullUrl": "/iraj/ghete/sh17"
+    },
+    {
+      "Id": 86491,
+      "Title": " Шумораи 18 - кӯҳи нур",
+      "FullUrl": "/iraj/ghete/sh18"
+    },
+    {
+      "Id": 86492,
+      "Title": " Шумораи 19 - тақозо",
+      "FullUrl": "/iraj/ghete/sh19"
+    },
+    {
+      "Id": 86493,
+      "Title": " Шумораи 20 - мутояба бо марҳӯми абдулҳусайни огоҳӣ",
+      "FullUrl": "/iraj/ghete/sh20"
+    },
+    {
+      "Id": 86494,
+      "Title": " Шумораи 21 - таърихи фӯт",
+      "FullUrl": "/iraj/ghete/sh21"
+    },
+    {
+      "Id": 86495,
+      "Title": " Шумораи 22 - модаи таърихи меҳмонии шоҳ дар боғи амирнзом ( 1307 ҳиқ )",
+      "FullUrl": "/iraj/ghete/sh22"
+    },
+    {
+      "Id": 86496,
+      "Title": " Шумораи 23 - ҳақи устод",
+      "FullUrl": "/iraj/ghete/sh23"
+    },
+    {
+      "Id": 86497,
+      "Title": " Шумораи 24 - вафоти шоҳи маъзул",
+      "FullUrl": "/iraj/ghete/sh24"
+    },
+    {
+      "Id": 86498,
+      "Title": " Шумораи 25 - мокиёну шер",
+      "FullUrl": "/iraj/ghete/sh25"
+    },
+    {
+      "Id": 86499,
+      "Title": " Шумораи 26 - бақои ансб",
+      "FullUrl": "/iraj/ghete/sh26"
+    },
+    {
+      "Id": 86500,
+      "Title": " Шумораи 27 - дӯзах",
+      "FullUrl": "/iraj/ghete/sh27"
+    },
+    {
+      "Id": 86501,
+      "Title": " Шумораи 28",
+      "FullUrl": "/iraj/ghete/sh28"
+    },
+    {
+      "Id": 86502,
+      "Title": " Шумораи 29 - ҷавоб ба ҳомии ориф",
+      "FullUrl": "/iraj/ghete/sh29"
+    },
+    {
+      "Id": 86503,
+      "Title": " Шумораи 30 - ҷндаҳи бозӣ",
+      "FullUrl": "/iraj/ghete/sh30"
+    },
+    {
+      "Id": 86504,
+      "Title": " Шумораи 31 - дарбора халъи Аҳмади шоҳу ҷонишинии паҳлавӣ",
+      "FullUrl": "/iraj/ghete/sh31"
+    },
+    {
+      "Id": 86505,
+      "Title": " Шумораи 32 - вафоти Муҳамади алии шоҳ ( 1343 ҳиқ )",
+      "FullUrl": "/iraj/ghete/sh32"
+    },
+    {
+      "Id": 86506,
+      "Title": " Шумораи 33 - ҷазбаи Широзён",
+      "FullUrl": "/iraj/ghete/sh33"
+    },
+    {
+      "Id": 86507,
+      "Title": " Шумораи 34 - меҳри модар",
+      "FullUrl": "/iraj/ghete/sh34"
+    },
+    {
+      "Id": 86508,
+      "Title": " Шумораи 35",
+      "FullUrl": "/iraj/ghete/sh35"
+    },
+    {
+      "Id": 86509,
+      "Title": " Шумораи 36 - тасвири зан",
+      "FullUrl": "/iraj/ghete/sh36"
+    },
+    {
+      "Id": 86510,
+      "Title": " Шумораи 37 - ҷавоби ваҳид",
+      "FullUrl": "/iraj/ghete/sh37"
+    },
+    {
+      "Id": 86511,
+      "Title": " Шумораи 38 - биҳишту дӯзах",
+      "FullUrl": "/iraj/ghete/sh38"
+    },
+    {
+      "Id": 86512,
+      "Title": " Шумораи 39 - ашки шайх",
+      "FullUrl": "/iraj/ghete/sh39"
+    },
+    {
+      "Id": 86513,
+      "Title": " Шумораи 40 - ҳаҷви асб",
+      "FullUrl": "/iraj/ghete/sh40"
+    },
+    {
+      "Id": 86514,
+      "Title": " Шумораи 41 - паём ба Широзён",
+      "FullUrl": "/iraj/ghete/sh41"
+    },
+    {
+      "Id": 86515,
+      "Title": " Шумораи 42 - интиқод аз созандагони оромгоҳи Фирдавсӣ",
+      "FullUrl": "/iraj/ghete/sh42"
+    },
+    {
+      "Id": 86516,
+      "Title": " Шумораи 43 - кору бор",
+      "FullUrl": "/iraj/ghete/sh43"
+    },
+    {
+      "Id": 86517,
+      "Title": " Шумораи 44 - дар рсои клнли Муҳамади тақии хони пасён",
+      "FullUrl": "/iraj/ghete/sh44"
+    },
+    {
+      "Id": 86518,
+      "Title": " Шумораи 45 - Ром",
+      "FullUrl": "/iraj/ghete/sh45"
+    },
+    {
+      "Id": 86519,
+      "Title": " Шумораи 46 - вазирони дӣданӣ",
+      "FullUrl": "/iraj/ghete/sh46"
+    },
+    {
+      "Id": 86520,
+      "Title": " Шумораи 47 - таърихи вафоти азизи улё ( 1306 ҳиқ )",
+      "FullUrl": "/iraj/ghete/sh47"
+    },
+    {
+      "Id": 86521,
+      "Title": " Шумораи 48 - қитъа",
+      "FullUrl": "/iraj/ghete/sh48"
+    },
+    {
+      "Id": 86522,
+      "Title": " Шумораи 49 - иллат бе тобии навзод",
+      "FullUrl": "/iraj/ghete/sh49"
+    },
+    {
+      "Id": 86523,
+      "Title": " Шумораи 50 - ҷавоби табрики шӯрида",
+      "FullUrl": "/iraj/ghete/sh50"
+    },
+    {
+      "Id": 86524,
+      "Title": " Шумораи 51 - фақиҳ",
+      "FullUrl": "/iraj/ghete/sh51"
+    },
+    {
+      "Id": 86525,
+      "Title": " Шумораи 52 - ҳаҷви ҳоким",
+      "FullUrl": "/iraj/ghete/sh52"
+    },
+    {
+      "Id": 86526,
+      "Title": " Шумораи 53 - қитъа",
+      "FullUrl": "/iraj/ghete/sh53"
+    },
+    {
+      "Id": 86527,
+      "Title": " Шумораи 54 - меҳри модар",
+      "FullUrl": "/iraj/ghete/sh54"
+    },
+    {
+      "Id": 86528,
+      "Title": " Шумораи 55 - ҷиҳоди Акбар",
+      "FullUrl": "/iraj/ghete/sh55"
+    },
+    {
+      "Id": 86529,
+      "Title": " Шумораи 56 - вафо",
+      "FullUrl": "/iraj/ghete/sh56"
+    },
+    {
+      "Id": 86530,
+      "Title": " Шумораи 57 - бомдод",
+      "FullUrl": "/iraj/ghete/sh57"
+    },
+    {
+      "Id": 86531,
+      "Title": " Шумораи 58 - модар",
+      "FullUrl": "/iraj/ghete/sh58"
+    },
+    {
+      "Id": 86532,
+      "Title": " Шумораи 59 - мазоҳ бо яке аз дӯстон",
+      "FullUrl": "/iraj/ghete/sh59"
+    },
+    {
+      "Id": 86533,
+      "Title": " Шумораи 60 - дар пушти китобӣ ки барои сардори абдулазизи хони ҷенерали қнсўли афғони муқӣми Машҳади фиристода навишта аст",
+      "FullUrl": "/iraj/ghete/sh60"
+    },
+    {
+      "Id": 86534,
+      "Title": " Шумораи 61 - қитъа",
+      "FullUrl": "/iraj/ghete/sh61"
+    },
+    {
+      "Id": 86535,
+      "Title": " Шумораи 62 - дарвеш",
+      "FullUrl": "/iraj/ghete/sh62"
+    },
+    {
+      "Id": 86536,
+      "Title": " Шумораи 63 - интиқод аз қамаи занӣ",
+      "FullUrl": "/iraj/ghete/sh63"
+    },
+    {
+      "Id": 86537,
+      "Title": " Шумораи 64 - гурез аз нодон",
+      "FullUrl": "/iraj/ghete/sh64"
+    },
+    {
+      "Id": 86538,
+      "Title": " Шумораи 65 - қалби модар",
+      "FullUrl": "/iraj/ghete/sh65"
+    },
+    {
+      "Id": 86539,
+      "Title": " Шумораи 66 - созиши рӯсу Англис",
+      "FullUrl": "/iraj/ghete/sh66"
+    },
+    {
+      "Id": 86540,
+      "Title": " Шумораи 67 - таърихи баннои идораи лашкари шарқ ( 1341 ҳиқ )",
+      "FullUrl": "/iraj/ghete/sh67"
+    },
+    {
+      "Id": 86541,
+      "Title": " Шумораи 68 - бачаи жондорм",
+      "FullUrl": "/iraj/ghete/sh68"
+    },
+    {
+      "Id": 86542,
+      "Title": " Шумораи 69 - эй хоя",
+      "FullUrl": "/iraj/ghete/sh69"
+    },
+    {
+      "Id": 86543,
+      "Title": " Шумораи 70",
+      "FullUrl": "/iraj/ghete/sh70"
+    },
+    {
+      "Id": 86544,
+      "Title": " Шумораи 71 - паём ба низоми аддавла",
+      "FullUrl": "/iraj/ghete/sh71"
+    },
+    {
+      "Id": 86545,
+      "Title": " Шумораи 72 - ватани дӯстӣ",
+      "FullUrl": "/iraj/ghete/sh72"
+    },
+    {
+      "Id": 86546,
+      "Title": " Шумораи 73 - ҳикояти халъат",
+      "FullUrl": "/iraj/ghete/sh73"
+    },
+    {
+      "Id": 86547,
+      "Title": " Шумораи 74 - расво",
+      "FullUrl": "/iraj/ghete/sh74"
+    },
+    {
+      "Id": 86548,
+      "Title": " Шумораи 75 - мазоҳ бо мқбли девон",
+      "FullUrl": "/iraj/ghete/sh75"
+    },
+    {
+      "Id": 86549,
+      "Title": " Шумораи 76 - ёдоварӣ",
+      "FullUrl": "/iraj/ghete/sh76"
+    },
+    {
+      "Id": 86550,
+      "Title": " Шумораи 77 - ҳила",
+      "FullUrl": "/iraj/ghete/sh77"
+    },
+    {
+      "Id": 86551,
+      "Title": " Шумораи 78 - ду ҳадя",
+      "FullUrl": "/iraj/ghete/sh78"
+    },
+    {
+      "Id": 86552,
+      "Title": " Шумораи 79 - сафари Исфаҳон",
+      "FullUrl": "/iraj/ghete/sh79"
+    },
+    {
+      "Id": 86553,
+      "Title": " Шумораи 80 - оби ҳаёт",
+      "FullUrl": "/iraj/ghete/sh80"
+    },
+    {
+      "Id": 86554,
+      "Title": " Шумораи 81 - интиқод аз қамаи занон",
+      "FullUrl": "/iraj/ghete/sh81"
+    },
+    {
+      "Id": 86555,
+      "Title": " Шумораи 82 - шаҳри касиф",
+      "FullUrl": "/iraj/ghete/sh82"
+    },
+    {
+      "Id": 86556,
+      "Title": " Шумораи 83 - қурбони камоли ассалтана",
+      "FullUrl": "/iraj/ghete/sh83"
+    },
+    {
+      "Id": 86557,
+      "Title": " Шумораи 84 - баладия",
+      "FullUrl": "/iraj/ghete/sh84"
+    },
+    {
+      "Id": 86558,
+      "Title": " Шумораи 85 - мазоҳ бо вусуқи аддавла",
+      "FullUrl": "/iraj/ghete/sh85"
+    },
+    {
+      "Id": 86559,
+      "Title": " Шумораи 86 - модаи таърихи вафоти мирзои ориф ( 1307 ҳиқ )",
+      "FullUrl": "/iraj/ghete/sh86"
+    },
+    {
+      "Id": 86560,
+      "Title": " Шумораи 87 - хайри мақдаму гила",
+      "FullUrl": "/iraj/ghete/sh87"
+    },
+    {
+      "Id": 86561,
+      "Title": " Шумораи 88 - тақозои гила аз мъзи алмалик",
+      "FullUrl": "/iraj/ghete/sh88"
+    },
+    {
+      "Id": 86562,
+      "Title": " Шумораи 89 - ғамзаҳои хонум",
+      "FullUrl": "/iraj/ghete/sh89"
+    }
+  ]
+}

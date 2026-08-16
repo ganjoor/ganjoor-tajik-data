@@ -1,0 +1,40 @@
+{
+  "Id": 3191,
+  "PoetId": 78,
+  "ParentId": 2197,
+  "TajikTitle": " Ғазалиёт аз манбаии дигар",
+  "FullUrl": "/maghrebi/ghazal2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 142515,
+      "Title": " Шумораи 1",
+      "FullUrl": "/maghrebi/ghazal2/sh1"
+    },
+    {
+      "Id": 142516,
+      "Title": " Шумораи 2",
+      "FullUrl": "/maghrebi/ghazal2/sh2"
+    },
+    {
+      "Id": 142517,
+      "Title": " Шумораи 3",
+      "FullUrl": "/maghrebi/ghazal2/sh3"
+    },
+    {
+      "Id": 142518,
+      "Title": " Шумораи 4",
+      "FullUrl": "/maghrebi/ghazal2/sh4"
+    },
+    {
+      "Id": 142519,
+      "Title": " Шумораи 5",
+      "FullUrl": "/maghrebi/ghazal2/sh5"
+    },
+    {
+      "Id": 142520,
+      "Title": " Шумораи 6",
+      "FullUrl": "/maghrebi/ghazal2/sh6"
+    }
+  ]
+}

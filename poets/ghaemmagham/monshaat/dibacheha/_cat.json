@@ -1,0 +1,40 @@
+{
+  "Id": 2369,
+  "PoetId": 98,
+  "ParentId": 2367,
+  "TajikTitle": " Дебоча ҳо",
+  "FullUrl": "/ghaemmagham/monshaat/dibacheha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 90015,
+      "Title": " Дебочаи якум",
+      "FullUrl": "/ghaemmagham/monshaat/dibacheha/sh1"
+    },
+    {
+      "Id": 90016,
+      "Title": " Дебочаи дуюм",
+      "FullUrl": "/ghaemmagham/monshaat/dibacheha/sh2"
+    },
+    {
+      "Id": 90017,
+      "Title": " Дебочаи сим",
+      "FullUrl": "/ghaemmagham/monshaat/dibacheha/sh3"
+    },
+    {
+      "Id": 90018,
+      "Title": " Дебочаи чаҳорум",
+      "FullUrl": "/ghaemmagham/monshaat/dibacheha/sh4"
+    },
+    {
+      "Id": 90019,
+      "Title": " Дебочаи панҷум",
+      "FullUrl": "/ghaemmagham/monshaat/dibacheha/sh5"
+    },
+    {
+      "Id": 90020,
+      "Title": " Дебочаи шашум",
+      "FullUrl": "/ghaemmagham/monshaat/dibacheha/sh6"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "Id": 1325,
+  "PoetId": 41,
+  "TajikTitle": " Раҳеи муъайирӣ",
+  "FullUrl": "/rahi",
+  "ChildCats": [
+    {
+      "Id": 1326,
+      "Title": " Ғазалҳо - ҷилди аввал",
+      "FullUrl": "/rahi/ghazalha1"
+    },
+    {
+      "Id": 1327,
+      "Title": " Ғазалҳо - ҷилди дувум",
+      "FullUrl": "/rahi/ghazalha2"
+    },
+    {
+      "Id": 1328,
+      "Title": " Ғазалҳо - ҷилди сеюм",
+      "FullUrl": "/rahi/ghazalha3"
+    },
+    {
+      "Id": 1329,
+      "Title": " Ғазалҳо - ҷилди чаҳорум",
+      "FullUrl": "/rahi/ghazalha4"
+    },
+    {
+      "Id": 1330,
+      "Title": " Чанд тағаззул",
+      "FullUrl": "/rahi/xndghazal"
+    },
+    {
+      "Id": 1331,
+      "Title": " Чанд қитъа",
+      "FullUrl": "/rahi/xndghete"
+    },
+    {
+      "Id": 1332,
+      "Title": " рубоӣҳо",
+      "FullUrl": "/rahi/robaeeha"
+    },
+    {
+      "Id": 1333,
+      "Title": " Манзӯма ҳо",
+      "FullUrl": "/rahi/manzoomeha"
+    },
+    {
+      "Id": 1334,
+      "Title": " Абёти пароканда",
+      "FullUrl": "/rahi/abyat"
+    },
+    {
+      "Id": 3171,
+      "Title": " Таронаҳоу нағма ҳо",
+      "FullUrl": "/rahi/tarane"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,66 @@
+{
+  "Id": 1811,
+  "PoetId": 3,
+  "ParentId": 30,
+  "TajikTitle": " Таронаҳои хайём ( содиқи ҳидоят )",
+  "FullUrl": "/khayyam/tarane",
+  "ChildCats": [
+    {
+      "Id": 1812,
+      "Title": " Рози офариниш [ 15 - 1 ]",
+      "FullUrl": "/khayyam/tarane/tkh1"
+    },
+    {
+      "Id": 1813,
+      "Title": " Дарди зиндагӣ [ 25 - 16 ]",
+      "FullUrl": "/khayyam/tarane/tkh2"
+    },
+    {
+      "Id": 1814,
+      "Title": " Аз азали навишта [ 34 - 26 ]",
+      "FullUrl": "/khayyam/tarane/tkh3"
+    },
+    {
+      "Id": 1815,
+      "Title": " Гардиши даврон [ 56 - 35 ]",
+      "FullUrl": "/khayyam/tarane/tkh4"
+    },
+    {
+      "Id": 1816,
+      "Title": " Зарроти гарданда [ 73 - 57 ]",
+      "FullUrl": "/khayyam/tarane/tkh5"
+    },
+    {
+      "Id": 1817,
+      "Title": " Ҳарчӣ бодобод [ 100 - 74 ]",
+      "FullUrl": "/khayyam/tarane/tkh6"
+    },
+    {
+      "Id": 1818,
+      "Title": " Ҳеҷаст [ 107 - 101 ]",
+      "FullUrl": "/khayyam/tarane/tkh7"
+    },
+    {
+      "Id": 1819,
+      "Title": " Дамро дарёбем [ 143 - 108 ]",
+      "FullUrl": "/khayyam/tarane/tkh8"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 50252,
+      "Title": " муқаддама",
+      "FullUrl": "/khayyam/tarane/moghaddame"
+    },
+    {
+      "Id": 50254,
+      "Title": " Хайёми файласуф",
+      "FullUrl": "/khayyam/tarane/khphilo"
+    },
+    {
+      "Id": 50255,
+      "Title": " Хайёми шоир",
+      "FullUrl": "/khayyam/tarane/khshaer"
+    }
+  ]
+}

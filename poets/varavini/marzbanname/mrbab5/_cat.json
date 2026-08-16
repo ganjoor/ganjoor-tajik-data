@@ -1,0 +1,45 @@
+{
+  "Id": 2054,
+  "PoetId": 66,
+  "ParentId": 2049,
+  "TajikTitle": " Боби панҷум",
+  "FullUrl": "/varavini/marzbanname/mrbab5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 71271,
+      "Title": " Дар додмаҳу достон",
+      "FullUrl": "/varavini/marzbanname/mrbab5/sh1"
+    },
+    {
+      "Id": 71272,
+      "Title": " Достони дузди бокейк",
+      "FullUrl": "/varavini/marzbanname/mrbab5/sh2"
+    },
+    {
+      "Id": 71273,
+      "Title": " Достони неки мард бо ҳудҳуд",
+      "FullUrl": "/varavini/marzbanname/mrbab5/sh3"
+    },
+    {
+      "Id": 71274,
+      "Title": " Достони хусрав бо малики доно",
+      "FullUrl": "/varavini/marzbanname/mrbab5/sh4"
+    },
+    {
+      "Id": 71275,
+      "Title": " Достони бзўрҷмҳр бо хусрав",
+      "FullUrl": "/varavini/marzbanname/mrbab5/sh5"
+    },
+    {
+      "Id": 71276,
+      "Title": " Достони марди бозаргон бо зани хеш",
+      "FullUrl": "/varavini/marzbanname/mrbab5/sh6"
+    },
+    {
+      "Id": 71277,
+      "Title": " Достони рои ҳинд бо надим",
+      "FullUrl": "/varavini/marzbanname/mrbab5/sh7"
+    }
+  ]
+}

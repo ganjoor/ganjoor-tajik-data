@@ -1,0 +1,20 @@
+{
+  "Id": 170,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҳикояти боз",
+  "FullUrl": "/attar/manteghotteyr/baaz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11889,
+      "Title": " Ҳикояти боз",
+      "FullUrl": "/attar/manteghotteyr/baaz/sh1"
+    },
+    {
+      "Id": 11890,
+      "Title": " Ҳикояти подшоҳӣ ки себ бар сари ғулом худ мегузошт ва онро нишона ме гирифт",
+      "FullUrl": "/attar/manteghotteyr/baaz/sh2"
+    }
+  ]
+}

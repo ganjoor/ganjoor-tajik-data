@@ -1,0 +1,25 @@
+{
+  "Id": 2958,
+  "PoetId": 168,
+  "ParentId": 2956,
+  "TajikTitle": " Инобати нома",
+  "FullUrl": "/safayee/divan/enabatname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 129459,
+      "Title": " Шумораи 1",
+      "FullUrl": "/safayee/divan/enabatname/sh1"
+    },
+    {
+      "Id": 129460,
+      "Title": " Шумораи 2",
+      "FullUrl": "/safayee/divan/enabatname/sh2"
+    },
+    {
+      "Id": 129461,
+      "Title": " Шумораи 3",
+      "FullUrl": "/safayee/divan/enabatname/sh3"
+    }
+  ]
+}

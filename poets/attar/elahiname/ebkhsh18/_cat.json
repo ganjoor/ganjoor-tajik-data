@@ -1,0 +1,75 @@
+{
+  "Id": 767,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши ҳаждаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh18",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33468,
+      "Title": " Алмқолаҳи алсомни ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh1"
+    },
+    {
+      "Id": 33469,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh2"
+    },
+    {
+      "Id": 33470,
+      "Title": " ( 1 ) ҳикояти блқёу ъФон",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh3"
+    },
+    {
+      "Id": 33471,
+      "Title": " ( 2 ) ҳикояти сулаймони алайҳи ассалому шодравонаш",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh4"
+    },
+    {
+      "Id": 33472,
+      "Title": " ( 3 ) ҳикояти мأмўни Халифа бо ғулом",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh5"
+    },
+    {
+      "Id": 33473,
+      "Title": " ( 4 ) ҳикояти асмъӣ бо он марди соҳиби заифу зангии ҳодӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh6"
+    },
+    {
+      "Id": 33474,
+      "Title": " ( 5 ) ҳикояти ҷбрил бо Юсуфи ъалиҳумо ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh7"
+    },
+    {
+      "Id": 33475,
+      "Title": " ( 6 ) ҳикояти пери холўи сарахсӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh8"
+    },
+    {
+      "Id": 33476,
+      "Title": " ( 7 ) ҳикояти шайхи яҳёи маоз бо боязиди рҳмҳмои аллоҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh9"
+    },
+    {
+      "Id": 33477,
+      "Title": " ( 8 ) ҳикояти шайхи алии рӯдборӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh10"
+    },
+    {
+      "Id": 33478,
+      "Title": " ( 9 ) ҳикояти султони Маҳмӯд бо марди дўолки боз",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh11"
+    },
+    {
+      "Id": 33479,
+      "Title": " ( 10 ) ҳикояти шайхи Абӯсаид бо қимори боз",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh12"
+    },
+    {
+      "Id": 33480,
+      "Title": " ( 11 ) ҳикояти маҷнӯну Лайлӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh18/sh13"
+    }
+  ]
+}

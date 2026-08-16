@@ -1,0 +1,40 @@
+{
+  "Id": 2682,
+  "PoetId": 142,
+  "ParentId": 2679,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/ghatran/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115428,
+      "Title": " Шумораи 1 - таркиби банд",
+      "FullUrl": "/ghatran/divan/tarkib/sh1"
+    },
+    {
+      "Id": 115429,
+      "Title": " Шумораи 2 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/tarkib/sh2"
+    },
+    {
+      "Id": 115430,
+      "Title": " Шумораи 3 - дар мадҳи шоҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/tarkib/sh3"
+    },
+    {
+      "Id": 115431,
+      "Title": " Шумораи 4 - дар мадҳи шоҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/tarkib/sh4"
+    },
+    {
+      "Id": 115432,
+      "Title": " Шумораи 5 - дар мадҳи амири иброҳӣми бен ҳасан",
+      "FullUrl": "/ghatran/divan/tarkib/sh5"
+    },
+    {
+      "Id": 115433,
+      "Title": " Шумораи 6 - дар мадҳи ямини аддӣни Муҳамад",
+      "FullUrl": "/ghatran/divan/tarkib/sh6"
+    }
+  ]
+}

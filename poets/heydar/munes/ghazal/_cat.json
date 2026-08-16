@@ -1,0 +1,395 @@
+{
+  "Id": 2616,
+  "PoetId": 131,
+  "ParentId": 2614,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/heydar/munes/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 110133,
+      "Title": " Шумораи 1 - таркиби банд - фии мадҳи малики насраи аддӣни яҳёи султони Ширози хулди аллоҳи малака",
+      "FullUrl": "/heydar/munes/ghazal/sh1"
+    },
+    {
+      "Id": 110134,
+      "Title": " Шумораи 2 - фии мадҳаи хулди аллоҳи султона",
+      "FullUrl": "/heydar/munes/ghazal/sh2"
+    },
+    {
+      "Id": 110135,
+      "Title": " Шумораи 3 - фии албдиҳаҳу мадҳи хулди аллоҳи султона",
+      "FullUrl": "/heydar/munes/ghazal/sh3"
+    },
+    {
+      "Id": 110136,
+      "Title": " Шумораи 4 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh4"
+    },
+    {
+      "Id": 110137,
+      "Title": " Шумораи 5 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh5"
+    },
+    {
+      "Id": 110138,
+      "Title": " Шумораи 6 - марсияи султони Абӯсаид",
+      "FullUrl": "/heydar/munes/ghazal/sh6"
+    },
+    {
+      "Id": 110139,
+      "Title": " Шумораи 7 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh7"
+    },
+    {
+      "Id": 110140,
+      "Title": " Шумораи 8 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh8"
+    },
+    {
+      "Id": 110141,
+      "Title": " Шумораи 9 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh9"
+    },
+    {
+      "Id": 110142,
+      "Title": " Шумораи 10 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh10"
+    },
+    {
+      "Id": 110143,
+      "Title": " Шумораи 11 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh11"
+    },
+    {
+      "Id": 110144,
+      "Title": " Шумораи 12 -у ?лаи аизо - маснавӣ",
+      "FullUrl": "/heydar/munes/ghazal/sh12"
+    },
+    {
+      "Id": 110145,
+      "Title": " Шумораи 13 - фии мадҳи султони ҳусайни широзӣ",
+      "FullUrl": "/heydar/munes/ghazal/sh13"
+    },
+    {
+      "Id": 110146,
+      "Title": " Шумораи 14 - ғазал",
+      "FullUrl": "/heydar/munes/ghazal/sh14"
+    },
+    {
+      "Id": 110147,
+      "Title": " Шумораи 15 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh15"
+    },
+    {
+      "Id": 110148,
+      "Title": " Шумораи 16 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh16"
+    },
+    {
+      "Id": 110149,
+      "Title": " Шумораи 17 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh17"
+    },
+    {
+      "Id": 110150,
+      "Title": " Шумораи 18 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh18"
+    },
+    {
+      "Id": 110151,
+      "Title": " Шумораи 19 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh19"
+    },
+    {
+      "Id": 110152,
+      "Title": " Шумораи 20 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh20"
+    },
+    {
+      "Id": 110153,
+      "Title": " Шумораи 21 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh21"
+    },
+    {
+      "Id": 110154,
+      "Title": " Шумораи 22 - фии албдиҳаҳ",
+      "FullUrl": "/heydar/munes/ghazal/sh22"
+    },
+    {
+      "Id": 110155,
+      "Title": " Шумораи 23 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh23"
+    },
+    {
+      "Id": 110156,
+      "Title": " Шумораи 24 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh24"
+    },
+    {
+      "Id": 110157,
+      "Title": " Шумораи 25 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh25"
+    },
+    {
+      "Id": 110158,
+      "Title": " Шумораи 26 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh26"
+    },
+    {
+      "Id": 110159,
+      "Title": " Шумораи 27 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh27"
+    },
+    {
+      "Id": 110160,
+      "Title": " Шумораи 28 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh28"
+    },
+    {
+      "Id": 110161,
+      "Title": " Шумораи 29 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh29"
+    },
+    {
+      "Id": 110162,
+      "Title": " Шумораи 30 - фии албдиҳаҳ",
+      "FullUrl": "/heydar/munes/ghazal/sh30"
+    },
+    {
+      "Id": 110163,
+      "Title": " Шумораи 31 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh31"
+    },
+    {
+      "Id": 110164,
+      "Title": " Шумораи 32 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh32"
+    },
+    {
+      "Id": 110165,
+      "Title": " Шумораи 33 - ҷавоб",
+      "FullUrl": "/heydar/munes/ghazal/sh33"
+    },
+    {
+      "Id": 110166,
+      "Title": " Шумораи 34 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh34"
+    },
+    {
+      "Id": 110167,
+      "Title": " Шумораи 35 - дар фироқ",
+      "FullUrl": "/heydar/munes/ghazal/sh35"
+    },
+    {
+      "Id": 110168,
+      "Title": " Шумораи 36 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh36"
+    },
+    {
+      "Id": 110169,
+      "Title": " Шумораи 37 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh37"
+    },
+    {
+      "Id": 110170,
+      "Title": " Шумораи 38 - баҳорӣот",
+      "FullUrl": "/heydar/munes/ghazal/sh38"
+    },
+    {
+      "Id": 110171,
+      "Title": " Шумораи 39 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh39"
+    },
+    {
+      "Id": 110172,
+      "Title": " Шумораи 40 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh40"
+    },
+    {
+      "Id": 110173,
+      "Title": " Шумораи 41 - васфи дил",
+      "FullUrl": "/heydar/munes/ghazal/sh41"
+    },
+    {
+      "Id": 110174,
+      "Title": " Шумораи 42 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh42"
+    },
+    {
+      "Id": 110175,
+      "Title": " Шумораи 43 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh43"
+    },
+    {
+      "Id": 110176,
+      "Title": " Шумораи 44 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh44"
+    },
+    {
+      "Id": 110177,
+      "Title": " Шумораи 45 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh45"
+    },
+    {
+      "Id": 110178,
+      "Title": " Шумораи 46 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh46"
+    },
+    {
+      "Id": 110179,
+      "Title": " Шумораи 47 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh47"
+    },
+    {
+      "Id": 110180,
+      "Title": " Шумораи 48 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh48"
+    },
+    {
+      "Id": 110181,
+      "Title": " Шумораи 49 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh49"
+    },
+    {
+      "Id": 110182,
+      "Title": " Шумораи 50 - баҳорӣот",
+      "FullUrl": "/heydar/munes/ghazal/sh50"
+    },
+    {
+      "Id": 110183,
+      "Title": " Шумораи 51 - фии албдиҳаҳ",
+      "FullUrl": "/heydar/munes/ghazal/sh51"
+    },
+    {
+      "Id": 110184,
+      "Title": " Шумораи 52 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh52"
+    },
+    {
+      "Id": 110185,
+      "Title": " Шумораи 53 - сўгндномаҳ",
+      "FullUrl": "/heydar/munes/ghazal/sh53"
+    },
+    {
+      "Id": 110186,
+      "Title": " Шумораи 54 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh54"
+    },
+    {
+      "Id": 110187,
+      "Title": " Шумораи 55 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh55"
+    },
+    {
+      "Id": 110188,
+      "Title": " Шумораи 56 - мадҳи Широз",
+      "FullUrl": "/heydar/munes/ghazal/sh56"
+    },
+    {
+      "Id": 110189,
+      "Title": " Шумораи 57 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh57"
+    },
+    {
+      "Id": 110190,
+      "Title": " Шумораи 58 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh58"
+    },
+    {
+      "Id": 110191,
+      "Title": " Шумораи 59 - маҷорот",
+      "FullUrl": "/heydar/munes/ghazal/sh59"
+    },
+    {
+      "Id": 110192,
+      "Title": " Шумораи 60 - фии албдиҳаҳ",
+      "FullUrl": "/heydar/munes/ghazal/sh60"
+    },
+    {
+      "Id": 110193,
+      "Title": " Шумораи 61 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh61"
+    },
+    {
+      "Id": 110194,
+      "Title": " Шумораи 62 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh62"
+    },
+    {
+      "Id": 110195,
+      "Title": " Шумораи 63 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh63"
+    },
+    {
+      "Id": 110196,
+      "Title": " Шумораи 64 - хоҷуии кирмонии ғайбати шайх саъдӣ кард ин мадҳ гуфта шуд",
+      "FullUrl": "/heydar/munes/ghazal/sh64"
+    },
+    {
+      "Id": 110197,
+      "Title": " Шумораи 65 - ин шеър дар ҳузури шайхи Абӯисҳоқи бен Маҳмӯд шоҳ гуфта шуд",
+      "FullUrl": "/heydar/munes/ghazal/sh65"
+    },
+    {
+      "Id": 110198,
+      "Title": " Шумораи 66 - ҷавоби шайхи саъдӣ",
+      "FullUrl": "/heydar/munes/ghazal/sh66"
+    },
+    {
+      "Id": 110199,
+      "Title": " Шумораи 67 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh67"
+    },
+    {
+      "Id": 110200,
+      "Title": " Шумораи 68 - ҷавоби шайх",
+      "FullUrl": "/heydar/munes/ghazal/sh68"
+    },
+    {
+      "Id": 110201,
+      "Title": " Шумораи 69 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh69"
+    },
+    {
+      "Id": 110202,
+      "Title": " Шумораи 70 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh70"
+    },
+    {
+      "Id": 110203,
+      "Title": " Шумораи 71 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh71"
+    },
+    {
+      "Id": 110204,
+      "Title": " Шумораи 72 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh72"
+    },
+    {
+      "Id": 110205,
+      "Title": " Шумораи 73 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh73"
+    },
+    {
+      "Id": 110206,
+      "Title": " Шумораи 74 -у ?ла",
+      "FullUrl": "/heydar/munes/ghazal/sh74"
+    },
+    {
+      "Id": 110207,
+      "Title": " Шумораи 75 -у ?ла",
+      "FullUrl": "/heydar/munes/ghazal/sh75"
+    },
+    {
+      "Id": 110208,
+      "Title": " Шумораи 76 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh76"
+    },
+    {
+      "Id": 110209,
+      "Title": " Шумораи 77 -у ?лаи аизо",
+      "FullUrl": "/heydar/munes/ghazal/sh77"
+    }
+  ]
+}

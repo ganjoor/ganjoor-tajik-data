@@ -1,0 +1,45 @@
+{
+  "Id": 2885,
+  "PoetId": 163,
+  "ParentId": 2882,
+  "TajikTitle": " мутафарриқот",
+  "FullUrl": "/yaghma/divan/masnavi/sayer",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125848,
+      "Title": " Шумораи 1",
+      "FullUrl": "/yaghma/divan/masnavi/sayer/sh1"
+    },
+    {
+      "Id": 125849,
+      "Title": " Шумораи 2",
+      "FullUrl": "/yaghma/divan/masnavi/sayer/sh2"
+    },
+    {
+      "Id": 125850,
+      "Title": " Шумораи 3",
+      "FullUrl": "/yaghma/divan/masnavi/sayer/sh3"
+    },
+    {
+      "Id": 125851,
+      "Title": " Шумораи 4",
+      "FullUrl": "/yaghma/divan/masnavi/sayer/sh4"
+    },
+    {
+      "Id": 125852,
+      "Title": " Шумораи 5",
+      "FullUrl": "/yaghma/divan/masnavi/sayer/sh5"
+    },
+    {
+      "Id": 125853,
+      "Title": " Шумораи 6",
+      "FullUrl": "/yaghma/divan/masnavi/sayer/sh6"
+    },
+    {
+      "Id": 125854,
+      "Title": " Шумораи 7",
+      "FullUrl": "/yaghma/divan/masnavi/sayer/sh7"
+    }
+  ]
+}

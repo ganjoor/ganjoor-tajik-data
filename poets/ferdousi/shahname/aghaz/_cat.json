@@ -1,0 +1,70 @@
+{
+  "Id": 34,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Оғози китоб",
+  "FullUrl": "/ferdousi/shahname/aghaz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1321,
+      "Title": " Бахши 1 - оғози китоб",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh1"
+    },
+    {
+      "Id": 1322,
+      "Title": " Бахши 2 - ситоиши хирад",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh2"
+    },
+    {
+      "Id": 1323,
+      "Title": " Бахши 3 - гуфтори андари офариниши олам",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh3"
+    },
+    {
+      "Id": 1324,
+      "Title": " Бахши 4 - гуфтори андари офариниши мардум",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh4"
+    },
+    {
+      "Id": 1325,
+      "Title": " Бахши 5 - гуфтори андари офариниши офтоб",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh5"
+    },
+    {
+      "Id": 1326,
+      "Title": " Бахши 6 - дар офариниши моҳ",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh6"
+    },
+    {
+      "Id": 1327,
+      "Title": " Бахши 7 - гуфтори андари ситоиши пайғамбар",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh7"
+    },
+    {
+      "Id": 1328,
+      "Title": " Бахши 8 - гуфтори андари фароҳам овардани китоб",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh8"
+    },
+    {
+      "Id": 1329,
+      "Title": " Бахши 9 - достони дақиқии шоир",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh9"
+    },
+    {
+      "Id": 1330,
+      "Title": " Бахши 10 - бунёд ниҳодани китоб",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh10"
+    },
+    {
+      "Id": 1331,
+      "Title": " Бахши 11 - дар достони абӯи Мансур",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh11"
+    },
+    {
+      "Id": 1332,
+      "Title": " Бахши 12 - ситоиши султони Маҳмӯд",
+      "FullUrl": "/ferdousi/shahname/aghaz/sh12"
+    }
+  ]
+}

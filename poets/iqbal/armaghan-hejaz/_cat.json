@@ -1,0 +1,1970 @@
+{
+  "Id": 1365,
+  "PoetId": 42,
+  "ParentId": 1357,
+  "TajikTitle": " Армағони ҳиҷоз",
+  "FullUrl": "/iqbal/armaghan-hejaz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 40237,
+      "Title": " Бахши 1 - дили мо бе дилони бурданду рафтанд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh1"
+    },
+    {
+      "Id": 40238,
+      "Title": " Бахши 2 - сухан ҳо рафт аз буд ва набудам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh2"
+    },
+    {
+      "Id": 40239,
+      "Title": " Бахши 3 - дили ман , дар кушод чун ва чанд аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh3"
+    },
+    {
+      "Id": 40240,
+      "Title": " Бахши 4 - чаҳ шӯраст ин ки дар об ва гул афтод",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh4"
+    },
+    {
+      "Id": 40241,
+      "Title": " Бахши 5 - ҷаҳон аз худ бурун оварда кист ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh5"
+    },
+    {
+      "Id": 40242,
+      "Title": " Бахши 6 - дил бе қайди ман дар печу тобии сет",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh6"
+    },
+    {
+      "Id": 40243,
+      "Title": " Бахши 7 - сбнти алкос ъноам Амр",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh7"
+    },
+    {
+      "Id": 40244,
+      "Title": " Бахши 8 - ба худ печидагон дар дил асиранд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh8"
+    },
+    {
+      "Id": 40245,
+      "Title": " Бахши 9 - рӯми роҳӣ ки ӯро манзилӣ нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh9"
+    },
+    {
+      "Id": 40246,
+      "Title": " Бахши 10 - май ман аз тнки ҷомони нигаҳи дор",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh10"
+    },
+    {
+      "Id": 40247,
+      "Title": " Бахши 11 - туро ин кашмакаши андар талаб нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh11"
+    },
+    {
+      "Id": 40248,
+      "Title": " Бахши 12 - зи ман ҳангомае ваа ин ҷаҳон ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh12"
+    },
+    {
+      "Id": 40249,
+      "Title": " Бахши 13 - ҷаҳонии тиратар бо офтобӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh13"
+    },
+    {
+      "Id": 40250,
+      "Title": " Бахши 14 - ғуломами ҷузи ризоӣ ту наҷӯям",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh14"
+    },
+    {
+      "Id": 40251,
+      "Title": " Бахши 15 - дилӣ дар сина дорам бе сарварӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh15"
+    },
+    {
+      "Id": 40252,
+      "Title": " Бахши 16 - чаҳ гӯям қиссаи дайну ватан ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh16"
+    },
+    {
+      "Id": 40253,
+      "Title": " Бахши 17 - мусулмонӣ ки дар банд фаранг аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh17"
+    },
+    {
+      "Id": 40254,
+      "Title": " Бахши 18 - нахоҳам ин ҷаҳон ва он ҷаҳон ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh18"
+    },
+    {
+      "Id": 40255,
+      "Title": " Бахши 19 - чаҳ май хоҳӣ аз ин марди тани осоӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh19"
+    },
+    {
+      "Id": 40256,
+      "Title": " Бахши 20 - ба он қавм аз ту мехоҳам кушодӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh20"
+    },
+    {
+      "Id": 40257,
+      "Title": " Бахши 21 - нигоҳи ту итоб олуд то чанд ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh21"
+    },
+    {
+      "Id": 40258,
+      "Title": " Бахши 22 - сурӯди рафта боз ояд ки ноед ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh22"
+    },
+    {
+      "Id": 40259,
+      "Title": " Бахши 23 - агар меояд он донои розӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh23"
+    },
+    {
+      "Id": 40260,
+      "Title": " Бахши 24 - матоъи ман , дил дрдошноӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh24"
+    },
+    {
+      "Id": 40261,
+      "Title": " Бахши 25 - дил аз даст касе бурдан надонад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh25"
+    },
+    {
+      "Id": 40262,
+      "Title": " Бахши 26 - дили мо аз канори мо рамида",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh26"
+    },
+    {
+      "Id": 40263,
+      "Title": " Бахши 27 - надонад Ҷабраили инҳоиу ҳў ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh27"
+    },
+    {
+      "Id": 40264,
+      "Title": " Бахши 28 - шаби ин анҷуман оростам ман",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh28"
+    },
+    {
+      "Id": 40265,
+      "Title": " Бахши 29 - чунин даври осмон кам дида бошад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh29"
+    },
+    {
+      "Id": 40266,
+      "Title": " Бахши 30 - ато кун шӯри рӯмӣ , сӯзи хусрав",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh30"
+    },
+    {
+      "Id": 40267,
+      "Title": " Бахши 31 - мусулмон , фоқаи масту жанда пӯш аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh31"
+    },
+    {
+      "Id": 40268,
+      "Title": " Бахши 32 - дигар миллат ки корӣ пеш гирад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh32"
+    },
+    {
+      "Id": 40269,
+      "Title": " Бахши 33 - дигар қавмӣ ки зикри лоолҳш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh33"
+    },
+    {
+      "Id": 40270,
+      "Title": " Бахши 34 - ҷаҳони тест дар дасти хасӣ чанд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh34"
+    },
+    {
+      "Id": 40271,
+      "Title": " Бахши 35 - мурӣдии фоқа мастӣ гуфт бо шайх",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh35"
+    },
+    {
+      "Id": 40272,
+      "Title": " Бахши 36 - дигаргуни кишвар Ҳиндӯстон аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh36"
+    },
+    {
+      "Id": 40273,
+      "Title": " Бахши 37 - зи маҳкӯмии мусулмон худфуруш аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh37"
+    },
+    {
+      "Id": 40274,
+      "Title": " Бахши 38 - яке андоза кун суду зиён ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh38"
+    },
+    {
+      "Id": 40275,
+      "Title": " Бахши 39 - ту май донеи ҳаёт ҷовдон чист ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh39"
+    },
+    {
+      "Id": 40276,
+      "Title": " Бахши 40 - ба поён чун расад ин олами пер",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh40"
+    },
+    {
+      "Id": 40277,
+      "Title": " Бахши 41 - бадани вомондау ҷонам дар таку пӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh41"
+    },
+    {
+      "Id": 40278,
+      "Title": " Бахши 42 - ало ё хаймагии хаймаи Фрўҳл",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh42"
+    },
+    {
+      "Id": 40279,
+      "Title": " Бахши 43 - нигоҳии доштам бар ҷавҳари дил",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh43"
+    },
+    {
+      "Id": 40280,
+      "Title": " Бахши 44 - надонам дили шаҳид ҷилва кист",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh44"
+    },
+    {
+      "Id": 40281,
+      "Title": " Бахши 45 - мапурс аз корвони ҷилваи мисатон",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh45"
+    },
+    {
+      "Id": 40282,
+      "Title": " Бахши 46 - ба ин перии раҳ Ясриб гирифтам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh46"
+    },
+    {
+      "Id": 40283,
+      "Title": " Бахши 47 - гуноҳи ишқу мастӣ ом карданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh47"
+    },
+    {
+      "Id": 40284,
+      "Title": " Бахши 48 - чаҳ пурсӣ аз мақомот навоем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh48"
+    },
+    {
+      "Id": 40285,
+      "Title": " Бахши 49 - саҳар бо ноқа гуфтам нармтар рӯ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh49"
+    },
+    {
+      "Id": 40286,
+      "Title": " Бахши 50 - маҳор эй сорибон ӯро нишоед",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh50"
+    },
+    {
+      "Id": 40287,
+      "Title": " Бахши 51 - нам ашкаст дар чашми сиёҳаш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh51"
+    },
+    {
+      "Id": 40288,
+      "Title": " Бахши 52 - чаҳ хуши саҳро ки дар ваии корвонҳо",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh52"
+    },
+    {
+      "Id": 40289,
+      "Title": " Бахши 53 - чаҳ хуши саҳро ки шомаш субҳ ханд аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh53"
+    },
+    {
+      "Id": 40290,
+      "Title": " Бахши 54 - амири корвони он аъҷмӣ кист ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh54"
+    },
+    {
+      "Id": 40291,
+      "Title": " Бахши 55 - мақоми ишқу мастӣ манзил ӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh55"
+    },
+    {
+      "Id": 40292,
+      "Title": " Бахши 56 - ғами пнҳоں ки бегуфтан аён аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh56"
+    },
+    {
+      "Id": 40293,
+      "Title": " Бахши 57 - ба роғон лола раст аз нави баҳорон",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh57"
+    },
+    {
+      "Id": 40294,
+      "Title": " Бахши 58 - гуҳии шеъри ироқиро бихонам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh58"
+    },
+    {
+      "Id": 40295,
+      "Title": " Бахши 59 - ғами роҳии нишот омезтар кун",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh59"
+    },
+    {
+      "Id": 40296,
+      "Title": " Бахши 60 - бпо эй ҳам нафас боҳам бинолем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh60"
+    },
+    {
+      "Id": 40297,
+      "Title": " Бахши 61 - ҳакямонро баҳо камтар ниҳоданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh61"
+    },
+    {
+      "Id": 40298,
+      "Title": " Бахши 62 - ҷаҳони чори сӯи андар бар ман",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh62"
+    },
+    {
+      "Id": 40299,
+      "Title": " Бахши 63 - дарин водии замонии ҷовдонӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh63"
+    },
+    {
+      "Id": 40300,
+      "Title": " Бахши 64 - мусулмони он фақири каҷи кулоҳӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh64"
+    },
+    {
+      "Id": 40301,
+      "Title": " Бахши 65 - табу тоби дил аз сӯзи ғами тест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh65"
+    },
+    {
+      "Id": 40302,
+      "Title": " Бахши 66 - шаби ҳиндии ғуломонро саҳар нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh66"
+    },
+    {
+      "Id": 40303,
+      "Title": " Бахши 67 - чаҳ гӯям зон фақирии дардмандӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh67"
+    },
+    {
+      "Id": 40304,
+      "Title": " Бахши 68 - чисони аҳвол ӯро бар лаби орм",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh68"
+    },
+    {
+      "Id": 40305,
+      "Title": " Бахши 69 - ҳануз ин чархи нилии каҷ хиром аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh69"
+    },
+    {
+      "Id": 40306,
+      "Title": " Бахши 70 - намонад он тобу таб дар хӯни нобаш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh70"
+    },
+    {
+      "Id": 40307,
+      "Title": " Бахши 71 - дили худро асири ранг ва бӯ кард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh71"
+    },
+    {
+      "Id": 40308,
+      "Title": " Бахши 72 - биравӣ ӯ дар дили нокушод",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh72"
+    },
+    {
+      "Id": 40309,
+      "Title": " Бахши 73 - гиребони чок ва бефикр руфӯ зист",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh73"
+    },
+    {
+      "Id": 40310,
+      "Title": " Бахши 74 - ҳақи он даҳ ки « мискину асир » аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh74"
+    },
+    {
+      "Id": 40311,
+      "Title": " Бахши 75 - дигар покиза кун обу гул ӯ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh75"
+    },
+    {
+      "Id": 40312,
+      "Title": " Бахши 76 - арӯси зиндагӣ дар хилваташи ғайр",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh76"
+    },
+    {
+      "Id": 40313,
+      "Title": " Бахши 77 - ба чашм ӯ на нуру не сарвар аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh77"
+    },
+    {
+      "Id": 40314,
+      "Title": " Бахши 78 - мусулмони зодау номаҳрами марг",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh78"
+    },
+    {
+      "Id": 40315,
+      "Title": " Бахши 79 - мулӯкяти саропои шиша бозӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh79"
+    },
+    {
+      "Id": 40316,
+      "Title": " Бахши 80 - тани марди мусулмон пойдор аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh80"
+    },
+    {
+      "Id": 40317,
+      "Title": " Бахши 81 - мусулмони шармсор аз бекулоҳӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh81"
+    },
+    {
+      "Id": 40318,
+      "Title": " Бахши 82 - мапурс аз ман ки аҳволаш чисон аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh82"
+    },
+    {
+      "Id": 40319,
+      "Title": " Бахши 83 - ба чашмаши вонамӯдами зиндагӣ ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh83"
+    },
+    {
+      "Id": 40320,
+      "Title": " Бахши 84 - мусулмон гарчи бехайл ва сипоҳӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh84"
+    },
+    {
+      "Id": 40321,
+      "Title": " Бахши 85 - матоъи шайхи асотири куҳан буд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh85"
+    },
+    {
+      "Id": 40322,
+      "Title": " Бахши 86 - дигаргун кард лодинии ҷаҳон ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh86"
+    },
+    {
+      "Id": 40323,
+      "Title": " Бахши 87 - ҳарам аз дайр гирад рангу бўӣӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh87"
+    },
+    {
+      "Id": 40324,
+      "Title": " Бахши 88 - фақирон то ба масҷид саф кашиданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh88"
+    },
+    {
+      "Id": 40325,
+      "Title": " Бахши 89 - мусулмонон ба хуишон дар ситезанд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh89"
+    },
+    {
+      "Id": 40326,
+      "Title": " Бахши 90 - ҷабинро пеши ғайр аллоҳ судем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh90"
+    },
+    {
+      "Id": 40327,
+      "Title": " Бахши 91 - бадаст май кашони холӣ аёғ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh91"
+    },
+    {
+      "Id": 40328,
+      "Title": " Бахши 92 - сабуии хонақоҳони холӣ аз май",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh92"
+    },
+    {
+      "Id": 40329,
+      "Title": " Бахши 93 - мусулмонами ғариб ҳар диёрам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh93"
+    },
+    {
+      "Id": 40330,
+      "Title": " Бахши 94 - ба он болӣ ки бахшедӣ , паридам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh94"
+    },
+    {
+      "Id": 40331,
+      "Title": " Бахши 95 - шабии пеш худо бигиристам зор",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh95"
+    },
+    {
+      "Id": 40332,
+      "Title": " Бахши 96 - нагӯям аз фурӯи фолӣ ки бигузашт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh96"
+    },
+    {
+      "Id": 40333,
+      "Title": " Бахши 97 - нигаҳбони ҳарами меъмор дайр аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh97"
+    },
+    {
+      "Id": 40334,
+      "Title": " Бахши 98 - зи сӯзи ин фақири раҳи нишинӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh98"
+    },
+    {
+      "Id": 40335,
+      "Title": " Бахши 99 - гуҳии уфтами гуҳии мастонаи хезам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh99"
+    },
+    {
+      "Id": 40336,
+      "Title": " Бахши 100 - марои тнҳоӣӣу оҳу фиғон ба",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh100"
+    },
+    {
+      "Id": 40337,
+      "Title": " Бахши 101 - паридам дар фазои дилпазираш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh101"
+    },
+    {
+      "Id": 40338,
+      "Title": " Бахши 102 - ба он розӣ ки гуфтам пай набурданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh102"
+    },
+    {
+      "Id": 40339,
+      "Title": " Бахши 103 - на шеъраст инки бар ваии дили ниҳодам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh103"
+    },
+    {
+      "Id": 40340,
+      "Title": " Бахши 104 - ту гуфтӣ аз ҳаёти ҷовдони гӯй",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh104"
+    },
+    {
+      "Id": 40341,
+      "Title": " Бахши 105 - рухам аз дарди пинҳони заъфаронӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh105"
+    },
+    {
+      "Id": 40342,
+      "Title": " Бахши 106 - забони мо ғарибон аз нигоҳӣаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh106"
+    },
+    {
+      "Id": 40343,
+      "Title": " Бахши 107 - худӣ додам зи худ номаҳрамӣ ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh107"
+    },
+    {
+      "Id": 40344,
+      "Title": " Бахши 108 - даруни мо биҷузи дӯд нафас нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh108"
+    },
+    {
+      "Id": 40345,
+      "Title": " Бахши 109 - ғарибии дардмандии неи навозӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh109"
+    },
+    {
+      "Id": 40346,
+      "Title": " Бахши 110 - наму ранг аз дам бодӣ наҷӯям",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh110"
+    },
+    {
+      "Id": 40347,
+      "Title": " Бахши 111 - дар он дарё ки ӯро соҳилӣ нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh111"
+    },
+    {
+      "Id": 40348,
+      "Title": " Бахши 112 - марон аз дар ки муштоқ ҳузурем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh112"
+    },
+    {
+      "Id": 40349,
+      "Title": " Бахши 113 - ба афрангӣ батон дили бохатми ман",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh113"
+    },
+    {
+      "Id": 40350,
+      "Title": " Бахши 114 - май аз майхона мағриб чашидам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh114"
+    },
+    {
+      "Id": 40351,
+      "Title": " Бахши 115 - фақирам аз ту хоҳам ҳар чаҳ хоҳам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh115"
+    },
+    {
+      "Id": 40352,
+      "Title": " Бахши 116 - на бо мулло на бо сӯфӣ нишинам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh116"
+    },
+    {
+      "Id": 40353,
+      "Title": " Бахши 117 - дили муллои гирифтор ғамӣ нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh117"
+    },
+    {
+      "Id": 40354,
+      "Title": " Бахши 118 - сари минбари каломаш нешдор аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh118"
+    },
+    {
+      "Id": 40355,
+      "Title": " Бахши 119 - дили соҳибдилон ӯ барад ё ман ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh119"
+    },
+    {
+      "Id": 40356,
+      "Title": " Бахши 120 - ғарибам дар миёни маҳфили хеш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh120"
+    },
+    {
+      "Id": 40357,
+      "Title": " Бахши 121 - дили худро бадасти каси надодам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh121"
+    },
+    {
+      "Id": 40358,
+      "Title": " Бахши 122 - ҳамон сӯзи ҷунуни андари сари ман",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh122"
+    },
+    {
+      "Id": 40359,
+      "Title": " Бахши 123 - ҳануз ин хоки дороӣ шарар ҳаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh123"
+    },
+    {
+      "Id": 40360,
+      "Title": " Бахши 124 - нигоҳами зончаҳи байнам бениёз аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh124"
+    },
+    {
+      "Id": 40361,
+      "Title": " Бахши 125 - маро дар аср бесӯз офариданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh125"
+    },
+    {
+      "Id": 40362,
+      "Title": " Бахши 126 - нагирад лолау гули ранг ва бӯем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh126"
+    },
+    {
+      "Id": 40363,
+      "Title": " Бахши 127 - ман андари машриқу мағриби ғарибам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh127"
+    },
+    {
+      "Id": 40364,
+      "Title": " Бахши 128 - тилисми илми ҳозирро шикастам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh128"
+    },
+    {
+      "Id": 40365,
+      "Title": " Бахши 129 - ба чашми ман нигаҳ оварда тест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh129"
+    },
+    {
+      "Id": 40366,
+      "Title": " Бахши 130 - чу худро дар канор худ кашидам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh130"
+    },
+    {
+      "Id": 40367,
+      "Title": " Бахши 131 - дарин олами биҳишт хуррамӣ ҳаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh131"
+    },
+    {
+      "Id": 40368,
+      "Title": " Бахши 132 - бидиҳ ӯро ҷавони покбозӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh132"
+    },
+    {
+      "Id": 40369,
+      "Title": " Бахши 133 - биё соқӣ бигардон ҷом май ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh133"
+    },
+    {
+      "Id": 40370,
+      "Title": " Бахши 134 - ҷаҳон аз ишқу ишқ аз синаи тест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh134"
+    },
+    {
+      "Id": 40371,
+      "Title": " Бахши 135 - марои ин сӯз аз файзи дами тест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh135"
+    },
+    {
+      "Id": 40372,
+      "Title": " Бахши 136 - дарин бтхонаҳи дил бо каси нбстм",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh136"
+    },
+    {
+      "Id": 40373,
+      "Title": " Бахши 137 - дамид он лола аз мушти ғуборам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh137"
+    },
+    {
+      "Id": 40374,
+      "Title": " Бахши 138 - ҳузури миллат Байзо тапидам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh138"
+    },
+    {
+      "Id": 40375,
+      "Title": " Бахши 139 - бсдқи фитрати риндонаи ман",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh139"
+    },
+    {
+      "Id": 40376,
+      "Title": " Бахши 140 - дилии баркафи ниҳодам , дилбарӣ нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh140"
+    },
+    {
+      "Id": 40377,
+      "Title": " Бахши 141 - чу рӯмӣ дар ҳарам додам азони ман",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh141"
+    },
+    {
+      "Id": 40378,
+      "Title": " Бахши 142 - гулистонии зи хоки ман бар ангез",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh142"
+    },
+    {
+      "Id": 40379,
+      "Title": " Бахши 143 - мусулмон то бсоҳл орамид аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh143"
+    },
+    {
+      "Id": 40380,
+      "Title": " Бахши 144 - ки гуфт ӯро ки ояд буии ёрӣ ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh144"
+    },
+    {
+      "Id": 40381,
+      "Title": " Бахши 145 - зи баҳри худ биҷавии ман гуҳари даҳ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh145"
+    },
+    {
+      "Id": 40382,
+      "Title": " Бахши 146 - бҷлўти неи навозӣҳои ман байн",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh146"
+    },
+    {
+      "Id": 40383,
+      "Title": " Бахши 147 - бҳрҳолӣ ки будам хуши сурӯдам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh147"
+    },
+    {
+      "Id": 40384,
+      "Title": " Бахши 148 - шарики дарду сӯз лола будам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh148"
+    },
+    {
+      "Id": 40385,
+      "Title": " Бахши 149 - ҳануз ин хоки дороӣ шарар ҳаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh149"
+    },
+    {
+      "Id": 40386,
+      "Title": " Бахши 150 - бкўии ту гудози як навои бас",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh150"
+    },
+    {
+      "Id": 40387,
+      "Title": " Бахши 151 - зи шавқи омухтами онҳоиу ҳўӣӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh151"
+    },
+    {
+      "Id": 40388,
+      "Title": " Бахши 152 - яке бингарад фарангии каҷи кулоҳон",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh152"
+    },
+    {
+      "Id": 40389,
+      "Title": " Бахши 153 - бидиҳ дастии зи пои афтодагон ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh153"
+    },
+    {
+      "Id": 40390,
+      "Title": " Бахши 154 - ту ҳам он мебигир аз соғари дӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh154"
+    },
+    {
+      "Id": 40391,
+      "Title": " Бахши 155 - ту султони ҳиҷозии ман фақирам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh155"
+    },
+    {
+      "Id": 40392,
+      "Title": " Бахши 156 - саропои дарди дармон нопазирам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh156"
+    },
+    {
+      "Id": 40393,
+      "Title": " Бахши 157 - биёи боҳам дар овезем ва рақсем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh157"
+    },
+    {
+      "Id": 40394,
+      "Title": " Бахши 158 - туро андар биёбоне мақом аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh158"
+    },
+    {
+      "Id": 40395,
+      "Title": " Бахши 159 - мусулмонему озод аз маконем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh159"
+    },
+    {
+      "Id": 40396,
+      "Title": " Бахши 160 - зи афрангии санами бегонатар шӯ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh160"
+    },
+    {
+      "Id": 40397,
+      "Title": " Бахши 161 - мҷу аз ман каломи орифона",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh161"
+    },
+    {
+      "Id": 40399,
+      "Title": " Бахши 162 - ба манзил кӯш монанди маи нав",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh163"
+    },
+    {
+      "Id": 40400,
+      "Title": " Бахши 163 - чу мавҷ аз баҳри худ болидаам ман",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh164"
+    },
+    {
+      "Id": 40401,
+      "Title": " Бахши 164 - биё соқӣ бигардон сотгин ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh165"
+    },
+    {
+      "Id": 40402,
+      "Title": " Бахши 165 - биёи соқии ниқоб аз рух барафкан",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh166"
+    },
+    {
+      "Id": 40403,
+      "Title": " Бахши 166 - бурун аз синаи каши такбири худ ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh167"
+    },
+    {
+      "Id": 40404,
+      "Title": " Бахши 167 - мусулмон аз худии мард тамом аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh168"
+    },
+    {
+      "Id": 40405,
+      "Title": " Бахши 168 - мусулмонон ки худро фоши диданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh169"
+    },
+    {
+      "Id": 40406,
+      "Title": " Бахши 169 - гушӯдам прдҳء аз рӯй тақдир",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh170"
+    },
+    {
+      "Id": 40407,
+      "Title": " Бахши 170 - ба таркони бастаи дарҳоро кушоданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh171"
+    },
+    {
+      "Id": 40408,
+      "Title": " Бахши 171 - ҳар он қавмӣ ки май резади баҳораш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh172"
+    },
+    {
+      "Id": 40409,
+      "Title": " Бахши 172 - худои он миллатиро сарварӣ дод",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh173"
+    },
+    {
+      "Id": 40410,
+      "Title": " Бахши 173 - зи розии ҳикмати қуръони биомуз",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh174"
+    },
+    {
+      "Id": 40411,
+      "Title": " Бахши 174 - касе кӯ бар худӣ зад « лоолаҳ » ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh175"
+    },
+    {
+      "Id": 40412,
+      "Title": " Бахши 175 - ту эй нодони дил огоҳ дарёб",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh176"
+    },
+    {
+      "Id": 40413,
+      "Title": " Бахши 176 - дили ту доғ пинҳонӣ надорад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh177"
+    },
+    {
+      "Id": 40414,
+      "Title": " Бахши 177 - аноолҳқи ҷузи мақом кибриё нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh178"
+    },
+    {
+      "Id": 40415,
+      "Title": " Бахши 178 - ба он миллати аноолҳқ созгор аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh179"
+    },
+    {
+      "Id": 40416,
+      "Title": " Бахши 179 - миёнаматон воло мақом аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh180"
+    },
+    {
+      "Id": 40417,
+      "Title": " Бахши 180 - вуҷӯдаши шуъла аз сӯз дарун аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh181"
+    },
+    {
+      "Id": 40418,
+      "Title": " Бахши 181 - пурд дар вусъати гардуни ягона",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh182"
+    },
+    {
+      "Id": 40419,
+      "Title": " Бахши 182 - ба боғони андалебии хуши сафирӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh183"
+    },
+    {
+      "Id": 40420,
+      "Title": " Бахши 183 - баҷоами нави куҳан май аз сабуи рез",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh184"
+    },
+    {
+      "Id": 40421,
+      "Title": " Бахши 184 - гирифтам ҳазрати мулло турш рӯаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh185"
+    },
+    {
+      "Id": 40422,
+      "Title": " Бахши 185 - фарангии сайди баст аз каъбау дайр",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh186"
+    },
+    {
+      "Id": 40423,
+      "Title": " Бахши 186 - ба банди сӯфӣу муллои асирӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh187"
+    },
+    {
+      "Id": 40424,
+      "Title": " Бахши 187 - зи қуръони пеши худ ойинаи овез !",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh188"
+    },
+    {
+      "Id": 40425,
+      "Title": " Бахши 188 - зи ман бар сӯфӣу муллои саломӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh189"
+    },
+    {
+      "Id": 40426,
+      "Title": " Бахши 189 - зи дӯзахи воъизи кофар гарӣ гуфт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh190"
+    },
+    {
+      "Id": 40427,
+      "Title": " Бахши 190 - мурӣдии худ шиносии пухтаи корӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh191"
+    },
+    {
+      "Id": 40428,
+      "Title": " Бахши 191 - писарро гуфт перии хирқаи бозӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh192"
+    },
+    {
+      "Id": 40429,
+      "Title": " Бахши 192 - ба коми худ дигар он куҳна май рез",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh193"
+    },
+    {
+      "Id": 40430,
+      "Title": " Бахши 193 - бигир аз соғршни лолаи рангӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh194"
+    },
+    {
+      "Id": 40431,
+      "Title": " Бахши 194 - насибии барадам аз тобу таб ӯ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh195"
+    },
+    {
+      "Id": 40432,
+      "Title": " Бахши 195 - саропои дарду сӯзи шноӣӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh196"
+    },
+    {
+      "Id": 40433,
+      "Title": " Бахши 196 - биравӣ ман дар дил боз карданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh197"
+    },
+    {
+      "Id": 40434,
+      "Title": " Бахши 197 - зи рӯмии гири асрори фақирӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh198"
+    },
+    {
+      "Id": 40435,
+      "Title": " Бахши 198 - хаёлаш бо ма ва анҷум нишинад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh199"
+    },
+    {
+      "Id": 40436,
+      "Title": " Бахши 199 - худӣ то гашти маҳҷӯри хдоӣӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh200"
+    },
+    {
+      "Id": 40437,
+      "Title": " Бахши 200 - май равшани зи токи ман фурӯи рехт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh201"
+    },
+    {
+      "Id": 40438,
+      "Title": " Бахши 201 - ту эй боди биёбон аз араби хез",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh202"
+    },
+    {
+      "Id": 40439,
+      "Title": " Бахши 202 - хилофати фақр бо тоҷ ва сарир аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh203"
+    },
+    {
+      "Id": 40440,
+      "Title": " Бахши 203 - ҷавонмардӣ ки худро фош бинад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh204"
+    },
+    {
+      "Id": 40441,
+      "Title": " Бахши 204 - ба рӯй ақл ва дил бигушоӣ ҳар дар",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh205"
+    },
+    {
+      "Id": 40442,
+      "Title": " Бахши 205 - хнкни миллатӣ бар худ расида",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh206"
+    },
+    {
+      "Id": 40443,
+      "Title": " Бахши 206 - чаҳ хуш зад тарки млоҳии сурӯдӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh207"
+    },
+    {
+      "Id": 40444,
+      "Title": " Бахши 207 - ҷаҳонгирии бхок мо сириштанд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh208"
+    },
+    {
+      "Id": 40445,
+      "Title": " Бахши 208 - мусулмонӣ ки худро имтиҳон кард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh209"
+    },
+    {
+      "Id": 40446,
+      "Title": " Бахши 209 - бигӯ аз ман нўохўони араб ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh210"
+    },
+    {
+      "Id": 40447,
+      "Title": " Бахши 210 - ба ҷонҳоФридмҳоиу ҳў ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh211"
+    },
+    {
+      "Id": 40448,
+      "Title": " Бахши 211 - ту ҳам бгзорни сӯрати нигорӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh212"
+    },
+    {
+      "Id": 40449,
+      "Title": " Бахши 212 - бхоки мо дилӣ , дар дил ғамӣ ҳаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh213"
+    },
+    {
+      "Id": 40450,
+      "Title": " Бахши 213 - мусулмони бандаи мавло сифот аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh214"
+    },
+    {
+      "Id": 40451,
+      "Title": " Бахши 214 - бидиҳ бо хоки ӯни сӯзу тобӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh215"
+    },
+    {
+      "Id": 40452,
+      "Title": " Бахши 215 - мусулмонии ғами дил дар харидан",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh216"
+    },
+    {
+      "Id": 40453,
+      "Title": " Бахши 216 - касе кӯ фош дид асрори ҷонро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh217"
+    },
+    {
+      "Id": 40454,
+      "Title": " Бахши 217 - нгҳдорнчаҳи дарбу гули тест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh218"
+    },
+    {
+      "Id": 40455,
+      "Title": " Бахши 218 - шаби ин кӯҳу дашти синаи тобӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh219"
+    },
+    {
+      "Id": 40456,
+      "Title": " Бахши 219 - накӯ мехон хати симои худ ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh220"
+    },
+    {
+      "Id": 40457,
+      "Title": " Бахши 220 - саҳаргоҳон ки равшан шуд дару дашт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh221"
+    },
+    {
+      "Id": 40458,
+      "Title": " Бахши 221 - арабро ҳақи далел корвон кард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh222"
+    },
+    {
+      "Id": 40459,
+      "Title": " Бахши 222 - дрни шабҳо хурӯш субҳ фардост",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh223"
+    },
+    {
+      "Id": 40460,
+      "Title": " Бахши 223 - дгрӣини таслиму ризои гир",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh224"
+    },
+    {
+      "Id": 40461,
+      "Title": " Бахши 224 - чаманҳо зон ҷунун вайрона гардад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh225"
+    },
+    {
+      "Id": 40462,
+      "Title": " Бахши 225 - нахустин лолаи субҳи баҳорам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh226"
+    },
+    {
+      "Id": 40463,
+      "Title": " Бахши 226 - парешонам чу гирди раҳ гузорӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh227"
+    },
+    {
+      "Id": 40464,
+      "Title": " Бахши 227 - хўшони қавмии парешони рӯзгорӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh228"
+    },
+    {
+      "Id": 40465,
+      "Title": " Бахши 228 - ба баҳри хеш чун мавҷӣ тапидам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh229"
+    },
+    {
+      "Id": 40466,
+      "Title": " Бахши 229 - нигоҳаш пар кунад холии сабуҳо",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh230"
+    },
+    {
+      "Id": 40467,
+      "Title": " Бахши 230 - чу бар гирад зимоми корвон ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh231"
+    },
+    {
+      "Id": 40468,
+      "Title": " Бахши 231 - мборкбоди кнни поки ҷон ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh232"
+    },
+    {
+      "Id": 40469,
+      "Title": " Бахши 232 - дили андар сина гуяд дилбарӣ ҳаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh233"
+    },
+    {
+      "Id": 40470,
+      "Title": " Бахши 233 - араби худро ба нури Мустафои сӯхт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh234"
+    },
+    {
+      "Id": 40471,
+      "Title": " Бахши 234 - хилофат бар мақоми мо гувоҳӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh235"
+    },
+    {
+      "Id": 40472,
+      "Title": " Бахши 235 - дар уфтад бо мулӯкяти климӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh236"
+    },
+    {
+      "Id": 40473,
+      "Title": " Бахши 236 - ҳануз андари ҷаҳони дам ғулом аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh237"
+    },
+    {
+      "Id": 40474,
+      "Title": " Бахши 237 - муҳаббат аз нигоҳаш пойдор аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh238"
+    },
+    {
+      "Id": 40475,
+      "Title": " Бахши 238 - ба малики хеши усмонӣ амир аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh239"
+    },
+    {
+      "Id": 40476,
+      "Title": " Бахши 239 - хунаки мардон ки саҳар ӯ шикастанд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh240"
+    },
+    {
+      "Id": 40477,
+      "Title": " Бахши 240 - ба трконрзўӣӣ тоза доданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh241"
+    },
+    {
+      "Id": 40478,
+      "Title": " Бахши 241 - бҳл эй духтараки ин дилбарӣ ҳо",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh242"
+    },
+    {
+      "Id": 40479,
+      "Title": " Бахши 242 - нигоҳи тести шамшер худо дод",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh243"
+    },
+    {
+      "Id": 40480,
+      "Title": " Бахши 243 - замири асри ҳозир бениқоб аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh244"
+    },
+    {
+      "Id": 40481,
+      "Title": " Бахши 244 - ҷаҳонро муҳкамӣ аз ИМАот аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh245"
+    },
+    {
+      "Id": 40482,
+      "Title": " Бахши 245 - маро дод ин хирадпарвар ҷунунӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh246"
+    },
+    {
+      "Id": 40483,
+      "Title": " Бахши 246 - хнкни миллатӣ каз воридоташ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh247"
+    },
+    {
+      "Id": 40484,
+      "Title": " Бахши 247 - агар пандии зи дарвешии пазирӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh248"
+    },
+    {
+      "Id": 40485,
+      "Title": " Бахши 248 - зи шоми мо брўнўри саҳар ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh249"
+    },
+    {
+      "Id": 40486,
+      "Title": " Бахши 249 - чаҳ асраст ин ки дайн фарёдӣ ӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh250"
+    },
+    {
+      "Id": 40487,
+      "Title": " Бахши 250 - нигоҳаши Нақшбанди кофарӣ ҳо",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh251"
+    },
+    {
+      "Id": 40488,
+      "Title": " Бахши 251 - ҷавононро бдмўзаст ин аср",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh252"
+    },
+    {
+      "Id": 40489,
+      "Title": " Бахши 252 - мусулмони фақру султонӣ баҳам кард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh253"
+    },
+    {
+      "Id": 40490,
+      "Title": " Бахши 253 - чаҳ гӯям рақси ту чунаст ва чун нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh254"
+    },
+    {
+      "Id": 40491,
+      "Title": " Бахши 254 - дар сад фитнаро бар худ кушодӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh255"
+    },
+    {
+      "Id": 40492,
+      "Title": " Бахши 255 - брҳмнро нагӯям ҳеҷ кора",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh256"
+    },
+    {
+      "Id": 40493,
+      "Title": " Бахши 256 - нигаҳ дорад брҳмни кори худ ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh257"
+    },
+    {
+      "Id": 40494,
+      "Title": " Бахши 257 - брҳмн гуфт бархез аз дар ғайр",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh258"
+    },
+    {
+      "Id": 40495,
+      "Title": " Бахши 258 - табу тобӣ ки бошад ҷовдона",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh259"
+    },
+    {
+      "Id": 40496,
+      "Title": " Бахши 259 - зи илми чорасозӣ бе гудозӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh260"
+    },
+    {
+      "Id": 40497,
+      "Title": " Бахши 260 - бҳни муъмини худо корӣ надорад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh261"
+    },
+    {
+      "Id": 40498,
+      "Title": " Бахши 261 - зи ман гири ин ки мардии кӯри чашмӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh262"
+    },
+    {
+      "Id": 40499,
+      "Title": " Бахши 262 - азни фикри фалаки паймо чаҳ ҳосил ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh263"
+    },
+    {
+      "Id": 40500,
+      "Title": " Бахши 263 - адаби перояи нодон ва доност",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh264"
+    },
+    {
+      "Id": 40501,
+      "Title": " Бахши 264 - турои навмидӣ аз Тифлон раво нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh265"
+    },
+    {
+      "Id": 40502,
+      "Title": " Бахши 265 - ба пӯри хеши дайну доншмўз",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh266"
+    },
+    {
+      "Id": 40503,
+      "Title": " Бахши 266 - наво аз синаи мурғи чамани барад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh267"
+    },
+    {
+      "Id": 40504,
+      "Title": " Бахши 267 - худоёи вқтни дарвеши хуши бод",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh268"
+    },
+    {
+      "Id": 40505,
+      "Title": " Бахши 268 - касе кӯ « лои илоҳ »ро дар гиреҳи баст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh269"
+    },
+    {
+      "Id": 40506,
+      "Title": " Бахши 269 - чу май бинӣ ки раҳзани корвони кишт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh270"
+    },
+    {
+      "Id": 40507,
+      "Title": " Бахши 270 - ҷавонии хуши гулии рангини кулоҳӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh271"
+    },
+    {
+      "Id": 40508,
+      "Title": " Бахши 271 - шутурро бача ӯ гуфт дар дашт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh272"
+    },
+    {
+      "Id": 40509,
+      "Title": " Бахши 272 - паридан аз сар бомай ба бомай",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh273"
+    },
+    {
+      "Id": 40510,
+      "Title": " Бахши 273 - нигари худро бичишам маҳрамона",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh274"
+    },
+    {
+      "Id": 40511,
+      "Title": " Бахши 274 - наҳангии бачаи худро чаҳ хуш гуфт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh275"
+    },
+    {
+      "Id": 40512,
+      "Title": " Бахши 275 - ту дар дарёи нӣӣ ӯ дар бар тест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh276"
+    },
+    {
+      "Id": 40513,
+      "Title": " Бахши 276 - на аз соқӣ на аз паймона гуфтам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh277"
+    },
+    {
+      "Id": 40514,
+      "Title": " Бахши 277 - бахуди боз ӯ домони дилии гир",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh278"
+    },
+    {
+      "Id": 40515,
+      "Title": " Бахши 278 - ҳарами ҷузи қиблаи қалб ва назар нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh279"
+    },
+    {
+      "Id": 40516,
+      "Title": " Бахши 279 - ҳузури олами инсонӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh280"
+    },
+    {
+      "Id": 40517,
+      "Title": " Бахши 280 - биёи соқии бёрни куҳна май ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh281"
+    },
+    {
+      "Id": 40518,
+      "Title": " Бахши 281 - яке аз ҳуҷраи хилвати бурунӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh282"
+    },
+    {
+      "Id": 40519,
+      "Title": " Бахши 282 - замонаи фитнаҳо вирд ва бигузашт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh283"
+    },
+    {
+      "Id": 40520,
+      "Title": " Бахши 283 - басои каси андӯҳ фардо кашиданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh284"
+    },
+    {
+      "Id": 40521,
+      "Title": " Бахши 284 - чу булбули нолаи зории надорӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh285"
+    },
+    {
+      "Id": 40522,
+      "Title": " Бахши 285 - биё бар хеш печидани биомуз",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh286"
+    },
+    {
+      "Id": 40523,
+      "Title": " Бахши 286 - гила аз сахтӣ айём бигзор",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh287"
+    },
+    {
+      "Id": 40524,
+      "Title": " Бахши 287 - кабӯтари бачаи худро чаҳ хуш гуфт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh288"
+    },
+    {
+      "Id": 40525,
+      "Title": " Бахши 288 - фитодӣ аз мақоми кбрёӣӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh289"
+    },
+    {
+      "Id": 40526,
+      "Title": " Бахши 289 - хушо рӯзӣ ки худро боз гирӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh290"
+    },
+    {
+      "Id": 40527,
+      "Title": " Бахши 290 - ту ҳам мисли ман аз худ дар ҳиҷобӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh291"
+    },
+    {
+      "Id": 40528,
+      "Title": " Бахши 291 - чаҳ хуш гуфт уштурӣ бо караи хеш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh292"
+    },
+    {
+      "Id": 40529,
+      "Title": " Бахши 292 - маро ёдаст аз донои афранг",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh293"
+    },
+    {
+      "Id": 40530,
+      "Title": " Бахши 293 - ало эй куштаи номаҳрамӣ чанд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh294"
+    },
+    {
+      "Id": 40531,
+      "Title": " Бахши 294 - дҷўдаст инки бинӣ ё намӯд аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh295"
+    },
+    {
+      "Id": 40532,
+      "Title": " Бахши 295 - ба зарб теша башикан бесутун ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh296"
+    },
+    {
+      "Id": 40533,
+      "Title": " Бахши 296 - манеҳ аз кафи чароғи рзў ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh297"
+    },
+    {
+      "Id": 40534,
+      "Title": " Бахши 297 - дили дарёи сукӯни бегона аз тест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh298"
+    },
+    {
+      "Id": 40535,
+      "Title": " Бахши 298 - ду гетиро бахуд бояд кашӣдан",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh299"
+    },
+    {
+      "Id": 40536,
+      "Title": " Бахши 299 - ба мо эй лолаи худро вонамӯдӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh300"
+    },
+    {
+      "Id": 40537,
+      "Title": " Бахши 300 - нигаред мард аз ранҷу ғаму дард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh301"
+    },
+    {
+      "Id": 40538,
+      "Title": " Бахши 301 - напиндорӣ ки марди имтиҳони мард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh302"
+    },
+    {
+      "Id": 40539,
+      "Title": " Бахши 302 - агар хоки ту аз ҷон муҳаррамӣ нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh303"
+    },
+    {
+      "Id": 40540,
+      "Title": " Бахши 303 - парешон ҳар дами мо аз ғамӣ чанд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh304"
+    },
+    {
+      "Id": 40541,
+      "Title": " Бахши 304 - ҷавонмардӣ ки дил бо хештани баст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh305"
+    },
+    {
+      "Id": 40542,
+      "Title": " Бахши 305 - азни ғамҳо дили мо дардманд аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh306"
+    },
+    {
+      "Id": 40543,
+      "Title": " Бахши 306 - магӯ бо ман худои мо чунин кард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh307"
+    },
+    {
+      "Id": 40544,
+      "Title": " Бахши 307 - бурун кун кӣнаро аз синаи хеш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh308"
+    },
+    {
+      "Id": 40545,
+      "Title": " Бахши 308 - саҳарҳо дар гиребон шаб ӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh309"
+    },
+    {
+      "Id": 40546,
+      "Title": " Бахши 309 - ббоди субҳдам шабнам бинолед",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh310"
+    },
+    {
+      "Id": 40547,
+      "Title": " Бахши 310 - длн баҳраст кӯ соҳил наварзад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh311"
+    },
+    {
+      "Id": 40548,
+      "Title": " Бахши 311 - дили моташу тани мавҷи дӯдаш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh312"
+    },
+    {
+      "Id": 40549,
+      "Title": " Бахши 312 - замонаи кор ӯро мебарад пеш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh313"
+    },
+    {
+      "Id": 40550,
+      "Title": " Бахши 313 - на неруии худиро змўдӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh314"
+    },
+    {
+      "Id": 40551,
+      "Title": " Бахши 314 - ту мигўӣӣ ки дил аз хок ва хӯн аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh315"
+    },
+    {
+      "Id": 40552,
+      "Title": " Бахши 315 - ҷаҳони меҳру ма зуннорӣ ӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh316"
+    },
+    {
+      "Id": 40553,
+      "Title": " Бахши 316 - ман ва ту кишти яздон , ҳосиласт ин",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh317"
+    },
+    {
+      "Id": 40554,
+      "Title": " Бахши 317 - гуҳии ҷӯяндаи ҳасани ғарибӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh318"
+    },
+    {
+      "Id": 40555,
+      "Title": " Бахши 318 - ҷаҳони дил , ҷаҳони ранг ва бӯ нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh319"
+    },
+    {
+      "Id": 40556,
+      "Title": " Бахши 319 - нигаҳ диду хиради пимонҳўрд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh320"
+    },
+    {
+      "Id": 40557,
+      "Title": " Бахши 320 - муҳаббат чист таъси нигоҳӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh321"
+    },
+    {
+      "Id": 40558,
+      "Title": " Бахши 321 - худии равшани зи нур кбрёӣӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh322"
+    },
+    {
+      "Id": 40559,
+      "Title": " Бахши 322 - чаҳ қавмӣ дар гузашт аз гуфтугӯҳо",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh323"
+    },
+    {
+      "Id": 40560,
+      "Title": " Бахши 323 - худиро аз вуҷӯди ҳақи вуҷӯдӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh324"
+    },
+    {
+      "Id": 40561,
+      "Title": " Бахши 324 - дилӣ чун суҳбати гул май пазирад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh325"
+    },
+    {
+      "Id": 40562,
+      "Title": " Бахши 325 - висоли мо висоли андар фироқ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh326"
+    },
+    {
+      "Id": 40563,
+      "Title": " Бахши 326 - кафи хокӣ ки дорам аз дар ӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh327"
+    },
+    {
+      "Id": 40564,
+      "Title": " Бахши 327 - яқин донам ки рӯзии ҳазрат ӯ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh328"
+    },
+    {
+      "Id": 40565,
+      "Title": " Бахши 328 - ба рўмо гуфт бо ман роҳиби пер",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh329"
+    },
+    {
+      "Id": 40566,
+      "Title": " Бахши 329 - шунидам марг бо яздон чунин гуфт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh330"
+    },
+    {
+      "Id": 40567,
+      "Title": " Бахши 330 - саботаши даҳ ки мейри шаш ҷаҳот аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh331"
+    },
+    {
+      "Id": 40568,
+      "Title": " Бахши 331 - бигӯ Иблисро аз ман паёмӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh332"
+    },
+    {
+      "Id": 40569,
+      "Title": " Бахши 332 - ҷаҳон то аз адам берун кашиданд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh333"
+    },
+    {
+      "Id": 40570,
+      "Title": " Бахши 333 - ҷдоӣии шавқро равшан басар кард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh334"
+    },
+    {
+      "Id": 40571,
+      "Title": " Бахши 334 - турои азстони худ бронднд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh335"
+    },
+    {
+      "Id": 40572,
+      "Title": " Бахши 335 - ту май донеи савобу носўобм",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh336"
+    },
+    {
+      "Id": 40573,
+      "Title": " Бахши 336 - биё то нарадро шоҳона бозем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh337"
+    },
+    {
+      "Id": 40574,
+      "Title": " Бахши 337 - фасоди асри ҳозир шикор аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh338"
+    },
+    {
+      "Id": 40575,
+      "Title": " Бахши 338 - ба ҳар кӯи раҳзанони чашм ва гӯш анд",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh339"
+    },
+    {
+      "Id": 40576,
+      "Title": " Бахши 339 - чаҳ шайтонии хиромаши вожгӯнӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh340"
+    },
+    {
+      "Id": 40577,
+      "Title": " Бахши 340 - чаҳ зҳробӣ ки дар паймона ӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh341"
+    },
+    {
+      "Id": 40578,
+      "Title": " Бахши 341 - башар то аз мақом худ фитод аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh342"
+    },
+    {
+      "Id": 40579,
+      "Title": " Бахши 342 - машав нахчири Иблисони ин аср",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh343"
+    },
+    {
+      "Id": 40580,
+      "Title": " Бахши 343 - ҳарифи зарб ӯ мард тамом аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh344"
+    },
+    {
+      "Id": 40581,
+      "Title": " Бахши 344 - зи фаҳми дуни ниҳодон гарчи давр аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh345"
+    },
+    {
+      "Id": 40582,
+      "Title": " Бахши 345 - биё то кори ин уммат бисозем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh346"
+    },
+    {
+      "Id": 40583,
+      "Title": " Бахши 346 - қаландари ҷираи бози смонҳо",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh347"
+    },
+    {
+      "Id": 40584,
+      "Title": " Бахши 347 - зи ҷонами нғмҳء « аллоҳи ҳў » рехт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh348"
+    },
+    {
+      "Id": 40585,
+      "Title": " Бахши 348 - чу ашки андари дил фитрат тапидам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh349"
+    },
+    {
+      "Id": 40586,
+      "Title": " Бахши 349 - маро аз мантиқед буии хомӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh350"
+    },
+    {
+      "Id": 40587,
+      "Title": " Бахши 350 - биё аз ман бигир он дайри сола",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh351"
+    },
+    {
+      "Id": 40588,
+      "Title": " Бахши 351 - бадасти ман ҳамон дерина чанг аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh352"
+    },
+    {
+      "Id": 40589,
+      "Title": " Бахши 352 - бигӯ аз ман ба парвизони ин аср",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh353"
+    },
+    {
+      "Id": 40590,
+      "Title": " Бахши 353 - фақирами созу сомонам нигоҳӣ аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh354"
+    },
+    {
+      "Id": 40591,
+      "Title": " Бахши 354 - дар дилро биравӣ каси нбстм",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh355"
+    },
+    {
+      "Id": 40592,
+      "Title": " Бахши 355 - дарин гулшан надорам бу ҷоҳӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh356"
+    },
+    {
+      "Id": 40593,
+      "Title": " Бахши 356 - ду сад донои дарин маҳфил сухан гуфт",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh357"
+    },
+    {
+      "Id": 40594,
+      "Title": " Бахши 357 - надонам нуктаҳои илму фан ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh358"
+    },
+    {
+      "Id": 40595,
+      "Title": " Бахши 358 - напиндорӣ ки мурғ субҳ хонам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh359"
+    },
+    {
+      "Id": 40596,
+      "Title": " Бахши 359 - бичишам ман ҷаҳони ҷуз раҳгузар нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh360"
+    },
+    {
+      "Id": 40597,
+      "Title": " Бахши 360 - ба ин нобўдмндӣ бӯдан омӯз",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh361"
+    },
+    {
+      "Id": 40598,
+      "Title": " Бахши 361 - куҳани прўрдҳءи ин хокдонам",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh362"
+    },
+    {
+      "Id": 40599,
+      "Title": " Бахши 362 - ндонӣ то набошӣ муҳаррами мард",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh363"
+    },
+    {
+      "Id": 40600,
+      "Title": " Бахши 363 - нгоҳиФрини ҷон дар бадани байн",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh364"
+    },
+    {
+      "Id": 40601,
+      "Title": " Бахши 364 - хиради бигонҳءи завқ яқин аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh365"
+    },
+    {
+      "Id": 40602,
+      "Title": " Бахши 365 - қумошу нуқрау лаъл ва гуҳар чист ?",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh366"
+    },
+    {
+      "Id": 40603,
+      "Title": " Бахши 366 - худиро нашаҳ ман айн ҳуш аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh367"
+    },
+    {
+      "Id": 40604,
+      "Title": " Бахши 367 - туро бо хирқау ъамомаи корӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh368"
+    },
+    {
+      "Id": 40605,
+      "Title": " Бахши 368 - чу дидам ҷавҳари ойӣнаи хеш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh369"
+    },
+    {
+      "Id": 40606,
+      "Title": " Бахши 369 - чу рахти хеш бар бастами азин хок",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh370"
+    },
+    {
+      "Id": 40607,
+      "Title": " Бахши 370 - агар донои дилу софӣ замир аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh371"
+    },
+    {
+      "Id": 40608,
+      "Title": " Бахши 371 - сҷўдиўрии дороу ҷам ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh372"
+    },
+    {
+      "Id": 40609,
+      "Title": " Бахши 372 - шиндми биткӣ аз марди перӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh373"
+    },
+    {
+      "Id": 40610,
+      "Title": " Бахши 373 - ниҳони андари ду ҳарфии сар кор аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh374"
+    },
+    {
+      "Id": 40611,
+      "Title": " Бахши 374 - ниҳони андари ду ҳарфии сар кор аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh375"
+    },
+    {
+      "Id": 40612,
+      "Title": " Бахши 375 - зи перӣ ёд дорам ин ду андарз",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh376"
+    },
+    {
+      "Id": 40613,
+      "Title": " Бахши 376 - ба соҳил гуфт мавҷи биқрорӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh377"
+    },
+    {
+      "Id": 40614,
+      "Title": " Бахши 377 - агар аинбу ҷоҳӣ аз фаранг аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh378"
+    },
+    {
+      "Id": 40615,
+      "Title": " Бахши 378 - фарангиро дилии зер нигин нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh379"
+    },
+    {
+      "Id": 40616,
+      "Title": " Бахши 379 - ман ва ту аз дилу дайн но умедем",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh380"
+    },
+    {
+      "Id": 40617,
+      "Title": " Бахши 380 - мусулмонӣ ки дондррмзи дайн ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh381"
+    },
+    {
+      "Id": 40618,
+      "Title": " Бахши 381 - дили бегонаи хўзин хокдон нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh382"
+    },
+    {
+      "Id": 40619,
+      "Title": " Бахши 382 - мақоми шавқ бесидқ ва яқин нест",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh383"
+    },
+    {
+      "Id": 40620,
+      "Title": " Бахши 383 - мусулмонро ҳамин ирфону идрок",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh384"
+    },
+    {
+      "Id": 40621,
+      "Title": " Бахши 384 - ба афрангӣ батон худро супурдӣ",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh385"
+    },
+    {
+      "Id": 40622,
+      "Title": " Бахши 385 - на ҳаркаси худ гирдиҳами худ гд аз аст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh386"
+    },
+    {
+      "Id": 40623,
+      "Title": " Бахши 386 - бисӯзад муъмин аз сӯзу ҷўдш",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh387"
+    },
+    {
+      "Id": 40624,
+      "Title": " Бахши 387 - чаҳ пурсӣ аз намози ошиқона",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh388"
+    },
+    {
+      "Id": 40625,
+      "Title": " Бахши 388 - дўгитиро сало аз қрأт ӯст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh389"
+    },
+    {
+      "Id": 40626,
+      "Title": " Бахши 389 - фарангии рамзи раззоқии бидонад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh390"
+    },
+    {
+      "Id": 40627,
+      "Title": " Бахши 390 - чаҳ ҳоҷати тӯл додани достон ро",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh391"
+    },
+    {
+      "Id": 40628,
+      "Title": " Бахши 391 - биҳиштии баҳри покон ҳарам ҳаст",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh392"
+    },
+    {
+      "Id": 40629,
+      "Title": " Бахши 392 - қаландари майл тақрирӣ надорад",
+      "FullUrl": "/iqbal/armaghan-hejaz/sh393"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "Id": 763,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши чаҳордаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh14",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33408,
+      "Title": " Алмқолаҳи алробъи ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh1"
+    },
+    {
+      "Id": 33409,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh2"
+    },
+    {
+      "Id": 33410,
+      "Title": " ( 1 ) Сикандару вафот ӯ",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh3"
+    },
+    {
+      "Id": 33411,
+      "Title": " ( 2 ) ҳикояти намруд",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh4"
+    },
+    {
+      "Id": 33412,
+      "Title": " ( 3 ) ҳикояти он мард ки садақа бдрўишон медод",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh5"
+    },
+    {
+      "Id": 33413,
+      "Title": " ( 4 ) ҳикояти луқмаи ҳалол",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh6"
+    },
+    {
+      "Id": 33414,
+      "Title": " ( 5 ) ҳикояти перзан бо шайху насиҳат ӯ",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh7"
+    },
+    {
+      "Id": 33415,
+      "Title": " ( 6 ) ҳикояти амӣралмуъминӣни ъмрхтоби разии аллоҳи анҳу бо ҷавони ошиқ",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh8"
+    },
+    {
+      "Id": 33416,
+      "Title": " ( 7 ) ҳикояти он дарвеш ки орзӯӣ тӯфон кард",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh9"
+    },
+    {
+      "Id": 33417,
+      "Title": " ( 8 ) ҳикояти пери ошиқ бо ҷавони гозр",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh10"
+    },
+    {
+      "Id": 33418,
+      "Title": " ( 9 ) ҳикояти маҷнӯн бо он соил ки савол кард",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh11"
+    },
+    {
+      "Id": 33419,
+      "Title": " ( 10 ) ҳикояти рӯбоҳ ки дар дом афтод",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh12"
+    },
+    {
+      "Id": 33420,
+      "Title": " ( 11 ) ҳикояти султони Маҳмӯд бо Аёз",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh13"
+    },
+    {
+      "Id": 33421,
+      "Title": " ( 12 ) ҳикояти Муҳамади исо бо девона",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh14"
+    },
+    {
+      "Id": 33422,
+      "Title": " ( 13 ) ҳикояти султони Маҳмӯд ки бо девона нишаст",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh15"
+    },
+    {
+      "Id": 33423,
+      "Title": " ( 14 ) ҳикояти девонае ки гилӣм фурухт",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh16"
+    },
+    {
+      "Id": 33424,
+      "Title": " ( 15 ) ҳикояти он зан ки тавоф каъба мекарду мардӣ ки назар бирав кард",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh17"
+    },
+    {
+      "Id": 33425,
+      "Title": " ( 16 ) ҳикояти Маҳастии дабир бо султони санҷар",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh18"
+    },
+    {
+      "Id": 33426,
+      "Title": " ( 17 ) ҳикояти Маҳмӯду шумор кардани пелон",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh19"
+    },
+    {
+      "Id": 33427,
+      "Title": " ( 18 ) ҳикояти исои алайҳи ассалом бо ҷуҳудон",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh20"
+    },
+    {
+      "Id": 33428,
+      "Title": " ( 19 ) ҳикояти он дузд ки гирифтор шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh21"
+    },
+    {
+      "Id": 33429,
+      "Title": " ( 20 ) ҳикояти девонаи чӯби савор",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh22"
+    },
+    {
+      "Id": 33430,
+      "Title": " ( 21 ) ҳикояти сипаҳдор ки қалъа кард бо девона",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh23"
+    },
+    {
+      "Id": 33431,
+      "Title": " ( 22 ) ҳикояти султони Маҳмӯд бо мазлӯм",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh24"
+    },
+    {
+      "Id": 33432,
+      "Title": " ( 23 ) ҳикояти маҷнӯн",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh25"
+    },
+    {
+      "Id": 33433,
+      "Title": " ( 24 ) ҳикояти ҷавони намаки фуруш ки бар Аёз ошиқ шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh14/sh26"
+    }
+  ]
+}

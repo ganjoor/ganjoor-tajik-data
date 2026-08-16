@@ -1,0 +1,40 @@
+{
+  "Id": 103,
+  "PoetId": 5,
+  "ParentId": 97,
+  "TajikTitle": " Маснавии маънавӣ",
+  "FullUrl": "/moulavi/masnavi",
+  "ChildCats": [
+    {
+      "Id": 104,
+      "Title": " Дафтари аввал",
+      "FullUrl": "/moulavi/masnavi/daftar1"
+    },
+    {
+      "Id": 105,
+      "Title": " Дафтари дувум",
+      "FullUrl": "/moulavi/masnavi/daftar2"
+    },
+    {
+      "Id": 106,
+      "Title": " Дафтари сеюм",
+      "FullUrl": "/moulavi/masnavi/daftar3"
+    },
+    {
+      "Id": 107,
+      "Title": " Дафтари чаҳорум",
+      "FullUrl": "/moulavi/masnavi/daftar4"
+    },
+    {
+      "Id": 108,
+      "Title": " Дафтари панҷум",
+      "FullUrl": "/moulavi/masnavi/daftar5"
+    },
+    {
+      "Id": 109,
+      "Title": " Дафтари шашум",
+      "FullUrl": "/moulavi/masnavi/daftar6"
+    }
+  ],
+  "Poems": []
+}

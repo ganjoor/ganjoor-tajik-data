@@ -1,0 +1,335 @@
+{
+  "Id": 2972,
+  "PoetId": 169,
+  "ParentId": 2966,
+  "TajikTitle": " фардӣот",
+  "FullUrl": "/ghari/albase/tak",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 130023,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghari/albase/tak/sh1"
+    },
+    {
+      "Id": 130024,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghari/albase/tak/sh2"
+    },
+    {
+      "Id": 130025,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ghari/albase/tak/sh3"
+    },
+    {
+      "Id": 130026,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghari/albase/tak/sh4"
+    },
+    {
+      "Id": 130027,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghari/albase/tak/sh5"
+    },
+    {
+      "Id": 130028,
+      "Title": " Шумораи 6",
+      "FullUrl": "/ghari/albase/tak/sh6"
+    },
+    {
+      "Id": 130029,
+      "Title": " Шумораи 7",
+      "FullUrl": "/ghari/albase/tak/sh7"
+    },
+    {
+      "Id": 130030,
+      "Title": " Шумораи 8",
+      "FullUrl": "/ghari/albase/tak/sh8"
+    },
+    {
+      "Id": 130031,
+      "Title": " Шумораи 9",
+      "FullUrl": "/ghari/albase/tak/sh9"
+    },
+    {
+      "Id": 130032,
+      "Title": " Шумораи 10",
+      "FullUrl": "/ghari/albase/tak/sh10"
+    },
+    {
+      "Id": 130033,
+      "Title": " Шумораи 11",
+      "FullUrl": "/ghari/albase/tak/sh11"
+    },
+    {
+      "Id": 130034,
+      "Title": " Шумораи 12",
+      "FullUrl": "/ghari/albase/tak/sh12"
+    },
+    {
+      "Id": 130035,
+      "Title": " Шумораи 13",
+      "FullUrl": "/ghari/albase/tak/sh13"
+    },
+    {
+      "Id": 130036,
+      "Title": " Шумораи 14",
+      "FullUrl": "/ghari/albase/tak/sh14"
+    },
+    {
+      "Id": 130037,
+      "Title": " Шумораи 15",
+      "FullUrl": "/ghari/albase/tak/sh15"
+    },
+    {
+      "Id": 130038,
+      "Title": " Шумораи 16",
+      "FullUrl": "/ghari/albase/tak/sh16"
+    },
+    {
+      "Id": 130039,
+      "Title": " Шумораи 17",
+      "FullUrl": "/ghari/albase/tak/sh17"
+    },
+    {
+      "Id": 130040,
+      "Title": " Шумораи 18",
+      "FullUrl": "/ghari/albase/tak/sh18"
+    },
+    {
+      "Id": 130041,
+      "Title": " Шумораи 19",
+      "FullUrl": "/ghari/albase/tak/sh19"
+    },
+    {
+      "Id": 130042,
+      "Title": " Шумораи 20",
+      "FullUrl": "/ghari/albase/tak/sh20"
+    },
+    {
+      "Id": 130043,
+      "Title": " Шумораи 21",
+      "FullUrl": "/ghari/albase/tak/sh21"
+    },
+    {
+      "Id": 130044,
+      "Title": " Шумораи 22",
+      "FullUrl": "/ghari/albase/tak/sh22"
+    },
+    {
+      "Id": 130045,
+      "Title": " Шумораи 23",
+      "FullUrl": "/ghari/albase/tak/sh23"
+    },
+    {
+      "Id": 130046,
+      "Title": " Шумораи 24",
+      "FullUrl": "/ghari/albase/tak/sh24"
+    },
+    {
+      "Id": 130047,
+      "Title": " Шумораи 25",
+      "FullUrl": "/ghari/albase/tak/sh25"
+    },
+    {
+      "Id": 130048,
+      "Title": " Шумораи 26",
+      "FullUrl": "/ghari/albase/tak/sh26"
+    },
+    {
+      "Id": 130049,
+      "Title": " Шумораи 27",
+      "FullUrl": "/ghari/albase/tak/sh27"
+    },
+    {
+      "Id": 130050,
+      "Title": " Шумораи 28",
+      "FullUrl": "/ghari/albase/tak/sh28"
+    },
+    {
+      "Id": 130051,
+      "Title": " Шумораи 29",
+      "FullUrl": "/ghari/albase/tak/sh29"
+    },
+    {
+      "Id": 130052,
+      "Title": " Шумораи 30",
+      "FullUrl": "/ghari/albase/tak/sh30"
+    },
+    {
+      "Id": 130053,
+      "Title": " Шумораи 31",
+      "FullUrl": "/ghari/albase/tak/sh31"
+    },
+    {
+      "Id": 130054,
+      "Title": " Шумораи 32",
+      "FullUrl": "/ghari/albase/tak/sh32"
+    },
+    {
+      "Id": 130055,
+      "Title": " Шумораи 33",
+      "FullUrl": "/ghari/albase/tak/sh33"
+    },
+    {
+      "Id": 130056,
+      "Title": " Шумораи 34",
+      "FullUrl": "/ghari/albase/tak/sh34"
+    },
+    {
+      "Id": 130057,
+      "Title": " Шумораи 35",
+      "FullUrl": "/ghari/albase/tak/sh35"
+    },
+    {
+      "Id": 130058,
+      "Title": " Шумораи 36",
+      "FullUrl": "/ghari/albase/tak/sh36"
+    },
+    {
+      "Id": 130059,
+      "Title": " Шумораи 37",
+      "FullUrl": "/ghari/albase/tak/sh37"
+    },
+    {
+      "Id": 130060,
+      "Title": " Шумораи 38",
+      "FullUrl": "/ghari/albase/tak/sh38"
+    },
+    {
+      "Id": 130061,
+      "Title": " Шумораи 39",
+      "FullUrl": "/ghari/albase/tak/sh39"
+    },
+    {
+      "Id": 130062,
+      "Title": " Шумораи 40",
+      "FullUrl": "/ghari/albase/tak/sh40"
+    },
+    {
+      "Id": 130063,
+      "Title": " Шумораи 41",
+      "FullUrl": "/ghari/albase/tak/sh41"
+    },
+    {
+      "Id": 130064,
+      "Title": " Шумораи 42",
+      "FullUrl": "/ghari/albase/tak/sh42"
+    },
+    {
+      "Id": 130065,
+      "Title": " Шумораи 43",
+      "FullUrl": "/ghari/albase/tak/sh43"
+    },
+    {
+      "Id": 130066,
+      "Title": " Шумораи 44",
+      "FullUrl": "/ghari/albase/tak/sh44"
+    },
+    {
+      "Id": 130067,
+      "Title": " Шумораи 45",
+      "FullUrl": "/ghari/albase/tak/sh45"
+    },
+    {
+      "Id": 130068,
+      "Title": " Шумораи 46",
+      "FullUrl": "/ghari/albase/tak/sh46"
+    },
+    {
+      "Id": 130069,
+      "Title": " Шумораи 47",
+      "FullUrl": "/ghari/albase/tak/sh47"
+    },
+    {
+      "Id": 130070,
+      "Title": " Шумораи 48",
+      "FullUrl": "/ghari/albase/tak/sh48"
+    },
+    {
+      "Id": 130071,
+      "Title": " Шумораи 49",
+      "FullUrl": "/ghari/albase/tak/sh49"
+    },
+    {
+      "Id": 130072,
+      "Title": " Шумораи 50",
+      "FullUrl": "/ghari/albase/tak/sh50"
+    },
+    {
+      "Id": 130073,
+      "Title": " Шумораи 51",
+      "FullUrl": "/ghari/albase/tak/sh51"
+    },
+    {
+      "Id": 130074,
+      "Title": " Шумораи 52",
+      "FullUrl": "/ghari/albase/tak/sh52"
+    },
+    {
+      "Id": 130075,
+      "Title": " Шумораи 53",
+      "FullUrl": "/ghari/albase/tak/sh53"
+    },
+    {
+      "Id": 130076,
+      "Title": " Шумораи 54",
+      "FullUrl": "/ghari/albase/tak/sh54"
+    },
+    {
+      "Id": 130077,
+      "Title": " Шумораи 55",
+      "FullUrl": "/ghari/albase/tak/sh55"
+    },
+    {
+      "Id": 130078,
+      "Title": " Шумораи 56",
+      "FullUrl": "/ghari/albase/tak/sh56"
+    },
+    {
+      "Id": 130079,
+      "Title": " Шумораи 57",
+      "FullUrl": "/ghari/albase/tak/sh57"
+    },
+    {
+      "Id": 130080,
+      "Title": " Шумораи 58",
+      "FullUrl": "/ghari/albase/tak/sh58"
+    },
+    {
+      "Id": 130081,
+      "Title": " Шумораи 59",
+      "FullUrl": "/ghari/albase/tak/sh59"
+    },
+    {
+      "Id": 130082,
+      "Title": " Шумораи 60",
+      "FullUrl": "/ghari/albase/tak/sh60"
+    },
+    {
+      "Id": 130083,
+      "Title": " Шумораи 61",
+      "FullUrl": "/ghari/albase/tak/sh61"
+    },
+    {
+      "Id": 130084,
+      "Title": " Шумораи 62",
+      "FullUrl": "/ghari/albase/tak/sh62"
+    },
+    {
+      "Id": 130085,
+      "Title": " Шумораи 63",
+      "FullUrl": "/ghari/albase/tak/sh63"
+    },
+    {
+      "Id": 130086,
+      "Title": " Шумораи 64",
+      "FullUrl": "/ghari/albase/tak/sh64"
+    },
+    {
+      "Id": 130087,
+      "Title": " Шумораи 65",
+      "FullUrl": "/ghari/albase/tak/sh65"
+    }
+  ]
+}

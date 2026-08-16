@@ -1,0 +1,695 @@
+{
+  "Id": 2968,
+  "PoetId": 169,
+  "ParentId": 2966,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/ghari/albase/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 129831,
+      "Title": " Шумораи 1 - хоҷаи имод фақиҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh1"
+    },
+    {
+      "Id": 129832,
+      "Title": " Шумораи 2 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh2"
+    },
+    {
+      "Id": 129833,
+      "Title": " Шумораи 3 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh3"
+    },
+    {
+      "Id": 129834,
+      "Title": " Шумораи 4 - лоодрии қоила",
+      "FullUrl": "/ghari/albase/ghazal/sh4"
+    },
+    {
+      "Id": 129835,
+      "Title": " Шумораи 5 - мавлонои алӣ дрдзд фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh5"
+    },
+    {
+      "Id": 129836,
+      "Title": " Шумораи 6 - вела широзӣаи влкни илзмҳои алтсҳиҳ",
+      "FullUrl": "/ghari/albase/ghazal/sh6"
+    },
+    {
+      "Id": 129837,
+      "Title": " Шумораи 7 - камол Хуҷандӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh7"
+    },
+    {
+      "Id": 129838,
+      "Title": " Шумораи 8 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh8"
+    },
+    {
+      "Id": 129839,
+      "Title": " Шумораи 9 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh9"
+    },
+    {
+      "Id": 129840,
+      "Title": " Шумораи 10 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh10"
+    },
+    {
+      "Id": 129841,
+      "Title": " Шумораи 11 - хоҷаи Муҳамади фирӯз ободӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh11"
+    },
+    {
+      "Id": 129842,
+      "Title": " Шумораи 12 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh12"
+    },
+    {
+      "Id": 129843,
+      "Title": " Шумораи 13 - нир кирмонӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh13"
+    },
+    {
+      "Id": 129844,
+      "Title": " Шумораи 14 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh14"
+    },
+    {
+      "Id": 129845,
+      "Title": " Шумораи 15 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh15"
+    },
+    {
+      "Id": 129846,
+      "Title": " Шумораи 16 - Сайиди неъмат аллоҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh16"
+    },
+    {
+      "Id": 129847,
+      "Title": " Шумораи 17 - вела фии ҳозои алўзни қудси аллоҳи рӯҳа",
+      "FullUrl": "/ghari/albase/ghazal/sh17"
+    },
+    {
+      "Id": 129848,
+      "Title": " Шумораи 18 - амир хусрав фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh18"
+    },
+    {
+      "Id": 129849,
+      "Title": " Шумораи 19 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh19"
+    },
+    {
+      "Id": 129850,
+      "Title": " Шумораи 20 - мавлонои ҷалоли аддӣни рӯмӣ",
+      "FullUrl": "/ghari/albase/ghazal/sh20"
+    },
+    {
+      "Id": 129851,
+      "Title": " Шумораи 21 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh21"
+    },
+    {
+      "Id": 129852,
+      "Title": " Шумораи 22 - хоҷаи имод фақиҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh22"
+    },
+    {
+      "Id": 129853,
+      "Title": " Шумораи 23 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh23"
+    },
+    {
+      "Id": 129854,
+      "Title": " Шумораи 24 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh24"
+    },
+    {
+      "Id": 129855,
+      "Title": " Шумораи 25 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh25"
+    },
+    {
+      "Id": 129856,
+      "Title": " Шумораи 26 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh26"
+    },
+    {
+      "Id": 129857,
+      "Title": " Шумораи 27 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh27"
+    },
+    {
+      "Id": 129858,
+      "Title": " Шумораи 28 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh28"
+    },
+    {
+      "Id": 129859,
+      "Title": " Шумораи 29 - Сайиди ҷалоли аддӣн ъзд фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh29"
+    },
+    {
+      "Id": 129860,
+      "Title": " Шумораи 30 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh30"
+    },
+    {
+      "Id": 129861,
+      "Title": " Шумораи 31 - ман наводири афкора",
+      "FullUrl": "/ghari/albase/ghazal/sh31"
+    },
+    {
+      "Id": 129862,
+      "Title": " Шумораи 32 - хоҷаи съдолдин насир фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh32"
+    },
+    {
+      "Id": 129863,
+      "Title": " Шумораи 33 - камол Хуҷандӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh33"
+    },
+    {
+      "Id": 129864,
+      "Title": " Шумораи 34 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh34"
+    },
+    {
+      "Id": 129865,
+      "Title": " Шумораи 35 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh35"
+    },
+    {
+      "Id": 129866,
+      "Title": " Шумораи 36 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh36"
+    },
+    {
+      "Id": 129867,
+      "Title": " Шумораи 37 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh37"
+    },
+    {
+      "Id": 129868,
+      "Title": " Шумораи 38 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh38"
+    },
+    {
+      "Id": 129869,
+      "Title": " Шумораи 39 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh39"
+    },
+    {
+      "Id": 129870,
+      "Title": " Шумораи 40 - мавлонои Заҳири аддӣн фориёбӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh40"
+    },
+    {
+      "Id": 129871,
+      "Title": " Шумораи 41 - хоҷаи садри аддӣн ҷавҳарӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh41"
+    },
+    {
+      "Id": 129872,
+      "Title": " Шумораи 42 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh42"
+    },
+    {
+      "Id": 129873,
+      "Title": " Шумораи 43 - Аминӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh43"
+    },
+    {
+      "Id": 129874,
+      "Title": " Шумораи 44 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh44"
+    },
+    {
+      "Id": 129875,
+      "Title": " Шумораи 45 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh45"
+    },
+    {
+      "Id": 129876,
+      "Title": " Шумораи 46 - ҳамчунин дар ҷавоб ӯ",
+      "FullUrl": "/ghari/albase/ghazal/sh46"
+    },
+    {
+      "Id": 129877,
+      "Title": " Шумораи 47 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh47"
+    },
+    {
+      "Id": 129878,
+      "Title": " Шумораи 48 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh48"
+    },
+    {
+      "Id": 129879,
+      "Title": " Шумораи 49 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh49"
+    },
+    {
+      "Id": 129880,
+      "Title": " Шумораи 50 - амири ҳасан Деҳлавӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh50"
+    },
+    {
+      "Id": 129881,
+      "Title": " Шумораи 51 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh51"
+    },
+    {
+      "Id": 129882,
+      "Title": " Шумораи 52 - ва ман наводири табъа",
+      "FullUrl": "/ghari/albase/ghazal/sh52"
+    },
+    {
+      "Id": 129883,
+      "Title": " Шумораи 53 - мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh53"
+    },
+    {
+      "Id": 129884,
+      "Title": " Шумораи 54 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh54"
+    },
+    {
+      "Id": 129885,
+      "Title": " Шумораи 55 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh55"
+    },
+    {
+      "Id": 129886,
+      "Title": " Шумораи 56 - мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh56"
+    },
+    {
+      "Id": 129887,
+      "Title": " Шумораи 57 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh57"
+    },
+    {
+      "Id": 129888,
+      "Title": " Шумораи 58 - мавлонои ҷамол аддӣн фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh58"
+    },
+    {
+      "Id": 129889,
+      "Title": " Шумораи 59 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh59"
+    },
+    {
+      "Id": 129890,
+      "Title": " Шумораи 60 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh60"
+    },
+    {
+      "Id": 129891,
+      "Title": " Шумораи 61 - мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh61"
+    },
+    {
+      "Id": 129892,
+      "Title": " Шумораи 62 - мавлоноӣ рӯмӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh62"
+    },
+    {
+      "Id": 129893,
+      "Title": " Шумораи 63 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh63"
+    },
+    {
+      "Id": 129894,
+      "Title": " Шумораи 64 - мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh64"
+    },
+    {
+      "Id": 129895,
+      "Title": " Шумораи 65 - шайх аттор фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh65"
+    },
+    {
+      "Id": 129896,
+      "Title": " Шумораи 66 - лоодрии қоила",
+      "FullUrl": "/ghari/albase/ghazal/sh66"
+    },
+    {
+      "Id": 129897,
+      "Title": " Шумораи 67 - мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh67"
+    },
+    {
+      "Id": 129898,
+      "Title": " Шумораи 68 - мавлоно котибӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh68"
+    },
+    {
+      "Id": 129899,
+      "Title": " Шумораи 69 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh69"
+    },
+    {
+      "Id": 129900,
+      "Title": " Шумораи 70 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh70"
+    },
+    {
+      "Id": 129901,
+      "Title": " Шумораи 71 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh71"
+    },
+    {
+      "Id": 129902,
+      "Title": " Шумораи 72 - хоҷаи имод фақиҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh72"
+    },
+    {
+      "Id": 129903,
+      "Title": " Шумораи 73 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh73"
+    },
+    {
+      "Id": 129904,
+      "Title": " Шумораи 74 - мавлонои камоли аддӣн котибӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh74"
+    },
+    {
+      "Id": 129905,
+      "Title": " Шумораи 75 - Сайиди неъмат аллоҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh75"
+    },
+    {
+      "Id": 129906,
+      "Title": " Шумораи 76 - амири ҳусайн Деҳлавӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh76"
+    },
+    {
+      "Id": 129907,
+      "Title": " Шумораи 77 - Носир бухорӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh77"
+    },
+    {
+      "Id": 129908,
+      "Title": " Шумораи 78 - хоҷуӣ кирмонӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh78"
+    },
+    {
+      "Id": 129909,
+      "Title": " Шумораи 79 - шайхи камоли аддӣн Хуҷандӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh79"
+    },
+    {
+      "Id": 129910,
+      "Title": " Шумораи 80 - вела аизо",
+      "FullUrl": "/ghari/albase/ghazal/sh80"
+    },
+    {
+      "Id": 129911,
+      "Title": " Шумораи 81 - шайхи камоли аддӣн Хуҷанд фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh81"
+    },
+    {
+      "Id": 129912,
+      "Title": " Шумораи 82 - мавлонои Муҳамад ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh82"
+    },
+    {
+      "Id": 129913,
+      "Title": " Шумораи 83 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh83"
+    },
+    {
+      "Id": 129914,
+      "Title": " Шумораи 84 - Авҳадӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh84"
+    },
+    {
+      "Id": 129915,
+      "Title": " Шумораи 85 - ман афкораи алобкор",
+      "FullUrl": "/ghari/albase/ghazal/sh85"
+    },
+    {
+      "Id": 129916,
+      "Title": " Шумораи 86 - мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh86"
+    },
+    {
+      "Id": 129917,
+      "Title": " Шумораи 87 - султон Абӯсаид фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh87"
+    },
+    {
+      "Id": 129918,
+      "Title": " Шумораи 88 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh88"
+    },
+    {
+      "Id": 129919,
+      "Title": " Шумораи 89 - Амӣрҳусайн Деҳлавӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh89"
+    },
+    {
+      "Id": 129920,
+      "Title": " Шумораи 90 - ман мхтръотаҳи тғмдаҳи аллоҳи бғФронаҳ",
+      "FullUrl": "/ghari/albase/ghazal/sh90"
+    },
+    {
+      "Id": 129921,
+      "Title": " Шумораи 91 - мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh91"
+    },
+    {
+      "Id": 129922,
+      "Title": " Шумораи 92 - ва ман хёлотаҳи алхосаҳи раҳмаи аллоҳ",
+      "FullUrl": "/ghari/albase/ghazal/sh92"
+    },
+    {
+      "Id": 129923,
+      "Title": " Шумораи 93 - Авҳадӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh93"
+    },
+    {
+      "Id": 129924,
+      "Title": " Шумораи 94 - мавлоноҳамам табризӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh94"
+    },
+    {
+      "Id": 129925,
+      "Title": " Шумораи 95 - ва ман бадоеъи хёлотаҳ",
+      "FullUrl": "/ghari/albase/ghazal/sh95"
+    },
+    {
+      "Id": 129926,
+      "Title": " Шумораи 96 - Сайиди неъмат аллоҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh96"
+    },
+    {
+      "Id": 129927,
+      "Title": " Шумораи 97 - хусрав Деҳлавӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh97"
+    },
+    {
+      "Id": 129928,
+      "Title": " Шумораи 98 - вела қудси аллоҳи рӯҳа",
+      "FullUrl": "/ghari/albase/ghazal/sh98"
+    },
+    {
+      "Id": 129929,
+      "Title": " Шумораи 99 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh99"
+    },
+    {
+      "Id": 129930,
+      "Title": " Шумораи 100 - дарвеш ашраф намад пӯш фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh100"
+    },
+    {
+      "Id": 129931,
+      "Title": " Шумораи 101 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh101"
+    },
+    {
+      "Id": 129932,
+      "Title": " Шумораи 102 - шайхи камоли аддӣн Хуҷандӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh102"
+    },
+    {
+      "Id": 129933,
+      "Title": " Шумораи 103 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh103"
+    },
+    {
+      "Id": 129934,
+      "Title": " Шумораи 104 - вела аизо",
+      "FullUrl": "/ghari/albase/ghazal/sh104"
+    },
+    {
+      "Id": 129935,
+      "Title": " Шумораи 105 - вела аизо",
+      "FullUrl": "/ghari/albase/ghazal/sh105"
+    },
+    {
+      "Id": 129936,
+      "Title": " Шумораи 106 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh106"
+    },
+    {
+      "Id": 129937,
+      "Title": " Шумораи 107 - аизо ӯ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh107"
+    },
+    {
+      "Id": 129938,
+      "Title": " Шумораи 108 - Сайиди неъмат аллоҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh108"
+    },
+    {
+      "Id": 129939,
+      "Title": " Шумораи 109 - шайхи камоли аддӣн Хуҷанд фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh109"
+    },
+    {
+      "Id": 129940,
+      "Title": " Шумораи 110 - хоҷа имод фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh110"
+    },
+    {
+      "Id": 129941,
+      "Title": " Шумораи 111 - хоҷу фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh111"
+    },
+    {
+      "Id": 129942,
+      "Title": " Шумораи 112 - лоодрии қоила",
+      "FullUrl": "/ghari/albase/ghazal/sh112"
+    },
+    {
+      "Id": 129943,
+      "Title": " Шумораи 113 - хоҷу фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh113"
+    },
+    {
+      "Id": 129944,
+      "Title": " Шумораи 114 - амирҳсн Деҳлавӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh114"
+    },
+    {
+      "Id": 129945,
+      "Title": " Шумораи 115 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh115"
+    },
+    {
+      "Id": 129946,
+      "Title": " Шумораи 116 - хоҷаи имод фақиҳ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh116"
+    },
+    {
+      "Id": 129947,
+      "Title": " Шумораи 117 - мавлонои убайд зоконӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh117"
+    },
+    {
+      "Id": 129948,
+      "Title": " Шумораи 118 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh118"
+    },
+    {
+      "Id": 129949,
+      "Title": " Шумораи 119 - аизои хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh119"
+    },
+    {
+      "Id": 129950,
+      "Title": " Шумораи 120 - аизои мавлоно ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh120"
+    },
+    {
+      "Id": 129951,
+      "Title": " Шумораи 121 - ман абкори афкора",
+      "FullUrl": "/ghari/albase/ghazal/sh121"
+    },
+    {
+      "Id": 129952,
+      "Title": " Шумораи 122 - амирҳсн Деҳлавӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh122"
+    },
+    {
+      "Id": 129953,
+      "Title": " Шумораи 123 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh123"
+    },
+    {
+      "Id": 129954,
+      "Title": " Шумораи 124 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh124"
+    },
+    {
+      "Id": 129955,
+      "Title": " Шумораи 125 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh125"
+    },
+    {
+      "Id": 129956,
+      "Title": " Шумораи 126 - мавлонои ҷалол табиб фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh126"
+    },
+    {
+      "Id": 129957,
+      "Title": " Шумораи 127 - мавлоно ъбидзоконӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh127"
+    },
+    {
+      "Id": 129958,
+      "Title": " Шумораи 128 - шайхи камоли аддӣн Хуҷанд фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh128"
+    },
+    {
+      "Id": 129959,
+      "Title": " Шумораи 129 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh129"
+    },
+    {
+      "Id": 129960,
+      "Title": " Шумораи 130 - шайх саъдӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh130"
+    },
+    {
+      "Id": 129961,
+      "Title": " Шумораи 131 - вела аизо",
+      "FullUrl": "/ghari/albase/ghazal/sh131"
+    },
+    {
+      "Id": 129962,
+      "Title": " Шумораи 132 - шайхи камоли аддӣн Хуҷанд фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh132"
+    },
+    {
+      "Id": 129963,
+      "Title": " Шумораи 133 - салмон совуҷӣ фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh133"
+    },
+    {
+      "Id": 129964,
+      "Title": " Шумораи 134 - салмон фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh134"
+    },
+    {
+      "Id": 129965,
+      "Title": " Шумораи 135 - хоҷа ҳофиз фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh135"
+    },
+    {
+      "Id": 129966,
+      "Title": " Шумораи 136 - Сайиди ҷалоли аддӣн ъзд фармоед",
+      "FullUrl": "/ghari/albase/ghazal/sh136"
+    },
+    {
+      "Id": 129967,
+      "Title": " Шумораи 137 - ва ман бадоеъи афкора",
+      "FullUrl": "/ghari/albase/ghazal/sh137"
+    }
+  ]
+}

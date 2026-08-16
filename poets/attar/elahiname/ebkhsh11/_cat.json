@@ -1,0 +1,85 @@
+{
+  "Id": 760,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши ёздаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh11",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33358,
+      "Title": " Алмқолаҳи илҳодии ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh1"
+    },
+    {
+      "Id": 33359,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh2"
+    },
+    {
+      "Id": 33360,
+      "Title": " ( 1 ) ҳикояти он мард ки дар бодия таҷред мекард",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh3"
+    },
+    {
+      "Id": 33361,
+      "Title": " ( 2 ) ҳикояти он девона ки тобутӣ дид",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh4"
+    },
+    {
+      "Id": 33362,
+      "Title": " ( 3 ) ҳикояти гуфтори пайғомбар дар Тифли навзод",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh5"
+    },
+    {
+      "Id": 33363,
+      "Title": " ( 4 ) ҳикояти ҳасану ҳусайни разии аллоҳи ънҳмо",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh6"
+    },
+    {
+      "Id": 33364,
+      "Title": " ( 5 ) ҳикояти шблӣ бо соили раҳмаи аллоҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh7"
+    },
+    {
+      "Id": 33365,
+      "Title": " ( 6 ) ҳикояти султони Маҳмӯд бо Аёз дар гармоба",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh8"
+    },
+    {
+      "Id": 33366,
+      "Title": " ( 7 ) ҳикояти шайхи боязид ва он қлош ки ӯро ҳад мезаданд",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh9"
+    },
+    {
+      "Id": 33367,
+      "Title": " ( 8 ) ҳикояти Абдуллоҳи муборак бо ғулом",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh10"
+    },
+    {
+      "Id": 33368,
+      "Title": " ( 9 ) ҳикояти ҳабашӣ ки пеш пайғомбар омад",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh11"
+    },
+    {
+      "Id": 33369,
+      "Title": " ( 10 ) ҳикояти он мард ки арӯси худро бикр наёфт",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh12"
+    },
+    {
+      "Id": 33370,
+      "Title": " ( 11 ) ҳикояти Искандару калимоти ҳаким бар сар ӯ",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh13"
+    },
+    {
+      "Id": 33371,
+      "Title": " ( 12 ) ҳикояти девона",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh14"
+    },
+    {
+      "Id": 33372,
+      "Title": " ( 13 ) ҳикояти ҳасани басарӣу шмъўн",
+      "FullUrl": "/attar/elahiname/ebkhsh11/sh15"
+    }
+  ]
+}

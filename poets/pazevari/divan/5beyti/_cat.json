@@ -1,0 +1,80 @@
+{
+  "Id": 3177,
+  "PoetId": 195,
+  "ParentId": 3173,
+  "TajikTitle": " Панҷ байтӣ ҳо",
+  "FullUrl": "/pazevari/divan/5beyti",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 141657,
+      "Title": " Шумораи 1",
+      "FullUrl": "/pazevari/divan/5beyti/sh1"
+    },
+    {
+      "Id": 141658,
+      "Title": " Шумораи 2",
+      "FullUrl": "/pazevari/divan/5beyti/sh2"
+    },
+    {
+      "Id": 141659,
+      "Title": " Шумораи 3",
+      "FullUrl": "/pazevari/divan/5beyti/sh3"
+    },
+    {
+      "Id": 141660,
+      "Title": " Шумораи 4",
+      "FullUrl": "/pazevari/divan/5beyti/sh4"
+    },
+    {
+      "Id": 141661,
+      "Title": " Шумораи 5",
+      "FullUrl": "/pazevari/divan/5beyti/sh5"
+    },
+    {
+      "Id": 141662,
+      "Title": " Шумораи 6",
+      "FullUrl": "/pazevari/divan/5beyti/sh6"
+    },
+    {
+      "Id": 141663,
+      "Title": " Шумораи 7",
+      "FullUrl": "/pazevari/divan/5beyti/sh7"
+    },
+    {
+      "Id": 141664,
+      "Title": " Шумораи 8",
+      "FullUrl": "/pazevari/divan/5beyti/sh8"
+    },
+    {
+      "Id": 141665,
+      "Title": " Шумораи 9",
+      "FullUrl": "/pazevari/divan/5beyti/sh9"
+    },
+    {
+      "Id": 141666,
+      "Title": " Шумораи 10",
+      "FullUrl": "/pazevari/divan/5beyti/sh10"
+    },
+    {
+      "Id": 141667,
+      "Title": " Шумораи 11",
+      "FullUrl": "/pazevari/divan/5beyti/sh11"
+    },
+    {
+      "Id": 141668,
+      "Title": " Шумораи 12",
+      "FullUrl": "/pazevari/divan/5beyti/sh12"
+    },
+    {
+      "Id": 141669,
+      "Title": " Шумораи 13",
+      "FullUrl": "/pazevari/divan/5beyti/sh13"
+    },
+    {
+      "Id": 141670,
+      "Title": " Шумораи 14",
+      "FullUrl": "/pazevari/divan/5beyti/sh14"
+    }
+  ]
+}

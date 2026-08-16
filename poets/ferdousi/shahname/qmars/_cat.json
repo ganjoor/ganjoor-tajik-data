@@ -1,0 +1,20 @@
+{
+  "Id": 35,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Каюмарс",
+  "FullUrl": "/ferdousi/shahname/qmars",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1335,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/qmars/sh1"
+    },
+    {
+      "Id": 1336,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/qmars/sh2"
+    }
+  ]
+}

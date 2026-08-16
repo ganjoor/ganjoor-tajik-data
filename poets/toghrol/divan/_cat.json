@@ -1,0 +1,61 @@
+{
+  "Id": 2759,
+  "PoetId": 150,
+  "ParentId": 2758,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/toghrol/divan",
+  "ChildCats": [
+    {
+      "Id": 2760,
+      "Title": " ғазалиёт",
+      "FullUrl": "/toghrol/divan/ghazal"
+    },
+    {
+      "Id": 2761,
+      "Title": " қасоид",
+      "FullUrl": "/toghrol/divan/ghaside"
+    },
+    {
+      "Id": 2762,
+      "Title": " мхмсот",
+      "FullUrl": "/toghrol/divan/mokhammas"
+    },
+    {
+      "Id": 2763,
+      "Title": " мсдсот",
+      "FullUrl": "/toghrol/divan/mosaddas"
+    },
+    {
+      "Id": 2764,
+      "Title": " Ашъори дигар",
+      "FullUrl": "/toghrol/divan/digar"
+    },
+    {
+      "Id": 2765,
+      "Title": " мустазодҳо",
+      "FullUrl": "/toghrol/divan/mostazad"
+    },
+    {
+      "Id": 2766,
+      "Title": " Дубайтӣ ҳо",
+      "FullUrl": "/toghrol/divan/dobeyti"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 120018,
+      "Title": " мсмн",
+      "FullUrl": "/toghrol/divan/mosamman"
+    },
+    {
+      "Id": 120019,
+      "Title": " Соқии нома",
+      "FullUrl": "/toghrol/divan/saghiname"
+    },
+    {
+      "Id": 120020,
+      "Title": " нўрўзномаҳ",
+      "FullUrl": "/toghrol/divan/nouroozname"
+    }
+  ]
+}

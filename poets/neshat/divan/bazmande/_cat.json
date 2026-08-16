@@ -1,0 +1,55 @@
+{
+  "Id": 2756,
+  "PoetId": 149,
+  "ParentId": 2748,
+  "TajikTitle": " Ғазалиёти бозмонда",
+  "FullUrl": "/neshat/divan/bazmande",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 119647,
+      "Title": " Нестӣ нест айн ҳастӣ аст",
+      "FullUrl": "/neshat/divan/bazmande/sh1"
+    },
+    {
+      "Id": 119648,
+      "Title": " Гӯшае аз баҳри осоиши биҷуз майхона нест",
+      "FullUrl": "/neshat/divan/bazmande/sh2"
+    },
+    {
+      "Id": 119649,
+      "Title": " Ҳазор хами бчшиднд ва сарнигӯн карданд",
+      "FullUrl": "/neshat/divan/bazmande/sh3"
+    },
+    {
+      "Id": 119650,
+      "Title": " шимӣрон",
+      "FullUrl": "/neshat/divan/bazmande/sh4"
+    },
+    {
+      "Id": 119651,
+      "Title": " Девонае камтар",
+      "FullUrl": "/neshat/divan/bazmande/sh5"
+    },
+    {
+      "Id": 119652,
+      "Title": " Дил ба доми зулф мишкӣнаст боз",
+      "FullUrl": "/neshat/divan/bazmande/sh6"
+    },
+    {
+      "Id": 119653,
+      "Title": " Бори ғам бар дилу дил бар сари зулфаши тарсам",
+      "FullUrl": "/neshat/divan/bazmande/sh7"
+    },
+    {
+      "Id": 119654,
+      "Title": " Дасти худо",
+      "FullUrl": "/neshat/divan/bazmande/sh8"
+    },
+    {
+      "Id": 119655,
+      "Title": " Ин ҳамон дашт ва ман хастаи ҳамон нахҷӣрам",
+      "FullUrl": "/neshat/divan/bazmande/sh9"
+    }
+  ]
+}

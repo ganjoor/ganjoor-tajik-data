@@ -1,0 +1,20 @@
+{
+  "Id": 157,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Фии алтўҳиди бории таъолии ҷлу ъло",
+  "FullUrl": "/attar/manteghotteyr/touhid",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11859,
+      "Title": " Фии алтўҳиди бории таъолии ҷлу ъло",
+      "FullUrl": "/attar/manteghotteyr/touhid/sh1"
+    },
+    {
+      "Id": 11860,
+      "Title": " Ҳикояти айёрӣ ки асири нону намаки хӯрдаро накишт",
+      "FullUrl": "/attar/manteghotteyr/touhid/sh2"
+    }
+  ]
+}

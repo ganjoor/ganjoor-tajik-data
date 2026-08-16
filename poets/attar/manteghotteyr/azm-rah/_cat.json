@@ -1,0 +1,20 @@
+{
+  "Id": 176,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Азми роҳ кардани мурғон",
+  "FullUrl": "/attar/manteghotteyr/azm-rah",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11903,
+      "Title": " Азми роҳ кардани мурғон",
+      "FullUrl": "/attar/manteghotteyr/azm-rah/sh1"
+    },
+    {
+      "Id": 11904,
+      "Title": " Таҳайюри боязид",
+      "FullUrl": "/attar/manteghotteyr/azm-rah/sh2"
+    }
+  ]
+}

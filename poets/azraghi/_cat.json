@@ -1,0 +1,24 @@
+{
+  "Id": 2034,
+  "PoetId": 63,
+  "TajikTitle": " Азрақии ҳрўӣ",
+  "FullUrl": "/azraghi",
+  "ChildCats": [
+    {
+      "Id": 2035,
+      "Title": " қасоид",
+      "FullUrl": "/azraghi/aghas"
+    },
+    {
+      "Id": 2036,
+      "Title": " мақтаот",
+      "FullUrl": "/azraghi/amogh"
+    },
+    {
+      "Id": 2037,
+      "Title": " рубоиёт",
+      "FullUrl": "/azraghi/arob"
+    }
+  ],
+  "Poems": []
+}

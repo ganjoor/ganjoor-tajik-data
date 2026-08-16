@@ -1,0 +1,20 @@
+{
+  "Id": 90,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии Ардашери ширўӣ",
+  "FullUrl": "/ferdousi/shahname/ardeshiroo",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1918,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/ardeshiroo/sh1"
+    },
+    {
+      "Id": 1919,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/ardeshiroo/sh2"
+    }
+  ]
+}

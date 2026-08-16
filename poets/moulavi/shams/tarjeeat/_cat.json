@@ -1,0 +1,230 @@
+{
+  "Id": 101,
+  "PoetId": 5,
+  "ParentId": 98,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/moulavi/shams/tarjeeat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 5855,
+      "Title": " аввал",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh1"
+    },
+    {
+      "Id": 5856,
+      "Title": " дувум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh2"
+    },
+    {
+      "Id": 5857,
+      "Title": " сеюм",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh3"
+    },
+    {
+      "Id": 5858,
+      "Title": " чаҳорум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh4"
+    },
+    {
+      "Id": 5859,
+      "Title": " панҷум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh5"
+    },
+    {
+      "Id": 5860,
+      "Title": " шашум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh6"
+    },
+    {
+      "Id": 5861,
+      "Title": " ҳафтум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh7"
+    },
+    {
+      "Id": 5862,
+      "Title": " ҳаштум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh8"
+    },
+    {
+      "Id": 5863,
+      "Title": " нуҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh9"
+    },
+    {
+      "Id": 5864,
+      "Title": " даҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh10"
+    },
+    {
+      "Id": 5865,
+      "Title": " ёздаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh11"
+    },
+    {
+      "Id": 5866,
+      "Title": " давоздаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh12"
+    },
+    {
+      "Id": 5867,
+      "Title": " сездаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh13"
+    },
+    {
+      "Id": 5868,
+      "Title": " чаҳордаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh14"
+    },
+    {
+      "Id": 5869,
+      "Title": " понздаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh15"
+    },
+    {
+      "Id": 5870,
+      "Title": " шонздаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh16"
+    },
+    {
+      "Id": 5871,
+      "Title": " ҳафдаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh17"
+    },
+    {
+      "Id": 5872,
+      "Title": " ҳаждаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh18"
+    },
+    {
+      "Id": 5873,
+      "Title": " нӯздаҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh19"
+    },
+    {
+      "Id": 5874,
+      "Title": " бистум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh20"
+    },
+    {
+      "Id": 5875,
+      "Title": " Бист ва якум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh21"
+    },
+    {
+      "Id": 5876,
+      "Title": " Бисту дувум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh22"
+    },
+    {
+      "Id": 5877,
+      "Title": " Бист ва сеюм",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh23"
+    },
+    {
+      "Id": 5878,
+      "Title": " Бисту чаҳорум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh24"
+    },
+    {
+      "Id": 5879,
+      "Title": " Бисту панҷум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh25"
+    },
+    {
+      "Id": 5880,
+      "Title": " Бисту шашум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh26"
+    },
+    {
+      "Id": 5881,
+      "Title": " Бисту ҳафтум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh27"
+    },
+    {
+      "Id": 5882,
+      "Title": " Бисту ҳаштум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh28"
+    },
+    {
+      "Id": 5883,
+      "Title": " Бисту нуҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh29"
+    },
+    {
+      "Id": 5884,
+      "Title": " Сӣ ам",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh30"
+    },
+    {
+      "Id": 5885,
+      "Title": " Сӣ ва якум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh31"
+    },
+    {
+      "Id": 5886,
+      "Title": " Сӣу дувум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh32"
+    },
+    {
+      "Id": 5887,
+      "Title": " Сӣ ва сеюм",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh33"
+    },
+    {
+      "Id": 5888,
+      "Title": " Сӣ вчҳорм",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh34"
+    },
+    {
+      "Id": 5889,
+      "Title": " Сӣ панҷум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh35"
+    },
+    {
+      "Id": 5890,
+      "Title": " Сӣу шашум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh36"
+    },
+    {
+      "Id": 5891,
+      "Title": " Сӣу ҳафтум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh37"
+    },
+    {
+      "Id": 5892,
+      "Title": " Сӣу ҳаштум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh38"
+    },
+    {
+      "Id": 5893,
+      "Title": " Сӣу нуҳум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh39"
+    },
+    {
+      "Id": 5894,
+      "Title": " чиҳилум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh40"
+    },
+    {
+      "Id": 5895,
+      "Title": " Чиҳил ва якум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh41"
+    },
+    {
+      "Id": 5896,
+      "Title": " Чиҳилу дувум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh42"
+    },
+    {
+      "Id": 5897,
+      "Title": " Чиҳил ва сеюм",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh43"
+    },
+    {
+      "Id": 5898,
+      "Title": " Чиҳилу чаҳорум",
+      "FullUrl": "/moulavi/shams/tarjeeat/sh44"
+    }
+  ]
+}

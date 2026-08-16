@@ -1,0 +1,40 @@
+{
+  "Id": 89,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии шируия",
+  "FullUrl": "/ferdousi/shahname/shirooye",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1912,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/shirooye/sh1"
+    },
+    {
+      "Id": 1913,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/shirooye/sh2"
+    },
+    {
+      "Id": 1914,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/shirooye/sh3"
+    },
+    {
+      "Id": 1915,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/shirooye/sh4"
+    },
+    {
+      "Id": 1916,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/shirooye/sh5"
+    },
+    {
+      "Id": 1917,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/shirooye/sh6"
+    }
+  ]
+}

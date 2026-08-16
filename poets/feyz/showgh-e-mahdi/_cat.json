@@ -1,0 +1,26 @@
+{
+  "Id": 2119,
+  "PoetId": 39,
+  "ParentId": 1125,
+  "TajikTitle": " Шавқи Меҳдӣ",
+  "FullUrl": "/feyz/showgh-e-mahdi",
+  "ChildCats": [
+    {
+      "Id": 2120,
+      "Title": " ғазалиёт",
+      "FullUrl": "/feyz/showgh-e-mahdi/ghazlsma"
+    },
+    {
+      "Id": 2121,
+      "Title": " қасоид",
+      "FullUrl": "/feyz/showgh-e-mahdi/ghasayedsma"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 78124,
+      "Title": " муқаддама",
+      "FullUrl": "/feyz/showgh-e-mahdi/moghaddame"
+    }
+  ]
+}

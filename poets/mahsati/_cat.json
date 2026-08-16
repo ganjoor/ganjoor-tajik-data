@@ -1,0 +1,19 @@
+{
+  "Id": 1809,
+  "PoetId": 54,
+  "TajikTitle": " Маҳастии Ганҷавӣ",
+  "FullUrl": "/mahsati",
+  "ChildCats": [
+    {
+      "Id": 1810,
+      "Title": " рубоиёт",
+      "FullUrl": "/mahsati/robmah"
+    },
+    {
+      "Id": 3057,
+      "Title": " Девони ашъор",
+      "FullUrl": "/mahsati/divan"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,40 @@
+{
+  "Id": 111,
+  "PoetId": 6,
+  "ParentId": 110,
+  "TajikTitle": " хумса",
+  "FullUrl": "/nezami/5ganj",
+  "ChildCats": [
+    {
+      "Id": 112,
+      "Title": " Хусраву ширин",
+      "FullUrl": "/nezami/5ganj/khosro-shirin"
+    },
+    {
+      "Id": 113,
+      "Title": " Лайлӣу маҷнӯн",
+      "FullUrl": "/nezami/5ganj/leyli-majnoon"
+    },
+    {
+      "Id": 114,
+      "Title": " Ҳафт пайкар",
+      "FullUrl": "/nezami/5ganj/7peykar"
+    },
+    {
+      "Id": 115,
+      "Title": " Аскндрномаҳ - бахши аввал : шарафи нома",
+      "FullUrl": "/nezami/5ganj/sharafname"
+    },
+    {
+      "Id": 116,
+      "Title": " Аскндрномаҳ - бахши дувум : хрдномаҳ",
+      "FullUrl": "/nezami/5ganj/kheradname"
+    },
+    {
+      "Id": 117,
+      "Title": " Махзани алосрор",
+      "FullUrl": "/nezami/5ganj/makhzanolasrar"
+    }
+  ],
+  "Poems": []
+}

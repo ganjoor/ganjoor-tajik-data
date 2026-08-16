@@ -1,0 +1,20 @@
+{
+  "Id": 147,
+  "PoetId": 8,
+  "ParentId": 146,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/parvin/divanp",
+  "ChildCats": [
+    {
+      "Id": 149,
+      "Title": " қасоид",
+      "FullUrl": "/parvin/divanp/ghasidep"
+    },
+    {
+      "Id": 150,
+      "Title": " Маснавӣот , тамсилоту мақтаот",
+      "FullUrl": "/parvin/divanp/mtm"
+    }
+  ],
+  "Poems": []
+}

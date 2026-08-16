@@ -1,0 +1,80 @@
+{
+  "Id": 2781,
+  "PoetId": 152,
+  "ParentId": 2776,
+  "TajikTitle": " мъмёт",
+  "FullUrl": "/hamgar/divan/moamma",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 120697,
+      "Title": " Шумораи 1",
+      "FullUrl": "/hamgar/divan/moamma/sh1"
+    },
+    {
+      "Id": 120698,
+      "Title": " Шумораи 2",
+      "FullUrl": "/hamgar/divan/moamma/sh2"
+    },
+    {
+      "Id": 120699,
+      "Title": " Шумораи 3",
+      "FullUrl": "/hamgar/divan/moamma/sh3"
+    },
+    {
+      "Id": 120700,
+      "Title": " Шумораи 4",
+      "FullUrl": "/hamgar/divan/moamma/sh4"
+    },
+    {
+      "Id": 120701,
+      "Title": " Шумораи 5",
+      "FullUrl": "/hamgar/divan/moamma/sh5"
+    },
+    {
+      "Id": 120702,
+      "Title": " Шумораи 6",
+      "FullUrl": "/hamgar/divan/moamma/sh6"
+    },
+    {
+      "Id": 120703,
+      "Title": " Шумораи 7",
+      "FullUrl": "/hamgar/divan/moamma/sh7"
+    },
+    {
+      "Id": 120704,
+      "Title": " Шумораи 8",
+      "FullUrl": "/hamgar/divan/moamma/sh8"
+    },
+    {
+      "Id": 120705,
+      "Title": " Шумораи 9",
+      "FullUrl": "/hamgar/divan/moamma/sh9"
+    },
+    {
+      "Id": 120706,
+      "Title": " Шумораи 10",
+      "FullUrl": "/hamgar/divan/moamma/sh10"
+    },
+    {
+      "Id": 120707,
+      "Title": " Шумораи 11",
+      "FullUrl": "/hamgar/divan/moamma/sh11"
+    },
+    {
+      "Id": 120708,
+      "Title": " Шумораи 12",
+      "FullUrl": "/hamgar/divan/moamma/sh12"
+    },
+    {
+      "Id": 120709,
+      "Title": " Шумораи 13",
+      "FullUrl": "/hamgar/divan/moamma/sh13"
+    },
+    {
+      "Id": 120710,
+      "Title": " Шумораи 14",
+      "FullUrl": "/hamgar/divan/moamma/sh14"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "Id": 3080,
+  "PoetId": 182,
+  "ParentId": 3075,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/saghir/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 135791,
+      "Title": " Шумораи 1 - соқии нома",
+      "FullUrl": "/saghir/divan/masnavi/sh1"
+    },
+    {
+      "Id": 135792,
+      "Title": " Шумораи 2 - бисмиаи таъолии шона",
+      "FullUrl": "/saghir/divan/masnavi/sh2"
+    },
+    {
+      "Id": 135793,
+      "Title": " Шумораи 3 - ирсоли русул",
+      "FullUrl": "/saghir/divan/masnavi/sh3"
+    },
+    {
+      "Id": 135794,
+      "Title": " Шумораи 4 - ситоиш",
+      "FullUrl": "/saghir/divan/masnavi/sh4"
+    },
+    {
+      "Id": 135795,
+      "Title": " Шумораи 5 - сабаби назми китоб",
+      "FullUrl": "/saghir/divan/masnavi/sh5"
+    },
+    {
+      "Id": 135796,
+      "Title": " Шумораи 6 - чашмаи оби ҳаёт",
+      "FullUrl": "/saghir/divan/masnavi/sh6"
+    },
+    {
+      "Id": 135797,
+      "Title": " Шумораи 7 - ояти кубро",
+      "FullUrl": "/saghir/divan/masnavi/sh7"
+    },
+    {
+      "Id": 135798,
+      "Title": " Шумораи 8 - рؤёии содиқа",
+      "FullUrl": "/saghir/divan/masnavi/sh8"
+    },
+    {
+      "Id": 135799,
+      "Title": " Шумораи 9 - нусхаи кимиё",
+      "FullUrl": "/saghir/divan/masnavi/sh9"
+    },
+    {
+      "Id": 135800,
+      "Title": " Шумораи 10 - подшоҳи раияти навоз",
+      "FullUrl": "/saghir/divan/masnavi/sh10"
+    },
+    {
+      "Id": 135801,
+      "Title": " Шумораи 11 - қофилаи савдогар",
+      "FullUrl": "/saghir/divan/masnavi/sh11"
+    },
+    {
+      "Id": 135802,
+      "Title": " Шумораи 12 - натиҷаи ростӣ",
+      "FullUrl": "/saghir/divan/masnavi/sh12"
+    },
+    {
+      "Id": 135803,
+      "Title": " Шумораи 13 - кору коргар дар соли 1307 шамсӣ сурӯда шуд",
+      "FullUrl": "/saghir/divan/masnavi/sh13"
+    },
+    {
+      "Id": 135804,
+      "Title": " Шумораи 14 - илму амал",
+      "FullUrl": "/saghir/divan/masnavi/sh14"
+    },
+    {
+      "Id": 135805,
+      "Title": " Шумораи 15 - пунбаи Эрон",
+      "FullUrl": "/saghir/divan/masnavi/sh15"
+    },
+    {
+      "Id": 135806,
+      "Title": " Шумораи 16 - мису чинӣ",
+      "FullUrl": "/saghir/divan/masnavi/sh16"
+    },
+    {
+      "Id": 135807,
+      "Title": " Шумораи 17 - уштуру гила",
+      "FullUrl": "/saghir/divan/masnavi/sh17"
+    },
+    {
+      "Id": 135808,
+      "Title": " Шумораи 18 - шеру рӯбоҳ",
+      "FullUrl": "/saghir/divan/masnavi/sh18"
+    },
+    {
+      "Id": 135809,
+      "Title": " Шумораи 19 - ҳосиду маҳсуд",
+      "FullUrl": "/saghir/divan/masnavi/sh19"
+    },
+    {
+      "Id": 135810,
+      "Title": " Шумораи 20 - сахту суст",
+      "FullUrl": "/saghir/divan/masnavi/sh20"
+    },
+    {
+      "Id": 135811,
+      "Title": " Шумораи 21 - гулу хор",
+      "FullUrl": "/saghir/divan/masnavi/sh21"
+    },
+    {
+      "Id": 135812,
+      "Title": " Шумораи 22 - натиҷаи зулм",
+      "FullUrl": "/saghir/divan/masnavi/sh22"
+    },
+    {
+      "Id": 135813,
+      "Title": " Шумораи 23 - мости кашу яхи каш",
+      "FullUrl": "/saghir/divan/masnavi/sh23"
+    },
+    {
+      "Id": 135814,
+      "Title": " Шумораи 24 - хонаи танг",
+      "FullUrl": "/saghir/divan/masnavi/sh24"
+    },
+    {
+      "Id": 135815,
+      "Title": " Шумораи 25 - кайфияти слҳиаҳи Исфаҳон",
+      "FullUrl": "/saghir/divan/masnavi/sh25"
+    },
+    {
+      "Id": 135816,
+      "Title": " Шумораи 26 - мусоҳибати ду нодон",
+      "FullUrl": "/saghir/divan/masnavi/sh26"
+    },
+    {
+      "Id": 135817,
+      "Title": " Шумораи 27 - шилтоқи плтоқ",
+      "FullUrl": "/saghir/divan/masnavi/sh27"
+    },
+    {
+      "Id": 135818,
+      "Title": " Шумораи 28 - қдку саббоғ",
+      "FullUrl": "/saghir/divan/masnavi/sh28"
+    },
+    {
+      "Id": 135819,
+      "Title": " Шумораи 29 - панди луқмон",
+      "FullUrl": "/saghir/divan/masnavi/sh29"
+    },
+    {
+      "Id": 135820,
+      "Title": " Шумораи 30 - ҳикмати афлотӯн",
+      "FullUrl": "/saghir/divan/masnavi/sh30"
+    },
+    {
+      "Id": 135821,
+      "Title": " Шумораи 31 - дар мазаммати нӯшоба",
+      "FullUrl": "/saghir/divan/masnavi/sh31"
+    },
+    {
+      "Id": 135822,
+      "Title": " Шумораи 32 - саволи Мӯсо",
+      "FullUrl": "/saghir/divan/masnavi/sh32"
+    },
+    {
+      "Id": 135823,
+      "Title": " Шумораи 33 - каломи исо",
+      "FullUrl": "/saghir/divan/masnavi/sh33"
+    },
+    {
+      "Id": 135824,
+      "Title": " Шумораи 34 - мароми Аҳмад",
+      "FullUrl": "/saghir/divan/masnavi/sh34"
+    },
+    {
+      "Id": 135825,
+      "Title": " Шумораи 35 - моҳӣу садаф",
+      "FullUrl": "/saghir/divan/masnavi/sh35"
+    },
+    {
+      "Id": 135826,
+      "Title": " Шумораи 36 - ҳасану мол",
+      "FullUrl": "/saghir/divan/masnavi/sh36"
+    },
+    {
+      "Id": 135827,
+      "Title": " Шумораи 37 - сирчмн",
+      "FullUrl": "/saghir/divan/masnavi/sh37"
+    },
+    {
+      "Id": 135828,
+      "Title": " Шумораи 38 - дафу мутриб",
+      "FullUrl": "/saghir/divan/masnavi/sh38"
+    },
+    {
+      "Id": 135829,
+      "Title": " Шумораи 39 - булбулу парвона",
+      "FullUrl": "/saghir/divan/masnavi/sh39"
+    },
+    {
+      "Id": 135830,
+      "Title": " Шумораи 40 - асбоби дарвешӣ",
+      "FullUrl": "/saghir/divan/masnavi/sh40"
+    },
+    {
+      "Id": 135831,
+      "Title": " Шумораи 41 - худбинӣ",
+      "FullUrl": "/saghir/divan/masnavi/sh41"
+    },
+    {
+      "Id": 135832,
+      "Title": " Шумораи 42 - Аҳмаду Маҳмӯд",
+      "FullUrl": "/saghir/divan/masnavi/sh42"
+    },
+    {
+      "Id": 135833,
+      "Title": " Шумораи 43 - кашфи роз",
+      "FullUrl": "/saghir/divan/masnavi/sh43"
+    },
+    {
+      "Id": 135834,
+      "Title": " Шумораи 44 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh44"
+    },
+    {
+      "Id": 135835,
+      "Title": " Шумораи 45 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh45"
+    },
+    {
+      "Id": 135836,
+      "Title": " Шумораи 46 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh46"
+    },
+    {
+      "Id": 135837,
+      "Title": " Шумораи 47 - аътзор",
+      "FullUrl": "/saghir/divan/masnavi/sh47"
+    },
+    {
+      "Id": 135838,
+      "Title": " Шумораи 48 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh48"
+    },
+    {
+      "Id": 135839,
+      "Title": " Шумораи 49 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh49"
+    },
+    {
+      "Id": 135840,
+      "Title": " Шумораи 50 - гулу шабнам",
+      "FullUrl": "/saghir/divan/masnavi/sh50"
+    },
+    {
+      "Id": 135841,
+      "Title": " Шумораи 51 - танбеҳ",
+      "FullUrl": "/saghir/divan/masnavi/sh51"
+    },
+    {
+      "Id": 135842,
+      "Title": " Шумораи 52 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh52"
+    },
+    {
+      "Id": 135843,
+      "Title": " Шумораи 53 - насиҳат",
+      "FullUrl": "/saghir/divan/masnavi/sh53"
+    },
+    {
+      "Id": 135844,
+      "Title": " Шумораи 54 - насиҳат",
+      "FullUrl": "/saghir/divan/masnavi/sh54"
+    },
+    {
+      "Id": 135845,
+      "Title": " Шумораи 55 - насиҳат",
+      "FullUrl": "/saghir/divan/masnavi/sh55"
+    },
+    {
+      "Id": 135846,
+      "Title": " Шумораи 56 - дар муҳаббат",
+      "FullUrl": "/saghir/divan/masnavi/sh56"
+    },
+    {
+      "Id": 135847,
+      "Title": " Шумораи 57 - дар ҳамин мақом",
+      "FullUrl": "/saghir/divan/masnavi/sh57"
+    },
+    {
+      "Id": 135848,
+      "Title": " Шумораи 58 - насиҳат",
+      "FullUrl": "/saghir/divan/masnavi/sh58"
+    },
+    {
+      "Id": 135849,
+      "Title": " Шумораи 59 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh59"
+    },
+    {
+      "Id": 135850,
+      "Title": " Шумораи 60 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh60"
+    },
+    {
+      "Id": 135851,
+      "Title": " Шумораи 61 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh61"
+    },
+    {
+      "Id": 135852,
+      "Title": " Шумораи 62 - насиҳат",
+      "FullUrl": "/saghir/divan/masnavi/sh62"
+    },
+    {
+      "Id": 135853,
+      "Title": " Шумораи 63 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh63"
+    },
+    {
+      "Id": 135854,
+      "Title": " Шумораи 64 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh64"
+    },
+    {
+      "Id": 135855,
+      "Title": " Шумораи 65 - ҳикоят",
+      "FullUrl": "/saghir/divan/masnavi/sh65"
+    },
+    {
+      "Id": 135856,
+      "Title": " Шумораи 66 - насиҳат",
+      "FullUrl": "/saghir/divan/masnavi/sh66"
+    },
+    {
+      "Id": 135857,
+      "Title": " Шумораи 102 - дар ситоишу таърифи Фирдавсии алайҳи алрҳмаҳ ба алфози форсӣ",
+      "FullUrl": "/saghir/divan/masnavi/sh67"
+    },
+    {
+      "Id": 135858,
+      "Title": " Шумораи 104 - оқои баҳмании яке аз шуъарои густох",
+      "FullUrl": "/saghir/divan/masnavi/sh68"
+    },
+    {
+      "Id": 135859,
+      "Title": " Шумораи 114 - ғдириаҳ ба баҳри ҷадид",
+      "FullUrl": "/saghir/divan/masnavi/sh69"
+    },
+    {
+      "Id": 135860,
+      "Title": " Шумораи 114 - қитъа",
+      "FullUrl": "/saghir/divan/masnavi/sh70"
+    },
+    {
+      "Id": 135861,
+      "Title": " Шумораи 115 - қитъа",
+      "FullUrl": "/saghir/divan/masnavi/sh71"
+    },
+    {
+      "Id": 135862,
+      "Title": " Шумораи 116 - қитъа дар мелоди масъӯди ҳазрати хотами алмрслин ( с )",
+      "FullUrl": "/saghir/divan/masnavi/sh72"
+    },
+    {
+      "Id": 135863,
+      "Title": " Шумораи 117 - васияти ҳазрати мавлои алмўолии алии алайҳи ассалом",
+      "FullUrl": "/saghir/divan/masnavi/sh73"
+    }
+  ]
+}

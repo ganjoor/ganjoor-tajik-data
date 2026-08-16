@@ -1,0 +1,20 @@
+{
+  "Id": 72,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии баҳроми аўрмзд",
+  "FullUrl": "/ferdousi/shahname/bahram",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1727,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/bahram/sh1"
+    },
+    {
+      "Id": 1728,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/bahram/sh2"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "Id": 2377,
+  "PoetId": 100,
+  "ParentId": 2375,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/kalim/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 90654,
+      "Title": " Шумораи 1 - қасидаи дигар дар мадҳи шоҳи ҷаҳони соҳибқирони сонӣ",
+      "FullUrl": "/kalim/divan/ghaside/sh1"
+    },
+    {
+      "Id": 90655,
+      "Title": " Шумораи 2 - таърихи итмоми масҷиди шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghaside/sh2"
+    },
+    {
+      "Id": 90656,
+      "Title": " Шумораи 3 - дар мадҳи соҳибқирони сонии абўолмзФри шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghaside/sh3"
+    },
+    {
+      "Id": 90657,
+      "Title": " Шумораи 4 - ва низ дар мадҳи абўолмзФри шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghaside/sh4"
+    },
+    {
+      "Id": 90658,
+      "Title": " Шумораи 5 - бси алшкўӣу мавъиза , махтуми бстоиши сухан",
+      "FullUrl": "/kalim/divan/ghaside/sh5"
+    }
+  ]
+}

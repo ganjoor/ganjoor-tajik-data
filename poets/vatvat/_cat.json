@@ -1,0 +1,39 @@
+{
+  "Id": 1882,
+  "PoetId": 58,
+  "TajikTitle": " втўот",
+  "FullUrl": "/vatvat",
+  "ChildCats": [
+    {
+      "Id": 1883,
+      "Title": " қасоид",
+      "FullUrl": "/vatvat/ghasv"
+    },
+    {
+      "Id": 1884,
+      "Title": " тарҷеъот",
+      "FullUrl": "/vatvat/tarv"
+    },
+    {
+      "Id": 1885,
+      "Title": " таркибот",
+      "FullUrl": "/vatvat/tarkv"
+    },
+    {
+      "Id": 1886,
+      "Title": " мақтаот",
+      "FullUrl": "/vatvat/moghv"
+    },
+    {
+      "Id": 1887,
+      "Title": " рубоиёт",
+      "FullUrl": "/vatvat/robv"
+    },
+    {
+      "Id": 1888,
+      "Title": " ғазалиёт",
+      "FullUrl": "/vatvat/ghazv"
+    }
+  ],
+  "Poems": []
+}

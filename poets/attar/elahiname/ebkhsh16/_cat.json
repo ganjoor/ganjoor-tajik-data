@@ -1,0 +1,45 @@
+{
+  "Id": 765,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши шонздаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh16",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33448,
+      "Title": " Алмқолаҳи алсодси ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh16/sh1"
+    },
+    {
+      "Id": 33449,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh16/sh2"
+    },
+    {
+      "Id": 33450,
+      "Title": " ( 1 ) ҳикояти писари ҳорӯни алрашед",
+      "FullUrl": "/attar/elahiname/ebkhsh16/sh3"
+    },
+    {
+      "Id": 33451,
+      "Title": " ( 2 ) ҳикояти ҳорӯн бо буҳлул",
+      "FullUrl": "/attar/elahiname/ebkhsh16/sh4"
+    },
+    {
+      "Id": 33452,
+      "Title": " ( 3 ) ҳикояти сулаймону талаб кардани кӯза",
+      "FullUrl": "/attar/elahiname/ebkhsh16/sh5"
+    },
+    {
+      "Id": 33453,
+      "Title": " ( 4 ) ҳикояти подшоҳ ки аз дарвеш дар хашм шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh16/sh6"
+    },
+    {
+      "Id": 33454,
+      "Title": " ( 5 ) ҳикояти он ҷавон ки зани соҳиби ҷамоли хост ва бамурд",
+      "FullUrl": "/attar/elahiname/ebkhsh16/sh7"
+    }
+  ]
+}

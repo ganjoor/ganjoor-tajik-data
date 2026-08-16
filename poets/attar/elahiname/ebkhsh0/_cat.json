@@ -1,0 +1,55 @@
+{
+  "Id": 749,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Оғози китоб",
+  "FullUrl": "/attar/elahiname/ebkhsh0",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33227,
+      "Title": " Бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh1"
+    },
+    {
+      "Id": 33228,
+      "Title": " Дар наъти Сайиди алмрслини слии аллоҳи алайҳу силам",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh2"
+    },
+    {
+      "Id": 33229,
+      "Title": " Дар миъроҷи ҳазрати рисолати алайҳи алслўаҳи вассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh3"
+    },
+    {
+      "Id": 33230,
+      "Title": " ҳикоят",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh4"
+    },
+    {
+      "Id": 33231,
+      "Title": " Дар фазилати садиқи разии аллоҳи анҳу",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh5"
+    },
+    {
+      "Id": 33232,
+      "Title": " Дар фазилати форуқи разии аллоҳи анҳу",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh6"
+    },
+    {
+      "Id": 33233,
+      "Title": " Дар фазилати зии алнўрини разии аллоҳи анҳу",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh7"
+    },
+    {
+      "Id": 33234,
+      "Title": " Дар фазилати Муртазои разии аллоҳи анҳу",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh8"
+    },
+    {
+      "Id": 33235,
+      "Title": " Оғози китоб",
+      "FullUrl": "/attar/elahiname/ebkhsh0/sh9"
+    }
+  ]
+}

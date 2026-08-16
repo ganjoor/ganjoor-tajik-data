@@ -1,0 +1,50 @@
+{
+  "Id": 2605,
+  "PoetId": 129,
+  "ParentId": 2604,
+  "TajikTitle": " Муламмаъоти гӣлакӣ",
+  "FullUrl": "/ghasem/divan/molamma/gilaki",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 108847,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh1"
+    },
+    {
+      "Id": 108848,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh2"
+    },
+    {
+      "Id": 108849,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh3"
+    },
+    {
+      "Id": 108850,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh4"
+    },
+    {
+      "Id": 108851,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh5"
+    },
+    {
+      "Id": 108852,
+      "Title": " Шумораи 6",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh6"
+    },
+    {
+      "Id": 108853,
+      "Title": " Шумораи 7",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh7"
+    },
+    {
+      "Id": 108854,
+      "Title": " Шумораи 8",
+      "FullUrl": "/ghasem/divan/molamma/gilaki/sh8"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "Id": 2432,
+  "PoetId": 106,
+  "ParentId": 2425,
+  "TajikTitle": " Модаи таърих ҳо",
+  "FullUrl": "/ebneyamin/divan/tarikh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 94397,
+      "Title": " Шумораи 1 - таърихи манзуму фӣот ва баъзе ҳаводиси вафоти низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh1"
+    },
+    {
+      "Id": 94398,
+      "Title": " Шумораи 2 - таърихи вафоти ғозон",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh2"
+    },
+    {
+      "Id": 94399,
+      "Title": " Шумораи 3 - вафоти баҳоуддӣни алии хоҷа",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh3"
+    },
+    {
+      "Id": 94400,
+      "Title": " Шумораи 4 - таърихи зиёрати мазори яке аз бузургон",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh4"
+    },
+    {
+      "Id": 94401,
+      "Title": " Шумораи 5 - таърихи вафоти амири ямини аддавлаи волидайн",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh5"
+    },
+    {
+      "Id": 94402,
+      "Title": " Шумораи 6 - вафоти шайхи садриддин",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh6"
+    },
+    {
+      "Id": 94403,
+      "Title": " Шумораи 7 - вафоти вҷиаҳи аддӣни зангӣ",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh7"
+    },
+    {
+      "Id": 94404,
+      "Title": " Шумораи 8 - вафоти хоҷаи алоиддин",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh8"
+    },
+    {
+      "Id": 94405,
+      "Title": " Шумораи 9 - вафоти султони Абӯсаиду ҷулуси арпаҳи хон",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh9"
+    },
+    {
+      "Id": 94406,
+      "Title": " Шумораи 10 - вафоти ҷалоли аддӣни Мансури алӣ",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh10"
+    },
+    {
+      "Id": 94407,
+      "Title": " Шумораи 11 - вафоти ъзи аддӣни Муҳамад",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh11"
+    },
+    {
+      "Id": 94408,
+      "Title": " Шумораи 12 - таърихи вафоту кушта шудани ълоءи аддӣни Муҳамади вазир дар сари бешаи астари обод",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh12"
+    },
+    {
+      "Id": 94409,
+      "Title": " Шумораи 13 - таърихи ҷанги амири масъӯди србдорӣ бо малики мъзолдини ҳусайни Крету шикасти масъӯд",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh13"
+    },
+    {
+      "Id": 94410,
+      "Title": " Шумораи 14 - таърихи фӯти иззуддин",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh14"
+    },
+    {
+      "Id": 94411,
+      "Title": " Шумораи 15 - таърихи фӯти ҷалоли аддӣни ҳоҷии шоир",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh15"
+    },
+    {
+      "Id": 94412,
+      "Title": " Шумораи 16 - таърихи фӯти тоҳири бен асҳқи бен яҳё аз бузургони Фриўмд",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh16"
+    },
+    {
+      "Id": 94413,
+      "Title": " Шумораи 17 - марсияи фӯти тоҳири бен асҳқ",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh17"
+    },
+    {
+      "Id": 94414,
+      "Title": " Шумораи 18 - таърихи кушта шудани тоҷи аддӣни алии шамси аддӣни бадасти паҳлавони ҳайдар",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh18"
+    },
+    {
+      "Id": 94415,
+      "Title": " Шумораи 19 - таърихи таваллуди ҷалоли аддӣни Мансур",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh19"
+    },
+    {
+      "Id": 94416,
+      "Title": " Шумораи 20 - таърихи фӯти паҳлавони алии хоҷа",
+      "FullUrl": "/ebneyamin/divan/tarikh/sh20"
+    }
+  ]
+}

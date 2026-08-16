@@ -1,0 +1,41 @@
+{
+  "Id": 2768,
+  "PoetId": 151,
+  "ParentId": 2767,
+  "TajikTitle": " Девони ашъори форсӣ",
+  "FullUrl": "/fani/divan",
+  "ChildCats": [
+    {
+      "Id": 2769,
+      "Title": " ғазалиёт",
+      "FullUrl": "/fani/divan/ghazal"
+    },
+    {
+      "Id": 2770,
+      "Title": " қасоид",
+      "FullUrl": "/fani/divan/ghaside"
+    },
+    {
+      "Id": 2773,
+      "Title": " мақтаот",
+      "FullUrl": "/fani/divan/ghete"
+    },
+    {
+      "Id": 2774,
+      "Title": " рубоиёт",
+      "FullUrl": "/fani/divan/robaee"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 120408,
+      "Title": " Мсдс - ғазали ҳазрати махдум [ ҷомӣ ]аст ки бҳкми олӣ мсдс карда шуда аст",
+      "FullUrl": "/fani/divan/mosaddas"
+    },
+    {
+      "Id": 120409,
+      "Title": " Марсияи ҳазрати махдуми нуро [ нуриддини абдурраҳмони ҷомӣ ]",
+      "FullUrl": "/fani/divan/marsie"
+    }
+  ]
+}

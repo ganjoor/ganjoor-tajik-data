@@ -1,0 +1,60 @@
+{
+  "Id": 2289,
+  "PoetId": 68,
+  "ParentId": 2287,
+  "TajikTitle": " Дрдрёт ( мутоябаҳо )",
+  "FullUrl": "/aref/divan/dordoriyat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86977,
+      "Title": " Шумораи 1 - ҳайати кабинаи такяи давлат ( тҳрон )",
+      "FullUrl": "/aref/divan/dordoriyat/sh1"
+    },
+    {
+      "Id": 86978,
+      "Title": " Шумораи 2 - Темуртоши нома",
+      "FullUrl": "/aref/divan/dordoriyat/sh2"
+    },
+    {
+      "Id": 86979,
+      "Title": " Шумораи 3 - як ғазали нотамоми ориф",
+      "FullUrl": "/aref/divan/dordoriyat/sh3"
+    },
+    {
+      "Id": 86980,
+      "Title": " Шумораи 4 - падари номаи ориф",
+      "FullUrl": "/aref/divan/dordoriyat/sh4"
+    },
+    {
+      "Id": 86981,
+      "Title": " Шумораи 5 - длокиаҳи ориф",
+      "FullUrl": "/aref/divan/dordoriyat/sh5"
+    },
+    {
+      "Id": 86982,
+      "Title": " Шумораи 6 - қасидаи алии ҷон",
+      "FullUrl": "/aref/divan/dordoriyat/sh6"
+    },
+    {
+      "Id": 86983,
+      "Title": " Шумораи 7 - дар роҳи Курдистон",
+      "FullUrl": "/aref/divan/dordoriyat/sh7"
+    },
+    {
+      "Id": 86984,
+      "Title": " Шумораи 8 - ФлФлҳлҳлҳ",
+      "FullUrl": "/aref/divan/dordoriyat/sh8"
+    },
+    {
+      "Id": 86985,
+      "Title": " Шумораи 9",
+      "FullUrl": "/aref/divan/dordoriyat/sh9"
+    },
+    {
+      "Id": 86986,
+      "Title": " Шумораи 10",
+      "FullUrl": "/aref/divan/dordoriyat/sh10"
+    }
+  ]
+}

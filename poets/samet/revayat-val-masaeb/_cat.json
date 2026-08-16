@@ -1,0 +1,230 @@
+{
+  "Id": 2102,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Китоби алрўоёту алмсоӣб",
+  "FullUrl": "/samet/revayat-val-masaeb",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76705,
+      "Title": " Шумораи 1 - китоби алрўоёт ( волмсоӣб )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh1"
+    },
+    {
+      "Id": 76706,
+      "Title": " Шумораи 2 - ( суоли салмон аз бендори яҳӯдӣ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh2"
+    },
+    {
+      "Id": 76707,
+      "Title": " Шумораи 3 - рафтани ҳазрати абоабдиллоҳи алҳусайн ба дидани эмоми ҳасан ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh3"
+    },
+    {
+      "Id": 76708,
+      "Title": " Шумораи 4 - суоли аъробӣ аз асхёии Мадина",
+      "FullUrl": "/samet/revayat-val-masaeb/sh4"
+    },
+    {
+      "Id": 76709,
+      "Title": " Шумораи 5 - ҳикояти сафинаи ғулом",
+      "FullUrl": "/samet/revayat-val-masaeb/sh5"
+    },
+    {
+      "Id": 76710,
+      "Title": " Шумораи 6 - суол аз малики аламут",
+      "FullUrl": "/samet/revayat-val-masaeb/sh6"
+    },
+    {
+      "Id": 76711,
+      "Title": " Шумораи 7 - омадани бшир аз ҷониби Юсуф ба хизмати ёқӯб",
+      "FullUrl": "/samet/revayat-val-masaeb/sh7"
+    },
+    {
+      "Id": 76712,
+      "Title": " Шумораи 8 - шиквау зайнаб ( ъ ) сари қабри модар",
+      "FullUrl": "/samet/revayat-val-masaeb/sh8"
+    },
+    {
+      "Id": 76713,
+      "Title": " Шумораи 9 - фурӯхтани бародарон , ҳазрати Юсуфро ба ғуломӣ",
+      "FullUrl": "/samet/revayat-val-masaeb/sh9"
+    },
+    {
+      "Id": 76714,
+      "Title": " Шумораи 10 - дар адли анӯшервон",
+      "FullUrl": "/samet/revayat-val-masaeb/sh10"
+    },
+    {
+      "Id": 76715,
+      "Title": " Шумораи 11 - хоб дидани Носириддини шоҳи қоҷор дар Наҷафи ашраф",
+      "FullUrl": "/samet/revayat-val-masaeb/sh11"
+    },
+    {
+      "Id": 76716,
+      "Title": " Шумораи 12 - дар васфи ғуломи сиёҳи ҳазрати сидолсоҷдин",
+      "FullUrl": "/samet/revayat-val-masaeb/sh12"
+    },
+    {
+      "Id": 76717,
+      "Title": " Шумораи 13 - дар вафоти ҳазрати Юсуф ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh13"
+    },
+    {
+      "Id": 76718,
+      "Title": " Шумораи 14 - дар баёни қиёмату гурез ба мусӣбат",
+      "FullUrl": "/samet/revayat-val-masaeb/sh14"
+    },
+    {
+      "Id": 76719,
+      "Title": " Шумораи 15 - дар баёни азони гуфтани балол",
+      "FullUrl": "/samet/revayat-val-masaeb/sh15"
+    },
+    {
+      "Id": 76720,
+      "Title": " Шумораи 16 - ривояти миъроҷ",
+      "FullUrl": "/samet/revayat-val-masaeb/sh16"
+    },
+    {
+      "Id": 76721,
+      "Title": " Шумораи 17 - муъҷизаи ҳазрати Мӯсои бен ҷаъфар ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh17"
+    },
+    {
+      "Id": 76722,
+      "Title": " Шумораи 18 - номаи навиштани Фотимаи сғро ба падар",
+      "FullUrl": "/samet/revayat-val-masaeb/sh18"
+    },
+    {
+      "Id": 76723,
+      "Title": " Шумораи 19 - нозил шудани малики ҳузури фахри коинот",
+      "FullUrl": "/samet/revayat-val-masaeb/sh19"
+    },
+    {
+      "Id": 76724,
+      "Title": " Шумораи 20 - дар взўء гирифтан фахрамам ( с )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh20"
+    },
+    {
+      "Id": 76725,
+      "Title": " Шумораи 21 - дар баёни риҳлати пайғамбари раҳмат ( с )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh21"
+    },
+    {
+      "Id": 76726,
+      "Title": " Шумораи 22 - дар баён ривоятам ҳабиба",
+      "FullUrl": "/samet/revayat-val-masaeb/sh22"
+    },
+    {
+      "Id": 76727,
+      "Title": " Шумораи 23 - дар баёни асирии абии алъос дар Макка",
+      "FullUrl": "/samet/revayat-val-masaeb/sh23"
+    },
+    {
+      "Id": 76728,
+      "Title": " Шумораи 24 - мағлуб шудани холиди бен валид",
+      "FullUrl": "/samet/revayat-val-masaeb/sh24"
+    },
+    {
+      "Id": 76729,
+      "Title": " Шумораи 25 - ислом овардани Зулайхо",
+      "FullUrl": "/samet/revayat-val-masaeb/sh25"
+    },
+    {
+      "Id": 76730,
+      "Title": " Шумораи 26 - шаҳодати ҳазрати қосими бен алҳусайн ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh26"
+    },
+    {
+      "Id": 76731,
+      "Title": " Шумораи 27 - қазияи ҳазрати халил бо намруд",
+      "FullUrl": "/samet/revayat-val-masaeb/sh27"
+    },
+    {
+      "Id": 76732,
+      "Title": " Шумораи 28 - ҳикояти султони санҷари салҷӯқӣ",
+      "FullUrl": "/samet/revayat-val-masaeb/sh28"
+    },
+    {
+      "Id": 76733,
+      "Title": " Шумораи 29 - имтиҳони табиби Мӯсилӣ",
+      "FullUrl": "/samet/revayat-val-masaeb/sh29"
+    },
+    {
+      "Id": 76734,
+      "Title": " Шумораи 30 - нузули аҳднома дар Карбало ба шоҳи ташнаи ҷигар",
+      "FullUrl": "/samet/revayat-val-masaeb/sh30"
+    },
+    {
+      "Id": 76735,
+      "Title": " Шумораи 31 - видоъи ҳазрати алии Акбар бо модар ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh31"
+    },
+    {
+      "Id": 76736,
+      "Title": " Шумораи 32 - муколамаи ҷаноби алии Акбар бо падари бузургвораш",
+      "FullUrl": "/samet/revayat-val-masaeb/sh32"
+    },
+    {
+      "Id": 76737,
+      "Title": " Шумораи 33 - ҷанги шаддод бо раби Алъоламин ҷли зикра",
+      "FullUrl": "/samet/revayat-val-masaeb/sh33"
+    },
+    {
+      "Id": 76738,
+      "Title": " Шумораи 34 - риҳлати Фотимаи Заҳро ( с )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh34"
+    },
+    {
+      "Id": 76739,
+      "Title": " Шумораи 35 - вуруди сари мутаҳҳар ба дайри роҳиб",
+      "FullUrl": "/samet/revayat-val-masaeb/sh35"
+    },
+    {
+      "Id": 76740,
+      "Title": " Шумораи 36 - дар баёни шаҳодати Майсами тмор",
+      "FullUrl": "/samet/revayat-val-masaeb/sh36"
+    },
+    {
+      "Id": 76741,
+      "Title": " Шумораи 37 - дар баёни шаҳодати ҷаноби ҳур ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh37"
+    },
+    {
+      "Id": 76742,
+      "Title": " Шумораи 38 - шаҳодати ҳазрати ҷавод ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh38"
+    },
+    {
+      "Id": 76743,
+      "Title": " Шумораи 39 - қиссаи гург бо расӯли худо ( с )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh39"
+    },
+    {
+      "Id": 76744,
+      "Title": " Шумораи 40 - вақойиъи баъд аз қатл",
+      "FullUrl": "/samet/revayat-val-masaeb/sh40"
+    },
+    {
+      "Id": 76745,
+      "Title": " Шумораи 41 - қиссаи миъроҷу шаҳодати ҳазрати амир ( ъ )",
+      "FullUrl": "/samet/revayat-val-masaeb/sh41"
+    },
+    {
+      "Id": 76746,
+      "Title": " Шумораи 42 - воқеаи шаби ъошўроء",
+      "FullUrl": "/samet/revayat-val-masaeb/sh42"
+    },
+    {
+      "Id": 76747,
+      "Title": " Шумораи 43 - дафни аҷсоди шуҳадо",
+      "FullUrl": "/samet/revayat-val-masaeb/sh43"
+    },
+    {
+      "Id": 76748,
+      "Title": " Шумораи 44 - дар баёни афтодани чаҳор даст",
+      "FullUrl": "/samet/revayat-val-masaeb/sh44"
+    }
+  ]
+}

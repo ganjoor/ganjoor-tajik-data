@@ -1,0 +1,20 @@
+{
+  "Id": 2261,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " Мросии Сайиди алсоҷдини алайҳи ассалом",
+  "FullUrl": "/moftagher/divan/madayeh/b14",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86169,
+      "Title": " Шумораи 1 - фии рсоءи Сайиди алсоҷдини алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b14/sh1"
+    },
+    {
+      "Id": 86170,
+      "Title": " Шумораи 2 - фии рсоءи Сайиди алсоҷдини алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b14/sh2"
+    }
+  ]
+}

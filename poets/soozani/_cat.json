@@ -1,0 +1,14 @@
+{
+  "Id": 3026,
+  "PoetId": 177,
+  "TajikTitle": " Сӯзании самарқандӣ",
+  "FullUrl": "/soozani",
+  "ChildCats": [
+    {
+      "Id": 3027,
+      "Title": " Девони ашъор",
+      "FullUrl": "/soozani/divan"
+    }
+  ],
+  "Poems": []
+}

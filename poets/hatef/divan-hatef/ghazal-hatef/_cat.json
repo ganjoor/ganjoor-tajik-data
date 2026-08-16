@@ -1,0 +1,460 @@
+{
+  "Id": 296,
+  "PoetId": 25,
+  "ParentId": 295,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/hatef/divan-hatef/ghazal-hatef",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 20275,
+      "Title": " Ғазали шумораи 1",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh1"
+    },
+    {
+      "Id": 20276,
+      "Title": " Ғазали шумораи 2",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh2"
+    },
+    {
+      "Id": 20277,
+      "Title": " Ғазали шумораи 3",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh3"
+    },
+    {
+      "Id": 20278,
+      "Title": " Ғазали шумораи 4",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh4"
+    },
+    {
+      "Id": 20279,
+      "Title": " Ғазали шумораи 5",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh5"
+    },
+    {
+      "Id": 20280,
+      "Title": " Ғазали шумораи 6",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh6"
+    },
+    {
+      "Id": 20281,
+      "Title": " Ғазали шумораи 7",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh7"
+    },
+    {
+      "Id": 20282,
+      "Title": " Ғазали шумораи 8",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh8"
+    },
+    {
+      "Id": 20283,
+      "Title": " Ғазали шумораи 9",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh9"
+    },
+    {
+      "Id": 20284,
+      "Title": " Ғазали шумораи 10",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh10"
+    },
+    {
+      "Id": 20285,
+      "Title": " Ғазали шумораи 11",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh11"
+    },
+    {
+      "Id": 20286,
+      "Title": " Ғазали шумораи 12",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh12"
+    },
+    {
+      "Id": 20287,
+      "Title": " Ғазали шумораи 13",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh13"
+    },
+    {
+      "Id": 20288,
+      "Title": " Ғазали шумораи 14",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh14"
+    },
+    {
+      "Id": 20289,
+      "Title": " Ғазали шумораи 15",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh15"
+    },
+    {
+      "Id": 20290,
+      "Title": " Ғазали шумораи 16",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh16"
+    },
+    {
+      "Id": 20291,
+      "Title": " Ғазали шумораи 17",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh17"
+    },
+    {
+      "Id": 20292,
+      "Title": " Ғазали шумораи 18",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh18"
+    },
+    {
+      "Id": 20293,
+      "Title": " Ғазали шумораи 19",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh19"
+    },
+    {
+      "Id": 20294,
+      "Title": " Ғазали шумораи 20",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh20"
+    },
+    {
+      "Id": 20295,
+      "Title": " Ғазали шумораи 21",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh21"
+    },
+    {
+      "Id": 20296,
+      "Title": " Ғазали шумораи 22",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh22"
+    },
+    {
+      "Id": 20297,
+      "Title": " Ғазали шумораи 23",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh23"
+    },
+    {
+      "Id": 20298,
+      "Title": " Ғазали шумораи 24",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh24"
+    },
+    {
+      "Id": 20299,
+      "Title": " Ғазали шумораи 25",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh25"
+    },
+    {
+      "Id": 20300,
+      "Title": " Ғазали шумораи 26",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh26"
+    },
+    {
+      "Id": 20301,
+      "Title": " Ғазали шумораи 27",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh27"
+    },
+    {
+      "Id": 20302,
+      "Title": " Ғазали шумораи 28",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh28"
+    },
+    {
+      "Id": 20303,
+      "Title": " Ғазали шумораи 29",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh29"
+    },
+    {
+      "Id": 20304,
+      "Title": " Ғазали шумораи 30",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh30"
+    },
+    {
+      "Id": 20305,
+      "Title": " Ғазали шумораи 31",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh31"
+    },
+    {
+      "Id": 20306,
+      "Title": " Ғазали шумораи 32",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh32"
+    },
+    {
+      "Id": 20307,
+      "Title": " Ғазали шумораи 33",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh33"
+    },
+    {
+      "Id": 20308,
+      "Title": " Ғазали шумораи 34",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh34"
+    },
+    {
+      "Id": 20309,
+      "Title": " Ғазали шумораи 35",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh35"
+    },
+    {
+      "Id": 20310,
+      "Title": " Ғазали шумораи 36",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh36"
+    },
+    {
+      "Id": 20311,
+      "Title": " Ғазали шумораи 37",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh37"
+    },
+    {
+      "Id": 20312,
+      "Title": " Ғазали шумораи 38",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh38"
+    },
+    {
+      "Id": 20313,
+      "Title": " Ғазали шумораи 39",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh39"
+    },
+    {
+      "Id": 20314,
+      "Title": " Ғазали шумораи 40",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh40"
+    },
+    {
+      "Id": 20315,
+      "Title": " Ғазали шумораи 41",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh41"
+    },
+    {
+      "Id": 20316,
+      "Title": " Ғазали шумораи 42",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh42"
+    },
+    {
+      "Id": 20317,
+      "Title": " Ғазали шумораи 43",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh43"
+    },
+    {
+      "Id": 20318,
+      "Title": " Ғазали шумораи 44",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh44"
+    },
+    {
+      "Id": 20319,
+      "Title": " Ғазали шумораи 45",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh45"
+    },
+    {
+      "Id": 20320,
+      "Title": " Ғазали шумораи 46",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh46"
+    },
+    {
+      "Id": 20321,
+      "Title": " Ғазали шумораи 47",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh47"
+    },
+    {
+      "Id": 20322,
+      "Title": " Ғазали шумораи 48",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh48"
+    },
+    {
+      "Id": 20323,
+      "Title": " Ғазали шумораи 49",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh49"
+    },
+    {
+      "Id": 20324,
+      "Title": " Ғазали шумораи 50",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh50"
+    },
+    {
+      "Id": 20325,
+      "Title": " Ғазали шумораи 51",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh51"
+    },
+    {
+      "Id": 20326,
+      "Title": " Ғазали шумораи 52",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh52"
+    },
+    {
+      "Id": 20327,
+      "Title": " Ғазали шумораи 53",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh53"
+    },
+    {
+      "Id": 20328,
+      "Title": " Ғазали шумораи 54",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh54"
+    },
+    {
+      "Id": 20329,
+      "Title": " Ғазали шумораи 55",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh55"
+    },
+    {
+      "Id": 20330,
+      "Title": " Ғазали шумораи 56",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh56"
+    },
+    {
+      "Id": 20331,
+      "Title": " Ғазали шумораи 57",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh57"
+    },
+    {
+      "Id": 20332,
+      "Title": " Ғазали шумораи 58",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh58"
+    },
+    {
+      "Id": 20333,
+      "Title": " Ғазали шумораи 59",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh59"
+    },
+    {
+      "Id": 20334,
+      "Title": " Ғазали шумораи 60",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh60"
+    },
+    {
+      "Id": 20335,
+      "Title": " Ғазали шумораи 61",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh61"
+    },
+    {
+      "Id": 20336,
+      "Title": " Ғазали шумораи 62",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh62"
+    },
+    {
+      "Id": 20337,
+      "Title": " Ғазали шумораи 63",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh63"
+    },
+    {
+      "Id": 20338,
+      "Title": " Ғазали шумораи 64",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh64"
+    },
+    {
+      "Id": 20339,
+      "Title": " Ғазали шумораи 65",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh65"
+    },
+    {
+      "Id": 20340,
+      "Title": " Ғазали шумораи 66",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh66"
+    },
+    {
+      "Id": 20341,
+      "Title": " Ғазали шумораи 67",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh67"
+    },
+    {
+      "Id": 20342,
+      "Title": " Ғазали шумораи 68",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh68"
+    },
+    {
+      "Id": 20343,
+      "Title": " Ғазали шумораи 69",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh69"
+    },
+    {
+      "Id": 20344,
+      "Title": " Ғазали шумораи 70",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh70"
+    },
+    {
+      "Id": 20345,
+      "Title": " Ғазали шумораи 71",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh71"
+    },
+    {
+      "Id": 20346,
+      "Title": " Ғазали шумораи 72",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh72"
+    },
+    {
+      "Id": 20347,
+      "Title": " Ғазали шумораи 73",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh73"
+    },
+    {
+      "Id": 20348,
+      "Title": " Ғазали шумораи 74",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh74"
+    },
+    {
+      "Id": 20349,
+      "Title": " Ғазали шумораи 75",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh75"
+    },
+    {
+      "Id": 20350,
+      "Title": " Ғазали шумораи 76",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh76"
+    },
+    {
+      "Id": 20351,
+      "Title": " Ғазали шумораи 77",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh77"
+    },
+    {
+      "Id": 20352,
+      "Title": " Ғазали шумораи 78",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh78"
+    },
+    {
+      "Id": 20353,
+      "Title": " Ғазали шумораи 79",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh79"
+    },
+    {
+      "Id": 20354,
+      "Title": " Ғазали шумораи 80",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh80"
+    },
+    {
+      "Id": 20355,
+      "Title": " Ғазали шумораи 81",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh81"
+    },
+    {
+      "Id": 20356,
+      "Title": " Ғазали шумораи 82",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh82"
+    },
+    {
+      "Id": 20357,
+      "Title": " Ғазали шумораи 83",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh83"
+    },
+    {
+      "Id": 20358,
+      "Title": " Ғазали шумораи 84",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh84"
+    },
+    {
+      "Id": 20359,
+      "Title": " Ғазали шумораи 85",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh85"
+    },
+    {
+      "Id": 20360,
+      "Title": " Ғазали шумораи 86",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh86"
+    },
+    {
+      "Id": 20361,
+      "Title": " Ғазали шумораи 87",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh87"
+    },
+    {
+      "Id": 20362,
+      "Title": " Ғазали шумораи 88",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh88"
+    },
+    {
+      "Id": 20363,
+      "Title": " Ғазали шумораи 89",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh89"
+    },
+    {
+      "Id": 20364,
+      "Title": " Ғазали шумораи 90",
+      "FullUrl": "/hatef/divan-hatef/ghazal-hatef/sh90"
+    }
+  ]
+}

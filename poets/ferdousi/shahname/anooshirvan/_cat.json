@@ -1,0 +1,65 @@
+{
+  "Id": 86,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии касрии нӯшин равони чиҳил ва ҳашт сол буд",
+  "FullUrl": "/ferdousi/shahname/anooshirvan",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1822,
+      "Title": " Бахши 1 - оғози достон",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh1"
+    },
+    {
+      "Id": 1823,
+      "Title": " Бахши 2 - достони нӯши зод бо касрӣ",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh2"
+    },
+    {
+      "Id": 1824,
+      "Title": " Бахши 3 - достони бўзрҷмҳр",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh3"
+    },
+    {
+      "Id": 1825,
+      "Title": " Бахши 4 - достони мҳбўд бо зарвон",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh4"
+    },
+    {
+      "Id": 1826,
+      "Title": " Бахши 5 - разми хоқони чин бо ҳитолён",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh5"
+    },
+    {
+      "Id": 1828,
+      "Title": " Бахши 7 - достони тлхнду гӯ",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh7"
+    },
+    {
+      "Id": 1829,
+      "Title": " Бахши 8 - достони Калилаи вдмнаҳ",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh8"
+    },
+    {
+      "Id": 1830,
+      "Title": " Бахши 9 - достони касрӣ бо бўзрҷмҳр",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh9"
+    },
+    {
+      "Id": 1831,
+      "Title": " Бахши 10 - номаи касрӣ ба ҳурмузад",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh10"
+    },
+    {
+      "Id": 1832,
+      "Title": " Бахши 11 - сухан пурсидани мӯбади азксрӣ",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh11"
+    },
+    {
+      "Id": 1833,
+      "Title": " Бахши 12 - вафот ёфтан қайсари рӯму разми касрӣ",
+      "FullUrl": "/ferdousi/shahname/anooshirvan/sh12"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "Id": 2454,
+  "PoetId": 110,
+  "ParentId": 2453,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/rooni/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 95479,
+      "Title": " Шумораи 1 - дар мадҳ султон гуяд",
+      "FullUrl": "/rooni/divan/ghaside/sh1"
+    },
+    {
+      "Id": 95480,
+      "Title": " Шумораи 2 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh2"
+    },
+    {
+      "Id": 95481,
+      "Title": " Шумораи 3 - дар мадҳи сайфи аддавлаи Маҳмӯди иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh3"
+    },
+    {
+      "Id": 95482,
+      "Title": " Шумораи 4 - дар мадҳи сайфи аддавлаи Маҳмӯди иброҳӣм ба муносиби таъйин ӯ ба ҳукӯмати Ҳиндӯстон",
+      "FullUrl": "/rooni/divan/ghaside/sh4"
+    },
+    {
+      "Id": 95483,
+      "Title": " Шумораи 5 - дар мадҳи хоҷаи Мансури бен Саиди бен Аҳмади бен ҳасан мемандӣ соҳиби девони арз",
+      "FullUrl": "/rooni/divan/ghaside/sh5"
+    },
+    {
+      "Id": 95484,
+      "Title": " Шумораи 6 - дар мадҳи сайфи аддавлаи Маҳмӯди иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh6"
+    },
+    {
+      "Id": 95485,
+      "Title": " Шумораи 7 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh7"
+    },
+    {
+      "Id": 95486,
+      "Title": " Шумораи 8 - дар мадҳи сайфи аддавлаи Маҳмӯди иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh8"
+    },
+    {
+      "Id": 95487,
+      "Title": " Шумораи 9 - дар мадҳи тоҳири алии машкон",
+      "FullUrl": "/rooni/divan/ghaside/sh9"
+    },
+    {
+      "Id": 95488,
+      "Title": " Шумораи 10 - дар мадҳи бўнсри порсӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh10"
+    },
+    {
+      "Id": 95489,
+      "Title": " Шумораи 11 - ( дар мадҳи ъмидолдўлаҳи умдаи алкитоб )",
+      "FullUrl": "/rooni/divan/ghaside/sh11"
+    },
+    {
+      "Id": 95490,
+      "Title": " Шумораи 12 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh12"
+    },
+    {
+      "Id": 95491,
+      "Title": " Шумораи 13 - дар мадҳи султони ълоءи аддавлаи абӯи саъди масъӯди бен иброҳӣми бен масъӯд",
+      "FullUrl": "/rooni/divan/ghaside/sh13"
+    },
+    {
+      "Id": 95492,
+      "Title": " Шумораи 14 - дар мадҳи Мансури Саид",
+      "FullUrl": "/rooni/divan/ghaside/sh14"
+    },
+    {
+      "Id": 95493,
+      "Title": " Шумораи 15 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh15"
+    },
+    {
+      "Id": 95494,
+      "Title": " Шумораи 16 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh16"
+    },
+    {
+      "Id": 95495,
+      "Title": " Шумораи 17 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh17"
+    },
+    {
+      "Id": 95496,
+      "Title": " Шумораи 18 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh18"
+    },
+    {
+      "Id": 95497,
+      "Title": " Шумораи 19 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh19"
+    },
+    {
+      "Id": 95498,
+      "Title": " Шумораи 20 - дар мадҳи Абӯсаиди бобӯ",
+      "FullUrl": "/rooni/divan/ghaside/sh20"
+    },
+    {
+      "Id": 95499,
+      "Title": " Шумораи 21 - дар мадҳи сайфи аддавлаи Маҳмӯди иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh21"
+    },
+    {
+      "Id": 95500,
+      "Title": " Шумораи 22 - дар мадҳи ълоءи аддавлаи абӯи саъди масъӯди иброҳӣми ғазнавӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh22"
+    },
+    {
+      "Id": 95501,
+      "Title": " Шумораи 23 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh23"
+    },
+    {
+      "Id": 95502,
+      "Title": " Шумораи 24 - дар мадҳи хоҷаи алии бен ҳасан",
+      "FullUrl": "/rooni/divan/ghaside/sh24"
+    },
+    {
+      "Id": 95503,
+      "Title": " Шумораи 25 - дар мадҳи ълоءи аддавлаи масъӯди иброҳӣми ғазнавӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh25"
+    },
+    {
+      "Id": 95504,
+      "Title": " Шумораи 26 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh26"
+    },
+    {
+      "Id": 95505,
+      "Title": " Шумораи 27 - дар мадҳи Абунасри борисӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh27"
+    },
+    {
+      "Id": 95506,
+      "Title": " Шумораи 28 - дар мадҳи абдулҳамиди Аҳмади Абдуссамад",
+      "FullUrl": "/rooni/divan/ghaside/sh28"
+    },
+    {
+      "Id": 95507,
+      "Title": " Шумораи 29 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh29"
+    },
+    {
+      "Id": 95508,
+      "Title": " Шумораи 30 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh30"
+    },
+    {
+      "Id": 95509,
+      "Title": " Шумораи 31 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh31"
+    },
+    {
+      "Id": 95510,
+      "Title": " Шумораи 32 - дар мадҳи сипаҳсолори бўҳлими зрири шайбонии сипаҳсолори султони масъӯди бен султони иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh32"
+    },
+    {
+      "Id": 95511,
+      "Title": " Шумораи 33 - дар мадҳи сипаҳсолори Абуҳалими зрири шайбонӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh33"
+    },
+    {
+      "Id": 95512,
+      "Title": " Шумораи 34 - дар мадҳи Абулқосими хос",
+      "FullUrl": "/rooni/divan/ghaside/sh34"
+    },
+    {
+      "Id": 95513,
+      "Title": " Шумораи 35 - дар мадҳи хоҷаи Саиди бобӯ",
+      "FullUrl": "/rooni/divan/ghaside/sh35"
+    },
+    {
+      "Id": 95514,
+      "Title": " Шумораи 36 - дар мадҳи султони масъӯди иброҳӣми ғазнавӣу сифати қасрӣ аз қсўрўӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh36"
+    },
+    {
+      "Id": 95515,
+      "Title": " Шумораи 37 - дар мадҳи султони масъӯди иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh37"
+    },
+    {
+      "Id": 95516,
+      "Title": " Шумораи 38 - дар мадҳи Мансури Саид",
+      "FullUrl": "/rooni/divan/ghaside/sh38"
+    },
+    {
+      "Id": 95517,
+      "Title": " Шумораи 39 - дар мадҳи султони иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh39"
+    },
+    {
+      "Id": 95518,
+      "Title": " Шумораи 40 - дар мадҳи сайфи аддавлаи Абулқосими Маҳмӯди бен султони иброҳӣми ғазнавӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh40"
+    },
+    {
+      "Id": 95519,
+      "Title": " Шумораи 41 - дар мадҳи Мансури Саид",
+      "FullUrl": "/rooni/divan/ghaside/sh41"
+    },
+    {
+      "Id": 95520,
+      "Title": " Шумораи 42 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh42"
+    },
+    {
+      "Id": 95521,
+      "Title": " Шумораи 43 - дар мадҳи султони масъӯди бен иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh43"
+    },
+    {
+      "Id": 95522,
+      "Title": " Шумораи 44 - дар мадҳи бўршди рашиди муҳтоҷ",
+      "FullUrl": "/rooni/divan/ghaside/sh44"
+    },
+    {
+      "Id": 95523,
+      "Title": " Шумораи 45 - дар мадҳи хоҷаи Мансури Саиди Аҳмад",
+      "FullUrl": "/rooni/divan/ghaside/sh45"
+    },
+    {
+      "Id": 95524,
+      "Title": " Шумораи 46 - дар мадҳи хоҷаи Абусаъди бобӯ",
+      "FullUrl": "/rooni/divan/ghaside/sh46"
+    },
+    {
+      "Id": 95525,
+      "Title": " Шумораи 47 - дар мадҳи султони иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh47"
+    },
+    {
+      "Id": 95526,
+      "Title": " Шумораи 48 - дар мадҳи сайфи аддавлаи Маҳмӯд",
+      "FullUrl": "/rooni/divan/ghaside/sh48"
+    },
+    {
+      "Id": 95527,
+      "Title": " Шумораи 49 - дар мадҳи Абӯсаиди бобӯ",
+      "FullUrl": "/rooni/divan/ghaside/sh49"
+    },
+    {
+      "Id": 95528,
+      "Title": " Шумораи 50 - дар мадҳи абдулҳамиди Аҳмади Абдуссамад",
+      "FullUrl": "/rooni/divan/ghaside/sh50"
+    },
+    {
+      "Id": 95529,
+      "Title": " Шумораи 51 - дар мадҳи ълоءи аддавлаи Абусаъди султони масъӯди бен султони иброҳӣми бен султони масъӯди бен Маҳмӯди бен сабуктакин",
+      "FullUrl": "/rooni/divan/ghaside/sh51"
+    },
+    {
+      "Id": 95530,
+      "Title": " Шумораи 52 - дар мадҳи султони иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh52"
+    },
+    {
+      "Id": 95531,
+      "Title": " Шумораи 53 - дар мадҳи султони иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh53"
+    },
+    {
+      "Id": 95532,
+      "Title": " Шумораи 54 - дар мадҳи султони иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh54"
+    },
+    {
+      "Id": 95533,
+      "Title": " Шумораи 55 - дар мадҳи бўҳлими шайбонӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh55"
+    },
+    {
+      "Id": 95534,
+      "Title": " Шумораи 56 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh56"
+    },
+    {
+      "Id": 95535,
+      "Title": " Шумораи 57 - дар мадҳи султони ълоءи аддавлаи абӯи Саиди масъӯди бен иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh57"
+    },
+    {
+      "Id": 95536,
+      "Title": " Шумораи 58 - дар мадҳи Абуҳалими зрири шайбонӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh58"
+    },
+    {
+      "Id": 95537,
+      "Title": " Шумораи 59 - дар мадҳи Абӯсаиди бобӯ",
+      "FullUrl": "/rooni/divan/ghaside/sh59"
+    },
+    {
+      "Id": 95538,
+      "Title": " Шумораи 60 - дар мадҳи султони иброҳӣм ё сайфи аддавлаи Маҳмӯди бен иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh60"
+    },
+    {
+      "Id": 95539,
+      "Title": " Шумораи 61 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh61"
+    },
+    {
+      "Id": 95540,
+      "Title": " Шумораи 62 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh62"
+    },
+    {
+      "Id": 95541,
+      "Title": " Шумораи 63 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh63"
+    },
+    {
+      "Id": 95542,
+      "Title": " Шумораи 64 - дар мадҳи сайфи аддавлаи Маҳмӯди бен иброҳӣм",
+      "FullUrl": "/rooni/divan/ghaside/sh64"
+    },
+    {
+      "Id": 95543,
+      "Title": " Шумораи 65 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh65"
+    },
+    {
+      "Id": 95544,
+      "Title": " Шумораи 66 - дар мадҳи Абуҳалими зрири шайбонӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh66"
+    },
+    {
+      "Id": 95545,
+      "Title": " Шумораи 67 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh67"
+    },
+    {
+      "Id": 95546,
+      "Title": " Шумораи 68 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh68"
+    },
+    {
+      "Id": 95547,
+      "Title": " Шумораи 69 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh69"
+    },
+    {
+      "Id": 95548,
+      "Title": " Шумораи 70 - дар мадҳи султони масъӯди бен иброҳӣм ҳамоно дар соли фароз омадан он подшоҳи волоҷоаҳ бар тахт подшоҳӣ гуфта шуда аст",
+      "FullUrl": "/rooni/divan/ghaside/sh70"
+    },
+    {
+      "Id": 95549,
+      "Title": " Шумораи 71 - дар таърифи иморату мадҳи бўршди рашиди хос",
+      "FullUrl": "/rooni/divan/ghaside/sh71"
+    },
+    {
+      "Id": 95550,
+      "Title": " Шумораи 72 - дар мадҳи Абунасри порсӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh72"
+    },
+    {
+      "Id": 95551,
+      "Title": " Шумораи 73 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh73"
+    },
+    {
+      "Id": 95552,
+      "Title": " Шумораи 74 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh74"
+    },
+    {
+      "Id": 95553,
+      "Title": " Шумораи 75 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh75"
+    },
+    {
+      "Id": 95554,
+      "Title": " Шумораи 76 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh76"
+    },
+    {
+      "Id": 95555,
+      "Title": " Шумораи 77 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh77"
+    },
+    {
+      "Id": 95556,
+      "Title": " Шумораи 78 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh78"
+    },
+    {
+      "Id": 95557,
+      "Title": " Шумораи 79 - дар ҷавоби назми наҷми дайн номӣ гуфта",
+      "FullUrl": "/rooni/divan/ghaside/sh79"
+    },
+    {
+      "Id": 95558,
+      "Title": " Шумораи 80 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh80"
+    },
+    {
+      "Id": 95559,
+      "Title": " Шумораи 81 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh81"
+    },
+    {
+      "Id": 95560,
+      "Title": " Шумораи 82 - дар мадҳи султони масъӯди бен иброҳӣму писараши ширзоди ъздолдўлаҳ",
+      "FullUrl": "/rooni/divan/ghaside/sh82"
+    },
+    {
+      "Id": 95561,
+      "Title": " Шумораи 83 - аизои ?ла",
+      "FullUrl": "/rooni/divan/ghaside/sh83"
+    },
+    {
+      "Id": 95562,
+      "Title": " Шумораи 84 - зоҳиран дар мадҳи сайфи аддавлаи Маҳмӯди бен иброҳӣм сурӯда шуд дар ҳангомӣ ки бғзўи Ҳиндӯстони бсиҷидаҳ буд",
+      "FullUrl": "/rooni/divan/ghaside/sh84"
+    },
+    {
+      "Id": 95563,
+      "Title": " Шумораи 85 - дар мадҳи сқаҳи алмалики тоҳири бен алӣ",
+      "FullUrl": "/rooni/divan/ghaside/sh85"
+    },
+    {
+      "Id": 95564,
+      "Title": " Шумораи 86 - дар мадҳи ълоءи аддӣни асъад",
+      "FullUrl": "/rooni/divan/ghaside/sh86"
+    }
+  ]
+}

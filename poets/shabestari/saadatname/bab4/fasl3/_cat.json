@@ -1,0 +1,30 @@
+{
+  "Id": 2350,
+  "PoetId": 23,
+  "ParentId": 2347,
+  "TajikTitle": " Фасли сеюм",
+  "FullUrl": "/shabestari/saadatname/bab4/fasl3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89641,
+      "Title": " Бахши 1 - алФсли алсолси фии ҳдси Алъолами илми алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl3/sh1"
+    },
+    {
+      "Id": 89642,
+      "Title": " Бахши 2 - айни алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl3/sh2"
+    },
+    {
+      "Id": 89643,
+      "Title": " Бахши 3 - ҳақи алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl3/sh3"
+    },
+    {
+      "Id": 89644,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl3/sh4"
+    }
+  ]
+}

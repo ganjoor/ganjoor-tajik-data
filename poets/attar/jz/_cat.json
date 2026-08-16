@@ -1,0 +1,20 @@
+{
+  "Id": 863,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " ҷўҳролзот",
+  "FullUrl": "/attar/jz",
+  "ChildCats": [
+    {
+      "Id": 864,
+      "Title": " Дафтари аввал",
+      "FullUrl": "/attar/jz/d1"
+    },
+    {
+      "Id": 865,
+      "Title": " Дафтари дувум",
+      "FullUrl": "/attar/jz/d2"
+    }
+  ],
+  "Poems": []
+}

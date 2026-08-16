@@ -1,0 +1,25 @@
+{
+  "Id": 2241,
+  "PoetId": 86,
+  "ParentId": 2240,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/ghassab/divan",
+  "ChildCats": [
+    {
+      "Id": 2242,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ghassab/divan/ghazaliyat"
+    },
+    {
+      "Id": 2243,
+      "Title": " Абёти пароканда",
+      "FullUrl": "/ghassab/divan/parakande"
+    },
+    {
+      "Id": 2244,
+      "Title": " таркибот",
+      "FullUrl": "/ghassab/divan/tarkib"
+    }
+  ],
+  "Poems": []
+}

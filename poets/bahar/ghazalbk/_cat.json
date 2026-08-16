@@ -1,0 +1,515 @@
+{
+  "Id": 1832,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/bahar/ghazalbk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51289,
+      "Title": " Шумораи 1",
+      "FullUrl": "/bahar/ghazalbk/sh1"
+    },
+    {
+      "Id": 51290,
+      "Title": " Шумораи 2",
+      "FullUrl": "/bahar/ghazalbk/sh2"
+    },
+    {
+      "Id": 51291,
+      "Title": " Шумораи 3",
+      "FullUrl": "/bahar/ghazalbk/sh3"
+    },
+    {
+      "Id": 51292,
+      "Title": " Шумораи 4",
+      "FullUrl": "/bahar/ghazalbk/sh4"
+    },
+    {
+      "Id": 51293,
+      "Title": " Шумораи 5",
+      "FullUrl": "/bahar/ghazalbk/sh5"
+    },
+    {
+      "Id": 51294,
+      "Title": " Шумораи 6",
+      "FullUrl": "/bahar/ghazalbk/sh6"
+    },
+    {
+      "Id": 51295,
+      "Title": " Шумораи 7",
+      "FullUrl": "/bahar/ghazalbk/sh7"
+    },
+    {
+      "Id": 51296,
+      "Title": " Шумораи 8",
+      "FullUrl": "/bahar/ghazalbk/sh8"
+    },
+    {
+      "Id": 51297,
+      "Title": " Шумораи 9",
+      "FullUrl": "/bahar/ghazalbk/sh9"
+    },
+    {
+      "Id": 51298,
+      "Title": " Шумораи 10",
+      "FullUrl": "/bahar/ghazalbk/sh10"
+    },
+    {
+      "Id": 51299,
+      "Title": " Шумораи 11",
+      "FullUrl": "/bahar/ghazalbk/sh11"
+    },
+    {
+      "Id": 51300,
+      "Title": " Шумораи 12",
+      "FullUrl": "/bahar/ghazalbk/sh12"
+    },
+    {
+      "Id": 51301,
+      "Title": " Шумораи 13",
+      "FullUrl": "/bahar/ghazalbk/sh13"
+    },
+    {
+      "Id": 51302,
+      "Title": " Шумораи 14",
+      "FullUrl": "/bahar/ghazalbk/sh14"
+    },
+    {
+      "Id": 51303,
+      "Title": " Шумораи 15",
+      "FullUrl": "/bahar/ghazalbk/sh15"
+    },
+    {
+      "Id": 51304,
+      "Title": " Шумораи 16",
+      "FullUrl": "/bahar/ghazalbk/sh16"
+    },
+    {
+      "Id": 51305,
+      "Title": " Шумораи 17",
+      "FullUrl": "/bahar/ghazalbk/sh17"
+    },
+    {
+      "Id": 51306,
+      "Title": " Шумораи 18",
+      "FullUrl": "/bahar/ghazalbk/sh18"
+    },
+    {
+      "Id": 51307,
+      "Title": " Шумораи 19",
+      "FullUrl": "/bahar/ghazalbk/sh19"
+    },
+    {
+      "Id": 51308,
+      "Title": " Шумораи 20",
+      "FullUrl": "/bahar/ghazalbk/sh20"
+    },
+    {
+      "Id": 51309,
+      "Title": " Шумораи 21",
+      "FullUrl": "/bahar/ghazalbk/sh21"
+    },
+    {
+      "Id": 51310,
+      "Title": " Шумораи 22",
+      "FullUrl": "/bahar/ghazalbk/sh22"
+    },
+    {
+      "Id": 51311,
+      "Title": " Шумораи 23",
+      "FullUrl": "/bahar/ghazalbk/sh23"
+    },
+    {
+      "Id": 51312,
+      "Title": " Шумораи 24",
+      "FullUrl": "/bahar/ghazalbk/sh24"
+    },
+    {
+      "Id": 51313,
+      "Title": " Шумораи 25",
+      "FullUrl": "/bahar/ghazalbk/sh25"
+    },
+    {
+      "Id": 51314,
+      "Title": " Шумораи 26",
+      "FullUrl": "/bahar/ghazalbk/sh26"
+    },
+    {
+      "Id": 51315,
+      "Title": " Шумораи 27",
+      "FullUrl": "/bahar/ghazalbk/sh27"
+    },
+    {
+      "Id": 51316,
+      "Title": " Шумораи 28",
+      "FullUrl": "/bahar/ghazalbk/sh28"
+    },
+    {
+      "Id": 51317,
+      "Title": " Шумораи 29",
+      "FullUrl": "/bahar/ghazalbk/sh29"
+    },
+    {
+      "Id": 51318,
+      "Title": " Шумораи 30",
+      "FullUrl": "/bahar/ghazalbk/sh30"
+    },
+    {
+      "Id": 51319,
+      "Title": " Шумораи 31",
+      "FullUrl": "/bahar/ghazalbk/sh31"
+    },
+    {
+      "Id": 51320,
+      "Title": " Шумораи 32",
+      "FullUrl": "/bahar/ghazalbk/sh32"
+    },
+    {
+      "Id": 51321,
+      "Title": " Шумораи 33",
+      "FullUrl": "/bahar/ghazalbk/sh33"
+    },
+    {
+      "Id": 51322,
+      "Title": " Шумораи 34",
+      "FullUrl": "/bahar/ghazalbk/sh34"
+    },
+    {
+      "Id": 51323,
+      "Title": " Шумораи 35",
+      "FullUrl": "/bahar/ghazalbk/sh35"
+    },
+    {
+      "Id": 51324,
+      "Title": " Шумораи 36",
+      "FullUrl": "/bahar/ghazalbk/sh36"
+    },
+    {
+      "Id": 51325,
+      "Title": " Шумораи 37",
+      "FullUrl": "/bahar/ghazalbk/sh37"
+    },
+    {
+      "Id": 51326,
+      "Title": " Шумораи 38",
+      "FullUrl": "/bahar/ghazalbk/sh38"
+    },
+    {
+      "Id": 51327,
+      "Title": " Шумораи 39",
+      "FullUrl": "/bahar/ghazalbk/sh39"
+    },
+    {
+      "Id": 51328,
+      "Title": " Шумораи 40",
+      "FullUrl": "/bahar/ghazalbk/sh40"
+    },
+    {
+      "Id": 51329,
+      "Title": " Шумораи 41",
+      "FullUrl": "/bahar/ghazalbk/sh41"
+    },
+    {
+      "Id": 51330,
+      "Title": " Шумораи 42",
+      "FullUrl": "/bahar/ghazalbk/sh42"
+    },
+    {
+      "Id": 51331,
+      "Title": " Шумораи 43",
+      "FullUrl": "/bahar/ghazalbk/sh43"
+    },
+    {
+      "Id": 51332,
+      "Title": " Шумораи 44",
+      "FullUrl": "/bahar/ghazalbk/sh44"
+    },
+    {
+      "Id": 51333,
+      "Title": " Шумораи 45",
+      "FullUrl": "/bahar/ghazalbk/sh45"
+    },
+    {
+      "Id": 51334,
+      "Title": " Шумораи 46",
+      "FullUrl": "/bahar/ghazalbk/sh46"
+    },
+    {
+      "Id": 51335,
+      "Title": " Шумораи 47",
+      "FullUrl": "/bahar/ghazalbk/sh47"
+    },
+    {
+      "Id": 51336,
+      "Title": " Шумораи 48",
+      "FullUrl": "/bahar/ghazalbk/sh48"
+    },
+    {
+      "Id": 51337,
+      "Title": " Шумораи 49",
+      "FullUrl": "/bahar/ghazalbk/sh49"
+    },
+    {
+      "Id": 51338,
+      "Title": " Шумораи 50",
+      "FullUrl": "/bahar/ghazalbk/sh50"
+    },
+    {
+      "Id": 51339,
+      "Title": " Шумораи 51",
+      "FullUrl": "/bahar/ghazalbk/sh51"
+    },
+    {
+      "Id": 51340,
+      "Title": " Шумораи 52",
+      "FullUrl": "/bahar/ghazalbk/sh52"
+    },
+    {
+      "Id": 51341,
+      "Title": " Шумораи 53",
+      "FullUrl": "/bahar/ghazalbk/sh53"
+    },
+    {
+      "Id": 51342,
+      "Title": " Шумораи 54",
+      "FullUrl": "/bahar/ghazalbk/sh54"
+    },
+    {
+      "Id": 51343,
+      "Title": " Шумораи 55",
+      "FullUrl": "/bahar/ghazalbk/sh55"
+    },
+    {
+      "Id": 51344,
+      "Title": " Шумораи 56",
+      "FullUrl": "/bahar/ghazalbk/sh56"
+    },
+    {
+      "Id": 51345,
+      "Title": " Шумораи 57",
+      "FullUrl": "/bahar/ghazalbk/sh57"
+    },
+    {
+      "Id": 51346,
+      "Title": " Шумораи 58",
+      "FullUrl": "/bahar/ghazalbk/sh58"
+    },
+    {
+      "Id": 51347,
+      "Title": " Шумораи 59",
+      "FullUrl": "/bahar/ghazalbk/sh59"
+    },
+    {
+      "Id": 51348,
+      "Title": " Шумораи 60",
+      "FullUrl": "/bahar/ghazalbk/sh60"
+    },
+    {
+      "Id": 51349,
+      "Title": " Шумораи 61",
+      "FullUrl": "/bahar/ghazalbk/sh61"
+    },
+    {
+      "Id": 51350,
+      "Title": " Шумораи 62",
+      "FullUrl": "/bahar/ghazalbk/sh62"
+    },
+    {
+      "Id": 51351,
+      "Title": " Шумораи 63",
+      "FullUrl": "/bahar/ghazalbk/sh63"
+    },
+    {
+      "Id": 51352,
+      "Title": " Шумораи 64",
+      "FullUrl": "/bahar/ghazalbk/sh64"
+    },
+    {
+      "Id": 51353,
+      "Title": " Шумораи 65",
+      "FullUrl": "/bahar/ghazalbk/sh65"
+    },
+    {
+      "Id": 51354,
+      "Title": " Шумораи 66",
+      "FullUrl": "/bahar/ghazalbk/sh66"
+    },
+    {
+      "Id": 51355,
+      "Title": " Шумораи 67",
+      "FullUrl": "/bahar/ghazalbk/sh67"
+    },
+    {
+      "Id": 51356,
+      "Title": " Шумораи 68",
+      "FullUrl": "/bahar/ghazalbk/sh68"
+    },
+    {
+      "Id": 51357,
+      "Title": " Шумораи 69",
+      "FullUrl": "/bahar/ghazalbk/sh69"
+    },
+    {
+      "Id": 51358,
+      "Title": " Шумораи 70",
+      "FullUrl": "/bahar/ghazalbk/sh70"
+    },
+    {
+      "Id": 51359,
+      "Title": " Шумораи 71",
+      "FullUrl": "/bahar/ghazalbk/sh71"
+    },
+    {
+      "Id": 51360,
+      "Title": " Шумораи 72",
+      "FullUrl": "/bahar/ghazalbk/sh72"
+    },
+    {
+      "Id": 51361,
+      "Title": " Шумораи 73",
+      "FullUrl": "/bahar/ghazalbk/sh73"
+    },
+    {
+      "Id": 51362,
+      "Title": " Шумораи 74",
+      "FullUrl": "/bahar/ghazalbk/sh74"
+    },
+    {
+      "Id": 51363,
+      "Title": " Шумораи 75",
+      "FullUrl": "/bahar/ghazalbk/sh75"
+    },
+    {
+      "Id": 51364,
+      "Title": " Шумораи 76",
+      "FullUrl": "/bahar/ghazalbk/sh76"
+    },
+    {
+      "Id": 51365,
+      "Title": " Шумораи 77",
+      "FullUrl": "/bahar/ghazalbk/sh77"
+    },
+    {
+      "Id": 51366,
+      "Title": " Шумораи 78",
+      "FullUrl": "/bahar/ghazalbk/sh78"
+    },
+    {
+      "Id": 51367,
+      "Title": " Шумораи 79",
+      "FullUrl": "/bahar/ghazalbk/sh79"
+    },
+    {
+      "Id": 51368,
+      "Title": " Шумораи 80",
+      "FullUrl": "/bahar/ghazalbk/sh80"
+    },
+    {
+      "Id": 51369,
+      "Title": " Шумораи 81",
+      "FullUrl": "/bahar/ghazalbk/sh81"
+    },
+    {
+      "Id": 51370,
+      "Title": " Шумораи 82",
+      "FullUrl": "/bahar/ghazalbk/sh82"
+    },
+    {
+      "Id": 51371,
+      "Title": " Шумораи 83",
+      "FullUrl": "/bahar/ghazalbk/sh83"
+    },
+    {
+      "Id": 51372,
+      "Title": " Шумораи 84",
+      "FullUrl": "/bahar/ghazalbk/sh84"
+    },
+    {
+      "Id": 51373,
+      "Title": " Шумораи 85",
+      "FullUrl": "/bahar/ghazalbk/sh85"
+    },
+    {
+      "Id": 51374,
+      "Title": " Шумораи 86",
+      "FullUrl": "/bahar/ghazalbk/sh86"
+    },
+    {
+      "Id": 51375,
+      "Title": " Шумораи 87",
+      "FullUrl": "/bahar/ghazalbk/sh87"
+    },
+    {
+      "Id": 51376,
+      "Title": " Шумораи 88",
+      "FullUrl": "/bahar/ghazalbk/sh88"
+    },
+    {
+      "Id": 51377,
+      "Title": " Шумораи 89",
+      "FullUrl": "/bahar/ghazalbk/sh89"
+    },
+    {
+      "Id": 51378,
+      "Title": " Шумораи 90",
+      "FullUrl": "/bahar/ghazalbk/sh90"
+    },
+    {
+      "Id": 51379,
+      "Title": " Шумораи 91",
+      "FullUrl": "/bahar/ghazalbk/sh91"
+    },
+    {
+      "Id": 51380,
+      "Title": " Шумораи 92",
+      "FullUrl": "/bahar/ghazalbk/sh92"
+    },
+    {
+      "Id": 51381,
+      "Title": " Шумораи 93",
+      "FullUrl": "/bahar/ghazalbk/sh93"
+    },
+    {
+      "Id": 51382,
+      "Title": " Шумораи 94",
+      "FullUrl": "/bahar/ghazalbk/sh94"
+    },
+    {
+      "Id": 51383,
+      "Title": " Шумораи 95",
+      "FullUrl": "/bahar/ghazalbk/sh95"
+    },
+    {
+      "Id": 51384,
+      "Title": " Шумораи 96",
+      "FullUrl": "/bahar/ghazalbk/sh96"
+    },
+    {
+      "Id": 51385,
+      "Title": " Шумораи 97",
+      "FullUrl": "/bahar/ghazalbk/sh97"
+    },
+    {
+      "Id": 51386,
+      "Title": " Шумораи 98",
+      "FullUrl": "/bahar/ghazalbk/sh98"
+    },
+    {
+      "Id": 51387,
+      "Title": " Шумораи 99",
+      "FullUrl": "/bahar/ghazalbk/sh99"
+    },
+    {
+      "Id": 51388,
+      "Title": " Шумораи 100",
+      "FullUrl": "/bahar/ghazalbk/sh100"
+    },
+    {
+      "Id": 51389,
+      "Title": " Шумораи 101",
+      "FullUrl": "/bahar/ghazalbk/sh101"
+    }
+  ]
+}

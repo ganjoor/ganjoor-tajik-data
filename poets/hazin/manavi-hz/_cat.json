@@ -1,0 +1,45 @@
+{
+  "Id": 2176,
+  "PoetId": 76,
+  "ParentId": 2169,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/hazin/manavi-hz",
+  "ChildCats": [
+    {
+      "Id": 2177,
+      "Title": " Чаману анҷуман",
+      "FullUrl": "/hazin/manavi-hz/chaman-o-anjoman"
+    },
+    {
+      "Id": 2178,
+      "Title": " Тазкираи алъошқин",
+      "FullUrl": "/hazin/manavi-hz/tazkerat-ol-asheghin"
+    },
+    {
+      "Id": 2179,
+      "Title": " Фарҳанги нома",
+      "FullUrl": "/hazin/manavi-hz/farhangname"
+    },
+    {
+      "Id": 2180,
+      "Title": " Сафири дил",
+      "FullUrl": "/hazin/manavi-hz/safir-e-del"
+    },
+    {
+      "Id": 2181,
+      "Title": " харобот",
+      "FullUrl": "/hazin/manavi-hz/kharabat"
+    },
+    {
+      "Id": 2182,
+      "Title": " Вадиъаи албдиъаҳ",
+      "FullUrl": "/hazin/manavi-hz/vadeeat-ol-badeea"
+    },
+    {
+      "Id": 2183,
+      "Title": " Мтмҳи алонзор",
+      "FullUrl": "/hazin/manavi-hz/matmah-ol-anzar"
+    }
+  ],
+  "Poems": []
+}

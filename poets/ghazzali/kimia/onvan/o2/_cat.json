@@ -1,0 +1,65 @@
+{
+  "Id": 2854,
+  "PoetId": 160,
+  "ParentId": 2852,
+  "TajikTitle": " Унвони дувум - дар шинохтани ҳақи таъолӣ",
+  "FullUrl": "/ghazzali/kimia/onvan/o2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 124940,
+      "Title": " Унвони дувум ( дар шинохтани ҳақи таъолӣ )",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh1"
+    },
+    {
+      "Id": 124941,
+      "Title": " Фасли аввал",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh2"
+    },
+    {
+      "Id": 124942,
+      "Title": " Фасли дувум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh3"
+    },
+    {
+      "Id": 124943,
+      "Title": " Фасли сеюм",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh4"
+    },
+    {
+      "Id": 124944,
+      "Title": " Фасли чаҳорум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh5"
+    },
+    {
+      "Id": 124945,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh6"
+    },
+    {
+      "Id": 124946,
+      "Title": " Фасли шашум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh7"
+    },
+    {
+      "Id": 124947,
+      "Title": " Фасли ҳафтум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh8"
+    },
+    {
+      "Id": 124948,
+      "Title": " Фасли ҳаштум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh9"
+    },
+    {
+      "Id": 124949,
+      "Title": " Фасли нуҳум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh10"
+    },
+    {
+      "Id": 124950,
+      "Title": " Фасли даҳум",
+      "FullUrl": "/ghazzali/kimia/onvan/o2/sh11"
+    }
+  ]
+}

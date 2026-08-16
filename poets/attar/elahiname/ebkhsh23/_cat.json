@@ -1,0 +1,85 @@
+{
+  "Id": 772,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши поёнӣ",
+  "FullUrl": "/attar/elahiname/ebkhsh23",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33527,
+      "Title": " Хотимаи китоб",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh1"
+    },
+    {
+      "Id": 33528,
+      "Title": " ( 1 ) ҳикояти он мард ки бар мактаб гузар кард",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh2"
+    },
+    {
+      "Id": 33529,
+      "Title": " ( 2 ) гуфтори марди худои параст",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh3"
+    },
+    {
+      "Id": 33530,
+      "Title": " ( 3 ) ҳикояти он мард ки аз Увайс савол кард",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh4"
+    },
+    {
+      "Id": 33531,
+      "Title": " ( 4 ) ҳикояти вафоти Искандари рӯмӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh5"
+    },
+    {
+      "Id": 33532,
+      "Title": " ( 5 ) ҳикояти марди хоки без",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh6"
+    },
+    {
+      "Id": 33533,
+      "Title": " ( 6 ) ҳикояти Айюби пайғомбар",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh7"
+    },
+    {
+      "Id": 33534,
+      "Title": " ( 7 ) ҳикояти аъробӣ дар ҳазрати набувват",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh8"
+    },
+    {
+      "Id": 33535,
+      "Title": " ( 8 ) ҳикояти он зан дар ҳазрати рисолат",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh9"
+    },
+    {
+      "Id": 33536,
+      "Title": " ( 9 ) ҳикояти шблӣ бо Иблис дар Арафот",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh10"
+    },
+    {
+      "Id": 33537,
+      "Title": " ( 10 ) ҳикояти боязиду зуннор бастан ӯ",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh11"
+    },
+    {
+      "Id": 33538,
+      "Title": " ( 11 ) муноҷоти иброҳӣми адҳам",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh12"
+    },
+    {
+      "Id": 33539,
+      "Title": " ( 12 ) ҳикояти риндӣ ки аз дуконии чизе май хост",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh13"
+    },
+    {
+      "Id": 33540,
+      "Title": " ( 13 ) ҳикояти Абдуллоҳи бен масъӯд бо канизак",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh14"
+    },
+    {
+      "Id": 33541,
+      "Title": " ( 14 ) ҳикояти башари ҳоФӣ ки номи ҳақи таъолӣ бмшк Биёлуд",
+      "FullUrl": "/attar/elahiname/ebkhsh23/sh15"
+    }
+  ]
+}

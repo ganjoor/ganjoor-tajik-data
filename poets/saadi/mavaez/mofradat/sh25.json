@@ -1,0 +1,18 @@
+{
+  "Id": 31569,
+  "CatId": 375,
+  "TajikTitle": " Шумораи 25",
+  "FullTitle": " саъдӣ -  мавоъиз -  муфрадот -  Шумораи 25",
+  "FullUrl": "/saadi/mavaez/mofradat/sh25",
+  "TajikPlainText": "Гар зи ҳафт осмон газанд ояд\r\nРост бар узв мустаманд ояд\r\n",
+  "Verses": [
+    {
+      "VOrder": 1,
+      "TajikText": "Гар зи ҳафт осмон газанд ояд"
+    },
+    {
+      "VOrder": 2,
+      "TajikText": "Рост бар узв мустаманд ояд"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "Id": 1363,
+  "PoetId": 42,
+  "ParentId": 1357,
+  "TajikTitle": " ҷоўидномаҳ",
+  "FullUrl": "/iqbal/javidname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 40143,
+      "Title": " Бахши 1 - дебоча",
+      "FullUrl": "/iqbal/javidname/sh1"
+    },
+    {
+      "Id": 40144,
+      "Title": " Бахши 2 - муноҷот",
+      "FullUrl": "/iqbal/javidname/sh2"
+    },
+    {
+      "Id": 40145,
+      "Title": " Бахши 3 - тамҳиди осмонии нахустин рӯзи офариниш накӯҳиш мекунад осмони замин ро",
+      "FullUrl": "/iqbal/javidname/sh3"
+    },
+    {
+      "Id": 40146,
+      "Title": " Бахши 4 - нағмаи малоик",
+      "FullUrl": "/iqbal/javidname/sh4"
+    },
+    {
+      "Id": 40147,
+      "Title": " Бахши 5 - тамҳиди заминӣ ошкоро мешавад рӯҳи ҳазрати рӯмӣ ва шарҳ медиҳад асрори миъроҷ ро",
+      "FullUrl": "/iqbal/javidname/sh5"
+    },
+    {
+      "Id": 40148,
+      "Title": " Бахши 6 - зарвон ки рӯҳи замон ва маконаст мусофирро бсёҳти олам алавӣ мебарад",
+      "FullUrl": "/iqbal/javidname/sh6"
+    },
+    {
+      "Id": 40149,
+      "Title": " Бахши 7 - замзамаи анҷум",
+      "FullUrl": "/iqbal/javidname/sh7"
+    },
+    {
+      "Id": 40150,
+      "Title": " Бахши 8 - фалаки қамар",
+      "FullUrl": "/iqbal/javidname/sh8"
+    },
+    {
+      "Id": 40151,
+      "Title": " Бахши 9 - орифи ҳиндӣ ки ба яке аз ғорҳои қамари хилвати гирифта ,у аҳли ҳинд ӯро « ҷаҳони дӯст » мигўинд",
+      "FullUrl": "/iqbal/javidname/sh9"
+    },
+    {
+      "Id": 40152,
+      "Title": " Бахши 10 - на то сухан аз орифи ҳиндӣ",
+      "FullUrl": "/iqbal/javidname/sh10"
+    },
+    {
+      "Id": 40153,
+      "Title": " Бахши 11 - ҷилваи сурӯш",
+      "FullUrl": "/iqbal/javidname/sh11"
+    },
+    {
+      "Id": 40154,
+      "Title": " Бахши 12 - навой сурӯш",
+      "FullUrl": "/iqbal/javidname/sh12"
+    },
+    {
+      "Id": 40155,
+      "Title": " Бахши 13 - ҳаракат бау водии ирғмид ки малоика ӯро водии тўосини миноманд",
+      "FullUrl": "/iqbal/javidname/sh13"
+    },
+    {
+      "Id": 40156,
+      "Title": " Бахши 14 - тосин гўтм",
+      "FullUrl": "/iqbal/javidname/sh14"
+    },
+    {
+      "Id": 40157,
+      "Title": " Бахши 15 - тосин зартушт : озмоиш кардани аҳрӣмани зартушт ро",
+      "FullUrl": "/iqbal/javidname/sh15"
+    },
+    {
+      "Id": 40158,
+      "Title": " Бахши 16 - тосин Масеҳ",
+      "FullUrl": "/iqbal/javidname/sh16"
+    },
+    {
+      "Id": 40159,
+      "Title": " Бахши 17 - тосин Муҳамад",
+      "FullUrl": "/iqbal/javidname/sh17"
+    },
+    {
+      "Id": 40161,
+      "Title": " Бахши 18 - фалаки Уториди зиёрати арвоҳи ҷамоли аддӣни афғонӣу Саиди ҳалими пошо",
+      "FullUrl": "/iqbal/javidname/sh18"
+    },
+    {
+      "Id": 40162,
+      "Title": " Бахши 19 - дайну ватан",
+      "FullUrl": "/iqbal/javidname/sh19"
+    },
+    {
+      "Id": 40163,
+      "Title": " Бахши 20 - иштироку мулӯкят",
+      "FullUrl": "/iqbal/javidname/sh20"
+    },
+    {
+      "Id": 40164,
+      "Title": " Бахши 21 - шарқу ғарб",
+      "FullUrl": "/iqbal/javidname/sh21"
+    },
+    {
+      "Id": 40166,
+      "Title": " Бахши 22 - муҳкамоти олами қуръонии хилофати одам",
+      "FullUrl": "/iqbal/javidname/sh22"
+    },
+    {
+      "Id": 40167,
+      "Title": " Бахши 23 - ҳукӯмати илоҳӣ",
+      "FullUrl": "/iqbal/javidname/sh23"
+    },
+    {
+      "Id": 40168,
+      "Title": " Бахши 24 - арз малик худост",
+      "FullUrl": "/iqbal/javidname/sh24"
+    },
+    {
+      "Id": 40169,
+      "Title": " Бахши 25 - ҳикмат хирксир аст",
+      "FullUrl": "/iqbal/javidname/sh25"
+    },
+    {
+      "Id": 40170,
+      "Title": " Бахши 26 - пайғоми афғонӣ бо миллати Рӯсия",
+      "FullUrl": "/iqbal/javidname/sh26"
+    },
+    {
+      "Id": 40171,
+      "Title": " Бахши 27 - ғазал зинда равад",
+      "FullUrl": "/iqbal/javidname/sh27"
+    },
+    {
+      "Id": 40172,
+      "Title": " Бахши 28 - фалаки Зуҳра",
+      "FullUrl": "/iqbal/javidname/sh28"
+    },
+    {
+      "Id": 40173,
+      "Title": " Бахши 29 - маҷлиси худоёни ақвоми қадим",
+      "FullUrl": "/iqbal/javidname/sh29"
+    },
+    {
+      "Id": 40174,
+      "Title": " Бахши 30 - нағмаи бъл",
+      "FullUrl": "/iqbal/javidname/sh30"
+    },
+    {
+      "Id": 40175,
+      "Title": " Бахши 31 - фурӯ рафтани бдрёии Зуҳра ва дидани арвоҳи фиръавну кшнр ро",
+      "FullUrl": "/iqbal/javidname/sh31"
+    },
+    {
+      "Id": 40176,
+      "Title": " Бахши 32 - намӯдор шудани дарвеши судоне",
+      "FullUrl": "/iqbal/javidname/sh32"
+    },
+    {
+      "Id": 40178,
+      "Title": " Бахши 33 - фалаки миррӣхи аҳли миррӣх",
+      "FullUrl": "/iqbal/javidname/sh33"
+    },
+    {
+      "Id": 40179,
+      "Title": " Бахши 34 - баромадани анҷуми шиноси миррӣхӣ аз расадгоҳ",
+      "FullUrl": "/iqbal/javidname/sh34"
+    },
+    {
+      "Id": 40180,
+      "Title": " Бахши 35 - гардиш дар шаҳри мрғдин",
+      "FullUrl": "/iqbal/javidname/sh35"
+    },
+    {
+      "Id": 40181,
+      "Title": " Бахши 36 - аҳволи дӯшизаи миррӣх ки даъвӣ рисолат карда",
+      "FullUrl": "/iqbal/javidname/sh36"
+    },
+    {
+      "Id": 40182,
+      "Title": " Бахши 37 - тзкири набӣаи миррӣх",
+      "FullUrl": "/iqbal/javidname/sh37"
+    },
+    {
+      "Id": 40184,
+      "Title": " Бахши 38 - фалаки муштарии арвоҳи ҷалилаи ҳаллоҷу ғолибу қурраи алъайни тоҳира ки ба нишемани биҳиштии нгрўиднд ва ба гардиши ҷовдони гроииднд",
+      "FullUrl": "/iqbal/javidname/sh38"
+    },
+    {
+      "Id": 40185,
+      "Title": " Бахши 39 - навой ҳаллоҷ",
+      "FullUrl": "/iqbal/javidname/sh39"
+    },
+    {
+      "Id": 40186,
+      "Title": " Бахши 40 - навой ғолиб",
+      "FullUrl": "/iqbal/javidname/sh40"
+    },
+    {
+      "Id": 40187,
+      "Title": " Бахши 41 - навой тоҳира",
+      "FullUrl": "/iqbal/javidname/sh41"
+    },
+    {
+      "Id": 40188,
+      "Title": " Бахши 42 - зинда равад мушкилоти худро пеши арвоҳ бузург мегуяд",
+      "FullUrl": "/iqbal/javidname/sh42"
+    },
+    {
+      "Id": 40189,
+      "Title": " Бахши 43 - намӯдор шудани хоҷаи аҳли фироқи Иблис",
+      "FullUrl": "/iqbal/javidname/sh43"
+    },
+    {
+      "Id": 40190,
+      "Title": " Бахши 44 - нолаи Иблис",
+      "FullUrl": "/iqbal/javidname/sh44"
+    },
+    {
+      "Id": 40192,
+      "Title": " Бахши 45 - фалаки Зуҳали арвоҳи разила ки бо малику миллат ғаддорӣ кардау дӯзахи аишонро қабул накарда",
+      "FullUrl": "/iqbal/javidname/sh45"
+    },
+    {
+      "Id": 40193,
+      "Title": " Бахши 46 - қулзуми хунин",
+      "FullUrl": "/iqbal/javidname/sh46"
+    },
+    {
+      "Id": 40194,
+      "Title": " Бахши 47 - ошкоро мешавад рӯҳи Ҳиндӯстон",
+      "FullUrl": "/iqbal/javidname/sh47"
+    },
+    {
+      "Id": 40195,
+      "Title": " Бахши 48 - рӯҳи Ҳиндӯстони нола ва фарёд ме кунад",
+      "FullUrl": "/iqbal/javidname/sh48"
+    },
+    {
+      "Id": 40196,
+      "Title": " Бахши 49 - фарёди яке аз заврақ нишинон қулзуми хунин",
+      "FullUrl": "/iqbal/javidname/sh49"
+    },
+    {
+      "Id": 40198,
+      "Title": " Бахши 50 - он сӯии афлоки мақоми ҳакими Олмонии Ниче",
+      "FullUrl": "/iqbal/javidname/sh50"
+    },
+    {
+      "Id": 40199,
+      "Title": " Бахши 51 - ҳаракати бҷнти алФрдўс",
+      "FullUrl": "/iqbal/javidname/sh51"
+    },
+    {
+      "Id": 40200,
+      "Title": " Бахши 52 - қасри шарафи алнсо",
+      "FullUrl": "/iqbal/javidname/sh52"
+    },
+    {
+      "Id": 40201,
+      "Title": " Бахши 53 - зиёрати амири кабӣри ҳазрати Сайиди алии ҳамадонӣу муллои тоҳири ғании Кашмӣрӣ",
+      "FullUrl": "/iqbal/javidname/sh53"
+    },
+    {
+      "Id": 40202,
+      "Title": " Бахши 54 - дар ҳузури шоҳи Ҳамадон",
+      "FullUrl": "/iqbal/javidname/sh54"
+    },
+    {
+      "Id": 40203,
+      "Title": " Бахши 55 - суҳбат бо шоири ҳиндии бартарӣ ҳарӣ",
+      "FullUrl": "/iqbal/javidname/sh55"
+    },
+    {
+      "Id": 40204,
+      "Title": " Бахши 56 - ҳаракат ба кохи салотини машриқ",
+      "FullUrl": "/iqbal/javidname/sh56"
+    },
+    {
+      "Id": 40205,
+      "Title": " Бахши 57 - намӯдор мешавад рӯҳи Носири хусрави алавӣу ғазалии мастонаи сроӣидаҳ ғоӣб мешавад",
+      "FullUrl": "/iqbal/javidname/sh57"
+    },
+    {
+      "Id": 40206,
+      "Title": " Бахши 58 - пайғоми султони шаҳид ба равад коўирӣ",
+      "FullUrl": "/iqbal/javidname/sh58"
+    },
+    {
+      "Id": 40207,
+      "Title": " Бахши 59 - зинда равад рухсат мешавад аз фирдавси барину тақозои ҳурони биҳиштӣ",
+      "FullUrl": "/iqbal/javidname/sh59"
+    },
+    {
+      "Id": 40208,
+      "Title": " Бахши 60 - ғазал зинда равад",
+      "FullUrl": "/iqbal/javidname/sh60"
+    },
+    {
+      "Id": 40209,
+      "Title": " Бахши 61 - ҳузур",
+      "FullUrl": "/iqbal/javidname/sh61"
+    },
+    {
+      "Id": 40210,
+      "Title": " Бахши 62 - хитоб ба ҷовид",
+      "FullUrl": "/iqbal/javidname/sh62"
+    }
+  ]
+}

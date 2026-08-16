@@ -1,0 +1,39 @@
+{
+  "Id": 2091,
+  "PoetId": 73,
+  "TajikTitle": " Камоли Хуҷандӣ",
+  "FullUrl": "/khojandi",
+  "ChildCats": [
+    {
+      "Id": 2092,
+      "Title": " ғазалиёт",
+      "FullUrl": "/khojandi/ghazalkk"
+    },
+    {
+      "Id": 2093,
+      "Title": " қасоид",
+      "FullUrl": "/khojandi/ghasidekk"
+    },
+    {
+      "Id": 2094,
+      "Title": " мақтаот",
+      "FullUrl": "/khojandi/moghattatkk"
+    },
+    {
+      "Id": 2095,
+      "Title": " рубоиёт",
+      "FullUrl": "/khojandi/robkk"
+    },
+    {
+      "Id": 2096,
+      "Title": " муфрадот",
+      "FullUrl": "/khojandi/mofkk"
+    },
+    {
+      "Id": 2097,
+      "Title": " мъмёт",
+      "FullUrl": "/khojandi/mokk"
+    }
+  ],
+  "Poems": []
+}

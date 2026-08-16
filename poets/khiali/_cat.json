@@ -1,0 +1,14 @@
+{
+  "Id": 2519,
+  "PoetId": 118,
+  "TajikTitle": " Хаёлии Бухорое",
+  "FullUrl": "/khiali",
+  "ChildCats": [
+    {
+      "Id": 2520,
+      "Title": " Девони ашъор",
+      "FullUrl": "/khiali/divan"
+    }
+  ],
+  "Poems": []
+}

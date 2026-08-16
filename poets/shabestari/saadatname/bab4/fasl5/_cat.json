@@ -1,0 +1,45 @@
+{
+  "Id": 2352,
+  "PoetId": 23,
+  "ParentId": 2347,
+  "TajikTitle": " Фасли панҷум",
+  "FullUrl": "/shabestari/saadatname/bab4/fasl5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89651,
+      "Title": " Бахши 1 - алФсли алхомси фии муъаррифаи нафаси алнотқаҳи илми алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl5/sh1"
+    },
+    {
+      "Id": 89652,
+      "Title": " Бахши 2 - айни алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl5/sh2"
+    },
+    {
+      "Id": 89653,
+      "Title": " Бахши 3 - ҳақи алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl5/sh3"
+    },
+    {
+      "Id": 89654,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl5/sh4"
+    },
+    {
+      "Id": 89655,
+      "Title": " Бахши 5 - фии амрболмърўФ",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl5/sh5"
+    },
+    {
+      "Id": 89656,
+      "Title": " Бахши 6 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl5/sh6"
+    },
+    {
+      "Id": 89657,
+      "Title": " Бахши 7 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl5/sh7"
+    }
+  ]
+}

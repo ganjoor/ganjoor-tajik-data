@@ -1,0 +1,30 @@
+{
+  "Id": 2522,
+  "PoetId": 118,
+  "ParentId": 2520,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/khiali/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 99472,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khiali/divan/ghaside/sh1"
+    },
+    {
+      "Id": 99473,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khiali/divan/ghaside/sh2"
+    },
+    {
+      "Id": 99474,
+      "Title": " Шумораи 3 - дар мадҳи хоҷаи исмати Бухорое ки устод хаёлӣ бӯда",
+      "FullUrl": "/khiali/divan/ghaside/sh3"
+    },
+    {
+      "Id": 99475,
+      "Title": " Шумораи 4",
+      "FullUrl": "/khiali/divan/ghaside/sh4"
+    }
+  ]
+}

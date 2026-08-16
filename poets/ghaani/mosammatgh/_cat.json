@@ -1,0 +1,40 @@
+{
+  "Id": 1718,
+  "PoetId": 44,
+  "ParentId": 1508,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/ghaani/mosammatgh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45617,
+      "Title": " Дар мадҳу ситоиши ахтари шаҳриёрӣу садафи гавҳари тоҷдории стркбрӣу мҳдълёи моам хуҷастаи шаҳриёри комгорносролдини шоҳи қоҷори адоами аллоҳ иқбола гуяд",
+      "FullUrl": "/ghaani/mosammatgh/sh1"
+    },
+    {
+      "Id": 45618,
+      "Title": " Дар ситоиши ълиқлӣ мирзо гуяд",
+      "FullUrl": "/ghaani/mosammatgh/sh2"
+    },
+    {
+      "Id": 45619,
+      "Title": " Шумораи 3 - вела аизо",
+      "FullUrl": "/ghaani/mosammatgh/sh3"
+    },
+    {
+      "Id": 45620,
+      "Title": " Шумораи 4 - вела аизои фии мадҳа",
+      "FullUrl": "/ghaani/mosammatgh/sh4"
+    },
+    {
+      "Id": 45621,
+      "Title": " Шумораи 5 -у ?лаи аизои фии мадҳа",
+      "FullUrl": "/ghaani/mosammatgh/sh5"
+    },
+    {
+      "Id": 45622,
+      "Title": " Шумораи 6 - мсдс -у ?лаи аизои фии мадҳа",
+      "FullUrl": "/ghaani/mosammatgh/sh6"
+    }
+  ]
+}

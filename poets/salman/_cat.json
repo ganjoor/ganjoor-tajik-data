@@ -1,0 +1,24 @@
+{
+  "Id": 1132,
+  "PoetId": 40,
+  "TajikTitle": " Салмони совуҷӣ",
+  "FullUrl": "/salman",
+  "ChildCats": [
+    {
+      "Id": 1133,
+      "Title": " Девони ашъор",
+      "FullUrl": "/salman/divanss"
+    },
+    {
+      "Id": 1138,
+      "Title": " Фироқи нома",
+      "FullUrl": "/salman/feraghname"
+    },
+    {
+      "Id": 1141,
+      "Title": " Ҷамшеду хуршед",
+      "FullUrl": "/salman/jamkhor"
+    }
+  ],
+  "Poems": []
+}

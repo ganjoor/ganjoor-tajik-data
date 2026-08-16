@@ -1,0 +1,765 @@
+{
+  "Id": 3149,
+  "PoetId": 190,
+  "ParentId": 3148,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/hajeb/gozide/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 140011,
+      "Title": " Шумораи 1",
+      "FullUrl": "/hajeb/gozide/ghazal/sh1"
+    },
+    {
+      "Id": 140012,
+      "Title": " Шумораи 2",
+      "FullUrl": "/hajeb/gozide/ghazal/sh2"
+    },
+    {
+      "Id": 140013,
+      "Title": " Шумораи 3",
+      "FullUrl": "/hajeb/gozide/ghazal/sh3"
+    },
+    {
+      "Id": 140014,
+      "Title": " Шумораи 4",
+      "FullUrl": "/hajeb/gozide/ghazal/sh4"
+    },
+    {
+      "Id": 140015,
+      "Title": " Шумораи 5",
+      "FullUrl": "/hajeb/gozide/ghazal/sh5"
+    },
+    {
+      "Id": 140016,
+      "Title": " Шумораи 6",
+      "FullUrl": "/hajeb/gozide/ghazal/sh6"
+    },
+    {
+      "Id": 140017,
+      "Title": " Шумораи 7",
+      "FullUrl": "/hajeb/gozide/ghazal/sh7"
+    },
+    {
+      "Id": 140018,
+      "Title": " Шумораи 8",
+      "FullUrl": "/hajeb/gozide/ghazal/sh8"
+    },
+    {
+      "Id": 140019,
+      "Title": " Шумораи 9",
+      "FullUrl": "/hajeb/gozide/ghazal/sh9"
+    },
+    {
+      "Id": 140020,
+      "Title": " Шумораи 10",
+      "FullUrl": "/hajeb/gozide/ghazal/sh10"
+    },
+    {
+      "Id": 140021,
+      "Title": " Шумораи 11",
+      "FullUrl": "/hajeb/gozide/ghazal/sh11"
+    },
+    {
+      "Id": 140022,
+      "Title": " Шумораи 12",
+      "FullUrl": "/hajeb/gozide/ghazal/sh12"
+    },
+    {
+      "Id": 140023,
+      "Title": " Шумораи 13",
+      "FullUrl": "/hajeb/gozide/ghazal/sh13"
+    },
+    {
+      "Id": 140024,
+      "Title": " Шумораи 14",
+      "FullUrl": "/hajeb/gozide/ghazal/sh14"
+    },
+    {
+      "Id": 140025,
+      "Title": " Шумораи 15",
+      "FullUrl": "/hajeb/gozide/ghazal/sh15"
+    },
+    {
+      "Id": 140026,
+      "Title": " Шумораи 16",
+      "FullUrl": "/hajeb/gozide/ghazal/sh16"
+    },
+    {
+      "Id": 140027,
+      "Title": " Шумораи 17",
+      "FullUrl": "/hajeb/gozide/ghazal/sh17"
+    },
+    {
+      "Id": 140028,
+      "Title": " Шумораи 18",
+      "FullUrl": "/hajeb/gozide/ghazal/sh18"
+    },
+    {
+      "Id": 140029,
+      "Title": " Шумораи 19",
+      "FullUrl": "/hajeb/gozide/ghazal/sh19"
+    },
+    {
+      "Id": 140030,
+      "Title": " Шумораи 20",
+      "FullUrl": "/hajeb/gozide/ghazal/sh20"
+    },
+    {
+      "Id": 140031,
+      "Title": " Шумораи 21",
+      "FullUrl": "/hajeb/gozide/ghazal/sh21"
+    },
+    {
+      "Id": 140032,
+      "Title": " Шумораи 22",
+      "FullUrl": "/hajeb/gozide/ghazal/sh22"
+    },
+    {
+      "Id": 140033,
+      "Title": " Шумораи 23",
+      "FullUrl": "/hajeb/gozide/ghazal/sh23"
+    },
+    {
+      "Id": 140034,
+      "Title": " Шумораи 24",
+      "FullUrl": "/hajeb/gozide/ghazal/sh24"
+    },
+    {
+      "Id": 140035,
+      "Title": " Шумораи 25",
+      "FullUrl": "/hajeb/gozide/ghazal/sh25"
+    },
+    {
+      "Id": 140036,
+      "Title": " Шумораи 26",
+      "FullUrl": "/hajeb/gozide/ghazal/sh26"
+    },
+    {
+      "Id": 140037,
+      "Title": " Шумораи 27",
+      "FullUrl": "/hajeb/gozide/ghazal/sh27"
+    },
+    {
+      "Id": 140038,
+      "Title": " Шумораи 28",
+      "FullUrl": "/hajeb/gozide/ghazal/sh28"
+    },
+    {
+      "Id": 140039,
+      "Title": " Шумораи 29",
+      "FullUrl": "/hajeb/gozide/ghazal/sh29"
+    },
+    {
+      "Id": 140040,
+      "Title": " Шумораи 30",
+      "FullUrl": "/hajeb/gozide/ghazal/sh30"
+    },
+    {
+      "Id": 140041,
+      "Title": " Шумораи 31",
+      "FullUrl": "/hajeb/gozide/ghazal/sh31"
+    },
+    {
+      "Id": 140042,
+      "Title": " Шумораи 32",
+      "FullUrl": "/hajeb/gozide/ghazal/sh32"
+    },
+    {
+      "Id": 140043,
+      "Title": " Шумораи 33",
+      "FullUrl": "/hajeb/gozide/ghazal/sh33"
+    },
+    {
+      "Id": 140044,
+      "Title": " Шумораи 34",
+      "FullUrl": "/hajeb/gozide/ghazal/sh34"
+    },
+    {
+      "Id": 140045,
+      "Title": " Шумораи 35",
+      "FullUrl": "/hajeb/gozide/ghazal/sh35"
+    },
+    {
+      "Id": 140046,
+      "Title": " Шумораи 36",
+      "FullUrl": "/hajeb/gozide/ghazal/sh36"
+    },
+    {
+      "Id": 140047,
+      "Title": " Шумораи 37",
+      "FullUrl": "/hajeb/gozide/ghazal/sh37"
+    },
+    {
+      "Id": 140048,
+      "Title": " Шумораи 38",
+      "FullUrl": "/hajeb/gozide/ghazal/sh38"
+    },
+    {
+      "Id": 140049,
+      "Title": " Шумораи 39",
+      "FullUrl": "/hajeb/gozide/ghazal/sh39"
+    },
+    {
+      "Id": 140050,
+      "Title": " Шумораи 40",
+      "FullUrl": "/hajeb/gozide/ghazal/sh40"
+    },
+    {
+      "Id": 140051,
+      "Title": " Шумораи 41",
+      "FullUrl": "/hajeb/gozide/ghazal/sh41"
+    },
+    {
+      "Id": 140052,
+      "Title": " Шумораи 42",
+      "FullUrl": "/hajeb/gozide/ghazal/sh42"
+    },
+    {
+      "Id": 140053,
+      "Title": " Шумораи 43",
+      "FullUrl": "/hajeb/gozide/ghazal/sh43"
+    },
+    {
+      "Id": 140054,
+      "Title": " Шумораи 44",
+      "FullUrl": "/hajeb/gozide/ghazal/sh44"
+    },
+    {
+      "Id": 140055,
+      "Title": " Шумораи 45",
+      "FullUrl": "/hajeb/gozide/ghazal/sh45"
+    },
+    {
+      "Id": 140056,
+      "Title": " Шумораи 46",
+      "FullUrl": "/hajeb/gozide/ghazal/sh46"
+    },
+    {
+      "Id": 140057,
+      "Title": " Шумораи 47",
+      "FullUrl": "/hajeb/gozide/ghazal/sh47"
+    },
+    {
+      "Id": 140058,
+      "Title": " Шумораи 48",
+      "FullUrl": "/hajeb/gozide/ghazal/sh48"
+    },
+    {
+      "Id": 140059,
+      "Title": " Шумораи 49",
+      "FullUrl": "/hajeb/gozide/ghazal/sh49"
+    },
+    {
+      "Id": 140060,
+      "Title": " Шумораи 50",
+      "FullUrl": "/hajeb/gozide/ghazal/sh50"
+    },
+    {
+      "Id": 140061,
+      "Title": " Шумораи 51",
+      "FullUrl": "/hajeb/gozide/ghazal/sh51"
+    },
+    {
+      "Id": 140062,
+      "Title": " Шумораи 52",
+      "FullUrl": "/hajeb/gozide/ghazal/sh52"
+    },
+    {
+      "Id": 140063,
+      "Title": " Шумораи 53",
+      "FullUrl": "/hajeb/gozide/ghazal/sh53"
+    },
+    {
+      "Id": 140064,
+      "Title": " Шумораи 54",
+      "FullUrl": "/hajeb/gozide/ghazal/sh54"
+    },
+    {
+      "Id": 140065,
+      "Title": " Шумораи 55",
+      "FullUrl": "/hajeb/gozide/ghazal/sh55"
+    },
+    {
+      "Id": 140066,
+      "Title": " Шумораи 56",
+      "FullUrl": "/hajeb/gozide/ghazal/sh56"
+    },
+    {
+      "Id": 140067,
+      "Title": " Шумораи 57",
+      "FullUrl": "/hajeb/gozide/ghazal/sh57"
+    },
+    {
+      "Id": 140068,
+      "Title": " Шумораи 58",
+      "FullUrl": "/hajeb/gozide/ghazal/sh58"
+    },
+    {
+      "Id": 140069,
+      "Title": " Шумораи 59",
+      "FullUrl": "/hajeb/gozide/ghazal/sh59"
+    },
+    {
+      "Id": 140070,
+      "Title": " Шумораи 60",
+      "FullUrl": "/hajeb/gozide/ghazal/sh60"
+    },
+    {
+      "Id": 140071,
+      "Title": " Шумораи 61",
+      "FullUrl": "/hajeb/gozide/ghazal/sh61"
+    },
+    {
+      "Id": 140072,
+      "Title": " Шумораи 62",
+      "FullUrl": "/hajeb/gozide/ghazal/sh62"
+    },
+    {
+      "Id": 140073,
+      "Title": " Шумораи 63",
+      "FullUrl": "/hajeb/gozide/ghazal/sh63"
+    },
+    {
+      "Id": 140074,
+      "Title": " Шумораи 64",
+      "FullUrl": "/hajeb/gozide/ghazal/sh64"
+    },
+    {
+      "Id": 140075,
+      "Title": " Шумораи 65",
+      "FullUrl": "/hajeb/gozide/ghazal/sh65"
+    },
+    {
+      "Id": 140076,
+      "Title": " Шумораи 66",
+      "FullUrl": "/hajeb/gozide/ghazal/sh66"
+    },
+    {
+      "Id": 140077,
+      "Title": " Шумораи 67",
+      "FullUrl": "/hajeb/gozide/ghazal/sh67"
+    },
+    {
+      "Id": 140078,
+      "Title": " Шумораи 68",
+      "FullUrl": "/hajeb/gozide/ghazal/sh68"
+    },
+    {
+      "Id": 140079,
+      "Title": " Шумораи 69",
+      "FullUrl": "/hajeb/gozide/ghazal/sh69"
+    },
+    {
+      "Id": 140080,
+      "Title": " Шумораи 70",
+      "FullUrl": "/hajeb/gozide/ghazal/sh70"
+    },
+    {
+      "Id": 140081,
+      "Title": " Шумораи 71",
+      "FullUrl": "/hajeb/gozide/ghazal/sh71"
+    },
+    {
+      "Id": 140082,
+      "Title": " Шумораи 72",
+      "FullUrl": "/hajeb/gozide/ghazal/sh72"
+    },
+    {
+      "Id": 140083,
+      "Title": " Шумораи 73",
+      "FullUrl": "/hajeb/gozide/ghazal/sh73"
+    },
+    {
+      "Id": 140084,
+      "Title": " Шумораи 74",
+      "FullUrl": "/hajeb/gozide/ghazal/sh74"
+    },
+    {
+      "Id": 140085,
+      "Title": " Шумораи 75",
+      "FullUrl": "/hajeb/gozide/ghazal/sh75"
+    },
+    {
+      "Id": 140086,
+      "Title": " Шумораи 76",
+      "FullUrl": "/hajeb/gozide/ghazal/sh76"
+    },
+    {
+      "Id": 140087,
+      "Title": " Шумораи 77",
+      "FullUrl": "/hajeb/gozide/ghazal/sh77"
+    },
+    {
+      "Id": 140088,
+      "Title": " Шумораи 78",
+      "FullUrl": "/hajeb/gozide/ghazal/sh78"
+    },
+    {
+      "Id": 140089,
+      "Title": " Шумораи 79",
+      "FullUrl": "/hajeb/gozide/ghazal/sh79"
+    },
+    {
+      "Id": 140090,
+      "Title": " Шумораи 80",
+      "FullUrl": "/hajeb/gozide/ghazal/sh80"
+    },
+    {
+      "Id": 140091,
+      "Title": " Шумораи 81",
+      "FullUrl": "/hajeb/gozide/ghazal/sh81"
+    },
+    {
+      "Id": 140092,
+      "Title": " Шумораи 82",
+      "FullUrl": "/hajeb/gozide/ghazal/sh82"
+    },
+    {
+      "Id": 140093,
+      "Title": " Шумораи 83",
+      "FullUrl": "/hajeb/gozide/ghazal/sh83"
+    },
+    {
+      "Id": 140094,
+      "Title": " Шумораи 84",
+      "FullUrl": "/hajeb/gozide/ghazal/sh84"
+    },
+    {
+      "Id": 140095,
+      "Title": " Шумораи 85",
+      "FullUrl": "/hajeb/gozide/ghazal/sh85"
+    },
+    {
+      "Id": 140096,
+      "Title": " Шумораи 86",
+      "FullUrl": "/hajeb/gozide/ghazal/sh86"
+    },
+    {
+      "Id": 140097,
+      "Title": " Шумораи 87",
+      "FullUrl": "/hajeb/gozide/ghazal/sh87"
+    },
+    {
+      "Id": 140098,
+      "Title": " Шумораи 88",
+      "FullUrl": "/hajeb/gozide/ghazal/sh88"
+    },
+    {
+      "Id": 140099,
+      "Title": " Шумораи 89",
+      "FullUrl": "/hajeb/gozide/ghazal/sh89"
+    },
+    {
+      "Id": 140100,
+      "Title": " Шумораи 90",
+      "FullUrl": "/hajeb/gozide/ghazal/sh90"
+    },
+    {
+      "Id": 140101,
+      "Title": " Шумораи 91",
+      "FullUrl": "/hajeb/gozide/ghazal/sh91"
+    },
+    {
+      "Id": 140102,
+      "Title": " Шумораи 92",
+      "FullUrl": "/hajeb/gozide/ghazal/sh92"
+    },
+    {
+      "Id": 140103,
+      "Title": " Шумораи 93",
+      "FullUrl": "/hajeb/gozide/ghazal/sh93"
+    },
+    {
+      "Id": 140104,
+      "Title": " Шумораи 94",
+      "FullUrl": "/hajeb/gozide/ghazal/sh94"
+    },
+    {
+      "Id": 140105,
+      "Title": " Шумораи 95",
+      "FullUrl": "/hajeb/gozide/ghazal/sh95"
+    },
+    {
+      "Id": 140106,
+      "Title": " Шумораи 96",
+      "FullUrl": "/hajeb/gozide/ghazal/sh96"
+    },
+    {
+      "Id": 140107,
+      "Title": " Шумораи 97",
+      "FullUrl": "/hajeb/gozide/ghazal/sh97"
+    },
+    {
+      "Id": 140108,
+      "Title": " Шумораи 98",
+      "FullUrl": "/hajeb/gozide/ghazal/sh98"
+    },
+    {
+      "Id": 140109,
+      "Title": " Шумораи 99",
+      "FullUrl": "/hajeb/gozide/ghazal/sh99"
+    },
+    {
+      "Id": 140110,
+      "Title": " Шумораи 100",
+      "FullUrl": "/hajeb/gozide/ghazal/sh100"
+    },
+    {
+      "Id": 140111,
+      "Title": " Шумораи 101",
+      "FullUrl": "/hajeb/gozide/ghazal/sh101"
+    },
+    {
+      "Id": 140112,
+      "Title": " Шумораи 102",
+      "FullUrl": "/hajeb/gozide/ghazal/sh102"
+    },
+    {
+      "Id": 140113,
+      "Title": " Шумораи 103",
+      "FullUrl": "/hajeb/gozide/ghazal/sh103"
+    },
+    {
+      "Id": 140114,
+      "Title": " Шумораи 104",
+      "FullUrl": "/hajeb/gozide/ghazal/sh104"
+    },
+    {
+      "Id": 140115,
+      "Title": " Шумораи 105",
+      "FullUrl": "/hajeb/gozide/ghazal/sh105"
+    },
+    {
+      "Id": 140116,
+      "Title": " Шумораи 106",
+      "FullUrl": "/hajeb/gozide/ghazal/sh106"
+    },
+    {
+      "Id": 140117,
+      "Title": " Шумораи 107",
+      "FullUrl": "/hajeb/gozide/ghazal/sh107"
+    },
+    {
+      "Id": 140118,
+      "Title": " Шумораи 108",
+      "FullUrl": "/hajeb/gozide/ghazal/sh108"
+    },
+    {
+      "Id": 140119,
+      "Title": " Шумораи 109",
+      "FullUrl": "/hajeb/gozide/ghazal/sh109"
+    },
+    {
+      "Id": 140120,
+      "Title": " Шумораи 110",
+      "FullUrl": "/hajeb/gozide/ghazal/sh110"
+    },
+    {
+      "Id": 140121,
+      "Title": " Шумораи 111",
+      "FullUrl": "/hajeb/gozide/ghazal/sh111"
+    },
+    {
+      "Id": 140122,
+      "Title": " Шумораи 112",
+      "FullUrl": "/hajeb/gozide/ghazal/sh112"
+    },
+    {
+      "Id": 140123,
+      "Title": " Шумораи 113",
+      "FullUrl": "/hajeb/gozide/ghazal/sh113"
+    },
+    {
+      "Id": 140124,
+      "Title": " Шумораи 114",
+      "FullUrl": "/hajeb/gozide/ghazal/sh114"
+    },
+    {
+      "Id": 140125,
+      "Title": " Шумораи 115",
+      "FullUrl": "/hajeb/gozide/ghazal/sh115"
+    },
+    {
+      "Id": 140126,
+      "Title": " Шумораи 116",
+      "FullUrl": "/hajeb/gozide/ghazal/sh116"
+    },
+    {
+      "Id": 140127,
+      "Title": " Шумораи 117",
+      "FullUrl": "/hajeb/gozide/ghazal/sh117"
+    },
+    {
+      "Id": 140128,
+      "Title": " Шумораи 118",
+      "FullUrl": "/hajeb/gozide/ghazal/sh118"
+    },
+    {
+      "Id": 140129,
+      "Title": " Шумораи 119",
+      "FullUrl": "/hajeb/gozide/ghazal/sh119"
+    },
+    {
+      "Id": 140130,
+      "Title": " Шумораи 120",
+      "FullUrl": "/hajeb/gozide/ghazal/sh120"
+    },
+    {
+      "Id": 140131,
+      "Title": " Шумораи 121",
+      "FullUrl": "/hajeb/gozide/ghazal/sh121"
+    },
+    {
+      "Id": 140132,
+      "Title": " Шумораи 122",
+      "FullUrl": "/hajeb/gozide/ghazal/sh122"
+    },
+    {
+      "Id": 140133,
+      "Title": " Шумораи 123",
+      "FullUrl": "/hajeb/gozide/ghazal/sh123"
+    },
+    {
+      "Id": 140134,
+      "Title": " Шумораи 124",
+      "FullUrl": "/hajeb/gozide/ghazal/sh124"
+    },
+    {
+      "Id": 140135,
+      "Title": " Шумораи 125",
+      "FullUrl": "/hajeb/gozide/ghazal/sh125"
+    },
+    {
+      "Id": 140136,
+      "Title": " Шумораи 126",
+      "FullUrl": "/hajeb/gozide/ghazal/sh126"
+    },
+    {
+      "Id": 140137,
+      "Title": " Шумораи 127",
+      "FullUrl": "/hajeb/gozide/ghazal/sh127"
+    },
+    {
+      "Id": 140138,
+      "Title": " Шумораи 128",
+      "FullUrl": "/hajeb/gozide/ghazal/sh128"
+    },
+    {
+      "Id": 140139,
+      "Title": " Шумораи 129",
+      "FullUrl": "/hajeb/gozide/ghazal/sh129"
+    },
+    {
+      "Id": 140140,
+      "Title": " Шумораи 130",
+      "FullUrl": "/hajeb/gozide/ghazal/sh130"
+    },
+    {
+      "Id": 140141,
+      "Title": " Шумораи 131",
+      "FullUrl": "/hajeb/gozide/ghazal/sh131"
+    },
+    {
+      "Id": 140142,
+      "Title": " Шумораи 132",
+      "FullUrl": "/hajeb/gozide/ghazal/sh132"
+    },
+    {
+      "Id": 140143,
+      "Title": " Шумораи 133",
+      "FullUrl": "/hajeb/gozide/ghazal/sh133"
+    },
+    {
+      "Id": 140144,
+      "Title": " Шумораи 134",
+      "FullUrl": "/hajeb/gozide/ghazal/sh134"
+    },
+    {
+      "Id": 140145,
+      "Title": " Шумораи 135",
+      "FullUrl": "/hajeb/gozide/ghazal/sh135"
+    },
+    {
+      "Id": 140146,
+      "Title": " Шумораи 136",
+      "FullUrl": "/hajeb/gozide/ghazal/sh136"
+    },
+    {
+      "Id": 140147,
+      "Title": " Шумораи 137",
+      "FullUrl": "/hajeb/gozide/ghazal/sh137"
+    },
+    {
+      "Id": 140148,
+      "Title": " Шумораи 138",
+      "FullUrl": "/hajeb/gozide/ghazal/sh138"
+    },
+    {
+      "Id": 140149,
+      "Title": " Шумораи 139",
+      "FullUrl": "/hajeb/gozide/ghazal/sh139"
+    },
+    {
+      "Id": 140150,
+      "Title": " Шумораи 140",
+      "FullUrl": "/hajeb/gozide/ghazal/sh140"
+    },
+    {
+      "Id": 140151,
+      "Title": " Шумораи 141",
+      "FullUrl": "/hajeb/gozide/ghazal/sh141"
+    },
+    {
+      "Id": 140152,
+      "Title": " Шумораи 142",
+      "FullUrl": "/hajeb/gozide/ghazal/sh142"
+    },
+    {
+      "Id": 140153,
+      "Title": " Шумораи 143",
+      "FullUrl": "/hajeb/gozide/ghazal/sh143"
+    },
+    {
+      "Id": 140154,
+      "Title": " Шумораи 144",
+      "FullUrl": "/hajeb/gozide/ghazal/sh144"
+    },
+    {
+      "Id": 140155,
+      "Title": " Шумораи 145",
+      "FullUrl": "/hajeb/gozide/ghazal/sh145"
+    },
+    {
+      "Id": 140156,
+      "Title": " Шумораи 146",
+      "FullUrl": "/hajeb/gozide/ghazal/sh146"
+    },
+    {
+      "Id": 140157,
+      "Title": " Шумораи 147",
+      "FullUrl": "/hajeb/gozide/ghazal/sh147"
+    },
+    {
+      "Id": 140158,
+      "Title": " Шумораи 148",
+      "FullUrl": "/hajeb/gozide/ghazal/sh148"
+    },
+    {
+      "Id": 140159,
+      "Title": " Шумораи 149",
+      "FullUrl": "/hajeb/gozide/ghazal/sh149"
+    },
+    {
+      "Id": 140160,
+      "Title": " Шумораи 150",
+      "FullUrl": "/hajeb/gozide/ghazal/sh150"
+    },
+    {
+      "Id": 140161,
+      "Title": " Шумораи 151",
+      "FullUrl": "/hajeb/gozide/ghazal/sh151"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "Id": 370,
+  "PoetId": 12,
+  "ParentId": 368,
+  "TajikTitle": " Абёт ба ҷои монда аз маснавии баҳри ҳзҷ",
+  "FullUrl": "/roodaki/masnaviha/hzj",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 27036,
+      "Title": " Пораи 1",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh1"
+    },
+    {
+      "Id": 27037,
+      "Title": " Пораи 2",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh2"
+    },
+    {
+      "Id": 27038,
+      "Title": " Пораи 3",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh3"
+    },
+    {
+      "Id": 27039,
+      "Title": " Пораи 4",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh4"
+    },
+    {
+      "Id": 27040,
+      "Title": " Пораи 5",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh5"
+    },
+    {
+      "Id": 27041,
+      "Title": " Пораи 6",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh6"
+    },
+    {
+      "Id": 27042,
+      "Title": " Пораи 7",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh7"
+    },
+    {
+      "Id": 27043,
+      "Title": " Пораи 8",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh8"
+    },
+    {
+      "Id": 27044,
+      "Title": " Пораи 9",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh9"
+    },
+    {
+      "Id": 27045,
+      "Title": " Пораи 10",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh10"
+    },
+    {
+      "Id": 27046,
+      "Title": " Пораи 11",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh11"
+    },
+    {
+      "Id": 27047,
+      "Title": " Пораи 12",
+      "FullUrl": "/roodaki/masnaviha/hzj/sh12"
+    }
+  ]
+}

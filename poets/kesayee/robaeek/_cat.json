@@ -1,0 +1,25 @@
+{
+  "Id": 1677,
+  "PoetId": 45,
+  "ParentId": 1674,
+  "TajikTitle": " рубоӣҳо",
+  "FullUrl": "/kesayee/robaeek",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 41585,
+      "Title": " ҳастӣ",
+      "FullUrl": "/kesayee/robaeek/sh1"
+    },
+    {
+      "Id": 41586,
+      "Title": " Теғи хуршед",
+      "FullUrl": "/kesayee/robaeek/sh2"
+    },
+    {
+      "Id": 41587,
+      "Title": " Пайғоми фалак",
+      "FullUrl": "/kesayee/robaeek/sh3"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "Id": 754,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши панҷум",
+  "FullUrl": "/attar/elahiname/ebkhsh5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33268,
+      "Title": " Алмқолаҳи алхомсаҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh1"
+    },
+    {
+      "Id": 33270,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh2"
+    },
+    {
+      "Id": 33271,
+      "Title": " ( 1 ) ҳикояти шблӣ бо марди нонво",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh3"
+    },
+    {
+      "Id": 33272,
+      "Title": " ( 2 ) ҳикояти марди намозӣу масҷиду саг",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh4"
+    },
+    {
+      "Id": 33273,
+      "Title": " ( 3 ) мунозираи исои алайҳи ассалом бо дунё",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh5"
+    },
+    {
+      "Id": 33274,
+      "Title": " ( 4 ) ҳикояти рҳбон бо шайхи Абулқосими ҳамадонӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh6"
+    },
+    {
+      "Id": 33275,
+      "Title": " ( 5 ) ҳикояти марди тарсо ки мусулмон шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh7"
+    },
+    {
+      "Id": 33276,
+      "Title": " ( 6 ) ҳикояти амӣралмуъминӣни умри разии аллоҳи анҳу",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh8"
+    },
+    {
+      "Id": 33277,
+      "Title": " ( 7 ) ҳикояти габр ки пули сохт",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh9"
+    },
+    {
+      "Id": 33278,
+      "Title": " ( 8 ) саволи марди дарвеш аз ҷаъфари содиқ",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh10"
+    },
+    {
+      "Id": 33279,
+      "Title": " ( 9 ) гуфтори он маҷнӯн дар намозӣ ки як нон наярзад",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh11"
+    },
+    {
+      "Id": 33280,
+      "Title": " ( 10 ) ҳикояти девонау намози ҷумъа",
+      "FullUrl": "/attar/elahiname/ebkhsh5/sh12"
+    }
+  ]
+}

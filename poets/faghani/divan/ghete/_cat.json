@@ -1,0 +1,55 @@
+{
+  "Id": 2486,
+  "PoetId": 115,
+  "ParentId": 2482,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/faghani/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 97063,
+      "Title": " Шумораи 1 - фиғонии фии алмисл дар олами хок",
+      "FullUrl": "/faghani/divan/ghete/sh1"
+    },
+    {
+      "Id": 97064,
+      "Title": " Шумораи 2 - эй онкии фалаки тоқи ҳарими ҳурмат ро",
+      "FullUrl": "/faghani/divan/ghete/sh2"
+    },
+    {
+      "Id": 97065,
+      "Title": " Шумораи 3 - ҳоли ману аду мисл оташасту не",
+      "FullUrl": "/faghani/divan/ghete/sh3"
+    },
+    {
+      "Id": 97066,
+      "Title": " Шумораи 4 - эй ман ғуломи ҳиммати мардӣ ки бе сухан",
+      "FullUrl": "/faghani/divan/ghete/sh4"
+    },
+    {
+      "Id": 97067,
+      "Title": " Шумораи 5 - шарми дор аз чашми мардум чандсозӣ эй фалак",
+      "FullUrl": "/faghani/divan/ghete/sh5"
+    },
+    {
+      "Id": 97068,
+      "Title": " Шумораи 6 - дӯш бигирифт мӯҳтасиби мастам",
+      "FullUrl": "/faghani/divan/ghete/sh6"
+    },
+    {
+      "Id": 97069,
+      "Title": " Шумораи 7 - бандаи ҳиммат ӯ бош фиғонӣ ки зи ҷӯад",
+      "FullUrl": "/faghani/divan/ghete/sh7"
+    },
+    {
+      "Id": 97070,
+      "Title": " Шумораи 8 - соҳиби Карамӣ ки марг зар дид",
+      "FullUrl": "/faghani/divan/ghete/sh8"
+    },
+    {
+      "Id": 97071,
+      "Title": " Шумораи 9 - шоҳи олами паноҳи Исмоил",
+      "FullUrl": "/faghani/divan/ghete/sh9"
+    }
+  ]
+}

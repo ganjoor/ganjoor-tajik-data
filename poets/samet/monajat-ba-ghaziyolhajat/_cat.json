@@ -1,0 +1,35 @@
+{
+  "Id": 2108,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Китоби алмноҷот бо қозии алҳоҷот",
+  "FullUrl": "/samet/monajat-ba-ghaziyolhajat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76910,
+      "Title": " Шумораи 1 - китоби алмноҷот бо қозии алҳоҷот",
+      "FullUrl": "/samet/monajat-ba-ghaziyolhajat/sh1"
+    },
+    {
+      "Id": 76911,
+      "Title": " Шумораи 2 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/monajat-ba-ghaziyolhajat/sh2"
+    },
+    {
+      "Id": 76912,
+      "Title": " Шумораи 3 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/monajat-ba-ghaziyolhajat/sh3"
+    },
+    {
+      "Id": 76913,
+      "Title": " Шумораи 4 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/monajat-ba-ghaziyolhajat/sh4"
+    },
+    {
+      "Id": 76914,
+      "Title": " Шумораи 5 - ва барои ӯ ҳамчунин",
+      "FullUrl": "/samet/monajat-ba-ghaziyolhajat/sh5"
+    }
+  ]
+}

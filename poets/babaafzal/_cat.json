@@ -1,0 +1,24 @@
+{
+  "Id": 1826,
+  "PoetId": 56,
+  "TajikTitle": " БобооФзли кошонӣ",
+  "FullUrl": "/babaafzal",
+  "ChildCats": [
+    {
+      "Id": 1827,
+      "Title": " рубоиёт",
+      "FullUrl": "/babaafzal/robba"
+    },
+    {
+      "Id": 1828,
+      "Title": " ғазалиёт",
+      "FullUrl": "/babaafzal/ghazalba"
+    },
+    {
+      "Id": 1829,
+      "Title": " қасоид",
+      "FullUrl": "/babaafzal/ghasba"
+    }
+  ],
+  "Poems": []
+}

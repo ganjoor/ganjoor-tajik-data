@@ -1,0 +1,60 @@
+{
+  "Id": 2867,
+  "PoetId": 161,
+  "ParentId": 2865,
+  "TajikTitle": " Қисми дувум дар мақосид",
+  "FullUrl": "/khajenasir/akhlagh/m1/g2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125387,
+      "Title": " Фасли аввал",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh1"
+    },
+    {
+      "Id": 125388,
+      "Title": " Фасли дувум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh2"
+    },
+    {
+      "Id": 125389,
+      "Title": " Фасли сим",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh3"
+    },
+    {
+      "Id": 125390,
+      "Title": " Фасли чаҳорум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh4"
+    },
+    {
+      "Id": 125391,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh5"
+    },
+    {
+      "Id": 125392,
+      "Title": " Фасли шашум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh6"
+    },
+    {
+      "Id": 125393,
+      "Title": " Фасли ҳафтум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh7"
+    },
+    {
+      "Id": 125394,
+      "Title": " Фасли ҳаштум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh8"
+    },
+    {
+      "Id": 125395,
+      "Title": " Фасли нуҳум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh9"
+    },
+    {
+      "Id": 125396,
+      "Title": " Фасли даҳум",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2/sh10"
+    }
+  ]
+}

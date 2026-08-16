@@ -1,0 +1,14 @@
+{
+  "Id": 2992,
+  "PoetId": 173,
+  "TajikTitle": " Баланди иқбол",
+  "FullUrl": "/bolandeghbal",
+  "ChildCats": [
+    {
+      "Id": 2993,
+      "Title": " Девони ашъор",
+      "FullUrl": "/bolandeghbal/divan"
+    }
+  ],
+  "Poems": []
+}

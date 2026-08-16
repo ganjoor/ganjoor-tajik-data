@@ -1,0 +1,20 @@
+{
+  "Id": 1772,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби алмшоҳдот",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab20",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49973,
+      "Title": " Бахши 1 - боби алмшоҳдот",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab20/sh1"
+    },
+    {
+      "Id": 49974,
+      "Title": " Бахши 2 - кашфи алҳҷоби алтосъи фии алсҳбаҳи маъаи одобҳоу أҳком ҳо",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab20/sh2"
+    }
+  ]
+}

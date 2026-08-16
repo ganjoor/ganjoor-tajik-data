@@ -1,0 +1,445 @@
+{
+  "Id": 2208,
+  "PoetId": 79,
+  "ParentId": 2203,
+  "TajikTitle": " Соири ашъор",
+  "FullUrl": "/nayyer/sayer-nt",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84531,
+      "Title": " Шумораи 1 - маснавии соқии нома",
+      "FullUrl": "/nayyer/sayer-nt/sh1"
+    },
+    {
+      "Id": 84532,
+      "Title": " Шумораи 2 - қасидаи соқии нома",
+      "FullUrl": "/nayyer/sayer-nt/sh2"
+    },
+    {
+      "Id": 84533,
+      "Title": " Шумораи 3 - дар боби китоби хайрот ҳисон гуфта",
+      "FullUrl": "/nayyer/sayer-nt/sh3"
+    },
+    {
+      "Id": 84534,
+      "Title": " Шумораи 4 - мутафарриқа",
+      "FullUrl": "/nayyer/sayer-nt/sh4"
+    },
+    {
+      "Id": 84535,
+      "Title": " Шумораи 5 - вела",
+      "FullUrl": "/nayyer/sayer-nt/sh5"
+    },
+    {
+      "Id": 84536,
+      "Title": " Шумораи 6",
+      "FullUrl": "/nayyer/sayer-nt/sh6"
+    },
+    {
+      "Id": 84537,
+      "Title": " Шумораи 7",
+      "FullUrl": "/nayyer/sayer-nt/sh7"
+    },
+    {
+      "Id": 84538,
+      "Title": " Шумораи 8",
+      "FullUrl": "/nayyer/sayer-nt/sh8"
+    },
+    {
+      "Id": 84539,
+      "Title": " Шумораи 9",
+      "FullUrl": "/nayyer/sayer-nt/sh9"
+    },
+    {
+      "Id": 84540,
+      "Title": " Шумораи 10",
+      "FullUrl": "/nayyer/sayer-nt/sh10"
+    },
+    {
+      "Id": 84541,
+      "Title": " Шумораи 11 - қитъа",
+      "FullUrl": "/nayyer/sayer-nt/sh11"
+    },
+    {
+      "Id": 84542,
+      "Title": " Шумораи 12",
+      "FullUrl": "/nayyer/sayer-nt/sh12"
+    },
+    {
+      "Id": 84543,
+      "Title": " Шумораи 13",
+      "FullUrl": "/nayyer/sayer-nt/sh13"
+    },
+    {
+      "Id": 84544,
+      "Title": " Шумораи 14",
+      "FullUrl": "/nayyer/sayer-nt/sh14"
+    },
+    {
+      "Id": 84545,
+      "Title": " Шумораи 15",
+      "FullUrl": "/nayyer/sayer-nt/sh15"
+    },
+    {
+      "Id": 84546,
+      "Title": " Шумораи 16",
+      "FullUrl": "/nayyer/sayer-nt/sh16"
+    },
+    {
+      "Id": 84547,
+      "Title": " Шумораи 17",
+      "FullUrl": "/nayyer/sayer-nt/sh17"
+    },
+    {
+      "Id": 84548,
+      "Title": " Шумораи 18",
+      "FullUrl": "/nayyer/sayer-nt/sh18"
+    },
+    {
+      "Id": 84549,
+      "Title": " Шумораи 19",
+      "FullUrl": "/nayyer/sayer-nt/sh19"
+    },
+    {
+      "Id": 84550,
+      "Title": " Шумораи 20",
+      "FullUrl": "/nayyer/sayer-nt/sh20"
+    },
+    {
+      "Id": 84551,
+      "Title": " Шумораи 21",
+      "FullUrl": "/nayyer/sayer-nt/sh21"
+    },
+    {
+      "Id": 84552,
+      "Title": " Шумораи 22",
+      "FullUrl": "/nayyer/sayer-nt/sh22"
+    },
+    {
+      "Id": 84553,
+      "Title": " Шумораи 23",
+      "FullUrl": "/nayyer/sayer-nt/sh23"
+    },
+    {
+      "Id": 84554,
+      "Title": " Шумораи 24",
+      "FullUrl": "/nayyer/sayer-nt/sh24"
+    },
+    {
+      "Id": 84555,
+      "Title": " Шумораи 25",
+      "FullUrl": "/nayyer/sayer-nt/sh25"
+    },
+    {
+      "Id": 84556,
+      "Title": " Шумораи 26",
+      "FullUrl": "/nayyer/sayer-nt/sh26"
+    },
+    {
+      "Id": 84557,
+      "Title": " Шумораи 27",
+      "FullUrl": "/nayyer/sayer-nt/sh27"
+    },
+    {
+      "Id": 84558,
+      "Title": " Шумораи 28",
+      "FullUrl": "/nayyer/sayer-nt/sh28"
+    },
+    {
+      "Id": 84559,
+      "Title": " Шумораи 29",
+      "FullUrl": "/nayyer/sayer-nt/sh29"
+    },
+    {
+      "Id": 84560,
+      "Title": " Шумораи 30",
+      "FullUrl": "/nayyer/sayer-nt/sh30"
+    },
+    {
+      "Id": 84561,
+      "Title": " Шумораи 31",
+      "FullUrl": "/nayyer/sayer-nt/sh31"
+    },
+    {
+      "Id": 84562,
+      "Title": " Шумораи 32",
+      "FullUrl": "/nayyer/sayer-nt/sh32"
+    },
+    {
+      "Id": 84563,
+      "Title": " Шумораи 33",
+      "FullUrl": "/nayyer/sayer-nt/sh33"
+    },
+    {
+      "Id": 84564,
+      "Title": " Шумораи 34",
+      "FullUrl": "/nayyer/sayer-nt/sh34"
+    },
+    {
+      "Id": 84565,
+      "Title": " Шумораи 35",
+      "FullUrl": "/nayyer/sayer-nt/sh35"
+    },
+    {
+      "Id": 84566,
+      "Title": " Шумораи 36",
+      "FullUrl": "/nayyer/sayer-nt/sh36"
+    },
+    {
+      "Id": 84567,
+      "Title": " Шумораи 37",
+      "FullUrl": "/nayyer/sayer-nt/sh37"
+    },
+    {
+      "Id": 84568,
+      "Title": " Шумораи 38",
+      "FullUrl": "/nayyer/sayer-nt/sh38"
+    },
+    {
+      "Id": 84569,
+      "Title": " Шумораи 39",
+      "FullUrl": "/nayyer/sayer-nt/sh39"
+    },
+    {
+      "Id": 84570,
+      "Title": " Шумораи 40",
+      "FullUrl": "/nayyer/sayer-nt/sh40"
+    },
+    {
+      "Id": 84571,
+      "Title": " Шумораи 41",
+      "FullUrl": "/nayyer/sayer-nt/sh41"
+    },
+    {
+      "Id": 84572,
+      "Title": " Шумораи 42",
+      "FullUrl": "/nayyer/sayer-nt/sh42"
+    },
+    {
+      "Id": 84573,
+      "Title": " Шумораи 43",
+      "FullUrl": "/nayyer/sayer-nt/sh43"
+    },
+    {
+      "Id": 84574,
+      "Title": " Шумораи 44",
+      "FullUrl": "/nayyer/sayer-nt/sh44"
+    },
+    {
+      "Id": 84575,
+      "Title": " Шумораи 45",
+      "FullUrl": "/nayyer/sayer-nt/sh45"
+    },
+    {
+      "Id": 84576,
+      "Title": " Шумораи 46",
+      "FullUrl": "/nayyer/sayer-nt/sh46"
+    },
+    {
+      "Id": 84577,
+      "Title": " Шумораи 47",
+      "FullUrl": "/nayyer/sayer-nt/sh47"
+    },
+    {
+      "Id": 84578,
+      "Title": " Шумораи 48",
+      "FullUrl": "/nayyer/sayer-nt/sh48"
+    },
+    {
+      "Id": 84579,
+      "Title": " Шумораи 49",
+      "FullUrl": "/nayyer/sayer-nt/sh49"
+    },
+    {
+      "Id": 84580,
+      "Title": " Шумораи 50",
+      "FullUrl": "/nayyer/sayer-nt/sh50"
+    },
+    {
+      "Id": 84581,
+      "Title": " Шумораи 51",
+      "FullUrl": "/nayyer/sayer-nt/sh51"
+    },
+    {
+      "Id": 84582,
+      "Title": " Шумораи 52",
+      "FullUrl": "/nayyer/sayer-nt/sh52"
+    },
+    {
+      "Id": 84583,
+      "Title": " Шумораи 53",
+      "FullUrl": "/nayyer/sayer-nt/sh53"
+    },
+    {
+      "Id": 84584,
+      "Title": " Шумораи 54",
+      "FullUrl": "/nayyer/sayer-nt/sh54"
+    },
+    {
+      "Id": 84585,
+      "Title": " Шумораи 55",
+      "FullUrl": "/nayyer/sayer-nt/sh55"
+    },
+    {
+      "Id": 84586,
+      "Title": " Шумораи 56",
+      "FullUrl": "/nayyer/sayer-nt/sh56"
+    },
+    {
+      "Id": 84587,
+      "Title": " Шумораи 57",
+      "FullUrl": "/nayyer/sayer-nt/sh57"
+    },
+    {
+      "Id": 84588,
+      "Title": " Шумораи 58",
+      "FullUrl": "/nayyer/sayer-nt/sh58"
+    },
+    {
+      "Id": 84589,
+      "Title": " Шумораи 59",
+      "FullUrl": "/nayyer/sayer-nt/sh59"
+    },
+    {
+      "Id": 84590,
+      "Title": " Шумораи 60",
+      "FullUrl": "/nayyer/sayer-nt/sh60"
+    },
+    {
+      "Id": 84591,
+      "Title": " Шумораи 61",
+      "FullUrl": "/nayyer/sayer-nt/sh61"
+    },
+    {
+      "Id": 84592,
+      "Title": " Шумораи 62",
+      "FullUrl": "/nayyer/sayer-nt/sh62"
+    },
+    {
+      "Id": 84593,
+      "Title": " Шумораи 63",
+      "FullUrl": "/nayyer/sayer-nt/sh63"
+    },
+    {
+      "Id": 84594,
+      "Title": " Шумораи 64",
+      "FullUrl": "/nayyer/sayer-nt/sh64"
+    },
+    {
+      "Id": 84595,
+      "Title": " Шумораи 65",
+      "FullUrl": "/nayyer/sayer-nt/sh65"
+    },
+    {
+      "Id": 84596,
+      "Title": " Шумораи 66",
+      "FullUrl": "/nayyer/sayer-nt/sh66"
+    },
+    {
+      "Id": 84597,
+      "Title": " Шумораи 67",
+      "FullUrl": "/nayyer/sayer-nt/sh67"
+    },
+    {
+      "Id": 84598,
+      "Title": " Шумораи 68",
+      "FullUrl": "/nayyer/sayer-nt/sh68"
+    },
+    {
+      "Id": 84599,
+      "Title": " Шумораи 69",
+      "FullUrl": "/nayyer/sayer-nt/sh69"
+    },
+    {
+      "Id": 84600,
+      "Title": " Шумораи 70",
+      "FullUrl": "/nayyer/sayer-nt/sh70"
+    },
+    {
+      "Id": 84601,
+      "Title": " Шумораи 71 - тазмин",
+      "FullUrl": "/nayyer/sayer-nt/sh71"
+    },
+    {
+      "Id": 84602,
+      "Title": " Шумораи 72",
+      "FullUrl": "/nayyer/sayer-nt/sh72"
+    },
+    {
+      "Id": 84603,
+      "Title": " Шумораи 73",
+      "FullUrl": "/nayyer/sayer-nt/sh73"
+    },
+    {
+      "Id": 84604,
+      "Title": " Шумораи 74",
+      "FullUrl": "/nayyer/sayer-nt/sh74"
+    },
+    {
+      "Id": 84605,
+      "Title": " Шумораи 75",
+      "FullUrl": "/nayyer/sayer-nt/sh75"
+    },
+    {
+      "Id": 84606,
+      "Title": " Шумораи 76",
+      "FullUrl": "/nayyer/sayer-nt/sh76"
+    },
+    {
+      "Id": 84607,
+      "Title": " Шумораи 77",
+      "FullUrl": "/nayyer/sayer-nt/sh77"
+    },
+    {
+      "Id": 84608,
+      "Title": " Шумораи 78",
+      "FullUrl": "/nayyer/sayer-nt/sh78"
+    },
+    {
+      "Id": 84609,
+      "Title": " Шумораи 79",
+      "FullUrl": "/nayyer/sayer-nt/sh79"
+    },
+    {
+      "Id": 84610,
+      "Title": " Шумораи 80",
+      "FullUrl": "/nayyer/sayer-nt/sh80"
+    },
+    {
+      "Id": 84611,
+      "Title": " Шумораи 81 - мисра",
+      "FullUrl": "/nayyer/sayer-nt/sh81"
+    },
+    {
+      "Id": 84612,
+      "Title": " Шумораи 82",
+      "FullUrl": "/nayyer/sayer-nt/sh82"
+    },
+    {
+      "Id": 84613,
+      "Title": " Шумораи 83",
+      "FullUrl": "/nayyer/sayer-nt/sh83"
+    },
+    {
+      "Id": 84614,
+      "Title": " Шумораи 84",
+      "FullUrl": "/nayyer/sayer-nt/sh84"
+    },
+    {
+      "Id": 84615,
+      "Title": " Шумораи 85",
+      "FullUrl": "/nayyer/sayer-nt/sh85"
+    },
+    {
+      "Id": 125613,
+      "Title": " Шумораи 86",
+      "FullUrl": "/nayyer/sayer-nt/sh86"
+    },
+    {
+      "Id": 140556,
+      "Title": " Шумораи 87",
+      "FullUrl": "/nayyer/sayer-nt/sh87"
+    }
+  ]
+}

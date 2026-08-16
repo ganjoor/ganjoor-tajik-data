@@ -1,0 +1,30 @@
+{
+  "Id": 2371,
+  "PoetId": 98,
+  "ParentId": 2367,
+  "TajikTitle": " Номаҳои арабӣ",
+  "FullUrl": "/ghaemmagham/monshaat/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 90027,
+      "Title": " Хитоб ба оқои саййидмуҳаммади муҷтаҳид",
+      "FullUrl": "/ghaemmagham/monshaat/arabi/sh1"
+    },
+    {
+      "Id": 90028,
+      "Title": " Мрослаҳи қоими мақом ба Маҳмадалии пошо",
+      "FullUrl": "/ghaemmagham/monshaat/arabi/sh2"
+    },
+    {
+      "Id": 90029,
+      "Title": " Аз ҷониби валиаҳди мбрўр ба Маҳмадалии пошои мисрии навишта",
+      "FullUrl": "/ghaemmagham/monshaat/arabi/sh3"
+    },
+    {
+      "Id": 90030,
+      "Title": " Рисолаи шаквоиия ки қоими мақом дар айёми маъзулӣ навишта аст",
+      "FullUrl": "/ghaemmagham/monshaat/arabi/sh4"
+    }
+  ]
+}

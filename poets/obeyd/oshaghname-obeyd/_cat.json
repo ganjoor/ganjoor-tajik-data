@@ -1,0 +1,175 @@
+{
+  "Id": 353,
+  "PoetId": 33,
+  "ParentId": 344,
+  "TajikTitle": " Ушшоқи нома",
+  "FullUrl": "/obeyd/oshaghname-obeyd",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 23782,
+      "Title": " Бахши 1 - сароғоз",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh1"
+    },
+    {
+      "Id": 23783,
+      "Title": " Бахши 2 - дар васфи маъшӯқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh2"
+    },
+    {
+      "Id": 23784,
+      "Title": " Бахши 3 - ғазал",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh3"
+    },
+    {
+      "Id": 23785,
+      "Title": " Бахши 4 - сухан дар ишқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh4"
+    },
+    {
+      "Id": 23786,
+      "Title": " Бахши 5 - арзи шавқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh5"
+    },
+    {
+      "Id": 23787,
+      "Title": " Бахши 6 - ғазал",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh6"
+    },
+    {
+      "Id": 23788,
+      "Title": " Бахши 7 - воқиф шудани маъшӯқ аз ҳоли ошиқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh7"
+    },
+    {
+      "Id": 23789,
+      "Title": " Бахши 8 - пайғом фиристодани ошиқ ба маъшӯқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh8"
+    },
+    {
+      "Id": 23790,
+      "Title": " Бахши 9 - ғазал ҳамам",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh9"
+    },
+    {
+      "Id": 23791,
+      "Title": " Бахши 10 - пайғоми расонӣдани қосид",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh10"
+    },
+    {
+      "Id": 23792,
+      "Title": " Бахши 11 - хитоби маъшӯқ бо қосид",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh11"
+    },
+    {
+      "Id": 23793,
+      "Title": " Бахши 12 - ғазал",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh12"
+    },
+    {
+      "Id": 23794,
+      "Title": " Бахши 13 - тамомии сухани маъшӯқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh13"
+    },
+    {
+      "Id": 23795,
+      "Title": " Бахши 14 - расӣдани ҷавоби ошиқи бмъшўқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh14"
+    },
+    {
+      "Id": 23796,
+      "Title": " Бахши 15 - пайғом фиристодани бмъшўқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh15"
+    },
+    {
+      "Id": 23797,
+      "Title": " Бахши 16 - рафтани қосиди пеши маъшӯқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh16"
+    },
+    {
+      "Id": 23798,
+      "Title": " Бахши 17 - ҷавоби гуфтани маъшӯқи бқосд",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh17"
+    },
+    {
+      "Id": 23799,
+      "Title": " Бахши 18 - ҳадиси гуфтани қосид бо маъшӯқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh18"
+    },
+    {
+      "Id": 23800,
+      "Title": " Бахши 19 - посухи маъшӯқи қосидро бори дигар",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh19"
+    },
+    {
+      "Id": 23801,
+      "Title": " Бахши 20 - васфи баҳор",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh20"
+    },
+    {
+      "Id": 23802,
+      "Title": " Бахши 21 - ғазал",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh21"
+    },
+    {
+      "Id": 23803,
+      "Title": " Бахши 22 - расӣдани қосиду бишорату анояти маъшӯқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh22"
+    },
+    {
+      "Id": 23804,
+      "Title": " Бахши 23 - омадани маъшӯқ ба хонаи ошиқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh23"
+    },
+    {
+      "Id": 23805,
+      "Title": " Бахши 24 - дар сифати висол",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh24"
+    },
+    {
+      "Id": 23806,
+      "Title": " Бахши 25 - дар сифати ҳол",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh25"
+    },
+    {
+      "Id": 23807,
+      "Title": " Бахши 26 - дар заволи висолу шаби фироқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh26"
+    },
+    {
+      "Id": 23808,
+      "Title": " Бахши 27 - огоҳ шудани ошиқ аз ҳоли маъшӯқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh27"
+    },
+    {
+      "Id": 23809,
+      "Title": " Бахши 28 - ғазал ҳамам",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh28"
+    },
+    {
+      "Id": 23810,
+      "Title": " Бахши 29 - тамомии сухан",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh29"
+    },
+    {
+      "Id": 23811,
+      "Title": " Бахши 30 - дар хоб дидани ошиқи маъшӯқ ро",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh30"
+    },
+    {
+      "Id": 23812,
+      "Title": " Бахши 31 - пайғом фиристодани ошиқи бмъшўқ",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh31"
+    },
+    {
+      "Id": 23813,
+      "Title": " Бахши 32 - муноҷот",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh32"
+    },
+    {
+      "Id": 23814,
+      "Title": " Бахши 33 - дар хотимаи китоб",
+      "FullUrl": "/obeyd/oshaghname-obeyd/sh33"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 2319,
+  "PoetId": 96,
+  "ParentId": 2316,
+  "TajikTitle": " Фасли сеюм",
+  "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3",
+  "ChildCats": [
+    {
+      "Id": 2320,
+      "Title": " манқӯлот",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/manghulat"
+    },
+    {
+      "Id": 2321,
+      "Title": " алдъўот",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/daavat"
+    },
+    {
+      "Id": 2322,
+      "Title": " Нома ҳо",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/nameha"
+    },
+    {
+      "Id": 2323,
+      "Title": " абёт",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2/fasl3/abyat"
+    }
+  ],
+  "Poems": []
+}

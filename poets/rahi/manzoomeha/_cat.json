@@ -1,0 +1,55 @@
+{
+  "Id": 1333,
+  "PoetId": 41,
+  "ParentId": 1325,
+  "TajikTitle": " Манзӯма ҳо",
+  "FullUrl": "/rahi/manzoomeha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 39587,
+      "Title": " Хилқати зан",
+      "FullUrl": "/rahi/manzoomeha/sh1"
+    },
+    {
+      "Id": 39588,
+      "Title": " Ганҷинаи дил",
+      "FullUrl": "/rahi/manzoomeha/sh2"
+    },
+    {
+      "Id": 39589,
+      "Title": " савганд",
+      "FullUrl": "/rahi/manzoomeha/sh3"
+    },
+    {
+      "Id": 39590,
+      "Title": " Гули ях",
+      "FullUrl": "/rahi/manzoomeha/sh4"
+    },
+    {
+      "Id": 39591,
+      "Title": " Рози шаб",
+      "FullUrl": "/rahi/manzoomeha/sh5"
+    },
+    {
+      "Id": 39592,
+      "Title": " снгризаҳ",
+      "FullUrl": "/rahi/manzoomeha/sh6"
+    },
+    {
+      "Id": 39593,
+      "Title": " Сози маҳҷӯбӣ",
+      "FullUrl": "/rahi/manzoomeha/sh7"
+    },
+    {
+      "Id": 39594,
+      "Title": " Марями сипед",
+      "FullUrl": "/rahi/manzoomeha/sh8"
+    },
+    {
+      "Id": 39595,
+      "Title": " Баҳори ишқ",
+      "FullUrl": "/rahi/manzoomeha/sh9"
+    }
+  ]
+}

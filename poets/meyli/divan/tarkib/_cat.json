@@ -1,0 +1,20 @@
+{
+  "Id": 3089,
+  "PoetId": 183,
+  "ParentId": 3086,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/meyli/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 136433,
+      "Title": " Дар рсои султони ҳасан , писари хони Аҳмади гӣлонӣ",
+      "FullUrl": "/meyli/divan/tarkib/sh1"
+    },
+    {
+      "Id": 136434,
+      "Title": " Дар ҳаҷви ҷаҳонгири гӣлонӣ ки амироломроءи хони Аҳмади мирзо буд , гуфта",
+      "FullUrl": "/meyli/divan/tarkib/sh2"
+    }
+  ]
+}

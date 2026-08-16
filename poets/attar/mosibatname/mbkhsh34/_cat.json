@@ -1,0 +1,55 @@
+{
+  "Id": 913,
+  "PoetId": 9,
+  "ParentId": 873,
+  "TajikTitle": " Бахши сӣу чаҳорум",
+  "FullUrl": "/attar/mosibatname/mbkhsh34",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 37023,
+      "Title": " Бахши 1 - алмқолаҳи алробъаҳу алслсўн",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh1"
+    },
+    {
+      "Id": 37024,
+      "Title": " Бахши 2 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh2"
+    },
+    {
+      "Id": 37025,
+      "Title": " Бахши 3 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh3"
+    },
+    {
+      "Id": 37026,
+      "Title": " Бахши 4 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh4"
+    },
+    {
+      "Id": 37027,
+      "Title": " Бахши 5 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh5"
+    },
+    {
+      "Id": 37028,
+      "Title": " Бахши 6 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh6"
+    },
+    {
+      "Id": 37029,
+      "Title": " Бахши 7 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh7"
+    },
+    {
+      "Id": 37030,
+      "Title": " Бахши 8 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh8"
+    },
+    {
+      "Id": 37031,
+      "Title": " Бахши 9 - алҳкоиаҳу алтмсил",
+      "FullUrl": "/attar/mosibatname/mbkhsh34/sh9"
+    }
+  ]
+}

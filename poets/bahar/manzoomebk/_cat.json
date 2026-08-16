@@ -1,0 +1,45 @@
+{
+  "Id": 1842,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " Манзӯма ҳо",
+  "FullUrl": "/bahar/manzoomebk",
+  "ChildCats": [
+    {
+      "Id": 1843,
+      "Title": " Ойӣнаи ибрат",
+      "FullUrl": "/bahar/manzoomebk/ayeene-ebrat"
+    },
+    {
+      "Id": 1844,
+      "Title": " Корномаи зиндон",
+      "FullUrl": "/bahar/manzoomebk/karnamez"
+    },
+    {
+      "Id": 1845,
+      "Title": " Чаҳор хитоба",
+      "FullUrl": "/bahar/manzoomebk/4khatabe"
+    },
+    {
+      "Id": 1846,
+      "Title": " Мазаммати магас ( зўбҳрин )",
+      "FullUrl": "/bahar/manzoomebk/magas"
+    },
+    {
+      "Id": 1847,
+      "Title": " Дили модар",
+      "FullUrl": "/bahar/manzoomebk/madarbk"
+    },
+    {
+      "Id": 1848,
+      "Title": " Ҷанги Таҳмурис бо девҳо",
+      "FullUrl": "/bahar/manzoomebk/tbad"
+    },
+    {
+      "Id": 1849,
+      "Title": " Армағони баҳор",
+      "FullUrl": "/bahar/manzoomebk/armaghanbk"
+    }
+  ],
+  "Poems": []
+}

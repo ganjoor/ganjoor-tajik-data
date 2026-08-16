@@ -1,0 +1,915 @@
+{
+  "Id": 150,
+  "PoetId": 8,
+  "ParentId": 147,
+  "TajikTitle": " Маснавӣот , тамсилоту мақтаот",
+  "FullUrl": "/parvin/divanp/mtm",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10785,
+      "Title": " Шумораи 1 - оташи дил",
+      "FullUrl": "/parvin/divanp/mtm/sh1"
+    },
+    {
+      "Id": 10786,
+      "Title": " Шумораи 2",
+      "FullUrl": "/parvin/divanp/mtm/sh2"
+    },
+    {
+      "Id": 10787,
+      "Title": " Шумораи 3",
+      "FullUrl": "/parvin/divanp/mtm/sh3"
+    },
+    {
+      "Id": 10788,
+      "Title": " Шумораи 4",
+      "FullUrl": "/parvin/divanp/mtm/sh4"
+    },
+    {
+      "Id": 10789,
+      "Title": " Шумораи 5",
+      "FullUrl": "/parvin/divanp/mtm/sh5"
+    },
+    {
+      "Id": 10790,
+      "Title": " Шумораи 6",
+      "FullUrl": "/parvin/divanp/mtm/sh6"
+    },
+    {
+      "Id": 10791,
+      "Title": " Шумораи 7 - орзӯии парвоз",
+      "FullUrl": "/parvin/divanp/mtm/sh7"
+    },
+    {
+      "Id": 10792,
+      "Title": " Шумораи 8 - орзӯии модар",
+      "FullUrl": "/parvin/divanp/mtm/sh8"
+    },
+    {
+      "Id": 10793,
+      "Title": " Шумораи 9 - осоиши бузургон",
+      "FullUrl": "/parvin/divanp/mtm/sh9"
+    },
+    {
+      "Id": 10794,
+      "Title": " Шумораи 10 - ошёни вайрон",
+      "FullUrl": "/parvin/divanp/mtm/sh10"
+    },
+    {
+      "Id": 10795,
+      "Title": " Шумораи 11 - ойини оина",
+      "FullUrl": "/parvin/divanp/mtm/sh11"
+    },
+    {
+      "Id": 10796,
+      "Title": " Шумораи 12 - эҳсон бе самар",
+      "FullUrl": "/parvin/divanp/mtm/sh12"
+    },
+    {
+      "Id": 10797,
+      "Title": " Шумораи 13 - арзиши гавҳар",
+      "FullUrl": "/parvin/divanp/mtm/sh13"
+    },
+    {
+      "Id": 10798,
+      "Title": " Шумораи 14 - аз як ғазал",
+      "FullUrl": "/parvin/divanp/mtm/sh14"
+    },
+    {
+      "Id": 10799,
+      "Title": " Шумораи 15 - ашки ятем",
+      "FullUrl": "/parvin/divanp/mtm/sh15"
+    },
+    {
+      "Id": 10800,
+      "Title": " Шумораи 16 - имрӯзу фардо",
+      "FullUrl": "/parvin/divanp/mtm/sh16"
+    },
+    {
+      "Id": 10801,
+      "Title": " Шумораи 17 - умеду навмидӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh17"
+    },
+    {
+      "Id": 10802,
+      "Title": " Шумораи 18 - андӯҳи фақр",
+      "FullUrl": "/parvin/divanp/mtm/sh18"
+    },
+    {
+      "Id": 10803,
+      "Title": " Шумораи 19 - эй ранҷбар",
+      "FullUrl": "/parvin/divanp/mtm/sh19"
+    },
+    {
+      "Id": 10804,
+      "Title": " Шумораи 20 - эй гурба",
+      "FullUrl": "/parvin/divanp/mtm/sh20"
+    },
+    {
+      "Id": 10805,
+      "Title": " Шумораи 21 - эй мурғак",
+      "FullUrl": "/parvin/divanp/mtm/sh21"
+    },
+    {
+      "Id": 10806,
+      "Title": " Шумораи 22 - бод бирават",
+      "FullUrl": "/parvin/divanp/mtm/sh22"
+    },
+    {
+      "Id": 10807,
+      "Title": " Шумораи 23 - бозии зиндагӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh23"
+    },
+    {
+      "Id": 10808,
+      "Title": " Шумораи 24 - боми шикаста",
+      "FullUrl": "/parvin/divanp/mtm/sh24"
+    },
+    {
+      "Id": 10809,
+      "Title": " Шумораи 25 - булбулу мӯр",
+      "FullUrl": "/parvin/divanp/mtm/sh25"
+    },
+    {
+      "Id": 10810,
+      "Title": " Шумораи 26 - барфу бӯстон",
+      "FullUrl": "/parvin/divanp/mtm/sh26"
+    },
+    {
+      "Id": 10811,
+      "Title": " Шумораи 27 - барги гурезон",
+      "FullUrl": "/parvin/divanp/mtm/sh27"
+    },
+    {
+      "Id": 10812,
+      "Title": " Шумораи 28 - бунафша",
+      "FullUrl": "/parvin/divanp/mtm/sh28"
+    },
+    {
+      "Id": 10813,
+      "Title": " Шумораи 29 - баҳоии ҷавонӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh29"
+    },
+    {
+      "Id": 10814,
+      "Title": " Шумораи 30 - баҳоии некӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh30"
+    },
+    {
+      "Id": 10815,
+      "Title": " Шумораи 31 - бе орзӯ",
+      "FullUrl": "/parvin/divanp/mtm/sh31"
+    },
+    {
+      "Id": 10816,
+      "Title": " Шумораи 32 - бе падар",
+      "FullUrl": "/parvin/divanp/mtm/sh32"
+    },
+    {
+      "Id": 10817,
+      "Title": " Шумораи 33 - поймоли оз",
+      "FullUrl": "/parvin/divanp/mtm/sh33"
+    },
+    {
+      "Id": 10818,
+      "Title": " Шумораи 34 - пояу девор",
+      "FullUrl": "/parvin/divanp/mtm/sh34"
+    },
+    {
+      "Id": 10819,
+      "Title": " Шумораи 35 - паёми гул",
+      "FullUrl": "/parvin/divanp/mtm/sh35"
+    },
+    {
+      "Id": 10820,
+      "Title": " Шумораи 36 - пайки перӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh36"
+    },
+    {
+      "Id": 10821,
+      "Title": " Шумораи 37 - пайванди нур",
+      "FullUrl": "/parvin/divanp/mtm/sh37"
+    },
+    {
+      "Id": 10822,
+      "Title": " Шумораи 38 - тороҷи рӯзгор",
+      "FullUrl": "/parvin/divanp/mtm/sh38"
+    },
+    {
+      "Id": 10823,
+      "Title": " Шумораи 39 - тавоноу нотавон",
+      "FullUrl": "/parvin/divanp/mtm/sh39"
+    },
+    {
+      "Id": 10824,
+      "Title": " Шумораи 40 - тӯшаи пажмурдагӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh40"
+    },
+    {
+      "Id": 10825,
+      "Title": " Шумораи 41 - туҳидаст",
+      "FullUrl": "/parvin/divanp/mtm/sh41"
+    },
+    {
+      "Id": 10826,
+      "Title": " Шумораи 42 - тиру камон",
+      "FullUrl": "/parvin/divanp/mtm/sh42"
+    },
+    {
+      "Id": 10827,
+      "Title": " Шумораи 43 - тираи бахт",
+      "FullUrl": "/parvin/divanp/mtm/sh43"
+    },
+    {
+      "Id": 10828,
+      "Title": " Шумораи 44 - тиморхўор",
+      "FullUrl": "/parvin/divanp/mtm/sh44"
+    },
+    {
+      "Id": 10829,
+      "Title": " Шумораи 45 - ҷомаи ирфон",
+      "FullUrl": "/parvin/divanp/mtm/sh45"
+    },
+    {
+      "Id": 10830,
+      "Title": " Шумораи 46 - ҷону тан",
+      "FullUrl": "/parvin/divanp/mtm/sh46"
+    },
+    {
+      "Id": 10831,
+      "Title": " Шумораи 47 - ҷамоли ҳақ",
+      "FullUrl": "/parvin/divanp/mtm/sh47"
+    },
+    {
+      "Id": 10832,
+      "Title": " Шумораи 48 - ҷулои худо",
+      "FullUrl": "/parvin/divanp/mtm/sh48"
+    },
+    {
+      "Id": 10833,
+      "Title": " Шумораи 49 - чанд панд",
+      "FullUrl": "/parvin/divanp/mtm/sh49"
+    },
+    {
+      "Id": 10834,
+      "Title": " Шумораи 50 - ҳадиси меҳр",
+      "FullUrl": "/parvin/divanp/mtm/sh50"
+    },
+    {
+      "Id": 10835,
+      "Title": " Шумораи 51 - ҳақиқату муҷоз",
+      "FullUrl": "/parvin/divanp/mtm/sh51"
+    },
+    {
+      "Id": 10836,
+      "Title": " Шумораи 52 - хотири хушнӯд",
+      "FullUrl": "/parvin/divanp/mtm/sh52"
+    },
+    {
+      "Id": 10837,
+      "Title": " Шумораи 53 - хон карам",
+      "FullUrl": "/parvin/divanp/mtm/sh53"
+    },
+    {
+      "Id": 10838,
+      "Title": " Шумораи 54 - хӯни дил",
+      "FullUrl": "/parvin/divanp/mtm/sh54"
+    },
+    {
+      "Id": 10839,
+      "Title": " Шумораи 55 - дарахт бе бар",
+      "FullUrl": "/parvin/divanp/mtm/sh55"
+    },
+    {
+      "Id": 10840,
+      "Title": " Шумораи 56 - дарёии нур",
+      "FullUrl": "/parvin/divanp/mtm/sh56"
+    },
+    {
+      "Id": 10841,
+      "Title": " Шумораи 57 - дузди хона",
+      "FullUrl": "/parvin/divanp/mtm/sh57"
+    },
+    {
+      "Id": 10842,
+      "Title": " Шумораи 58 - дузду қозӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh58"
+    },
+    {
+      "Id": 10843,
+      "Title": " Шумораи 59 - дукони риё",
+      "FullUrl": "/parvin/divanp/mtm/sh59"
+    },
+    {
+      "Id": 10844,
+      "Title": " Шумораи 60 - ду маҳзар",
+      "FullUrl": "/parvin/divanp/mtm/sh60"
+    },
+    {
+      "Id": 10845,
+      "Title": " Шумораи 61 - ду ҳамдард",
+      "FullUrl": "/parvin/divanp/mtm/sh61"
+    },
+    {
+      "Id": 10846,
+      "Title": " Шумораи 62 - ду ҳамроз",
+      "FullUrl": "/parvin/divanp/mtm/sh62"
+    },
+    {
+      "Id": 10847,
+      "Title": " Шумораи 63 - дидан ва нодидан",
+      "FullUrl": "/parvin/divanp/mtm/sh63"
+    },
+    {
+      "Id": 10848,
+      "Title": " Шумораи 64 - дидау дил",
+      "FullUrl": "/parvin/divanp/mtm/sh64"
+    },
+    {
+      "Id": 10849,
+      "Title": " Шумораи 65 - девонау занҷир",
+      "FullUrl": "/parvin/divanp/mtm/sh65"
+    },
+    {
+      "Id": 10850,
+      "Title": " Шумораи 66 - зарра",
+      "FullUrl": "/parvin/divanp/mtm/sh66"
+    },
+    {
+      "Id": 10851,
+      "Title": " Шумораи 67 - заррау хафоаш",
+      "FullUrl": "/parvin/divanp/mtm/sh67"
+    },
+    {
+      "Id": 10852,
+      "Title": " Шумораи 68 - роҳи дил",
+      "FullUrl": "/parvin/divanp/mtm/sh68"
+    },
+    {
+      "Id": 10853,
+      "Title": " Шумораи 69 - руфӯии вақт",
+      "FullUrl": "/parvin/divanp/mtm/sh69"
+    },
+    {
+      "Id": 10854,
+      "Title": " Шумораи 70 - ранҷи нахуст",
+      "FullUrl": "/parvin/divanp/mtm/sh70"
+    },
+    {
+      "Id": 10855,
+      "Title": " Шумораи 71 - рӯбоҳи нафас",
+      "FullUrl": "/parvin/divanp/mtm/sh71"
+    },
+    {
+      "Id": 10856,
+      "Title": " Шумораи 72 - рӯҳи озод",
+      "FullUrl": "/parvin/divanp/mtm/sh72"
+    },
+    {
+      "Id": 10857,
+      "Title": " Шумораи 73 - рӯҳи озурда",
+      "FullUrl": "/parvin/divanp/mtm/sh73"
+    },
+    {
+      "Id": 10858,
+      "Title": " Шумораи 74 - равиши офариниш",
+      "FullUrl": "/parvin/divanp/mtm/sh74"
+    },
+    {
+      "Id": 10859,
+      "Title": " Шумораи 75 - зоҳиди худбин",
+      "FullUrl": "/parvin/divanp/mtm/sh75"
+    },
+    {
+      "Id": 10860,
+      "Title": " Шумораи 76 - сипеду сиёҳ",
+      "FullUrl": "/parvin/divanp/mtm/sh76"
+    },
+    {
+      "Id": 10861,
+      "Title": " Шумораи 77 - сахтӣу сахтӣ ҳо",
+      "FullUrl": "/parvin/divanp/mtm/sh77"
+    },
+    {
+      "Id": 10862,
+      "Title": " Шумораи 78 - сарнавишт",
+      "FullUrl": "/parvin/divanp/mtm/sh78"
+    },
+    {
+      "Id": 10863,
+      "Title": " Шумораи 79 - сурӯди хоркн",
+      "FullUrl": "/parvin/divanp/mtm/sh79"
+    },
+    {
+      "Id": 10864,
+      "Title": " Шумораи 80 - сару санг",
+      "FullUrl": "/parvin/divanp/mtm/sh80"
+    },
+    {
+      "Id": 10865,
+      "Title": " Шумораи 81 - саъйу амал",
+      "FullUrl": "/parvin/divanp/mtm/sh81"
+    },
+    {
+      "Id": 10866,
+      "Title": " Шумораи 82 - сафари ашк",
+      "FullUrl": "/parvin/divanp/mtm/sh82"
+    },
+    {
+      "Id": 10867,
+      "Title": " Шумораи 83 - сияҳ рӯй",
+      "FullUrl": "/parvin/divanp/mtm/sh83"
+    },
+    {
+      "Id": 10868,
+      "Title": " Шумораи 84 - шоҳиду шамъ",
+      "FullUrl": "/parvin/divanp/mtm/sh84"
+    },
+    {
+      "Id": 10869,
+      "Title": " Шумораи 85 - шаб",
+      "FullUrl": "/parvin/divanp/mtm/sh85"
+    },
+    {
+      "Id": 10870,
+      "Title": " Шумораи 86 - шбоўиз",
+      "FullUrl": "/parvin/divanp/mtm/sh86"
+    },
+    {
+      "Id": 10871,
+      "Title": " Шумораи 87 - шарти никномӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh87"
+    },
+    {
+      "Id": 10872,
+      "Title": " Шумораи 88 - шикояти перзан",
+      "FullUrl": "/parvin/divanp/mtm/sh88"
+    },
+    {
+      "Id": 10873,
+      "Title": " Шумораи 89 - шикаста",
+      "FullUrl": "/parvin/divanp/mtm/sh89"
+    },
+    {
+      "Id": 10874,
+      "Title": " Шумораи 90 - шиканҷи рӯҳ",
+      "FullUrl": "/parvin/divanp/mtm/sh90"
+    },
+    {
+      "Id": 10875,
+      "Title": " Шумораи 91 - шавқи баробарӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh91"
+    },
+    {
+      "Id": 10876,
+      "Title": " Шумораи 92 - соъиқаи мо , ситам ағниёст",
+      "FullUrl": "/parvin/divanp/mtm/sh92"
+    },
+    {
+      "Id": 10877,
+      "Title": " Шумораи 93 - софу дард",
+      "FullUrl": "/parvin/divanp/mtm/sh93"
+    },
+    {
+      "Id": 10878,
+      "Title": " Шумораи 94 - сайди парешон",
+      "FullUrl": "/parvin/divanp/mtm/sh94"
+    },
+    {
+      "Id": 10879,
+      "Title": " Шумораи 95 - Тифли ятем",
+      "FullUrl": "/parvin/divanp/mtm/sh95"
+    },
+    {
+      "Id": 10880,
+      "Title": " Шумораи 96 - тӯтӣу шукр",
+      "FullUrl": "/parvin/divanp/mtm/sh96"
+    },
+    {
+      "Id": 10881,
+      "Title": " Шумораи 97 - ишқи ҳақ",
+      "FullUrl": "/parvin/divanp/mtm/sh97"
+    },
+    {
+      "Id": 10882,
+      "Title": " Шумораи 98 - умри гул",
+      "FullUrl": "/parvin/divanp/mtm/sh98"
+    },
+    {
+      "Id": 10883,
+      "Title": " Шумораи 99 - аҳди хунин",
+      "FullUrl": "/parvin/divanp/mtm/sh99"
+    },
+    {
+      "Id": 10884,
+      "Title": " Шумораи 100 - айбҷу",
+      "FullUrl": "/parvin/divanp/mtm/sh100"
+    },
+    {
+      "Id": 10885,
+      "Title": " Шумораи 101 - ғурури некбахтон",
+      "FullUrl": "/parvin/divanp/mtm/sh101"
+    },
+    {
+      "Id": 10886,
+      "Title": " Шумораи 102 - фириштаи инс",
+      "FullUrl": "/parvin/divanp/mtm/sh102"
+    },
+    {
+      "Id": 10887,
+      "Title": " Шумораи 103 - фарёди ҳасрат",
+      "FullUrl": "/parvin/divanp/mtm/sh103"
+    },
+    {
+      "Id": 10888,
+      "Title": " Шумораи 104 - фиреби оштӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh104"
+    },
+    {
+      "Id": 10889,
+      "Title": " Шумораи 105 - фалсафа",
+      "FullUrl": "/parvin/divanp/mtm/sh105"
+    },
+    {
+      "Id": 10890,
+      "Title": " Шумораи 106 - қоиди тақдир",
+      "FullUrl": "/parvin/divanp/mtm/sh106"
+    },
+    {
+      "Id": 10891,
+      "Title": " Шумораи 107 - қадар ҳастӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh107"
+    },
+    {
+      "Id": 10892,
+      "Title": " Шумораи 108 - қалби маҷрӯҳ",
+      "FullUrl": "/parvin/divanp/mtm/sh108"
+    },
+    {
+      "Id": 10893,
+      "Title": " Шумораи 109 - корогоҳ",
+      "FullUrl": "/parvin/divanp/mtm/sh109"
+    },
+    {
+      "Id": 10894,
+      "Title": " Шумораи 110 - коргоҳи ҳарир",
+      "FullUrl": "/parvin/divanp/mtm/sh110"
+    },
+    {
+      "Id": 10895,
+      "Title": " Шумораи 111 - корвони чаман",
+      "FullUrl": "/parvin/divanp/mtm/sh111"
+    },
+    {
+      "Id": 10896,
+      "Title": " Шумораи 112 - корҳои мо",
+      "FullUrl": "/parvin/divanp/mtm/sh112"
+    },
+    {
+      "Id": 10897,
+      "Title": " Шумораи 113 - карбосу алмос",
+      "FullUrl": "/parvin/divanp/mtm/sh113"
+    },
+    {
+      "Id": 10898,
+      "Title": " Шумораи 114 - каъбаи дил",
+      "FullUrl": "/parvin/divanp/mtm/sh114"
+    },
+    {
+      "Id": 10899,
+      "Title": " Шумораи 115 - камони қазо",
+      "FullUrl": "/parvin/divanp/mtm/sh115"
+    },
+    {
+      "Id": 10900,
+      "Title": " Шумораи 116 - кӯтаҳи назар",
+      "FullUrl": "/parvin/divanp/mtm/sh116"
+    },
+    {
+      "Id": 10901,
+      "Title": " Шумораи 117 - кӯдаки орзӯманд",
+      "FullUrl": "/parvin/divanp/mtm/sh117"
+    },
+    {
+      "Id": 10902,
+      "Title": " Шумораи 118 - кӯҳу коҳ",
+      "FullUrl": "/parvin/divanp/mtm/sh118"
+    },
+    {
+      "Id": 10903,
+      "Title": " Шумораи 119 - кайфар бе ҳунар",
+      "FullUrl": "/parvin/divanp/mtm/sh119"
+    },
+    {
+      "Id": 10904,
+      "Title": " Шумораи 120 - гузашта бе ҳосил",
+      "FullUrl": "/parvin/divanp/mtm/sh120"
+    },
+    {
+      "Id": 10905,
+      "Title": " Шумораи 121 - гургу саг",
+      "FullUrl": "/parvin/divanp/mtm/sh121"
+    },
+    {
+      "Id": 10906,
+      "Title": " Шумораи 122 - гургу шубон",
+      "FullUrl": "/parvin/divanp/mtm/sh122"
+    },
+    {
+      "Id": 10907,
+      "Title": " Шумораи 123 - гиреҳи гушой",
+      "FullUrl": "/parvin/divanp/mtm/sh123"
+    },
+    {
+      "Id": 10908,
+      "Title": " Шумораи 124 - гиря бе суд",
+      "FullUrl": "/parvin/divanp/mtm/sh124"
+    },
+    {
+      "Id": 10909,
+      "Title": " Шумораи 125 - гуфтору кирдор",
+      "FullUrl": "/parvin/divanp/mtm/sh125"
+    },
+    {
+      "Id": 10910,
+      "Title": " Шумораи 126 - гул бе айб",
+      "FullUrl": "/parvin/divanp/mtm/sh126"
+    },
+    {
+      "Id": 10911,
+      "Title": " Шумораи 127 - гули пажмурда",
+      "FullUrl": "/parvin/divanp/mtm/sh127"
+    },
+    {
+      "Id": 10912,
+      "Title": " Шумораи 128 - гули пинҳон",
+      "FullUrl": "/parvin/divanp/mtm/sh128"
+    },
+    {
+      "Id": 10913,
+      "Title": " Шумораи 129 - гули худру",
+      "FullUrl": "/parvin/divanp/mtm/sh129"
+    },
+    {
+      "Id": 10914,
+      "Title": " Шумораи 130 - гули сурх",
+      "FullUrl": "/parvin/divanp/mtm/sh130"
+    },
+    {
+      "Id": 10915,
+      "Title": " Шумораи 131 - гулу хор",
+      "FullUrl": "/parvin/divanp/mtm/sh131"
+    },
+    {
+      "Id": 10916,
+      "Title": " Шумораи 132 - гулу хок",
+      "FullUrl": "/parvin/divanp/mtm/sh132"
+    },
+    {
+      "Id": 10917,
+      "Title": " Шумораи 133 - гулу шабнам",
+      "FullUrl": "/parvin/divanp/mtm/sh133"
+    },
+    {
+      "Id": 10918,
+      "Title": " Шумораи 134 - гилаи биҷо",
+      "FullUrl": "/parvin/divanp/mtm/sh134"
+    },
+    {
+      "Id": 10919,
+      "Title": " Шумораи 135 - ганҷи эмин",
+      "FullUrl": "/parvin/divanp/mtm/sh135"
+    },
+    {
+      "Id": 10920,
+      "Title": " Шумораи 136 - ганҷи дарвеш",
+      "FullUrl": "/parvin/divanp/mtm/sh136"
+    },
+    {
+      "Id": 10921,
+      "Title": " Шумораи 137 - гавҳари ашк",
+      "FullUrl": "/parvin/divanp/mtm/sh137"
+    },
+    {
+      "Id": 10922,
+      "Title": " Шумораи 138 - гавҳару санг",
+      "FullUrl": "/parvin/divanp/mtm/sh138"
+    },
+    {
+      "Id": 10923,
+      "Title": " Шумораи 139 - лутфи ҳақ",
+      "FullUrl": "/parvin/divanp/mtm/sh139"
+    },
+    {
+      "Id": 10924,
+      "Title": " Шумораи 140 - модари дурандеш",
+      "FullUrl": "/parvin/divanp/mtm/sh140"
+    },
+    {
+      "Id": 10925,
+      "Title": " Шумораи 141 - мурғи зирак",
+      "FullUrl": "/parvin/divanp/mtm/sh141"
+    },
+    {
+      "Id": 10926,
+      "Title": " Шумораи 142 - масту ҳушёр",
+      "FullUrl": "/parvin/divanp/mtm/sh142"
+    },
+    {
+      "Id": 10927,
+      "Title": " Шумораи 143 - меъмори нодон",
+      "FullUrl": "/parvin/divanp/mtm/sh143"
+    },
+    {
+      "Id": 10928,
+      "Title": " Шумораи 144 - мунозира",
+      "FullUrl": "/parvin/divanp/mtm/sh144"
+    },
+    {
+      "Id": 10929,
+      "Title": " Шумораи 145 - мӯру мор",
+      "FullUrl": "/parvin/divanp/mtm/sh145"
+    },
+    {
+      "Id": 10930,
+      "Title": " Шумораи 146 - нои озмуда",
+      "FullUrl": "/parvin/divanp/mtm/sh146"
+    },
+    {
+      "Id": 10931,
+      "Title": " Шумораи 147 - нои аҳл",
+      "FullUrl": "/parvin/divanp/mtm/sh147"
+    },
+    {
+      "Id": 10932,
+      "Title": " Шумораи 148 - нотавон",
+      "FullUrl": "/parvin/divanp/mtm/sh148"
+    },
+    {
+      "Id": 10933,
+      "Title": " Шумораи 149 - нома ба Нӯшервон",
+      "FullUrl": "/parvin/divanp/mtm/sh149"
+    },
+    {
+      "Id": 10934,
+      "Title": " Шумораи 150 - нишони озодагӣ",
+      "FullUrl": "/parvin/divanp/mtm/sh150"
+    },
+    {
+      "Id": 10935,
+      "Title": " Шумораи 151 - нағмаи хӯшаи чин",
+      "FullUrl": "/parvin/divanp/mtm/sh151"
+    },
+    {
+      "Id": 10936,
+      "Title": " Шумораи 152 - нағмаи руфӯгар",
+      "FullUrl": "/parvin/divanp/mtm/sh152"
+    },
+    {
+      "Id": 10937,
+      "Title": " Шумораи 153 - нағмаи субҳ",
+      "FullUrl": "/parvin/divanp/mtm/sh153"
+    },
+    {
+      "Id": 10938,
+      "Title": " Шумораи 154 - нуктае чанд",
+      "FullUrl": "/parvin/divanp/mtm/sh154"
+    },
+    {
+      "Id": 10939,
+      "Title": " Шумораи 155 - накӯҳиши биҷо",
+      "FullUrl": "/parvin/divanp/mtm/sh155"
+    },
+    {
+      "Id": 10940,
+      "Title": " Шумораи 156 - накӯҳиш бе хабарон",
+      "FullUrl": "/parvin/divanp/mtm/sh156"
+    },
+    {
+      "Id": 10941,
+      "Title": " Шумораи 157 - накӯҳиши накӯҳида",
+      "FullUrl": "/parvin/divanp/mtm/sh157"
+    },
+    {
+      "Id": 10942,
+      "Title": " Шумораи 158 - наврӯз",
+      "FullUrl": "/parvin/divanp/mtm/sh158"
+    },
+    {
+      "Id": 10943,
+      "Title": " Шумораи 159 - ниҳоли орзӯ",
+      "FullUrl": "/parvin/divanp/mtm/sh159"
+    },
+    {
+      "Id": 10944,
+      "Title": " Шумораи 160 - некии дил",
+      "FullUrl": "/parvin/divanp/mtm/sh160"
+    },
+    {
+      "Id": 10945,
+      "Title": " Шумораи 161 - ҳарчӣ бодобод",
+      "FullUrl": "/parvin/divanp/mtm/sh161"
+    },
+    {
+      "Id": 10946,
+      "Title": " Шумораи 162 - ҳамнишин ноҳамвор",
+      "FullUrl": "/parvin/divanp/mtm/sh162"
+    },
+    {
+      "Id": 10947,
+      "Title": " Шумораи 163 - ёди ёрон",
+      "FullUrl": "/parvin/divanp/mtm/sh163"
+    },
+    {
+      "Id": 10948,
+      "Title": " Шумораи 164 - қитъа",
+      "FullUrl": "/parvin/divanp/mtm/sh164"
+    },
+    {
+      "Id": 10949,
+      "Title": " Шумораи 165 - ин қитъаро дар таъзияти падари бузургвори худ сурӯда ам",
+      "FullUrl": "/parvin/divanp/mtm/sh165"
+    },
+    {
+      "Id": 10950,
+      "Title": " Шумораи 166 - ин қитъаро барои санги мазори худам сурӯда ам",
+      "FullUrl": "/parvin/divanp/mtm/sh166"
+    },
+    {
+      "Id": 31465,
+      "Title": " Шумораи 167 - қитъа",
+      "FullUrl": "/parvin/divanp/mtm/sh167"
+    },
+    {
+      "Id": 31466,
+      "Title": " Шумораи 168 - қитъа мард пиндоранд парвинро , чаҳ бархе зи аҳли фазл",
+      "FullUrl": "/parvin/divanp/mtm/sh168"
+    },
+    {
+      "Id": 31467,
+      "Title": " Шумораи 169 - қитъа",
+      "FullUrl": "/parvin/divanp/mtm/sh169"
+    },
+    {
+      "Id": 31468,
+      "Title": " Шумораи 170 - қитъа",
+      "FullUrl": "/parvin/divanp/mtm/sh170"
+    },
+    {
+      "Id": 31469,
+      "Title": " Шумораи 171 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh171"
+    },
+    {
+      "Id": 31470,
+      "Title": " Шумораи 172 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh172"
+    },
+    {
+      "Id": 31471,
+      "Title": " Шумораи 173 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh173"
+    },
+    {
+      "Id": 31472,
+      "Title": " Шумораи 174 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh174"
+    },
+    {
+      "Id": 31473,
+      "Title": " Шумораи 175 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh175"
+    },
+    {
+      "Id": 31474,
+      "Title": " Шумораи 176 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh176"
+    },
+    {
+      "Id": 31475,
+      "Title": " Шумораи 177 - абёти пароканда",
+      "FullUrl": "/parvin/divanp/mtm/sh177"
+    },
+    {
+      "Id": 31476,
+      "Title": " Шумораи 178 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh178"
+    },
+    {
+      "Id": 31477,
+      "Title": " Шумораи 179 - байт",
+      "FullUrl": "/parvin/divanp/mtm/sh179"
+    },
+    {
+      "Id": 41262,
+      "Title": " Шумораи 180 - зан дар Эрон",
+      "FullUrl": "/parvin/divanp/mtm/sh180"
+    },
+    {
+      "Id": 41584,
+      "Title": " Шумораи 181 - ҷӯҷаи нофармони шоири номушаххас",
+      "FullUrl": "/parvin/divanp/mtm/sh181"
+    }
+  ]
+}

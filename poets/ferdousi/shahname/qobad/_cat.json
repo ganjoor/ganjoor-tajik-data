@@ -1,0 +1,20 @@
+{
+  "Id": 85,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии Қубоди чиҳил ва се сол буд",
+  "FullUrl": "/ferdousi/shahname/qobad",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1820,
+      "Title": " Бахши 1 - подшоҳии Қубоди чиҳил ва се сол буд",
+      "FullUrl": "/ferdousi/shahname/qobad/sh1"
+    },
+    {
+      "Id": 1821,
+      "Title": " Бахши 2 - достони Мaздaк бо Қубод",
+      "FullUrl": "/ferdousi/shahname/qobad/sh2"
+    }
+  ]
+}

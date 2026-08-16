@@ -1,0 +1,20 @@
+{
+  "Id": 2962,
+  "PoetId": 168,
+  "ParentId": 2956,
+  "TajikTitle": " Руқияи нома",
+  "FullUrl": "/safayee/divan/roghaye",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 129663,
+      "Title": " Бахши 1",
+      "FullUrl": "/safayee/divan/roghaye/sh1"
+    },
+    {
+      "Id": 129664,
+      "Title": " Бахши 2",
+      "FullUrl": "/safayee/divan/roghaye/sh2"
+    }
+  ]
+}

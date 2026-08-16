@@ -1,0 +1,20 @@
+{
+  "Id": 2865,
+  "PoetId": 161,
+  "ParentId": 2863,
+  "TajikTitle": " Мақолати аввал дар таҳзиби ахлоқ",
+  "FullUrl": "/khajenasir/akhlagh/m1",
+  "ChildCats": [
+    {
+      "Id": 2866,
+      "Title": " Қисми аввал дар мабодӣ",
+      "FullUrl": "/khajenasir/akhlagh/m1/g1"
+    },
+    {
+      "Id": 2867,
+      "Title": " Қисми дувум дар мақосид",
+      "FullUrl": "/khajenasir/akhlagh/m1/g2"
+    }
+  ],
+  "Poems": []
+}

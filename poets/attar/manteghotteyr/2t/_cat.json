@@ -1,0 +1,20 @@
+{
+  "Id": 165,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҳикояти тӯтӣ",
+  "FullUrl": "/attar/manteghotteyr/2t",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11879,
+      "Title": " Ҳикояти тӯтӣ",
+      "FullUrl": "/attar/manteghotteyr/2t/sh1"
+    },
+    {
+      "Id": 11880,
+      "Title": " Гуфтугӯии Хизр ( ъ ) бо девона Эй",
+      "FullUrl": "/attar/manteghotteyr/2t/sh2"
+    }
+  ]
+}

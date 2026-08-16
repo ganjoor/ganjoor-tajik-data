@@ -1,0 +1,45 @@
+{
+  "Id": 2776,
+  "PoetId": 152,
+  "ParentId": 2775,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/hamgar/divan",
+  "ChildCats": [
+    {
+      "Id": 2777,
+      "Title": " қасоид",
+      "FullUrl": "/hamgar/divan/ghaside"
+    },
+    {
+      "Id": 2778,
+      "Title": " ғазалиёт",
+      "FullUrl": "/hamgar/divan/ghazal"
+    },
+    {
+      "Id": 2779,
+      "Title": " таркибот",
+      "FullUrl": "/hamgar/divan/tarkib"
+    },
+    {
+      "Id": 2780,
+      "Title": " қатаъот",
+      "FullUrl": "/hamgar/divan/ghete"
+    },
+    {
+      "Id": 2781,
+      "Title": " мъмёт",
+      "FullUrl": "/hamgar/divan/moamma"
+    },
+    {
+      "Id": 2782,
+      "Title": " Ашъори мутафарриқа",
+      "FullUrl": "/hamgar/divan/digar"
+    },
+    {
+      "Id": 2783,
+      "Title": " рубоиёт",
+      "FullUrl": "/hamgar/divan/robaee"
+    }
+  ],
+  "Poems": []
+}

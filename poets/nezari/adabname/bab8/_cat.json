@@ -1,0 +1,20 @@
+{
+  "Id": 2906,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби ҳаштум - дар накӯҳиши ғуруру аҷабу дурӯғу шукри эҳсони худовандгор ба ҷой овардан",
+  "FullUrl": "/nezari/adabname/bab8",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126518,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab8/sh1"
+    },
+    {
+      "Id": 126519,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab8/sh2"
+    }
+  ]
+}

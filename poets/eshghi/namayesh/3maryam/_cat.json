@@ -1,0 +1,35 @@
+{
+  "Id": 2792,
+  "PoetId": 153,
+  "ParentId": 2791,
+  "TajikTitle": " Намойишномаи аидоли пермарди дҳгонӣ ё се таблуии Марям",
+  "FullUrl": "/eshghi/namayesh/3maryam",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 121370,
+      "Title": " Бахши 1 - аидол ё се таблуии ишқӣ",
+      "FullUrl": "/eshghi/namayesh/3maryam/sh1"
+    },
+    {
+      "Id": 121371,
+      "Title": " Бахши 2 - таблуии аввал : шаби маҳтоб",
+      "FullUrl": "/eshghi/namayesh/3maryam/sh2"
+    },
+    {
+      "Id": 121372,
+      "Title": " Бахши 3 - таблуии дувум : рӯзи марги Марям",
+      "FullUrl": "/eshghi/namayesh/3maryam/sh3"
+    },
+    {
+      "Id": 121373,
+      "Title": " Бахши 4 - таблуии сеюм : саргузашти падари Маряму аидол ӯ",
+      "FullUrl": "/eshghi/namayesh/3maryam/sh4"
+    },
+    {
+      "Id": 121374,
+      "Title": " Бахши 5 - матраҳкунанда аидол",
+      "FullUrl": "/eshghi/namayesh/3maryam/sh5"
+    }
+  ]
+}

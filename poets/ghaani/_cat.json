@@ -1,0 +1,39 @@
+{
+  "Id": 1508,
+  "PoetId": 44,
+  "TajikTitle": " Қоонӣ",
+  "FullUrl": "/ghaani",
+  "ChildCats": [
+    {
+      "Id": 1509,
+      "Title": " қасоид",
+      "FullUrl": "/ghaani/ghasidegh"
+    },
+    {
+      "Id": 1717,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ghaani/ghazalgh"
+    },
+    {
+      "Id": 1718,
+      "Title": " мусамматот",
+      "FullUrl": "/ghaani/mosammatgh"
+    },
+    {
+      "Id": 1719,
+      "Title": " Таркиби бандҳо",
+      "FullUrl": "/ghaani/tarkibgh"
+    },
+    {
+      "Id": 1720,
+      "Title": " қатаъот",
+      "FullUrl": "/ghaani/ghetegh"
+    },
+    {
+      "Id": 1721,
+      "Title": " рубоиёт",
+      "FullUrl": "/ghaani/robaeegh"
+    }
+  ],
+  "Poems": []
+}

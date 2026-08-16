@@ -1,0 +1,40 @@
+{
+  "Id": 2269,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " Мадоеҳи алҳҷаҳи аҷҷали аллоҳи фараҷа",
+  "FullUrl": "/moftagher/divan/madayeh/b22",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86192,
+      "Title": " Шумораи 1 - фии влодаҳи алҳҷаҳи аҷҷали аллоҳи фараҷа",
+      "FullUrl": "/moftagher/divan/madayeh/b22/sh1"
+    },
+    {
+      "Id": 86193,
+      "Title": " Шумораи 2 - фии мадҳи аломоми бақияи аллоҳи фии Алъоламин аҷҷали аллоҳи фараҷа",
+      "FullUrl": "/moftagher/divan/madayeh/b22/sh2"
+    },
+    {
+      "Id": 86194,
+      "Title": " Шумораи 3 - фии мадҳи алҳҷаҳи аҷҷали аллоҳи таъолии фараҷа",
+      "FullUrl": "/moftagher/divan/madayeh/b22/sh3"
+    },
+    {
+      "Id": 86195,
+      "Title": " Шумораи 4 - фии мадҳи алҳҷаҳи аҷҷали аллоҳи таъолии фараҷа",
+      "FullUrl": "/moftagher/divan/madayeh/b22/sh4"
+    },
+    {
+      "Id": 86196,
+      "Title": " Шумораи 5 - фии алостғосаҳи болҳҷаҳи аҷҷали аллоҳи фараҷа",
+      "FullUrl": "/moftagher/divan/madayeh/b22/sh5"
+    },
+    {
+      "Id": 86197,
+      "Title": " Шумораи 6 - фии алостғосаҳи болҳҷаҳи аҷҷали аллоҳи таъолии фараҷа",
+      "FullUrl": "/moftagher/divan/madayeh/b22/sh6"
+    }
+  ]
+}

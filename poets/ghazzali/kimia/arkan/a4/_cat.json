@@ -1,0 +1,655 @@
+{
+  "Id": 2861,
+  "PoetId": 160,
+  "ParentId": 2857,
+  "TajikTitle": " Рукни чаҳорум - рукни мунҷӣот",
+  "FullUrl": "/ghazzali/kimia/arkan/a4",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125239,
+      "Title": " Бахши 1 - рукни чаҳорум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh1"
+    },
+    {
+      "Id": 125240,
+      "Title": " Бахши 2 - асли аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh2"
+    },
+    {
+      "Id": 125241,
+      "Title": " Бахши 3 - фазилату савоби тавба",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh3"
+    },
+    {
+      "Id": 125242,
+      "Title": " Бахши 4 - ҳақиқати тавба",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh4"
+    },
+    {
+      "Id": 125243,
+      "Title": " Бахши 5 - пайдо кардан он ки тавба воҷибаст бар ҳамаи касу андари ҳамаи вақт",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh5"
+    },
+    {
+      "Id": 125244,
+      "Title": " Бахши 6 - пайдо кардани қабули тавба",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh6"
+    },
+    {
+      "Id": 125245,
+      "Title": " Бахши 7 - пайдо кардани гуноҳи сғоиру кбоир",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh7"
+    },
+    {
+      "Id": 125246,
+      "Title": " Бахши 8 - фасл ( пайдо кардани ончӣ сғоир бидон кбоир шавад )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh8"
+    },
+    {
+      "Id": 125247,
+      "Title": " Бахши 9 - фасл ( дар баёни тавбаи дурусту аломати он )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh9"
+    },
+    {
+      "Id": 125248,
+      "Title": " Бахши 10 - фасл ( ҳашт кори пас аз гуноҳи куффорат буд )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh10"
+    },
+    {
+      "Id": 125249,
+      "Title": " Бахши 11 - пайдо кардани алоҷи касоне ки тавба накунанд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh11"
+    },
+    {
+      "Id": 125250,
+      "Title": " Бахши 12 - фасл ( тавба аз баъзи гуноҳони дуруст буд ё на )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh12"
+    },
+    {
+      "Id": 125251,
+      "Title": " Бахши 13 - асли дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh13"
+    },
+    {
+      "Id": 125252,
+      "Title": " Бахши 14 - ҳақиқати сабр",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh14"
+    },
+    {
+      "Id": 125253,
+      "Title": " Бахши 15 - пайдо кардан он ки сабри як нима имон чарост",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh15"
+    },
+    {
+      "Id": 125254,
+      "Title": " Бахши 16 - пидокрдни ҳоҷат ба сабри андари ҳамаи авқот",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh16"
+    },
+    {
+      "Id": 125255,
+      "Title": " Бахши 17 - пайдо кардани алоҷи сабр",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh17"
+    },
+    {
+      "Id": 125256,
+      "Title": " Бахши 18 - пайдо кардани фазилати шукру ҳақиқати он",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh18"
+    },
+    {
+      "Id": 125257,
+      "Title": " Бахши 19 - ҳақиқати шукр",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh19"
+    },
+    {
+      "Id": 125258,
+      "Title": " Бахши 20 - пайдо кардан он ки куфрон ҳар неъматӣ он бошад",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh20"
+    },
+    {
+      "Id": 125259,
+      "Title": " Бахши 21 - пайдо кардани ҳақиқати неъмат ки кадом аст",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh21"
+    },
+    {
+      "Id": 125260,
+      "Title": " Бахши 22 - фасл ( раво буд ки чизе дар ҳақ касе неъмат буд ва дар ҳақи дайгарии бало )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh22"
+    },
+    {
+      "Id": 125261,
+      "Title": " Бахши 23 - фасл ( хайри тамомтарин илмасту шари тамомтарин ҷаҳл )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh23"
+    },
+    {
+      "Id": 125262,
+      "Title": " Бахши 24 - фасл ( хушӣҳо ва лиззатҳо бар се дараҷааст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh24"
+    },
+    {
+      "Id": 125263,
+      "Title": " Бахши 25 - пайдо кардани ҷумлаи ақсоми неъмату дараҷоти он",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh25"
+    },
+    {
+      "Id": 125264,
+      "Title": " Бахши 26 - пайдо кардани сабаби тақсири халқ дар шукр",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh26"
+    },
+    {
+      "Id": 125265,
+      "Title": " Бахши 27 - фасл ( бар бало низ шукр бояд кард )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh27"
+    },
+    {
+      "Id": 125266,
+      "Title": " Бахши 28 - асли сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh28"
+    },
+    {
+      "Id": 125267,
+      "Title": " Бахши 29 - фазилати раҷо",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh29"
+    },
+    {
+      "Id": 125268,
+      "Title": " Бахши 30 - ҳақиқати раҷо",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh30"
+    },
+    {
+      "Id": 125269,
+      "Title": " Бахши 31 - алоҷи ҳосил кардани раҷо",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh31"
+    },
+    {
+      "Id": 125270,
+      "Title": " Бахши 32 - пайдо кардани фазилати хавфу ҳақиқату ақсоми он",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh32"
+    },
+    {
+      "Id": 125271,
+      "Title": " Бахши 33 - ҳақиқати хавф",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh33"
+    },
+    {
+      "Id": 125272,
+      "Title": " Бахши 34 - дараҷоти хавф",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh34"
+    },
+    {
+      "Id": 125273,
+      "Title": " Бахши 35 - пайдо кардани анвоъи хавф",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh35"
+    },
+    {
+      "Id": 125274,
+      "Title": " Бахши 36 - пайдо кардани сӯъи хотамат",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh36"
+    },
+    {
+      "Id": 125275,
+      "Title": " Бахши 37 - фасл ( асбоби сӯъи хотамат )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh37"
+    },
+    {
+      "Id": 125276,
+      "Title": " Бахши 38 - алоҷи хавф ба даст овардан",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh38"
+    },
+    {
+      "Id": 125277,
+      "Title": " Бахши 39 - ҳикоёти пайғомбарону млоикаҳ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh39"
+    },
+    {
+      "Id": 125278,
+      "Title": " Бахши 40 - ҳикоёти саҳобау салаф",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh40"
+    },
+    {
+      "Id": 125279,
+      "Title": " Бахши 41 - фасл ( аз хавфу раҷои кадоми фозилтар ? )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh41"
+    },
+    {
+      "Id": 125280,
+      "Title": " Бахши 42 - асли чаҳорум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh42"
+    },
+    {
+      "Id": 125281,
+      "Title": " Бахши 43 - ҳақиқати фақру зуҳд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh43"
+    },
+    {
+      "Id": 125282,
+      "Title": " Бахши 44 - фазилати дарвешӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh44"
+    },
+    {
+      "Id": 125283,
+      "Title": " Бахши 45 - фазилат дарвеш хурсанд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh45"
+    },
+    {
+      "Id": 125284,
+      "Title": " Бахши 46 - фасл ( дарвеши собири фозилтар ё тавонгари шокир )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh46"
+    },
+    {
+      "Id": 125285,
+      "Title": " Бахши 47 - одоби дарвешӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh47"
+    },
+    {
+      "Id": 125286,
+      "Title": " Бахши 48 - одоби стдни ато",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh48"
+    },
+    {
+      "Id": 125287,
+      "Title": " Бахши 49 - пайдо кардан он ки суол безарурат ҳаром аст",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh49"
+    },
+    {
+      "Id": 125288,
+      "Title": " Бахши 50 - фасл ( дараҷоти даравишон )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh50"
+    },
+    {
+      "Id": 125289,
+      "Title": " Бахши 51 - пайдо кардани зуҳду ҳақиқату фазилати он",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh51"
+    },
+    {
+      "Id": 125290,
+      "Title": " Бахши 52 - фазилати зуҳд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh52"
+    },
+    {
+      "Id": 125291,
+      "Title": " Бахши 53 - пайдо кардани дараҷоти зуҳд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh53"
+    },
+    {
+      "Id": 125292,
+      "Title": " Бахши 54 - пайдо кардани ончии зоҳидро бидон қаноат бояд кард дар дунё",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh54"
+    },
+    {
+      "Id": 125293,
+      "Title": " Бахши 55 - асли панҷум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh55"
+    },
+    {
+      "Id": 125294,
+      "Title": " Бахши 56 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh56"
+    },
+    {
+      "Id": 125295,
+      "Title": " Бахши 57 - ҳақиқати ният",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh57"
+    },
+    {
+      "Id": 125296,
+      "Title": " Бахши 58 - фасл ( чаро нияти муъмини беҳтар аз кирдор вайаст ? )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh58"
+    },
+    {
+      "Id": 125297,
+      "Title": " Бахши 59 - пайдо кардани ончӣ мъФў бошад аз ҳадиси нафасу васвос",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh59"
+    },
+    {
+      "Id": 125298,
+      "Title": " Бахши 60 - пайдо кардани ончӣ ба нияти бигардад аз аъмол",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh60"
+    },
+    {
+      "Id": 125299,
+      "Title": " Бахши 61 - қисми дувуми тоъот",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh61"
+    },
+    {
+      "Id": 125300,
+      "Title": " Бахши 62 - қисми сими мубоҳот буд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh62"
+    },
+    {
+      "Id": 125301,
+      "Title": " Бахши 63 - пайдо кардан он ки ният дар ихтиёр наёяд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh63"
+    },
+    {
+      "Id": 125302,
+      "Title": " Бахши 64 - фасл ( бандаи писандида ҳарчӣ кунад барои худо кунад )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh64"
+    },
+    {
+      "Id": 125303,
+      "Title": " Бахши 65 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh65"
+    },
+    {
+      "Id": 125304,
+      "Title": " Бахши 66 - ҳақиқати ихлос",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh66"
+    },
+    {
+      "Id": 125305,
+      "Title": " Бахши 67 - фасл ( ғаш дар ибодати чаҳор дараҷа дорад )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh67"
+    },
+    {
+      "Id": 125306,
+      "Title": " Бахши 68 - фасл ( нияти омехта аз савоб холӣ набошад )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh68"
+    },
+    {
+      "Id": 125307,
+      "Title": " Бахши 69 - боби сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh69"
+    },
+    {
+      "Id": 125308,
+      "Title": " Бахши 70 - асли шашум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh70"
+    },
+    {
+      "Id": 125309,
+      "Title": " Бахши 71 - фасл ( муроқибати садиқону муроқибати порсоён )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh71"
+    },
+    {
+      "Id": 125310,
+      "Title": " Бахши 72 - асли ҳафтум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh72"
+    },
+    {
+      "Id": 125311,
+      "Title": " Бахши 73 - пайдо кардани тафаккур ки барои чаҳ май бояд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh73"
+    },
+    {
+      "Id": 125312,
+      "Title": " Бахши 74 - пайдо кардани майдони фикрат ки дар чаҳ бошад ва куҷо равад",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh74"
+    },
+    {
+      "Id": 125313,
+      "Title": " Бахши 75 - пайдо кардани тафаккур дар аҷоиби халқи худои таъолӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh75"
+    },
+    {
+      "Id": 125314,
+      "Title": " Бахши 76 - ояти дигар заминасту ончӣ дар вай офарӣда аст",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh76"
+    },
+    {
+      "Id": 125315,
+      "Title": " Бахши 77 - асли ҳаштум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh77"
+    },
+    {
+      "Id": 125316,
+      "Title": " Бахши 78 - фазилати таваккул",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh78"
+    },
+    {
+      "Id": 125317,
+      "Title": " Бахши 79 - ҳақиқати тавҳид ки баннои таваккул бар вай аст",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh79"
+    },
+    {
+      "Id": 125318,
+      "Title": " Бахши 80 - фасл ( одамӣ дар нафаси ихтиёри хеш музтараст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh80"
+    },
+    {
+      "Id": 125319,
+      "Title": " Бахши 81 - фасл ( миёни шаръу ақлу тавҳиди ҳеҷ таноқуз нест )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh81"
+    },
+    {
+      "Id": 125320,
+      "Title": " Бахши 82 - пайдо кардани имони дигар ки баннои таваккул бар он аст",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh82"
+    },
+    {
+      "Id": 125321,
+      "Title": " Бахши 83 - пайдо кардани ҳақиқати таваккул",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh83"
+    },
+    {
+      "Id": 125322,
+      "Title": " Бахши 84 - дараҷоти таваккул",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh84"
+    },
+    {
+      "Id": 125323,
+      "Title": " Бахши 85 - пайдо кардани аъмоли мутаваккил",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh85"
+    },
+    {
+      "Id": 125324,
+      "Title": " Бахши 86 - мақоми аввал дар касбу ҷалби манфиат",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh86"
+    },
+    {
+      "Id": 125325,
+      "Title": " Бахши 87 - алоҷ ба даст овардан ин ҳолат",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh87"
+    },
+    {
+      "Id": 125326,
+      "Title": " Бахши 88 - пайдо кардани таваккули мъил",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh88"
+    },
+    {
+      "Id": 125327,
+      "Title": " Бахши 89 - мақоми дигар дар таваккул",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh89"
+    },
+    {
+      "Id": 125328,
+      "Title": " Бахши 90 - фасл ( адхор барои чаҳ касонеи аввалӣ тараст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh90"
+    },
+    {
+      "Id": 125329,
+      "Title": " Бахши 91 - мақоми сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh91"
+    },
+    {
+      "Id": 125330,
+      "Title": " Бахши 92 - одоби мутаваккил чун колои дузди бабрад",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh92"
+    },
+    {
+      "Id": 125331,
+      "Title": " Бахши 93 - мақоми чаҳорум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh93"
+    },
+    {
+      "Id": 125332,
+      "Title": " Бахши 94 - фасл ( чаро аз доғ наҳй омадааст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh94"
+    },
+    {
+      "Id": 125333,
+      "Title": " Бахши 95 - пайдо кардан он ки дору нохӯрдан дар баъзе аз аҳволи фозилтар ва он мухолифати расӯл ( с ) набӯд",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh95"
+    },
+    {
+      "Id": 125334,
+      "Title": " Бахши 96 - фасл ( пинҳони доштани бемории шарт таваккуласт )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh96"
+    },
+    {
+      "Id": 125335,
+      "Title": " Бахши 97 - асли нуҳум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh97"
+    },
+    {
+      "Id": 125336,
+      "Title": " Бахши 98 - фазилати дӯстии худои таъолӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh98"
+    },
+    {
+      "Id": 125337,
+      "Title": " Бахши 99 - ҳақиқати дӯстӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh99"
+    },
+    {
+      "Id": 125338,
+      "Title": " Бахши 100 - пайдо кардани асбоби дӯстӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh100"
+    },
+    {
+      "Id": 125339,
+      "Title": " Бахши 101 - пайдо кардани ҳақиқати некуӣ ки чист",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh101"
+    },
+    {
+      "Id": 125340,
+      "Title": " Бахши 102 - пайдо кардан он ки мустаҳаққи дӯстӣ ба ҳақиқат худоӣаст ъзўҷл",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh102"
+    },
+    {
+      "Id": 125341,
+      "Title": " Бахши 103 - пайдо кардан он ки ҳеҷ лиззат чун лиззати дидори ҳақ таъолӣ нест",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh103"
+    },
+    {
+      "Id": 125342,
+      "Title": " Бахши 104 - асли аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh104"
+    },
+    {
+      "Id": 125343,
+      "Title": " Бахши 105 - асли дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh105"
+    },
+    {
+      "Id": 125344,
+      "Title": " Бахши 106 - асли сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh106"
+    },
+    {
+      "Id": 125345,
+      "Title": " Бахши 107 - асли чаҳорум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh107"
+    },
+    {
+      "Id": 125346,
+      "Title": " Бахши 108 - фасл ( тафовути лиззати дидор бо лиззати маърифат )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh108"
+    },
+    {
+      "Id": 125347,
+      "Title": " Бахши 109 - фасл ( чашми охират на чун чашми дунё буд )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh109"
+    },
+    {
+      "Id": 125348,
+      "Title": " Бахши 110 - фасл ( лиззати маърифату дӯстии худоиро чигуна ме тавон ба даст оварад ? )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh110"
+    },
+    {
+      "Id": 125349,
+      "Title": " Бахши 111 - пайдо кардани сабаби пӯшидагии маърифати ҳақи таъолӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh111"
+    },
+    {
+      "Id": 125350,
+      "Title": " Бахши 112 - пайдо кардани алоҷи муҳаббат",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh112"
+    },
+    {
+      "Id": 125351,
+      "Title": " Бахши 113 - ъломоти муҳаббат",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh113"
+    },
+    {
+      "Id": 125352,
+      "Title": " Бахши 114 - пайдо кардани маънии шавқ ба худои таъолӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh114"
+    },
+    {
+      "Id": 125353,
+      "Title": " Бахши 115 - пайдо кардани ҳақиқати ризоу фазилати он",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh115"
+    },
+    {
+      "Id": 125354,
+      "Title": " Бахши 116 - ҳақиқати ризо",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh116"
+    },
+    {
+      "Id": 125355,
+      "Title": " Бахши 117 - фасл ( дуои мноқз ризо нест )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh117"
+    },
+    {
+      "Id": 125356,
+      "Title": " Бахши 118 - асли даҳум",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh118"
+    },
+    {
+      "Id": 125357,
+      "Title": " Бахши 119 - фасл ( ёдкарди марг бар се ваҷҳаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh119"
+    },
+    {
+      "Id": 125358,
+      "Title": " Бахши 120 - алоҷи асар кардани зикри марг дар дил",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh120"
+    },
+    {
+      "Id": 125359,
+      "Title": " Бахши 121 - пайдо кардани фазилати амли кӯтоҳ",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh121"
+    },
+    {
+      "Id": 125360,
+      "Title": " Бахши 122 - асбоби тӯли амл",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh122"
+    },
+    {
+      "Id": 125361,
+      "Title": " Бахши 123 - алоҷи тӯли амл",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh123"
+    },
+    {
+      "Id": 125362,
+      "Title": " Бахши 124 - дараҷоти тӯли амл",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh124"
+    },
+    {
+      "Id": 125363,
+      "Title": " Бахши 125 - пайдо кардани сакароти маргу шиддат ҷон кандан",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh125"
+    },
+    {
+      "Id": 125364,
+      "Title": " Бахши 126 - доҳиаҳҳои ҷон кандан",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh126"
+    },
+    {
+      "Id": 125365,
+      "Title": " Бахши 127 - пайдо кардани сухани гӯр бо мурда",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh127"
+    },
+    {
+      "Id": 125366,
+      "Title": " Бахши 128 - суоли мункиру накир",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh128"
+    },
+    {
+      "Id": 125367,
+      "Title": " Бахши 129 - пайдо кардани аҳволи мурдагон ки макшуф шудааст ба тариқи хоб",
+      "FullUrl": "/ghazzali/kimia/arkan/a4/sh129"
+    }
+  ]
+}

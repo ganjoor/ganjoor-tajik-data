@@ -1,0 +1,31 @@
+{
+  "Id": 2893,
+  "PoetId": 163,
+  "ParentId": 2878,
+  "TajikTitle": " мншот",
+  "FullUrl": "/yaghma/monshaat",
+  "ChildCats": [
+    {
+      "Id": 2894,
+      "Title": " Бахши аввал",
+      "FullUrl": "/yaghma/monshaat/b1"
+    },
+    {
+      "Id": 2895,
+      "Title": " Бахши дувум",
+      "FullUrl": "/yaghma/monshaat/b2"
+    },
+    {
+      "Id": 2896,
+      "Title": " Бахши сеюм",
+      "FullUrl": "/yaghma/monshaat/b3"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 126485,
+      "Title": " Дебоча ба қалами ҳоҷии Муҳамади асмъили тҳронӣ - ҷомеъи нахустин осори яғмо",
+      "FullUrl": "/yaghma/monshaat/dibache"
+    }
+  ]
+}

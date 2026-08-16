@@ -1,0 +1,25 @@
+{
+  "Id": 1996,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 91 - сӯраи алшмс - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s091",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67829,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s091/sh1"
+    },
+    {
+      "Id": 67830,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s091/sh2"
+    },
+    {
+      "Id": 67831,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s091/sh3"
+    }
+  ]
+}

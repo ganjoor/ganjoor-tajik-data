@@ -1,0 +1,970 @@
+{
+  "Id": 2198,
+  "PoetId": 78,
+  "ParentId": 2197,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/maghrebi/ghazal-sm",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84018,
+      "Title": " Шумораи 1",
+      "FullUrl": "/maghrebi/ghazal-sm/sh1"
+    },
+    {
+      "Id": 84019,
+      "Title": " Шумораи 2",
+      "FullUrl": "/maghrebi/ghazal-sm/sh2"
+    },
+    {
+      "Id": 84020,
+      "Title": " Шумораи 3",
+      "FullUrl": "/maghrebi/ghazal-sm/sh3"
+    },
+    {
+      "Id": 84021,
+      "Title": " Шумораи 4",
+      "FullUrl": "/maghrebi/ghazal-sm/sh4"
+    },
+    {
+      "Id": 84022,
+      "Title": " Шумораи 5",
+      "FullUrl": "/maghrebi/ghazal-sm/sh5"
+    },
+    {
+      "Id": 84023,
+      "Title": " Шумораи 6",
+      "FullUrl": "/maghrebi/ghazal-sm/sh6"
+    },
+    {
+      "Id": 84024,
+      "Title": " Шумораи 7",
+      "FullUrl": "/maghrebi/ghazal-sm/sh7"
+    },
+    {
+      "Id": 84025,
+      "Title": " Шумораи 8",
+      "FullUrl": "/maghrebi/ghazal-sm/sh8"
+    },
+    {
+      "Id": 84026,
+      "Title": " Шумораи 9",
+      "FullUrl": "/maghrebi/ghazal-sm/sh9"
+    },
+    {
+      "Id": 84027,
+      "Title": " Шумораи 10",
+      "FullUrl": "/maghrebi/ghazal-sm/sh10"
+    },
+    {
+      "Id": 84028,
+      "Title": " Шумораи 11",
+      "FullUrl": "/maghrebi/ghazal-sm/sh11"
+    },
+    {
+      "Id": 84029,
+      "Title": " Шумораи 12",
+      "FullUrl": "/maghrebi/ghazal-sm/sh12"
+    },
+    {
+      "Id": 84030,
+      "Title": " Шумораи 13",
+      "FullUrl": "/maghrebi/ghazal-sm/sh13"
+    },
+    {
+      "Id": 84031,
+      "Title": " Шумораи 14",
+      "FullUrl": "/maghrebi/ghazal-sm/sh14"
+    },
+    {
+      "Id": 84032,
+      "Title": " Шумораи 15",
+      "FullUrl": "/maghrebi/ghazal-sm/sh15"
+    },
+    {
+      "Id": 84033,
+      "Title": " Шумораи 16",
+      "FullUrl": "/maghrebi/ghazal-sm/sh16"
+    },
+    {
+      "Id": 84034,
+      "Title": " Шумораи 17",
+      "FullUrl": "/maghrebi/ghazal-sm/sh17"
+    },
+    {
+      "Id": 84035,
+      "Title": " Шумораи 18",
+      "FullUrl": "/maghrebi/ghazal-sm/sh18"
+    },
+    {
+      "Id": 84036,
+      "Title": " Шумораи 19",
+      "FullUrl": "/maghrebi/ghazal-sm/sh19"
+    },
+    {
+      "Id": 84037,
+      "Title": " Шумораи 20",
+      "FullUrl": "/maghrebi/ghazal-sm/sh20"
+    },
+    {
+      "Id": 84038,
+      "Title": " Шумораи 21",
+      "FullUrl": "/maghrebi/ghazal-sm/sh21"
+    },
+    {
+      "Id": 84039,
+      "Title": " Шумораи 22",
+      "FullUrl": "/maghrebi/ghazal-sm/sh22"
+    },
+    {
+      "Id": 84040,
+      "Title": " Шумораи 23",
+      "FullUrl": "/maghrebi/ghazal-sm/sh23"
+    },
+    {
+      "Id": 84041,
+      "Title": " Шумораи 24",
+      "FullUrl": "/maghrebi/ghazal-sm/sh24"
+    },
+    {
+      "Id": 84042,
+      "Title": " Шумораи 25",
+      "FullUrl": "/maghrebi/ghazal-sm/sh25"
+    },
+    {
+      "Id": 84043,
+      "Title": " Шумораи 26",
+      "FullUrl": "/maghrebi/ghazal-sm/sh26"
+    },
+    {
+      "Id": 84044,
+      "Title": " Шумораи 27",
+      "FullUrl": "/maghrebi/ghazal-sm/sh27"
+    },
+    {
+      "Id": 84045,
+      "Title": " Шумораи 28",
+      "FullUrl": "/maghrebi/ghazal-sm/sh28"
+    },
+    {
+      "Id": 84046,
+      "Title": " Шумораи 29",
+      "FullUrl": "/maghrebi/ghazal-sm/sh29"
+    },
+    {
+      "Id": 84047,
+      "Title": " Шумораи 30",
+      "FullUrl": "/maghrebi/ghazal-sm/sh30"
+    },
+    {
+      "Id": 84048,
+      "Title": " Шумораи 31",
+      "FullUrl": "/maghrebi/ghazal-sm/sh31"
+    },
+    {
+      "Id": 84049,
+      "Title": " Шумораи 32",
+      "FullUrl": "/maghrebi/ghazal-sm/sh32"
+    },
+    {
+      "Id": 84050,
+      "Title": " Шумораи 33",
+      "FullUrl": "/maghrebi/ghazal-sm/sh33"
+    },
+    {
+      "Id": 84051,
+      "Title": " Шумораи 34",
+      "FullUrl": "/maghrebi/ghazal-sm/sh34"
+    },
+    {
+      "Id": 84052,
+      "Title": " Шумораи 35",
+      "FullUrl": "/maghrebi/ghazal-sm/sh35"
+    },
+    {
+      "Id": 84053,
+      "Title": " Шумораи 36",
+      "FullUrl": "/maghrebi/ghazal-sm/sh36"
+    },
+    {
+      "Id": 84054,
+      "Title": " Шумораи 37",
+      "FullUrl": "/maghrebi/ghazal-sm/sh37"
+    },
+    {
+      "Id": 84055,
+      "Title": " Шумораи 38",
+      "FullUrl": "/maghrebi/ghazal-sm/sh38"
+    },
+    {
+      "Id": 84056,
+      "Title": " Шумораи 39",
+      "FullUrl": "/maghrebi/ghazal-sm/sh39"
+    },
+    {
+      "Id": 84057,
+      "Title": " Шумораи 40",
+      "FullUrl": "/maghrebi/ghazal-sm/sh40"
+    },
+    {
+      "Id": 84058,
+      "Title": " Шумораи 41",
+      "FullUrl": "/maghrebi/ghazal-sm/sh41"
+    },
+    {
+      "Id": 84059,
+      "Title": " Шумораи 42",
+      "FullUrl": "/maghrebi/ghazal-sm/sh42"
+    },
+    {
+      "Id": 84060,
+      "Title": " Шумораи 43",
+      "FullUrl": "/maghrebi/ghazal-sm/sh43"
+    },
+    {
+      "Id": 84061,
+      "Title": " Шумораи 44",
+      "FullUrl": "/maghrebi/ghazal-sm/sh44"
+    },
+    {
+      "Id": 84062,
+      "Title": " Шумораи 45",
+      "FullUrl": "/maghrebi/ghazal-sm/sh45"
+    },
+    {
+      "Id": 84063,
+      "Title": " Шумораи 46",
+      "FullUrl": "/maghrebi/ghazal-sm/sh46"
+    },
+    {
+      "Id": 84064,
+      "Title": " Шумораи 47",
+      "FullUrl": "/maghrebi/ghazal-sm/sh47"
+    },
+    {
+      "Id": 84065,
+      "Title": " Шумораи 48",
+      "FullUrl": "/maghrebi/ghazal-sm/sh48"
+    },
+    {
+      "Id": 84066,
+      "Title": " Шумораи 49",
+      "FullUrl": "/maghrebi/ghazal-sm/sh49"
+    },
+    {
+      "Id": 84067,
+      "Title": " Шумораи 50",
+      "FullUrl": "/maghrebi/ghazal-sm/sh50"
+    },
+    {
+      "Id": 84068,
+      "Title": " Шумораи 51",
+      "FullUrl": "/maghrebi/ghazal-sm/sh51"
+    },
+    {
+      "Id": 84069,
+      "Title": " Шумораи 52",
+      "FullUrl": "/maghrebi/ghazal-sm/sh52"
+    },
+    {
+      "Id": 84070,
+      "Title": " Шумораи 53",
+      "FullUrl": "/maghrebi/ghazal-sm/sh53"
+    },
+    {
+      "Id": 84071,
+      "Title": " Шумораи 54",
+      "FullUrl": "/maghrebi/ghazal-sm/sh54"
+    },
+    {
+      "Id": 84072,
+      "Title": " Шумораи 55",
+      "FullUrl": "/maghrebi/ghazal-sm/sh55"
+    },
+    {
+      "Id": 84073,
+      "Title": " Шумораи 56",
+      "FullUrl": "/maghrebi/ghazal-sm/sh56"
+    },
+    {
+      "Id": 84074,
+      "Title": " Шумораи 57",
+      "FullUrl": "/maghrebi/ghazal-sm/sh57"
+    },
+    {
+      "Id": 84075,
+      "Title": " Шумораи 58",
+      "FullUrl": "/maghrebi/ghazal-sm/sh58"
+    },
+    {
+      "Id": 84076,
+      "Title": " Шумораи 59",
+      "FullUrl": "/maghrebi/ghazal-sm/sh59"
+    },
+    {
+      "Id": 84077,
+      "Title": " Шумораи 60",
+      "FullUrl": "/maghrebi/ghazal-sm/sh60"
+    },
+    {
+      "Id": 84078,
+      "Title": " Шумораи 61",
+      "FullUrl": "/maghrebi/ghazal-sm/sh61"
+    },
+    {
+      "Id": 84079,
+      "Title": " Шумораи 62",
+      "FullUrl": "/maghrebi/ghazal-sm/sh62"
+    },
+    {
+      "Id": 84080,
+      "Title": " Шумораи 63",
+      "FullUrl": "/maghrebi/ghazal-sm/sh63"
+    },
+    {
+      "Id": 84081,
+      "Title": " Шумораи 64",
+      "FullUrl": "/maghrebi/ghazal-sm/sh64"
+    },
+    {
+      "Id": 84082,
+      "Title": " Шумораи 65",
+      "FullUrl": "/maghrebi/ghazal-sm/sh65"
+    },
+    {
+      "Id": 84083,
+      "Title": " Шумораи 66",
+      "FullUrl": "/maghrebi/ghazal-sm/sh66"
+    },
+    {
+      "Id": 84084,
+      "Title": " Шумораи 67",
+      "FullUrl": "/maghrebi/ghazal-sm/sh67"
+    },
+    {
+      "Id": 84085,
+      "Title": " Шумораи 68",
+      "FullUrl": "/maghrebi/ghazal-sm/sh68"
+    },
+    {
+      "Id": 84086,
+      "Title": " Шумораи 69",
+      "FullUrl": "/maghrebi/ghazal-sm/sh69"
+    },
+    {
+      "Id": 84087,
+      "Title": " Шумораи 70",
+      "FullUrl": "/maghrebi/ghazal-sm/sh70"
+    },
+    {
+      "Id": 84088,
+      "Title": " Шумораи 71",
+      "FullUrl": "/maghrebi/ghazal-sm/sh71"
+    },
+    {
+      "Id": 84089,
+      "Title": " Шумораи 72",
+      "FullUrl": "/maghrebi/ghazal-sm/sh72"
+    },
+    {
+      "Id": 84090,
+      "Title": " Шумораи 73",
+      "FullUrl": "/maghrebi/ghazal-sm/sh73"
+    },
+    {
+      "Id": 84091,
+      "Title": " Шумораи 74",
+      "FullUrl": "/maghrebi/ghazal-sm/sh74"
+    },
+    {
+      "Id": 84092,
+      "Title": " Шумораи 75",
+      "FullUrl": "/maghrebi/ghazal-sm/sh75"
+    },
+    {
+      "Id": 84093,
+      "Title": " Шумораи 76",
+      "FullUrl": "/maghrebi/ghazal-sm/sh76"
+    },
+    {
+      "Id": 84094,
+      "Title": " Шумораи 77",
+      "FullUrl": "/maghrebi/ghazal-sm/sh77"
+    },
+    {
+      "Id": 84095,
+      "Title": " Шумораи 78",
+      "FullUrl": "/maghrebi/ghazal-sm/sh78"
+    },
+    {
+      "Id": 84096,
+      "Title": " Шумораи 79",
+      "FullUrl": "/maghrebi/ghazal-sm/sh79"
+    },
+    {
+      "Id": 84097,
+      "Title": " Шумораи 80",
+      "FullUrl": "/maghrebi/ghazal-sm/sh80"
+    },
+    {
+      "Id": 84098,
+      "Title": " Шумораи 81",
+      "FullUrl": "/maghrebi/ghazal-sm/sh81"
+    },
+    {
+      "Id": 84099,
+      "Title": " Шумораи 82",
+      "FullUrl": "/maghrebi/ghazal-sm/sh82"
+    },
+    {
+      "Id": 84100,
+      "Title": " Шумораи 83",
+      "FullUrl": "/maghrebi/ghazal-sm/sh83"
+    },
+    {
+      "Id": 84101,
+      "Title": " Шумораи 84",
+      "FullUrl": "/maghrebi/ghazal-sm/sh84"
+    },
+    {
+      "Id": 84102,
+      "Title": " Шумораи 85",
+      "FullUrl": "/maghrebi/ghazal-sm/sh85"
+    },
+    {
+      "Id": 84103,
+      "Title": " Шумораи 86",
+      "FullUrl": "/maghrebi/ghazal-sm/sh86"
+    },
+    {
+      "Id": 84104,
+      "Title": " Шумораи 87",
+      "FullUrl": "/maghrebi/ghazal-sm/sh87"
+    },
+    {
+      "Id": 84105,
+      "Title": " Шумораи 88",
+      "FullUrl": "/maghrebi/ghazal-sm/sh88"
+    },
+    {
+      "Id": 84106,
+      "Title": " Шумораи 89",
+      "FullUrl": "/maghrebi/ghazal-sm/sh89"
+    },
+    {
+      "Id": 84107,
+      "Title": " Шумораи 90",
+      "FullUrl": "/maghrebi/ghazal-sm/sh90"
+    },
+    {
+      "Id": 84108,
+      "Title": " Шумораи 91",
+      "FullUrl": "/maghrebi/ghazal-sm/sh91"
+    },
+    {
+      "Id": 84109,
+      "Title": " Шумораи 92",
+      "FullUrl": "/maghrebi/ghazal-sm/sh92"
+    },
+    {
+      "Id": 84110,
+      "Title": " Шумораи 93",
+      "FullUrl": "/maghrebi/ghazal-sm/sh93"
+    },
+    {
+      "Id": 84111,
+      "Title": " Шумораи 94",
+      "FullUrl": "/maghrebi/ghazal-sm/sh94"
+    },
+    {
+      "Id": 84112,
+      "Title": " Шумораи 95",
+      "FullUrl": "/maghrebi/ghazal-sm/sh95"
+    },
+    {
+      "Id": 84113,
+      "Title": " Шумораи 96",
+      "FullUrl": "/maghrebi/ghazal-sm/sh96"
+    },
+    {
+      "Id": 84114,
+      "Title": " Шумораи 97",
+      "FullUrl": "/maghrebi/ghazal-sm/sh97"
+    },
+    {
+      "Id": 84115,
+      "Title": " Шумораи 98",
+      "FullUrl": "/maghrebi/ghazal-sm/sh98"
+    },
+    {
+      "Id": 84116,
+      "Title": " Шумораи 99",
+      "FullUrl": "/maghrebi/ghazal-sm/sh99"
+    },
+    {
+      "Id": 84117,
+      "Title": " Шумораи 100",
+      "FullUrl": "/maghrebi/ghazal-sm/sh100"
+    },
+    {
+      "Id": 84118,
+      "Title": " Шумораи 101",
+      "FullUrl": "/maghrebi/ghazal-sm/sh101"
+    },
+    {
+      "Id": 84119,
+      "Title": " Шумораи 102",
+      "FullUrl": "/maghrebi/ghazal-sm/sh102"
+    },
+    {
+      "Id": 84120,
+      "Title": " Шумораи 103",
+      "FullUrl": "/maghrebi/ghazal-sm/sh103"
+    },
+    {
+      "Id": 84121,
+      "Title": " Шумораи 104",
+      "FullUrl": "/maghrebi/ghazal-sm/sh104"
+    },
+    {
+      "Id": 84122,
+      "Title": " Шумораи 105",
+      "FullUrl": "/maghrebi/ghazal-sm/sh105"
+    },
+    {
+      "Id": 84123,
+      "Title": " Шумораи 106",
+      "FullUrl": "/maghrebi/ghazal-sm/sh106"
+    },
+    {
+      "Id": 84124,
+      "Title": " Шумораи 107",
+      "FullUrl": "/maghrebi/ghazal-sm/sh107"
+    },
+    {
+      "Id": 84125,
+      "Title": " Шумораи 108",
+      "FullUrl": "/maghrebi/ghazal-sm/sh108"
+    },
+    {
+      "Id": 84126,
+      "Title": " Шумораи 109",
+      "FullUrl": "/maghrebi/ghazal-sm/sh109"
+    },
+    {
+      "Id": 84127,
+      "Title": " Шумораи 110",
+      "FullUrl": "/maghrebi/ghazal-sm/sh110"
+    },
+    {
+      "Id": 84128,
+      "Title": " Шумораи 111",
+      "FullUrl": "/maghrebi/ghazal-sm/sh111"
+    },
+    {
+      "Id": 84129,
+      "Title": " Шумораи 112",
+      "FullUrl": "/maghrebi/ghazal-sm/sh112"
+    },
+    {
+      "Id": 84130,
+      "Title": " Шумораи 113",
+      "FullUrl": "/maghrebi/ghazal-sm/sh113"
+    },
+    {
+      "Id": 84131,
+      "Title": " Шумораи 114",
+      "FullUrl": "/maghrebi/ghazal-sm/sh114"
+    },
+    {
+      "Id": 84132,
+      "Title": " Шумораи 115",
+      "FullUrl": "/maghrebi/ghazal-sm/sh115"
+    },
+    {
+      "Id": 84133,
+      "Title": " Шумораи 116",
+      "FullUrl": "/maghrebi/ghazal-sm/sh116"
+    },
+    {
+      "Id": 84134,
+      "Title": " Шумораи 117",
+      "FullUrl": "/maghrebi/ghazal-sm/sh117"
+    },
+    {
+      "Id": 84135,
+      "Title": " Шумораи 118",
+      "FullUrl": "/maghrebi/ghazal-sm/sh118"
+    },
+    {
+      "Id": 84136,
+      "Title": " Шумораи 119",
+      "FullUrl": "/maghrebi/ghazal-sm/sh119"
+    },
+    {
+      "Id": 84137,
+      "Title": " Шумораи 120",
+      "FullUrl": "/maghrebi/ghazal-sm/sh120"
+    },
+    {
+      "Id": 84138,
+      "Title": " Шумораи 121",
+      "FullUrl": "/maghrebi/ghazal-sm/sh121"
+    },
+    {
+      "Id": 84139,
+      "Title": " Шумораи 122",
+      "FullUrl": "/maghrebi/ghazal-sm/sh122"
+    },
+    {
+      "Id": 84140,
+      "Title": " Шумораи 123",
+      "FullUrl": "/maghrebi/ghazal-sm/sh123"
+    },
+    {
+      "Id": 84141,
+      "Title": " Шумораи 124",
+      "FullUrl": "/maghrebi/ghazal-sm/sh124"
+    },
+    {
+      "Id": 84142,
+      "Title": " Шумораи 125",
+      "FullUrl": "/maghrebi/ghazal-sm/sh125"
+    },
+    {
+      "Id": 84143,
+      "Title": " Шумораи 126",
+      "FullUrl": "/maghrebi/ghazal-sm/sh126"
+    },
+    {
+      "Id": 84144,
+      "Title": " Шумораи 127",
+      "FullUrl": "/maghrebi/ghazal-sm/sh127"
+    },
+    {
+      "Id": 84145,
+      "Title": " Шумораи 128",
+      "FullUrl": "/maghrebi/ghazal-sm/sh128"
+    },
+    {
+      "Id": 84146,
+      "Title": " Шумораи 129",
+      "FullUrl": "/maghrebi/ghazal-sm/sh129"
+    },
+    {
+      "Id": 84147,
+      "Title": " Шумораи 130",
+      "FullUrl": "/maghrebi/ghazal-sm/sh130"
+    },
+    {
+      "Id": 84148,
+      "Title": " Шумораи 131",
+      "FullUrl": "/maghrebi/ghazal-sm/sh131"
+    },
+    {
+      "Id": 84149,
+      "Title": " Шумораи 132",
+      "FullUrl": "/maghrebi/ghazal-sm/sh132"
+    },
+    {
+      "Id": 84150,
+      "Title": " Шумораи 133",
+      "FullUrl": "/maghrebi/ghazal-sm/sh133"
+    },
+    {
+      "Id": 84151,
+      "Title": " Шумораи 134",
+      "FullUrl": "/maghrebi/ghazal-sm/sh134"
+    },
+    {
+      "Id": 84152,
+      "Title": " Шумораи 135",
+      "FullUrl": "/maghrebi/ghazal-sm/sh135"
+    },
+    {
+      "Id": 84153,
+      "Title": " Шумораи 136",
+      "FullUrl": "/maghrebi/ghazal-sm/sh136"
+    },
+    {
+      "Id": 84154,
+      "Title": " Шумораи 137",
+      "FullUrl": "/maghrebi/ghazal-sm/sh137"
+    },
+    {
+      "Id": 84155,
+      "Title": " Шумораи 138",
+      "FullUrl": "/maghrebi/ghazal-sm/sh138"
+    },
+    {
+      "Id": 84156,
+      "Title": " Шумораи 139",
+      "FullUrl": "/maghrebi/ghazal-sm/sh139"
+    },
+    {
+      "Id": 84157,
+      "Title": " Шумораи 140",
+      "FullUrl": "/maghrebi/ghazal-sm/sh140"
+    },
+    {
+      "Id": 84158,
+      "Title": " Шумораи 141",
+      "FullUrl": "/maghrebi/ghazal-sm/sh141"
+    },
+    {
+      "Id": 84159,
+      "Title": " Шумораи 142",
+      "FullUrl": "/maghrebi/ghazal-sm/sh142"
+    },
+    {
+      "Id": 84160,
+      "Title": " Шумораи 143",
+      "FullUrl": "/maghrebi/ghazal-sm/sh143"
+    },
+    {
+      "Id": 84161,
+      "Title": " Шумораи 144",
+      "FullUrl": "/maghrebi/ghazal-sm/sh144"
+    },
+    {
+      "Id": 84162,
+      "Title": " Шумораи 145",
+      "FullUrl": "/maghrebi/ghazal-sm/sh145"
+    },
+    {
+      "Id": 84163,
+      "Title": " Шумораи 146",
+      "FullUrl": "/maghrebi/ghazal-sm/sh146"
+    },
+    {
+      "Id": 84164,
+      "Title": " Шумораи 147",
+      "FullUrl": "/maghrebi/ghazal-sm/sh147"
+    },
+    {
+      "Id": 84165,
+      "Title": " Шумораи 148",
+      "FullUrl": "/maghrebi/ghazal-sm/sh148"
+    },
+    {
+      "Id": 84166,
+      "Title": " Шумораи 149",
+      "FullUrl": "/maghrebi/ghazal-sm/sh149"
+    },
+    {
+      "Id": 84167,
+      "Title": " Шумораи 150",
+      "FullUrl": "/maghrebi/ghazal-sm/sh150"
+    },
+    {
+      "Id": 84168,
+      "Title": " Шумораи 151",
+      "FullUrl": "/maghrebi/ghazal-sm/sh151"
+    },
+    {
+      "Id": 84169,
+      "Title": " Шумораи 152",
+      "FullUrl": "/maghrebi/ghazal-sm/sh152"
+    },
+    {
+      "Id": 84170,
+      "Title": " Шумораи 153",
+      "FullUrl": "/maghrebi/ghazal-sm/sh153"
+    },
+    {
+      "Id": 84171,
+      "Title": " Шумораи 154",
+      "FullUrl": "/maghrebi/ghazal-sm/sh154"
+    },
+    {
+      "Id": 84172,
+      "Title": " Шумораи 155",
+      "FullUrl": "/maghrebi/ghazal-sm/sh155"
+    },
+    {
+      "Id": 84173,
+      "Title": " Шумораи 156",
+      "FullUrl": "/maghrebi/ghazal-sm/sh156"
+    },
+    {
+      "Id": 84174,
+      "Title": " Шумораи 157",
+      "FullUrl": "/maghrebi/ghazal-sm/sh157"
+    },
+    {
+      "Id": 84175,
+      "Title": " Шумораи 158",
+      "FullUrl": "/maghrebi/ghazal-sm/sh158"
+    },
+    {
+      "Id": 84176,
+      "Title": " Шумораи 159",
+      "FullUrl": "/maghrebi/ghazal-sm/sh159"
+    },
+    {
+      "Id": 84177,
+      "Title": " Шумораи 160",
+      "FullUrl": "/maghrebi/ghazal-sm/sh160"
+    },
+    {
+      "Id": 84178,
+      "Title": " Шумораи 161",
+      "FullUrl": "/maghrebi/ghazal-sm/sh161"
+    },
+    {
+      "Id": 84179,
+      "Title": " Шумораи 162",
+      "FullUrl": "/maghrebi/ghazal-sm/sh162"
+    },
+    {
+      "Id": 84180,
+      "Title": " Шумораи 163",
+      "FullUrl": "/maghrebi/ghazal-sm/sh163"
+    },
+    {
+      "Id": 84181,
+      "Title": " Шумораи 164",
+      "FullUrl": "/maghrebi/ghazal-sm/sh164"
+    },
+    {
+      "Id": 84182,
+      "Title": " Шумораи 165",
+      "FullUrl": "/maghrebi/ghazal-sm/sh165"
+    },
+    {
+      "Id": 84183,
+      "Title": " Шумораи 166",
+      "FullUrl": "/maghrebi/ghazal-sm/sh166"
+    },
+    {
+      "Id": 84184,
+      "Title": " Шумораи 167",
+      "FullUrl": "/maghrebi/ghazal-sm/sh167"
+    },
+    {
+      "Id": 84185,
+      "Title": " Шумораи 168",
+      "FullUrl": "/maghrebi/ghazal-sm/sh168"
+    },
+    {
+      "Id": 84186,
+      "Title": " Шумораи 169",
+      "FullUrl": "/maghrebi/ghazal-sm/sh169"
+    },
+    {
+      "Id": 84187,
+      "Title": " Шумораи 170",
+      "FullUrl": "/maghrebi/ghazal-sm/sh170"
+    },
+    {
+      "Id": 84188,
+      "Title": " Шумораи 171",
+      "FullUrl": "/maghrebi/ghazal-sm/sh171"
+    },
+    {
+      "Id": 84189,
+      "Title": " Шумораи 172",
+      "FullUrl": "/maghrebi/ghazal-sm/sh172"
+    },
+    {
+      "Id": 84190,
+      "Title": " Шумораи 173",
+      "FullUrl": "/maghrebi/ghazal-sm/sh173"
+    },
+    {
+      "Id": 84191,
+      "Title": " Шумораи 174",
+      "FullUrl": "/maghrebi/ghazal-sm/sh174"
+    },
+    {
+      "Id": 84192,
+      "Title": " Шумораи 175",
+      "FullUrl": "/maghrebi/ghazal-sm/sh175"
+    },
+    {
+      "Id": 84193,
+      "Title": " Шумораи 176",
+      "FullUrl": "/maghrebi/ghazal-sm/sh176"
+    },
+    {
+      "Id": 84194,
+      "Title": " Шумораи 177",
+      "FullUrl": "/maghrebi/ghazal-sm/sh177"
+    },
+    {
+      "Id": 84195,
+      "Title": " Шумораи 178",
+      "FullUrl": "/maghrebi/ghazal-sm/sh178"
+    },
+    {
+      "Id": 84196,
+      "Title": " Шумораи 179",
+      "FullUrl": "/maghrebi/ghazal-sm/sh179"
+    },
+    {
+      "Id": 84197,
+      "Title": " Шумораи 180",
+      "FullUrl": "/maghrebi/ghazal-sm/sh180"
+    },
+    {
+      "Id": 84198,
+      "Title": " Шумораи 181",
+      "FullUrl": "/maghrebi/ghazal-sm/sh181"
+    },
+    {
+      "Id": 84199,
+      "Title": " Шумораи 182",
+      "FullUrl": "/maghrebi/ghazal-sm/sh182"
+    },
+    {
+      "Id": 84200,
+      "Title": " Шумораи 183",
+      "FullUrl": "/maghrebi/ghazal-sm/sh183"
+    },
+    {
+      "Id": 84201,
+      "Title": " Шумораи 184",
+      "FullUrl": "/maghrebi/ghazal-sm/sh184"
+    },
+    {
+      "Id": 84202,
+      "Title": " Шумораи 185",
+      "FullUrl": "/maghrebi/ghazal-sm/sh185"
+    },
+    {
+      "Id": 84203,
+      "Title": " Шумораи 186",
+      "FullUrl": "/maghrebi/ghazal-sm/sh186"
+    },
+    {
+      "Id": 84204,
+      "Title": " Шумораи 187",
+      "FullUrl": "/maghrebi/ghazal-sm/sh187"
+    },
+    {
+      "Id": 84205,
+      "Title": " Шумораи 188",
+      "FullUrl": "/maghrebi/ghazal-sm/sh188"
+    },
+    {
+      "Id": 84206,
+      "Title": " Шумораи 189",
+      "FullUrl": "/maghrebi/ghazal-sm/sh189"
+    },
+    {
+      "Id": 84207,
+      "Title": " Шумораи 190",
+      "FullUrl": "/maghrebi/ghazal-sm/sh190"
+    },
+    {
+      "Id": 84208,
+      "Title": " Шумораи 191",
+      "FullUrl": "/maghrebi/ghazal-sm/sh191"
+    },
+    {
+      "Id": 140618,
+      "Title": " Шумораи 192",
+      "FullUrl": "/maghrebi/ghazal-sm/sh192"
+    }
+  ]
+}

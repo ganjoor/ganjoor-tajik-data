@@ -1,0 +1,55 @@
+{
+  "Id": 1671,
+  "PoetId": 7,
+  "ParentId": 1665,
+  "TajikTitle": " Боби шашум дар заъфу перӣ",
+  "FullUrl": "/saadi/golestan/gbab6",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 41445,
+      "Title": " Ҳикояти шумораи 1",
+      "FullUrl": "/saadi/golestan/gbab6/sh1"
+    },
+    {
+      "Id": 41446,
+      "Title": " Ҳикояти шумораи 2",
+      "FullUrl": "/saadi/golestan/gbab6/sh2"
+    },
+    {
+      "Id": 41447,
+      "Title": " Ҳикояти шумораи 3",
+      "FullUrl": "/saadi/golestan/gbab6/sh3"
+    },
+    {
+      "Id": 41448,
+      "Title": " Ҳикояти шумораи 4",
+      "FullUrl": "/saadi/golestan/gbab6/sh4"
+    },
+    {
+      "Id": 41449,
+      "Title": " Ҳикояти шумораи 5",
+      "FullUrl": "/saadi/golestan/gbab6/sh5"
+    },
+    {
+      "Id": 41450,
+      "Title": " Ҳикояти шумораи 6",
+      "FullUrl": "/saadi/golestan/gbab6/sh6"
+    },
+    {
+      "Id": 41451,
+      "Title": " Ҳикояти шумораи 7",
+      "FullUrl": "/saadi/golestan/gbab6/sh7"
+    },
+    {
+      "Id": 41452,
+      "Title": " Ҳикояти шумораи 8",
+      "FullUrl": "/saadi/golestan/gbab6/sh8"
+    },
+    {
+      "Id": 41453,
+      "Title": " Ҳикояти шумораи 9",
+      "FullUrl": "/saadi/golestan/gbab6/sh9"
+    }
+  ]
+}

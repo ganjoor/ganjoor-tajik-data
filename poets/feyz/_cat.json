@@ -1,0 +1,19 @@
+{
+  "Id": 1125,
+  "PoetId": 39,
+  "TajikTitle": " Файзи кошонӣ",
+  "FullUrl": "/feyz",
+  "ChildCats": [
+    {
+      "Id": 1126,
+      "Title": " Девони ашъор",
+      "FullUrl": "/feyz/divanz"
+    },
+    {
+      "Id": 2119,
+      "Title": " Шавқи Меҳдӣ",
+      "FullUrl": "/feyz/showgh-e-mahdi"
+    }
+  ],
+  "Poems": []
+}

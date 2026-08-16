@@ -1,0 +1,50 @@
+{
+  "Id": 2153,
+  "PoetId": 30,
+  "ParentId": 2146,
+  "TajikTitle": " Дафтари чаҳорум - қисмати дувум",
+  "FullUrl": "/bahaee/kashkool/d4b2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 80962,
+      "Title": " Бахши аввал - қисмати аввал",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh1"
+    },
+    {
+      "Id": 80963,
+      "Title": " Бахши аввал - қисмати дувум",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh2"
+    },
+    {
+      "Id": 80964,
+      "Title": " Бахши дувум - қисмати аввал",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh3"
+    },
+    {
+      "Id": 80965,
+      "Title": " Бахши дувум - қисмати дувум",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh4"
+    },
+    {
+      "Id": 80966,
+      "Title": " Бахши сеюм - қисмати аввал",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh5"
+    },
+    {
+      "Id": 80967,
+      "Title": " Бахши сеюм - қисмати дувум",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh6"
+    },
+    {
+      "Id": 80968,
+      "Title": " Бахши чаҳорум",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh7"
+    },
+    {
+      "Id": 80969,
+      "Title": " Бахши панҷум",
+      "FullUrl": "/bahaee/kashkool/d4b2/sh8"
+    }
+  ]
+}

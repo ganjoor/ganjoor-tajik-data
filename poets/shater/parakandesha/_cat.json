@@ -1,0 +1,40 @@
+{
+  "Id": 1825,
+  "PoetId": 55,
+  "ParentId": 1821,
+  "TajikTitle": " Ғазалиёти нотамому ашъори пароканда",
+  "FullUrl": "/shater/parakandesha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 50758,
+      "Title": " мубтало",
+      "FullUrl": "/shater/parakandesha/sh1"
+    },
+    {
+      "Id": 50759,
+      "Title": " Зулфи ту",
+      "FullUrl": "/shater/parakandesha/sh2"
+    },
+    {
+      "Id": 50760,
+      "Title": " Ноз кун",
+      "FullUrl": "/shater/parakandesha/sh3"
+    },
+    {
+      "Id": 50761,
+      "Title": " Таъбири хоби парешон",
+      "FullUrl": "/shater/parakandesha/sh4"
+    },
+    {
+      "Id": 50762,
+      "Title": " тасвир",
+      "FullUrl": "/shater/parakandesha/sh5"
+    },
+    {
+      "Id": 50763,
+      "Title": " Қанди лаъл",
+      "FullUrl": "/shater/parakandesha/sh6"
+    }
+  ]
+}

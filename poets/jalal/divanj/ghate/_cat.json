@@ -1,0 +1,90 @@
+{
+  "Id": 2237,
+  "PoetId": 85,
+  "ParentId": 2233,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/jalal/divanj/ghate",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 85614,
+      "Title": " Шумораи 1 - хуш",
+      "FullUrl": "/jalal/divanj/ghate/sh1"
+    },
+    {
+      "Id": 85615,
+      "Title": " Шумораи 2",
+      "FullUrl": "/jalal/divanj/ghate/sh2"
+    },
+    {
+      "Id": 85616,
+      "Title": " Шумораи 3",
+      "FullUrl": "/jalal/divanj/ghate/sh3"
+    },
+    {
+      "Id": 85617,
+      "Title": " Шумораи 4",
+      "FullUrl": "/jalal/divanj/ghate/sh4"
+    },
+    {
+      "Id": 85618,
+      "Title": " Шумораи 5",
+      "FullUrl": "/jalal/divanj/ghate/sh5"
+    },
+    {
+      "Id": 85619,
+      "Title": " Шумораи 6",
+      "FullUrl": "/jalal/divanj/ghate/sh6"
+    },
+    {
+      "Id": 85620,
+      "Title": " Шумораи 7 - амир",
+      "FullUrl": "/jalal/divanj/ghate/sh7"
+    },
+    {
+      "Id": 85621,
+      "Title": " Шумораи 8 - камол",
+      "FullUrl": "/jalal/divanj/ghate/sh8"
+    },
+    {
+      "Id": 85622,
+      "Title": " Шумораи 9",
+      "FullUrl": "/jalal/divanj/ghate/sh9"
+    },
+    {
+      "Id": 85623,
+      "Title": " Шумораи 10",
+      "FullUrl": "/jalal/divanj/ghate/sh10"
+    },
+    {
+      "Id": 85624,
+      "Title": " Шумораи 11",
+      "FullUrl": "/jalal/divanj/ghate/sh11"
+    },
+    {
+      "Id": 85625,
+      "Title": " Шумораи 12",
+      "FullUrl": "/jalal/divanj/ghate/sh12"
+    },
+    {
+      "Id": 85626,
+      "Title": " Шумораи 13",
+      "FullUrl": "/jalal/divanj/ghate/sh13"
+    },
+    {
+      "Id": 85627,
+      "Title": " Шумораи 14",
+      "FullUrl": "/jalal/divanj/ghate/sh14"
+    },
+    {
+      "Id": 85628,
+      "Title": " Шумораи 15",
+      "FullUrl": "/jalal/divanj/ghate/sh15"
+    },
+    {
+      "Id": 85629,
+      "Title": " Шумораи 16",
+      "FullUrl": "/jalal/divanj/ghate/sh16"
+    }
+  ]
+}

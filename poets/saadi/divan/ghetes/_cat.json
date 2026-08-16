@@ -1,0 +1,110 @@
+{
+  "Id": 144,
+  "PoetId": 7,
+  "ParentId": 119,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/saadi/divan/ghetes",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10691,
+      "Title": " Қитъаи шумораи 1",
+      "FullUrl": "/saadi/divan/ghetes/sh1"
+    },
+    {
+      "Id": 10692,
+      "Title": " Қитъаи шумораи 2",
+      "FullUrl": "/saadi/divan/ghetes/sh2"
+    },
+    {
+      "Id": 10693,
+      "Title": " Қитъаи шумораи 3",
+      "FullUrl": "/saadi/divan/ghetes/sh3"
+    },
+    {
+      "Id": 10694,
+      "Title": " Қитъаи шумораи 4 - пайдост ки охируззамонаст !",
+      "FullUrl": "/saadi/divan/ghetes/sh4"
+    },
+    {
+      "Id": 10695,
+      "Title": " Қитъаи шумораи 5",
+      "FullUrl": "/saadi/divan/ghetes/sh5"
+    },
+    {
+      "Id": 10696,
+      "Title": " Қитъаи шумораи 6",
+      "FullUrl": "/saadi/divan/ghetes/sh6"
+    },
+    {
+      "Id": 10697,
+      "Title": " Қитъаи шумораи 7 - саъдӣ аз маъшӯқ ба мамдуҳ наме пардозад",
+      "FullUrl": "/saadi/divan/ghetes/sh7"
+    },
+    {
+      "Id": 10698,
+      "Title": " Қитъаи шумораи 8",
+      "FullUrl": "/saadi/divan/ghetes/sh8"
+    },
+    {
+      "Id": 10699,
+      "Title": " Қитъаи шумораи 9",
+      "FullUrl": "/saadi/divan/ghetes/sh9"
+    },
+    {
+      "Id": 10700,
+      "Title": " Қитъаи шумораи 10",
+      "FullUrl": "/saadi/divan/ghetes/sh10"
+    },
+    {
+      "Id": 10701,
+      "Title": " Қитъаи шумораи 11",
+      "FullUrl": "/saadi/divan/ghetes/sh11"
+    },
+    {
+      "Id": 10702,
+      "Title": " Қитъаи шумораи 12",
+      "FullUrl": "/saadi/divan/ghetes/sh12"
+    },
+    {
+      "Id": 10703,
+      "Title": " Қитъаи шумораи 13",
+      "FullUrl": "/saadi/divan/ghetes/sh13"
+    },
+    {
+      "Id": 10704,
+      "Title": " Қитъаи шумораи 14",
+      "FullUrl": "/saadi/divan/ghetes/sh14"
+    },
+    {
+      "Id": 10705,
+      "Title": " Қитъаи шумораи 15 - ту аз санги сахттарӣ !",
+      "FullUrl": "/saadi/divan/ghetes/sh15"
+    },
+    {
+      "Id": 10706,
+      "Title": " Қитъаи шумораи 16 - аз ӯ бипурс !",
+      "FullUrl": "/saadi/divan/ghetes/sh16"
+    },
+    {
+      "Id": 10707,
+      "Title": " Қитъаи шумораи 17 - коҳу каҳрабо",
+      "FullUrl": "/saadi/divan/ghetes/sh17"
+    },
+    {
+      "Id": 10708,
+      "Title": " Қитъаи шумораи 18 - сияҳи гилӣм",
+      "FullUrl": "/saadi/divan/ghetes/sh18"
+    },
+    {
+      "Id": 10709,
+      "Title": " Қитъаи шумораи 19",
+      "FullUrl": "/saadi/divan/ghetes/sh19"
+    },
+    {
+      "Id": 10710,
+      "Title": " Қитъаи шумораи 20",
+      "FullUrl": "/saadi/divan/ghetes/sh20"
+    }
+  ]
+}

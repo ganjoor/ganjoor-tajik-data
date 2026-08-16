@@ -1,0 +1,35 @@
+{
+  "Id": 2138,
+  "PoetId": 24,
+  "ParentId": 2124,
+  "TajikTitle": " Хотимаи алҳаёт",
+  "FullUrl": "/jami/divanj/khatema-hayat",
+  "ChildCats": [
+    {
+      "Id": 2139,
+      "Title": " ғазалиёт",
+      "FullUrl": "/jami/divanj/khatema-hayat/ghazal-jk"
+    },
+    {
+      "Id": 2140,
+      "Title": " қасоид",
+      "FullUrl": "/jami/divanj/khatema-hayat/ghaside-kj"
+    },
+    {
+      "Id": 2141,
+      "Title": " қатаъот",
+      "FullUrl": "/jami/divanj/khatema-hayat/ghete-jk"
+    },
+    {
+      "Id": 2143,
+      "Title": " рубоиёт",
+      "FullUrl": "/jami/divanj/khatema-hayat/robaee-jk"
+    },
+    {
+      "Id": 2145,
+      "Title": " Ашъори пароканда",
+      "FullUrl": "/jami/divanj/khatema-hayat/parakande-jk"
+    }
+  ],
+  "Poems": []
+}

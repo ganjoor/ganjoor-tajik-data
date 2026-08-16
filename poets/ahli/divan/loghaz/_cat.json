@@ -1,0 +1,30 @@
+{
+  "Id": 2552,
+  "PoetId": 122,
+  "ParentId": 2544,
+  "TajikTitle": " лғзҳо",
+  "FullUrl": "/ahli/divan/loghaz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105509,
+      "Title": " Лғзи мейри Карими аддӣн",
+      "FullUrl": "/ahli/divan/loghaz/sh1"
+    },
+    {
+      "Id": 105510,
+      "Title": " Лғзи қуфл",
+      "FullUrl": "/ahli/divan/loghaz/sh2"
+    },
+    {
+      "Id": 105511,
+      "Title": " Лғзи тнкаҳ",
+      "FullUrl": "/ahli/divan/loghaz/sh3"
+    },
+    {
+      "Id": 105512,
+      "Title": " Лғзи сӯзану ршъаҳ",
+      "FullUrl": "/ahli/divan/loghaz/sh4"
+    }
+  ]
+}

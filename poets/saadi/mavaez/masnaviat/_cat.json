@@ -1,0 +1,240 @@
+{
+  "Id": 140,
+  "PoetId": 7,
+  "ParentId": 135,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/saadi/mavaez/masnaviat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 28274,
+      "Title": " Шумораи 1 - дар панду ахлоқ",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh1"
+    },
+    {
+      "Id": 28275,
+      "Title": " Шумораи 2",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh2"
+    },
+    {
+      "Id": 28276,
+      "Title": " Шумораи 3",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh3"
+    },
+    {
+      "Id": 28277,
+      "Title": " Шумораи 4",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh4"
+    },
+    {
+      "Id": 28278,
+      "Title": " Шумораи 5",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh5"
+    },
+    {
+      "Id": 28279,
+      "Title": " Шумораи 6",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh6"
+    },
+    {
+      "Id": 28280,
+      "Title": " Шумораи 7",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh7"
+    },
+    {
+      "Id": 28281,
+      "Title": " Шумораи 8",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh8"
+    },
+    {
+      "Id": 28282,
+      "Title": " Шумораи 9",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh9"
+    },
+    {
+      "Id": 28283,
+      "Title": " Шумораи 10",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh10"
+    },
+    {
+      "Id": 28284,
+      "Title": " Шумораи 11",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh11"
+    },
+    {
+      "Id": 28285,
+      "Title": " Шумораи 12",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh12"
+    },
+    {
+      "Id": 28286,
+      "Title": " Шумораи 13",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh13"
+    },
+    {
+      "Id": 28287,
+      "Title": " Шумораи 14",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh14"
+    },
+    {
+      "Id": 28288,
+      "Title": " Шумораи 15",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh15"
+    },
+    {
+      "Id": 28289,
+      "Title": " Шумораи 16",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh16"
+    },
+    {
+      "Id": 28290,
+      "Title": " Шумораи 17",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh17"
+    },
+    {
+      "Id": 28291,
+      "Title": " Шумораи 18",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh18"
+    },
+    {
+      "Id": 28292,
+      "Title": " Шумораи 19",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh19"
+    },
+    {
+      "Id": 28293,
+      "Title": " Шумораи 20",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh20"
+    },
+    {
+      "Id": 28294,
+      "Title": " Шумораи 21",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh21"
+    },
+    {
+      "Id": 28295,
+      "Title": " Шумораи 22",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh22"
+    },
+    {
+      "Id": 28296,
+      "Title": " Шумораи 23",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh23"
+    },
+    {
+      "Id": 28297,
+      "Title": " Шумораи 24",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh24"
+    },
+    {
+      "Id": 28298,
+      "Title": " Шумораи 25",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh25"
+    },
+    {
+      "Id": 28299,
+      "Title": " Шумораи 26",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh26"
+    },
+    {
+      "Id": 28300,
+      "Title": " Шумораи 27",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh27"
+    },
+    {
+      "Id": 28301,
+      "Title": " Шумораи 28",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh28"
+    },
+    {
+      "Id": 28302,
+      "Title": " Шумораи 29",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh29"
+    },
+    {
+      "Id": 28303,
+      "Title": " Шумораи 30",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh30"
+    },
+    {
+      "Id": 28304,
+      "Title": " Шумораи 31 - ҳикоят",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh31"
+    },
+    {
+      "Id": 28305,
+      "Title": " Шумораи 32",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh32"
+    },
+    {
+      "Id": 28306,
+      "Title": " Шумораи 33",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh33"
+    },
+    {
+      "Id": 28307,
+      "Title": " Шумораи 34",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh34"
+    },
+    {
+      "Id": 28308,
+      "Title": " Шумораи 35",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh35"
+    },
+    {
+      "Id": 28309,
+      "Title": " Шумораи 36",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh36"
+    },
+    {
+      "Id": 28310,
+      "Title": " Шумораи 37",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh37"
+    },
+    {
+      "Id": 28311,
+      "Title": " Шумораи 38",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh38"
+    },
+    {
+      "Id": 28312,
+      "Title": " Шумораи 39",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh39"
+    },
+    {
+      "Id": 28313,
+      "Title": " Шумораи 40",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh40"
+    },
+    {
+      "Id": 28314,
+      "Title": " Шумораи 41 - ҳикоят",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh41"
+    },
+    {
+      "Id": 28315,
+      "Title": " Шумораи 42",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh42"
+    },
+    {
+      "Id": 28316,
+      "Title": " Шумораи 43",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh43"
+    },
+    {
+      "Id": 28317,
+      "Title": " Шумораи 44",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh44"
+    },
+    {
+      "Id": 28318,
+      "Title": " Шумораи 45",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh45"
+    },
+    {
+      "Id": 28319,
+      "Title": " Шумораи 46",
+      "FullUrl": "/saadi/mavaez/masnaviat/sh46"
+    }
+  ]
+}

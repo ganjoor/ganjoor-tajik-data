@@ -1,0 +1,115 @@
+{
+  "Id": 2033,
+  "PoetId": 62,
+  "ParentId": 2026,
+  "TajikTitle": " Ашъори мансӯб",
+  "FullUrl": "/onsori/omans",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 69258,
+      "Title": " Шумораи 1",
+      "FullUrl": "/onsori/omans/sh1"
+    },
+    {
+      "Id": 69259,
+      "Title": " Шумораи 2",
+      "FullUrl": "/onsori/omans/sh2"
+    },
+    {
+      "Id": 69260,
+      "Title": " Шумораи 3",
+      "FullUrl": "/onsori/omans/sh3"
+    },
+    {
+      "Id": 69261,
+      "Title": " Шумораи 4",
+      "FullUrl": "/onsori/omans/sh4"
+    },
+    {
+      "Id": 69262,
+      "Title": " Шумораи 5",
+      "FullUrl": "/onsori/omans/sh5"
+    },
+    {
+      "Id": 69263,
+      "Title": " Шумораи 6",
+      "FullUrl": "/onsori/omans/sh6"
+    },
+    {
+      "Id": 69264,
+      "Title": " Шумораи 7",
+      "FullUrl": "/onsori/omans/sh7"
+    },
+    {
+      "Id": 69265,
+      "Title": " Шумораи 8",
+      "FullUrl": "/onsori/omans/sh8"
+    },
+    {
+      "Id": 69266,
+      "Title": " Шумораи 9",
+      "FullUrl": "/onsori/omans/sh9"
+    },
+    {
+      "Id": 69267,
+      "Title": " Шумораи 10",
+      "FullUrl": "/onsori/omans/sh10"
+    },
+    {
+      "Id": 69268,
+      "Title": " Шумораи 11",
+      "FullUrl": "/onsori/omans/sh11"
+    },
+    {
+      "Id": 69269,
+      "Title": " Шумораи 12",
+      "FullUrl": "/onsori/omans/sh12"
+    },
+    {
+      "Id": 69270,
+      "Title": " Шумораи 13",
+      "FullUrl": "/onsori/omans/sh13"
+    },
+    {
+      "Id": 69271,
+      "Title": " Шумораи 14 - алошъори фии алмтоибаҳи алроҳи мФдмтаҳ унсурӣ гуяд",
+      "FullUrl": "/onsori/omans/sh14"
+    },
+    {
+      "Id": 69272,
+      "Title": " Шумораи 15",
+      "FullUrl": "/onsori/omans/sh15"
+    },
+    {
+      "Id": 69273,
+      "Title": " Шумораи 16",
+      "FullUrl": "/onsori/omans/sh16"
+    },
+    {
+      "Id": 69274,
+      "Title": " Шумораи 17 - малики ушшуаро унсурӣ гуяд , фии аллъз",
+      "FullUrl": "/onsori/omans/sh17"
+    },
+    {
+      "Id": 69275,
+      "Title": " Шумораи 18",
+      "FullUrl": "/onsori/omans/sh18"
+    },
+    {
+      "Id": 69276,
+      "Title": " Шумораи 19",
+      "FullUrl": "/onsori/omans/sh19"
+    },
+    {
+      "Id": 69277,
+      "Title": " Шумораи 20",
+      "FullUrl": "/onsori/omans/sh20"
+    },
+    {
+      "Id": 69278,
+      "Title": " Шумораи 21",
+      "FullUrl": "/onsori/omans/sh21"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 2681,
+  "PoetId": 142,
+  "ParentId": 2679,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/ghatran/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115423,
+      "Title": " Шумораи 1 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/tarjee/sh1"
+    },
+    {
+      "Id": 115424,
+      "Title": " Шумораи 2 - дар мадҳи Абулҳасани алии лашгарӣ",
+      "FullUrl": "/ghatran/divan/tarjee/sh2"
+    },
+    {
+      "Id": 115425,
+      "Title": " Шумораи 3 - дар мадҳи мейри Абулмаъолии шамси аддӣн",
+      "FullUrl": "/ghatran/divan/tarjee/sh3"
+    },
+    {
+      "Id": 115426,
+      "Title": " Шумораи 4 - дар мадҳи Абулфазли алӣ",
+      "FullUrl": "/ghatran/divan/tarjee/sh4"
+    }
+  ]
+}

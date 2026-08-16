@@ -1,0 +1,25 @@
+{
+  "Id": 2009,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 104 - сӯра - алҳмзаҳ - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s104",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67867,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s104/sh1"
+    },
+    {
+      "Id": 67868,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s104/sh2"
+    },
+    {
+      "Id": 67869,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s104/sh3"
+    }
+  ]
+}

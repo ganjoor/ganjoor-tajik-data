@@ -1,0 +1,14 @@
+{
+  "Id": 2443,
+  "PoetId": 108,
+  "TajikTitle": " Сафои исфаҳонӣ",
+  "FullUrl": "/safa",
+  "ChildCats": [
+    {
+      "Id": 2444,
+      "Title": " Девони ашъор",
+      "FullUrl": "/safa/divan"
+    }
+  ],
+  "Poems": []
+}

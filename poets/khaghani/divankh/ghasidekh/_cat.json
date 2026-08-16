@@ -1,0 +1,1130 @@
+{
+  "Id": 231,
+  "PoetId": 16,
+  "ParentId": 229,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/khaghani/divankh/ghasidekh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 14771,
+      "Title": " Шумораи 1 - дар иктопрстӣу ситоиши ҳазрати хотами алонбёء",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh1"
+    },
+    {
+      "Id": 14772,
+      "Title": " Шумораи 2 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh2"
+    },
+    {
+      "Id": 14773,
+      "Title": " Шумораи 3 - дар панду андарзу мадҳи паёмбари бузургвор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh3"
+    },
+    {
+      "Id": 14774,
+      "Title": " Шумораи 4 - дар ҳикмату мавъизау мадҳи хотами уланбиё ( с )",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh4"
+    },
+    {
+      "Id": 14775,
+      "Title": " Шумораи 5 - дар наъти пайғамбари акрами слии аллоҳи алайҳу ?ала",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh5"
+    },
+    {
+      "Id": 14776,
+      "Title": " Шумораи 6 - дар панду андарзу миъроҷи ҳазрати хатмии мартабат",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh6"
+    },
+    {
+      "Id": 14777,
+      "Title": " Шумораи 7 - дар мубоҳоту накӯҳиши ҳасудон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh7"
+    },
+    {
+      "Id": 14778,
+      "Title": " Шумораи 8 - дар шикоят аз ҳабсу банду мадҳи азими алрўми ъзи аддавлаи қайсар",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh8"
+    },
+    {
+      "Id": 14779,
+      "Title": " Шумораи 9 - ин қасидаро артҷоло дар мадҳи ширвони шоҳи манӯчеҳру сифати шикоргоҳ ӯу баннои банди боқлонӣ сурӯда аст",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh9"
+    },
+    {
+      "Id": 14780,
+      "Title": " Шумораи 10 - рашиди аддӣни втўт дар мадҳи хоқонии қасидае муштамил бар сӣ ва як байти сурӯд ва барои ӯ фиристод ки аввалаш инаст « эй сипеҳри қадарро хуршеду моҳи ваии сарири фазлро дастуру шоҳ » « афзали аддӣни бўолФзоили баҳри фазли файласуф дайн физой кФркоаҳ » хоқонӣ дар ҷавоб вай гуфта аст",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh10"
+    },
+    {
+      "Id": 14781,
+      "Title": " Шумораи 11 - дар сифати ишқу мадҳи шайхи алисломи Носири аддӣни иброҳӣм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh11"
+    },
+    {
+      "Id": 14782,
+      "Title": " Шумораи 12 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh12"
+    },
+    {
+      "Id": 14783,
+      "Title": " Шумораи 13 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh13"
+    },
+    {
+      "Id": 14784,
+      "Title": " Шумораи 14 - матлаъи чаҳорум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh14"
+    },
+    {
+      "Id": 14785,
+      "Title": " Шумораи 15 - дар ситоиши абўолмзФри ҷалоли аддӣни ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh15"
+    },
+    {
+      "Id": 14786,
+      "Title": " Шумораи 16 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh16"
+    },
+    {
+      "Id": 14787,
+      "Title": " Шумораи 17 - ин қасидаро мантиқ алтир гӯйанд матлаъи аввал дар васфи субҳу мадҳи каъбау матлаъи сонӣ дар васфи баҳору мадҳи паёмбари бузургвор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh17"
+    },
+    {
+      "Id": 14788,
+      "Title": " Шумораи 18 - матлаъи дувум ( мантиқи алтир )",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh18"
+    },
+    {
+      "Id": 14789,
+      "Title": " Шумораи 19 - дар мадҳи хоқони Акбари ширвони шоҳи мнўчҳрбни Фаридун ва бастани сади боқлонӣу илтизоми субҳ дар ҳар байт",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh19"
+    },
+    {
+      "Id": 14790,
+      "Title": " Шумораи 20 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh20"
+    },
+    {
+      "Id": 14791,
+      "Title": " Шумораи 21 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh21"
+    },
+    {
+      "Id": 14792,
+      "Title": " Шумораи 22 - матлаъи чаҳорум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh22"
+    },
+    {
+      "Id": 14793,
+      "Title": " Шумораи 23 - савганди номау мадҳи разии аддӣни Абунасри низоми алмалики вазири ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh23"
+    },
+    {
+      "Id": 14794,
+      "Title": " Шумораи 24 - дар тҳсру толам аз марги кофии аддӣни ъмрбни Усмони амӯӣ худ гуяд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh24"
+    },
+    {
+      "Id": 14795,
+      "Title": " Шумораи 25 - дар ҳасби ҳолу шикоят аз истирдоди мулкӣ ки буи дода буданд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh25"
+    },
+    {
+      "Id": 14796,
+      "Title": " Шумораи 26 - дар шикоят аз зиндон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh26"
+    },
+    {
+      "Id": 14797,
+      "Title": " Шумораи 27 - дар фақру гӯшаи нишинӣу гила аз сафар",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh27"
+    },
+    {
+      "Id": 14798,
+      "Title": " Шумораи 28 - дар мадҳи амӯии худ кофии аддӣни ширвонӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh28"
+    },
+    {
+      "Id": 14799,
+      "Title": " Шумораи 29 - дар мадҳи дастури аъзами мухтори аддӣн",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh29"
+    },
+    {
+      "Id": 14800,
+      "Title": " Шумораи 30 - вела аизо",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh30"
+    },
+    {
+      "Id": 14801,
+      "Title": " Шумораи 31 - дар мадҳ хоҷаҳамам аддӣни ҳоҷибу ёд кардан аз марги манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh31"
+    },
+    {
+      "Id": 14802,
+      "Title": " Шумораи 32 - дар мадҳи сФўаҳи аддӣни бонӯии ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh32"
+    },
+    {
+      "Id": 14803,
+      "Title": " Шумораи 33 - дар мадҳи хоқони кабӣри абўолмзФри ахстони ширвони шоҳу малака",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh33"
+    },
+    {
+      "Id": 14804,
+      "Title": " Шумораи 34 - дар мадҳи сФўаҳи аддӣни бонӯии ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh34"
+    },
+    {
+      "Id": 14805,
+      "Title": " Шумораи 35 - дар беэътиное ба дунё",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh35"
+    },
+    {
+      "Id": 14806,
+      "Title": " Шумораи 36 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh36"
+    },
+    {
+      "Id": 14807,
+      "Title": " Шумораи 37 - дар марсияи сипаҳбади кёлўошир",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh37"
+    },
+    {
+      "Id": 14808,
+      "Title": " Шумораи 38 - дар рсоءи бҳоءи аддӣни Аҳмад",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh38"
+    },
+    {
+      "Id": 14809,
+      "Title": " Шумораи 39 - дар ситоиши сФўаҳи аддӣни бонӯии ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh39"
+    },
+    {
+      "Id": 14810,
+      "Title": " Шумораи 40 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh40"
+    },
+    {
+      "Id": 14811,
+      "Title": " Шумораи 41 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh41"
+    },
+    {
+      "Id": 14812,
+      "Title": " Шумораи 42 - дар таҳнияти вилодати фарзанди ахстони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh42"
+    },
+    {
+      "Id": 14813,
+      "Title": " Шумораи 43 - таҷдиди матлаъ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh43"
+    },
+    {
+      "Id": 14814,
+      "Title": " Шумораи 44 - дарбора бемории худ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh44"
+    },
+    {
+      "Id": 14815,
+      "Title": " Шумораи 45 - дар ситоиши ъзи аддавла",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh45"
+    },
+    {
+      "Id": 14816,
+      "Title": " Шумораи 46 - дар ситоиши атобаки аъзами Музаффари аддӣни қизили Арсалони Усмони бен аилдгз",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh46"
+    },
+    {
+      "Id": 14817,
+      "Title": " Шумораи 47 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh47"
+    },
+    {
+      "Id": 14818,
+      "Title": " Шумораи 48 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh48"
+    },
+    {
+      "Id": 14819,
+      "Title": " Шумораи 49 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh49"
+    },
+    {
+      "Id": 14820,
+      "Title": " Шумораи 50 - дар рсоءи эмоми Муҳамади бен яҳёу ҳодисаи ҳабси санҷар дар фитнаи ғз",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh50"
+    },
+    {
+      "Id": 14821,
+      "Title": " Шумораи 51 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh51"
+    },
+    {
+      "Id": 14822,
+      "Title": " Шумораи 52 - дар рсоءи завҷаи худ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh52"
+    },
+    {
+      "Id": 14823,
+      "Title": " Шумораи 53 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh53"
+    },
+    {
+      "Id": 14824,
+      "Title": " Шумораи 54 - дар ситоиши рукни аддӣни Муҳамади бен абди арраҳмони тғони изк",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh54"
+    },
+    {
+      "Id": 14825,
+      "Title": " Шумораи 55 - вақте ӯро аз рафтан ба хуросон манъ мекарданд муштоқонаи ин қасидаро сурӯд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh55"
+    },
+    {
+      "Id": 14826,
+      "Title": " Шумораи 56 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh56"
+    },
+    {
+      "Id": 14827,
+      "Title": " Шумораи 57 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh57"
+    },
+    {
+      "Id": 14828,
+      "Title": " Шумораи 58 - ин қасидаро дар ҷавоби эмоми маҷди аддӣни сурӯда ва ба мадҳи шоҳи ахстон поён дода аст",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh58"
+    },
+    {
+      "Id": 14829,
+      "Title": " Шумораи 59 - дар рсоءи хониводаи худ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh59"
+    },
+    {
+      "Id": 14830,
+      "Title": " Шумораи 60 - дар шикоят аз рӯзгор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh60"
+    },
+    {
+      "Id": 14831,
+      "Title": " Шумораи 61 - таҷдиди матлаъ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh61"
+    },
+    {
+      "Id": 14832,
+      "Title": " Шумораи 62 - дар ситоиши манӯчеҳри бен Фаридуни ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh62"
+    },
+    {
+      "Id": 14833,
+      "Title": " Шумораи 63 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh63"
+    },
+    {
+      "Id": 14834,
+      "Title": " Шумораи 64 - дар ситоиши абӯи алмзФри ахстони ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh64"
+    },
+    {
+      "Id": 14835,
+      "Title": " Шумораи 65 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh65"
+    },
+    {
+      "Id": 14836,
+      "Title": " Шумораи 66 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh66"
+    },
+    {
+      "Id": 14837,
+      "Title": " Шумораи 67 - ин қасидаро нҳзаҳи алорўоҳу нзҳаҳ алошбоҳ гӯйанд ва дар каъбаи муаззама аншоء карда матлаъи аввали сифати ишқу мақсад сидқ кунаду бози шарҳи манозилу маносики роҳ каъба диҳад аз Бағдод то Макка",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh67"
+    },
+    {
+      "Id": 14838,
+      "Title": " Шумораи 68 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh68"
+    },
+    {
+      "Id": 14839,
+      "Title": " Шумораи 69 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh69"
+    },
+    {
+      "Id": 14840,
+      "Title": " Шумораи 70 - дар ситоиши Музаффари аддӣни қизили Арсалони аилдгз",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh70"
+    },
+    {
+      "Id": 14841,
+      "Title": " Шумораи 71 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh71"
+    },
+    {
+      "Id": 14842,
+      "Title": " Шумораи 72 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh72"
+    },
+    {
+      "Id": 14843,
+      "Title": " Шумораи 73 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh73"
+    },
+    {
+      "Id": 14844,
+      "Title": " Шумораи 74 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh74"
+    },
+    {
+      "Id": 14845,
+      "Title": " Шумораи 75 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh75"
+    },
+    {
+      "Id": 14846,
+      "Title": " Шумораи 76 - дар шикоят аз зиндон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh76"
+    },
+    {
+      "Id": 14847,
+      "Title": " Шумораи 77 - дар ситоиши ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh77"
+    },
+    {
+      "Id": 14848,
+      "Title": " Шумораи 78 - аизо дар марсияи хониводаи худ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh78"
+    },
+    {
+      "Id": 14849,
+      "Title": " Шумораи 79 - дар ситоиши насраи аддӣни абўолмзФри асФҳбди лёлўошири подшоҳи Мозандарон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh79"
+    },
+    {
+      "Id": 14850,
+      "Title": " Шумораи 80 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh80"
+    },
+    {
+      "Id": 14851,
+      "Title": " Шумораи 81 - ин қасидаро ҳрз алҳҷоз хонанд дар каъбаи улё аншоء карда ва бар болини муқаддаси пайғамбари акрами салавоти аллоҳи алайҳ дар Ясриб ба поён оварда",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh81"
+    },
+    {
+      "Id": 14852,
+      "Title": " Шумораи 82 - ин қасида ба номи канз алркозасту хоқонии онро дар ситоиши пайғамбари акрам ва дар ҷавори турбати муқаддаси он ҳазрат сурӯда аст",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh82"
+    },
+    {
+      "Id": 14853,
+      "Title": " Шумораи 83 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh83"
+    },
+    {
+      "Id": 14854,
+      "Title": " Шумораи 84 - дар накӯҳишу маломати ҳасудон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh84"
+    },
+    {
+      "Id": 14855,
+      "Title": " Шумораи 85 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh85"
+    },
+    {
+      "Id": 14856,
+      "Title": " Шумораи 86 - дар рсоءи эмоми шаҳоби аддӣн",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh86"
+    },
+    {
+      "Id": 14857,
+      "Title": " Шумораи 87 - дар рсоءи эмоми шаҳоби аддӣни абўолФзоӣли ширвонӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh87"
+    },
+    {
+      "Id": 14858,
+      "Title": " Шумораи 88 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh88"
+    },
+    {
+      "Id": 14859,
+      "Title": " Шумораи 89 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh89"
+    },
+    {
+      "Id": 14860,
+      "Title": " Шумораи 90 - дар ситоиши атобаки Мансури фармонравои шмохӣу абўолмзФри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh90"
+    },
+    {
+      "Id": 14861,
+      "Title": " Шумораи 91 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh91"
+    },
+    {
+      "Id": 14862,
+      "Title": " Шумораи 92 - ин қасидаро дар замони кӯдакӣ дар ситоиши фахри аддӣни манӯчеҳри бен Фаридуни ширвони шоҳ сурӯда аст",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh92"
+    },
+    {
+      "Id": 14863,
+      "Title": " Шумораи 93 - дар баёни ишқу гӯшаи нишинӣу ситоиши ъсмаҳи аддӣни хоҳари манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh93"
+    },
+    {
+      "Id": 14864,
+      "Title": " Шумораи 94 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh94"
+    },
+    {
+      "Id": 14865,
+      "Title": " Шумораи 95 - дар рсоءи эмоми абӯи умру асъад",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh95"
+    },
+    {
+      "Id": 14866,
+      "Title": " Шумораи 96 - дар бемории фарзанду таассур аз даргузашт вай гуяд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh96"
+    },
+    {
+      "Id": 14867,
+      "Title": " Шумораи 97 - дар ҳикмату андарз",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh97"
+    },
+    {
+      "Id": 14868,
+      "Title": " Шумораи 98 - хоқонии ин қасидаро дар марсияи фарзанди хеши амири рашиди аддӣни сурӯда ва онро тараннум алмсоӣб гӯйанд .",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh98"
+    },
+    {
+      "Id": 14869,
+      "Title": " Шумораи 99 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh99"
+    },
+    {
+      "Id": 14870,
+      "Title": " Шумораи 100 - дар ситоиши малики Арсалони Музаффар",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh100"
+    },
+    {
+      "Id": 14871,
+      "Title": " Шумораи 101 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh101"
+    },
+    {
+      "Id": 14872,
+      "Title": " Шумораи 102 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh102"
+    },
+    {
+      "Id": 14873,
+      "Title": " Шумораи 103 - матлаъи чаҳорум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh103"
+    },
+    {
+      "Id": 14874,
+      "Title": " Шумораи 104 - матлаъи панҷум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh104"
+    },
+    {
+      "Id": 14875,
+      "Title": " Шумораи 105 - қасида",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh105"
+    },
+    {
+      "Id": 14876,
+      "Title": " Шумораи 106 - дар ситоиши сФўаҳи аддӣни бонӯии ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh106"
+    },
+    {
+      "Id": 14877,
+      "Title": " Шумораи 107 - дар ситоиши малики алўзрои зини аддӣни дастури Ироқ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh107"
+    },
+    {
+      "Id": 14878,
+      "Title": " Шумораи 108 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh108"
+    },
+    {
+      "Id": 14879,
+      "Title": " Шумораи 109 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh109"
+    },
+    {
+      "Id": 14880,
+      "Title": " Шумораи 110 - дар ситоиши ълоءи аддӣни отсзбни Муҳамади хоразми шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh110"
+    },
+    {
+      "Id": 14881,
+      "Title": " Шумораи 111 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh111"
+    },
+    {
+      "Id": 14882,
+      "Title": " Шумораи 112 - дар панду андарзу ситоиши рукни аддӣни муфтии хуйу рукни аддӣни олами райу тоҷи аддӣни розии ибни амини аддӣн",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh112"
+    },
+    {
+      "Id": 14883,
+      "Title": " Шумораи 113 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh113"
+    },
+    {
+      "Id": 14884,
+      "Title": " Шумораи 114 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh114"
+    },
+    {
+      "Id": 14885,
+      "Title": " Шумораи 115 - дар рсоءи эмоми ъзи аддӣни Абуумру асъад",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh115"
+    },
+    {
+      "Id": 14886,
+      "Title": " Шумораи 116 - дар ситоиши малики алрсои шамси аддӣни мҳмўдбни алӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh116"
+    },
+    {
+      "Id": 14887,
+      "Title": " Шумораи 117 - ин қасидаро мазкӯра алосҳор хонанд ва дар каъбаи муаззама иншоад карда ва дар васфи маносики ҳаҷу тахаллус ба мадҳи малики алўзрои ҷамоли аддӣн исфаҳонӣ намӯда ки таъмир ҳарам карда буду хавоси Маккаи ин қасидаро ба зар навиштанд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh117"
+    },
+    {
+      "Id": 14888,
+      "Title": " Шумораи 118 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh118"
+    },
+    {
+      "Id": 14889,
+      "Title": " Шумораи 119 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh119"
+    },
+    {
+      "Id": 14890,
+      "Title": " Шумораи 120 - матлаъи чаҳорум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh120"
+    },
+    {
+      "Id": 14891,
+      "Title": " Шумораи 121 - дар ситоиши фахри аддӣни манӯчеҳри ширвони шоҳ ба илтизоми лафз « ид » дар ҳар байт",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh121"
+    },
+    {
+      "Id": 14892,
+      "Title": " Шумораи 122 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh122"
+    },
+    {
+      "Id": 14893,
+      "Title": " Шумораи 123 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh123"
+    },
+    {
+      "Id": 14894,
+      "Title": " Шумораи 124 - матлаъи чаҳорум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh124"
+    },
+    {
+      "Id": 14895,
+      "Title": " Шумораи 125 - ин қасида бар бдиҳаҳ дар соҳили Бокӯ ба наздики оташи худсӯз дар васфи шикор кардани хоқони Акбари манӯчеҳри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh125"
+    },
+    {
+      "Id": 14896,
+      "Title": " Шумораи 126 - қасидаи мроти алсФо , дар ҳикмату такмили нафас",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh126"
+    },
+    {
+      "Id": 14897,
+      "Title": " Шумораи 127 - дар ситоиши фахри аддӣни ширвони шоҳи манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh127"
+    },
+    {
+      "Id": 14898,
+      "Title": " Шумораи 128 - дар рсоءи эмоми Муҳамади бен яҳёи хуросонӣу хафа шудан ӯ ба дасти ғзон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh128"
+    },
+    {
+      "Id": 14899,
+      "Title": " Шумораи 129 - дар ситоиши султони ғиоси аддӣни Муҳамади бен Маҳмӯди бен Муҳамади бен малики шоҳи салҷӯқӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh129"
+    },
+    {
+      "Id": 14900,
+      "Title": " Шумораи 130 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh130"
+    },
+    {
+      "Id": 14901,
+      "Title": " Шумораи 131 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh131"
+    },
+    {
+      "Id": 14902,
+      "Title": " Шумораи 132 - дар ситоиши бҳоءи аддӣни Муҳамади дабири хоразми шоҳи такаш бен эли Арсалон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh132"
+    },
+    {
+      "Id": 14903,
+      "Title": " Шумораи 133 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh133"
+    },
+    {
+      "Id": 14904,
+      "Title": " Шумораи 134 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh134"
+    },
+    {
+      "Id": 14905,
+      "Title": " Шумораи 135 - дар марсияи шайхи алисломи умдаи аддӣни Муҳамади бен асъади тӯсии Найшобӯрии шофиии маърӯф ба ҳФдаҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh135"
+    },
+    {
+      "Id": 14906,
+      "Title": " Шумораи 136 - дар рсоءи хониводаи худ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh136"
+    },
+    {
+      "Id": 14907,
+      "Title": " Шумораи 137 - дар васфи хоки муқаддасӣ ки аз болини ҳазрати хатмӣ мартабат оварда буд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh137"
+    },
+    {
+      "Id": 14908,
+      "Title": " Шумораи 138 - дар мадҳи исмати аддӣни хоҳари манӯчеҳру шафиъ овардан барои иҷозаи сафар",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh138"
+    },
+    {
+      "Id": 14909,
+      "Title": " Шумораи 139 - дар ситоиши хуросону орзӯии вусӯл ба он мадҳи садри ҷаҳони мҳиии аддӣн",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh139"
+    },
+    {
+      "Id": 14910,
+      "Title": " Шумораи 140 - дар шикоят аз рӯзгор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh140"
+    },
+    {
+      "Id": 14911,
+      "Title": " Шумораи 141 - бози ҳам дар марсияи хониводаи хеш",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh141"
+    },
+    {
+      "Id": 14912,
+      "Title": " Шумораи 142 - дар ҳамосау накӯҳиши ҳасудону суханӣ дар ҳикмат",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh142"
+    },
+    {
+      "Id": 14913,
+      "Title": " Шумораи 143 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh143"
+    },
+    {
+      "Id": 14914,
+      "Title": " Шумораи 144 - дар мавъизау насиҳату тахаллус ба ситоиши бҳоءи аддӣни саъди бен Аҳмад",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh144"
+    },
+    {
+      "Id": 14915,
+      "Title": " Шумораи 145 - дар мадҳи эмоми Носири аддӣни иброҳӣм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh145"
+    },
+    {
+      "Id": 14916,
+      "Title": " Шумораи 146 - дар шикоят аз рӯзгору дӯстону ситоиши Таҳамтани паҳлавон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh146"
+    },
+    {
+      "Id": 14917,
+      "Title": " Шумораи 147 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh147"
+    },
+    {
+      "Id": 14918,
+      "Title": " Шумораи 148 - дар шикоят аз рӯзгору мадҳи пайғамбари бузургвору ёд аз каъбаи муаззама",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh148"
+    },
+    {
+      "Id": 14919,
+      "Title": " Шумораи 149 - ҳангоми ҳабс дар азлату қаноату тахаллус ба мадҳи хотами анбёء",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh149"
+    },
+    {
+      "Id": 14920,
+      "Title": " Шумораи 150 - дар шикояту азлат",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh150"
+    },
+    {
+      "Id": 14921,
+      "Title": " Шумораи 151 - дар дили танагӣу шикоят аз рӯзгору хуши дилӣ аз гӯшагирӣу қаноат",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh151"
+    },
+    {
+      "Id": 14922,
+      "Title": " Шумораи 152 - дар ситоиши Музаффари аддӣни қизили Арсалони аилдгз",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh152"
+    },
+    {
+      "Id": 14923,
+      "Title": " Шумораи 153 - дар шикоят аз рӯзгору мардум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh153"
+    },
+    {
+      "Id": 14924,
+      "Title": " Шумораи 154 - дар марсияи нсрҳолдини абўолмзФри асФҳбди кёлўошир",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh154"
+    },
+    {
+      "Id": 14925,
+      "Title": " Шумораи 155 - дар шикояту азлату тахаллус ба наъти паёмбари бузургвор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh155"
+    },
+    {
+      "Id": 14926,
+      "Title": " Шумораи 156 - дар шикоят аз ҷаҳону наъти хотами пайғамбарон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh156"
+    },
+    {
+      "Id": 14927,
+      "Title": " Шумораи 157 - дар мавъизау гӯша гирӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh157"
+    },
+    {
+      "Id": 14928,
+      "Title": " Шумораи 158 - хоқонии дрҷўоби абўолФзоили Аҳмад симгар гуяд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh158"
+    },
+    {
+      "Id": 14929,
+      "Title": " Шумораи 159 - дар ситоиши ҷалоли аддӣни абўолФтҳи ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh159"
+    },
+    {
+      "Id": 14930,
+      "Title": " Шумораи 160 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh160"
+    },
+    {
+      "Id": 14931,
+      "Title": " Шумораи 161 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh161"
+    },
+    {
+      "Id": 14932,
+      "Title": " Шумораи 162 - дар мадҳи қозии алқзоаҳи аҳмшод",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh162"
+    },
+    {
+      "Id": 14933,
+      "Title": " Шумораи 163 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh163"
+    },
+    {
+      "Id": 14934,
+      "Title": " Шумораи 164 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh164"
+    },
+    {
+      "Id": 14935,
+      "Title": " Шумораи 165 - дар ситоиши муваффақи аддӣни абди алғФор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh165"
+    },
+    {
+      "Id": 14936,
+      "Title": " Шумораи 166 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh166"
+    },
+    {
+      "Id": 14937,
+      "Title": " Шумораи 167 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh167"
+    },
+    {
+      "Id": 14938,
+      "Title": " Шумораи 168 - ҳангоми убӯр аз мдоин ва дидани тоқи касрӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh168"
+    },
+    {
+      "Id": 14939,
+      "Title": " Шумораи 169 - дар мадҳи малики алўзроءи зини аддӣни дастури Ироқ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh169"
+    },
+    {
+      "Id": 14940,
+      "Title": " Шумораи 170 - дар мазаммати муғризону ҳасудон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh170"
+    },
+    {
+      "Id": 14941,
+      "Title": " Шумораи 171 - дар азлату қаноат ва бе тамаъӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh171"
+    },
+    {
+      "Id": 14942,
+      "Title": " Шумораи 172 - дрстоиши Исфаҳон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh172"
+    },
+    {
+      "Id": 14943,
+      "Title": " Шумораи 173 - дар мавъизау таҷреду тахаллус ба марги амӯии худ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh173"
+    },
+    {
+      "Id": 14944,
+      "Title": " Шумораи 174 - дар таҷреду азлату қаноат ва бетамаъӣу шикоят аз рӯзгор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh174"
+    },
+    {
+      "Id": 14945,
+      "Title": " Шумораи 175 - дар марсияи қдўаҳи алҳкмоءи кофии аддӣн ъам хеш",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh175"
+    },
+    {
+      "Id": 14946,
+      "Title": " Шумораи 176 - дар шикояту азлату ҳабсу тахаллус ба наъти пайғамбари акрам",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh176"
+    },
+    {
+      "Id": 14947,
+      "Title": " Шумораи 177 - дар мадҳи ширвони шоҳи манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh177"
+    },
+    {
+      "Id": 14948,
+      "Title": " Шумораи 178 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh178"
+    },
+    {
+      "Id": 14949,
+      "Title": " Шумораи 179 - дар мадҳи абўолмзФри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh179"
+    },
+    {
+      "Id": 14950,
+      "Title": " Шумораи 180 - дар тағаззулу шикоят",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh180"
+    },
+    {
+      "Id": 14951,
+      "Title": " Шумораи 181 - дар мадҳи пайғамбари акрам ( с )",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh181"
+    },
+    {
+      "Id": 14952,
+      "Title": " Шумораи 182 - дар мадҳи падари хеши алии наҷҷор",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh182"
+    },
+    {
+      "Id": 14953,
+      "Title": " Шумораи 183 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh183"
+    },
+    {
+      "Id": 14954,
+      "Title": " Шумораи 184 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh184"
+    },
+    {
+      "Id": 14955,
+      "Title": " Шумораи 185 - дар азлату ҳикмату мавъизау риёзату антбоаҳу иршод",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh185"
+    },
+    {
+      "Id": 14956,
+      "Title": " Шумораи 186 - дар таҳқиқу ваъзу зикри сафои субҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh186"
+    },
+    {
+      "Id": 14957,
+      "Title": " Шумораи 187 - дар азлату фақру қаноату таҷред",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh187"
+    },
+    {
+      "Id": 14958,
+      "Title": " Шумораи 188 - дар мадҳи ъсмаҳи аддӣни аммаи ахстон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh188"
+    },
+    {
+      "Id": 14959,
+      "Title": " Шумораи 189 - дар мадҳи ҷалоли аддӣни ширвони шоҳи ахстони бен манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh189"
+    },
+    {
+      "Id": 14960,
+      "Title": " Шумораи 190 - дар мадҳи абўолФтҳи ширвони шоҳи манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh190"
+    },
+    {
+      "Id": 14961,
+      "Title": " Шумораи 191 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh191"
+    },
+    {
+      "Id": 14962,
+      "Title": " Шумораи 192 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh192"
+    },
+    {
+      "Id": 14963,
+      "Title": " Шумораи 193 - дар мадҳи абӯи алмзФри ширвони шоҳи ахстони бен манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh193"
+    },
+    {
+      "Id": 14964,
+      "Title": " Шумораи 194 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh194"
+    },
+    {
+      "Id": 14965,
+      "Title": " Шумораи 195 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh195"
+    },
+    {
+      "Id": 14966,
+      "Title": " Шумораи 196 - дар мадҳи хоқони Акбари манӯчеҳри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh196"
+    },
+    {
+      "Id": 14967,
+      "Title": " Шумораи 197 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh197"
+    },
+    {
+      "Id": 14968,
+      "Title": " Шумораи 198 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh198"
+    },
+    {
+      "Id": 14969,
+      "Title": " Шумораи 199 - дар мадҳи сФўаҳи аддӣни бонӯу баёни тавфиқи адои ҳаҷ ӯ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh199"
+    },
+    {
+      "Id": 14970,
+      "Title": " Шумораи 200 - дар таҳнияти иду мадҳи ҷалоли аддӣни ширвони шоҳи ахстони бен манӯчеҳр",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh200"
+    },
+    {
+      "Id": 14971,
+      "Title": " Шумораи 201 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh201"
+    },
+    {
+      "Id": 14972,
+      "Title": " Шумораи 202 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh202"
+    },
+    {
+      "Id": 14973,
+      "Title": " Шумораи 203 - ин қасидаро тӯҳфаи алҳрмину тФоҳаҳ алсқлин хонанд дар каъбаи муаззама иншоад кардау пеши ҳзираҳи муқаддаси пайғамбари акрам ба арз ва итмом оварда аст",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh203"
+    },
+    {
+      "Id": 14974,
+      "Title": " Шумораи 204 - матлаъи дувум дар видоъи каъба",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh204"
+    },
+    {
+      "Id": 14975,
+      "Title": " Шумораи 205 - дар ҳоли беморӣ ба иштиёқи хуросон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh205"
+    },
+    {
+      "Id": 14976,
+      "Title": " Шумораи 206 - ин марсияро аз забони қурраи алъайни амири рашиди фарзанд худ гуяд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh206"
+    },
+    {
+      "Id": 14977,
+      "Title": " Шумораи 207 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh207"
+    },
+    {
+      "Id": 14978,
+      "Title": " Шумораи 208 - дар мадҳи ғиоси аддӣни Муҳамади масъӯди малики шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh208"
+    },
+    {
+      "Id": 14979,
+      "Title": " Шумораи 209 - дар шикоят аз замону мазаммати ақрон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh209"
+    },
+    {
+      "Id": 14980,
+      "Title": " Шумораи 210 - дар марсияи қдўаҳи алҳкмои кофии аддӣн ъам худ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh210"
+    },
+    {
+      "Id": 14981,
+      "Title": " Шумораи 211 - дар мадҳи фахри аддӣни абўолФтҳи манӯчеҳри ширвони шоҳ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh211"
+    },
+    {
+      "Id": 14982,
+      "Title": " Шумораи 212 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh212"
+    },
+    {
+      "Id": 14983,
+      "Title": " Шумораи 213 - матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh213"
+    },
+    {
+      "Id": 14984,
+      "Title": " Шумораи 214 - матлаъи чаҳорум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh214"
+    },
+    {
+      "Id": 14985,
+      "Title": " Шумораи 215 - дар мадҳи абўолмзФри ҷалоли аддӣни ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh215"
+    },
+    {
+      "Id": 14986,
+      "Title": " Шумораи 216 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh216"
+    },
+    {
+      "Id": 14987,
+      "Title": " Шумораи 217 - дар мазаммати обу ҳавоӣ рай гуяд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh217"
+    },
+    {
+      "Id": 14988,
+      "Title": " Шумораи 218 - дар ҳикмату қаноату азлат",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh218"
+    },
+    {
+      "Id": 14989,
+      "Title": " Шумораи 219 - дар марсияи ваҳиди аддӣни ширвонӣ",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh219"
+    },
+    {
+      "Id": 14990,
+      "Title": " Шумораи 220 - эмоми мутлақи наҷми алмлаҳи волидайни абўолФзоили Аҳмади симгар дар мадҳ хоқонӣ гуфта буд",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh220"
+    },
+    {
+      "Id": 14991,
+      "Title": " Шумораи 221 - дар мавъизау ҳикмату марсияи эмоми Носири аддӣни иброҳӣм",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh221"
+    },
+    {
+      "Id": 14992,
+      "Title": " Шумораи 222 - дар мадҳи абўолмзФри ҷалоли аддӣни ширвони шоҳи ахстон",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh222"
+    },
+    {
+      "Id": 14993,
+      "Title": " Шумораи 223 - дар таҳнияти иду мадҳи хоқони кабӣри абўолмзФри ахстони бен манӯчеҳри бен Фаридун",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh223"
+    },
+    {
+      "Id": 14994,
+      "Title": " Шумораи 224 - матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/ghasidekh/sh224"
+    }
+  ]
+}

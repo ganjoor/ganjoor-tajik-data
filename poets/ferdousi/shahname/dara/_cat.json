@@ -1,0 +1,60 @@
+{
+  "Id": 66,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии дорои дороби чаҳордаҳи сол буд",
+  "FullUrl": "/ferdousi/shahname/dara",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1630,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/dara/sh1"
+    },
+    {
+      "Id": 1631,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/dara/sh2"
+    },
+    {
+      "Id": 1632,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/dara/sh3"
+    },
+    {
+      "Id": 1633,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/dara/sh4"
+    },
+    {
+      "Id": 1634,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/dara/sh5"
+    },
+    {
+      "Id": 1635,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/dara/sh6"
+    },
+    {
+      "Id": 1636,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/dara/sh7"
+    },
+    {
+      "Id": 1637,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/dara/sh8"
+    },
+    {
+      "Id": 1638,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/dara/sh9"
+    },
+    {
+      "Id": 1639,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/dara/sh10"
+    }
+  ]
+}

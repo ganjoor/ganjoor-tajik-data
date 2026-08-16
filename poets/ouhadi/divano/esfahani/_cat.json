@@ -1,0 +1,35 @@
+{
+  "Id": 2911,
+  "PoetId": 19,
+  "ParentId": 249,
+  "TajikTitle": " Фии лисони алосФҳониаҳ",
+  "FullUrl": "/ouhadi/divano/esfahani",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126578,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ouhadi/divano/esfahani/sh1"
+    },
+    {
+      "Id": 126579,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ouhadi/divano/esfahani/sh2"
+    },
+    {
+      "Id": 126580,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ouhadi/divano/esfahani/sh3"
+    },
+    {
+      "Id": 126581,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ouhadi/divano/esfahani/sh4"
+    },
+    {
+      "Id": 126582,
+      "Title": " Шумораи 5 - қитъа",
+      "FullUrl": "/ouhadi/divano/esfahani/sh5"
+    }
+  ]
+}

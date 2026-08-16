@@ -1,0 +1,160 @@
+{
+  "Id": 2449,
+  "PoetId": 108,
+  "ParentId": 2444,
+  "TajikTitle": " маснавӣ",
+  "FullUrl": "/safa/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 95318,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/safa/divan/masnavi/sh1"
+    },
+    {
+      "Id": 95319,
+      "Title": " Бахши 2 - муқаддама",
+      "FullUrl": "/safa/divan/masnavi/sh2"
+    },
+    {
+      "Id": 95320,
+      "Title": " Бахши 3 - саволи аввал",
+      "FullUrl": "/safa/divan/masnavi/sh3"
+    },
+    {
+      "Id": 95321,
+      "Title": " Бахши 4 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh4"
+    },
+    {
+      "Id": 95322,
+      "Title": " Бахши 5 - саволи дувум",
+      "FullUrl": "/safa/divan/masnavi/sh5"
+    },
+    {
+      "Id": 95323,
+      "Title": " Бахши 6 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh6"
+    },
+    {
+      "Id": 95324,
+      "Title": " Бахши 7 - саволи сеюм",
+      "FullUrl": "/safa/divan/masnavi/sh7"
+    },
+    {
+      "Id": 95325,
+      "Title": " Бахши 8 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh8"
+    },
+    {
+      "Id": 95326,
+      "Title": " Бахши 9 - саволи чаҳорум",
+      "FullUrl": "/safa/divan/masnavi/sh9"
+    },
+    {
+      "Id": 95327,
+      "Title": " Бахши 10 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh10"
+    },
+    {
+      "Id": 95328,
+      "Title": " Бахши 11 - саволи панҷум",
+      "FullUrl": "/safa/divan/masnavi/sh11"
+    },
+    {
+      "Id": 95329,
+      "Title": " Бахши 12 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh12"
+    },
+    {
+      "Id": 95330,
+      "Title": " Бахши 13 - саволи шашум",
+      "FullUrl": "/safa/divan/masnavi/sh13"
+    },
+    {
+      "Id": 95331,
+      "Title": " Бахши 14 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh14"
+    },
+    {
+      "Id": 95332,
+      "Title": " Бахши 15 - тавзеҳ",
+      "FullUrl": "/safa/divan/masnavi/sh15"
+    },
+    {
+      "Id": 95333,
+      "Title": " Бахши 16 - ҷавоби тавзеҳ",
+      "FullUrl": "/safa/divan/masnavi/sh16"
+    },
+    {
+      "Id": 95334,
+      "Title": " Бахши 17 - саволи ҳафтум",
+      "FullUrl": "/safa/divan/masnavi/sh17"
+    },
+    {
+      "Id": 95335,
+      "Title": " Бахши 18 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh18"
+    },
+    {
+      "Id": 95336,
+      "Title": " Бахши 19 - идома",
+      "FullUrl": "/safa/divan/masnavi/sh19"
+    },
+    {
+      "Id": 95337,
+      "Title": " Бахши 20 - саволи ҳаштум",
+      "FullUrl": "/safa/divan/masnavi/sh20"
+    },
+    {
+      "Id": 95338,
+      "Title": " Бахши 21 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh21"
+    },
+    {
+      "Id": 95339,
+      "Title": " Бахши 22 - фии алмноҷот",
+      "FullUrl": "/safa/divan/masnavi/sh22"
+    },
+    {
+      "Id": 95340,
+      "Title": " Бахши 23 - тавзеҳ",
+      "FullUrl": "/safa/divan/masnavi/sh23"
+    },
+    {
+      "Id": 95341,
+      "Title": " Бахши 24 - саволи нуҳум",
+      "FullUrl": "/safa/divan/masnavi/sh24"
+    },
+    {
+      "Id": 95342,
+      "Title": " Бахши 25 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh25"
+    },
+    {
+      "Id": 95343,
+      "Title": " Бахши 26 - тавзеҳ",
+      "FullUrl": "/safa/divan/masnavi/sh26"
+    },
+    {
+      "Id": 95344,
+      "Title": " Бахши 27 - фии алмноҷот",
+      "FullUrl": "/safa/divan/masnavi/sh27"
+    },
+    {
+      "Id": 95345,
+      "Title": " Бахши 28 - саволи даҳум",
+      "FullUrl": "/safa/divan/masnavi/sh28"
+    },
+    {
+      "Id": 95346,
+      "Title": " Бахши 29 - ҷавоб",
+      "FullUrl": "/safa/divan/masnavi/sh29"
+    },
+    {
+      "Id": 95347,
+      "Title": " Бахши 30 - фии алмноҷот",
+      "FullUrl": "/safa/divan/masnavi/sh30"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 1843,
+  "PoetId": 27,
+  "ParentId": 1842,
+  "TajikTitle": " Ойӣнаи ибрат",
+  "FullUrl": "/bahar/manzoomebk/ayeene-ebrat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51795,
+      "Title": " Бахши аввал - аз Каюмарс то Сарбадорон",
+      "FullUrl": "/bahar/manzoomebk/ayeene-ebrat/sh1"
+    },
+    {
+      "Id": 51796,
+      "Title": " Бахши дувум - аз атобакони Форс то нодиршоҳи Афшор",
+      "FullUrl": "/bahar/manzoomebk/ayeene-ebrat/sh2"
+    },
+    {
+      "Id": 51797,
+      "Title": " Бахши сеюм - аз Карим хон занад то машрӯта",
+      "FullUrl": "/bahar/manzoomebk/ayeene-ebrat/sh3"
+    }
+  ]
+}

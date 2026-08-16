@@ -1,0 +1,625 @@
+{
+  "Id": 2451,
+  "PoetId": 109,
+  "ParentId": 2450,
+  "TajikTitle": " шҳрёрномаҳ",
+  "FullUrl": "/mokhtari/shahriarname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 95353,
+      "Title": " Бахши 1 - оғоз",
+      "FullUrl": "/mokhtari/shahriarname/sh1"
+    },
+    {
+      "Id": 95354,
+      "Title": " Бахши 2 - кушта шудани нюи бадаст кнознг гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh2"
+    },
+    {
+      "Id": 95355,
+      "Title": " Бахши 3 - нома фиристодани ҳитоли шоҳ ба назд ҷумҳӯри шоҳ дар мағриб замин гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh3"
+    },
+    {
+      "Id": 95356,
+      "Title": " Бахши 4 - шикор рафтани Аржанги шоҳ бо шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh4"
+    },
+    {
+      "Id": 95357,
+      "Title": " Бахши 5 - афтодани шаҳриёр дар тилисми анбар диз гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh5"
+    },
+    {
+      "Id": 95358,
+      "Title": " Бахши 6 - изҳори ошиқӣ кардани мараҷона бо шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh6"
+    },
+    {
+      "Id": 95359,
+      "Title": " Бахши 7 - куштани аббосҳомон писари ҳитоли шоҳро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh7"
+    },
+    {
+      "Id": 95360,
+      "Title": " Бахши 8 - саф оростан ду лашкар дар баробар ҳамдигар гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh8"
+    },
+    {
+      "Id": 95361,
+      "Title": " Бахши 9 - кушта шудани фарҳанги бадаст зрФом гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh9"
+    },
+    {
+      "Id": 95362,
+      "Title": " Бахши 10 - разми лашкари аржнгшоаҳ бо зрФом гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh10"
+    },
+    {
+      "Id": 95363,
+      "Title": " Бахши 11 - разми шаҳриёри боФранку изҳори ошиқӣ Франк гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh11"
+    },
+    {
+      "Id": 95364,
+      "Title": " Бахши 12 - огоҳ шудани шаҳриёр аз макру дастон широФкн гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh12"
+    },
+    {
+      "Id": 95365,
+      "Title": " Бахши 13 - рафтани шаҳриёр ба шикору куштани широФкнро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh13"
+    },
+    {
+      "Id": 95366,
+      "Title": " Бахши 14 - расӣдани сипоҳи Аржанги шоҳу хабар додан аз ҳол ӯ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh14"
+    },
+    {
+      "Id": 95367,
+      "Title": " Бахши 15 - расӣдани шаҳриёри бтлоиаҳи ҳитоли шоҳ ва шикастан ва рафтани пеши Аржанг шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh15"
+    },
+    {
+      "Id": 95368,
+      "Title": " Бахши 16 - кушта шудани зрФоми бадаст шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh16"
+    },
+    {
+      "Id": 95369,
+      "Title": " Бахши 17 - баргаштан ҳар ду лашкар аз ҳамдигар ва овардани шаҳриёри ҷумҳӯри ро баи пеш аржнгшоаҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh17"
+    },
+    {
+      "Id": 95370,
+      "Title": " Бахши 18 - шинохтани шаҳриёри мараҷонаи ҷодӯро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh18"
+    },
+    {
+      "Id": 95371,
+      "Title": " Бахши 19 - расӣдани номаи ҳитоли шоҳи боржнг шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh19"
+    },
+    {
+      "Id": 95372,
+      "Title": " Бахши 20 - ҷавоби номаи навиштани аржнгшоаҳ ба ҳитолшоаҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh20"
+    },
+    {
+      "Id": 95373,
+      "Title": " Бахши 21 - гирифтани ъоси шаҳриёрроу бурдани пеши ҳитол шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh21"
+    },
+    {
+      "Id": 95374,
+      "Title": " Бахши 22 - банди афтодани шаҳриёр дар зиндон срондиб гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh22"
+    },
+    {
+      "Id": 95375,
+      "Title": " Бахши 23 - разм кардани Аржанги шоҳ бо ҳитоли шоҳу шикаст хӯрдани Аржанг шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh23"
+    },
+    {
+      "Id": 95376,
+      "Title": " Бахши 24 - номаи навиштани Аржанги шоҳ ба Зангбору ёрӣ хостан гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh24"
+    },
+    {
+      "Id": 95377,
+      "Title": " Бахши 25 - омадани Аржанги шоҳ бо сипоҳ бар сари ҳитол шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh25"
+    },
+    {
+      "Id": 95378,
+      "Title": " Бахши 26 - банди пора кардани шаҳриёр дар боргоҳи ҳитол шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh26"
+    },
+    {
+      "Id": 95379,
+      "Title": " Бахши 27 - саф кашӣдан Аржанги шоҳ бар ҳитол шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh27"
+    },
+    {
+      "Id": 95380,
+      "Title": " Бахши 28 - пайдо шудани ниқоби дори зарди пӯшу куштани насӯҳро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh28"
+    },
+    {
+      "Id": 95381,
+      "Title": " Бахши 29 - рафтани нсноси зангӣ ба разм ӯ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh29"
+    },
+    {
+      "Id": 95382,
+      "Title": " Бахши 30 - кушта шудани балоли бадасти нснос зангӣ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh30"
+    },
+    {
+      "Id": 95383,
+      "Title": " Бахши 31 - пайдо шудани ниқоби дори зарди пӯшу разм ӯ бо нснос гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh31"
+    },
+    {
+      "Id": 95384,
+      "Title": " Бахши 32 - пайдо шудани ниқобдори сияҳи пӯшу разм ӯ бо ниқобдори зард пӯш гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh32"
+    },
+    {
+      "Id": 95385,
+      "Title": " Бахши 33 - номаи навиштани ҳитоли шоҳ ба акраҳи дев ва омадани шнгоўаҳ гирд гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh33"
+    },
+    {
+      "Id": 95386,
+      "Title": " Бахши 34 - сафи ороӣии ҳитол бо Аржанги шоҳ дар баробари ҳамдигар",
+      "FullUrl": "/mokhtari/shahriarname/sh34"
+    },
+    {
+      "Id": 95387,
+      "Title": " Бахши 35 - раҳо шудани шаҳриёр аз банди ҳитол шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh35"
+    },
+    {
+      "Id": 95388,
+      "Title": " Бахши 36 - хабардор шудани ҳитоли шоҳ аз банди пора кардани шаҳриёру бадар рафтан гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh36"
+    },
+    {
+      "Id": 95389,
+      "Title": " Бахши 37 - бурдани шаҳриёри шнгоўаҳро ба пеши Аржанг шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh37"
+    },
+    {
+      "Id": 95390,
+      "Title": " Бахши 38 - ҳнрнмоӣӣ кардани Франк бо шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh38"
+    },
+    {
+      "Id": 95391,
+      "Title": " Бахши 39 - бахшӣдани ҷом анҷуман намой бо ойинаи ҳикмати Аржанги шоҳ ба шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh39"
+    },
+    {
+      "Id": 95392,
+      "Title": " Бахши 40 - маҷлис оростани Аржанги шоҳ бо шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh40"
+    },
+    {
+      "Id": 95393,
+      "Title": " Бахши 41 - саф кашӣдан лашкар бо ҳамдигар дар баробар ҳамдигар гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh41"
+    },
+    {
+      "Id": 95394,
+      "Title": " Бахши 42 - разми шнгоўаҳ бо лашкари ҳитоли шоҳ",
+      "FullUrl": "/mokhtari/shahriarname/sh42"
+    },
+    {
+      "Id": 95395,
+      "Title": " Бахши 43 - разми тўполи бародари ҳитоли шоҳ бо шнгоўаҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh43"
+    },
+    {
+      "Id": 95396,
+      "Title": " Бахши 44 - разми тўпол бо шаҳриёру кушта шудан тўпол гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh44"
+    },
+    {
+      "Id": 95397,
+      "Title": " Бахши 45 - разми ҳитоли шоҳ бо шнгоўаҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh45"
+    },
+    {
+      "Id": 95398,
+      "Title": " Бахши 46 - разми шаҳриёр бо ниқобдори зарди пӯш",
+      "FullUrl": "/mokhtari/shahriarname/sh46"
+    },
+    {
+      "Id": 95399,
+      "Title": " Бахши 47 - достон омадани Аржанги шоҳ ба дарвозаи шаҳр срондиб гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh47"
+    },
+    {
+      "Id": 95400,
+      "Title": " Бахши 48 - қисмат кардани шаҳриёри дарвозаҳо ба номдорон кӯед",
+      "FullUrl": "/mokhtari/shahriarname/sh48"
+    },
+    {
+      "Id": 95401,
+      "Title": " Бахши 49 - рафтани шаҳриёр ба пои қалъа срондиб гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh49"
+    },
+    {
+      "Id": 95402,
+      "Title": " Бахши 50 - пайдо шудани ниқобдори сурхи пӯшу ҷанг ӯ бо шаҳриёр",
+      "FullUrl": "/mokhtari/shahriarname/sh50"
+    },
+    {
+      "Id": 95403,
+      "Title": " Бахши 51 - бозгаштани ниқобдори сурхи пӯшу шаҳриёр аз якдигар гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh51"
+    },
+    {
+      "Id": 95404,
+      "Title": " Бахши 52 - омадани мизроби дев ба хаймаи шаҳриёру бурдан длором гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh52"
+    },
+    {
+      "Id": 95405,
+      "Title": " Бахши 53 - гирифтани сурхи пӯши Аржангро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh53"
+    },
+    {
+      "Id": 95406,
+      "Title": " Бахши 54 - кушта шудани ҳитоли шоҳи бадасти беҳзод ва бар тахти нишастан Аржанг гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh54"
+    },
+    {
+      "Id": 95407,
+      "Title": " Бахши 55 - подшоҳ шудани Франки дрсрондибу банди гардани Аржангро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh55"
+    },
+    {
+      "Id": 95408,
+      "Title": " Бахши 56 - омадани расӯли подшоҳи ховари замин ба пеши лҳроспу шикоят кардан ӯ аз Иблис дев гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh56"
+    },
+    {
+      "Id": 95409,
+      "Title": " Бахши 57 - хоб дидани рустами шоҳи Кайхусравро кӯед",
+      "FullUrl": "/mokhtari/shahriarname/sh57"
+    },
+    {
+      "Id": 95410,
+      "Title": " Бахши 58 - омадани рустам ба хизмати лҳросп шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh58"
+    },
+    {
+      "Id": 95411,
+      "Title": " Бахши 59 - хабардор шудани лҳросп аз куштан ҷҳн гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh59"
+    },
+    {
+      "Id": 95412,
+      "Title": " Бахши 60 - омадани арҷоспи шоҳ бо писари пўлодўнд бар сар Эрон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh60"
+    },
+    {
+      "Id": 95413,
+      "Title": " Бахши 61 - достон рафтани шаҳриёри дрбишаҳ бар сари мизроб дев гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh61"
+    },
+    {
+      "Id": 95414,
+      "Title": " Бахши 62 - расӣдани шаҳриёр ба бешаи аввалу ҷанг ӯ бо филон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh62"
+    },
+    {
+      "Id": 95415,
+      "Title": " Бахши 63 - расӣдани шаҳриёр ба бешаи дуюму ҷанг ӯ бо гиреҳгон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh63"
+    },
+    {
+      "Id": 95416,
+      "Title": " Бахши 64 - дар расӣдани шаҳриёр ба бешаи сеюму куштан аждаҳо гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh64"
+    },
+    {
+      "Id": 95417,
+      "Title": " Бахши 65 - расӣдани шаҳриёр ба бешаи чаҳоруму ҷанг ӯ бо мӯрон ва дидани дахмаи Гаршосбро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh65"
+    },
+    {
+      "Id": 95418,
+      "Title": " Бахши 66 - расӣдани шаҳриёр ба бешаи панҷуму разм ӯ бо шерон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh66"
+    },
+    {
+      "Id": 95419,
+      "Title": " Бахши 67 - расӣдани шаҳриёр ба бешаи шашуму ҷанг ӯ бо ғӯлон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh67"
+    },
+    {
+      "Id": 95420,
+      "Title": " Бахши 68 - расӣдани шаҳриёр ба бешаи ҳафтуму ҷанг ӯ бо зангён гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh68"
+    },
+    {
+      "Id": 95421,
+      "Title": " Бахши 69 - расӣдани шаҳриёр ба бешаи ҳаштуму ҷанг ӯ бо бузинагон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh69"
+    },
+    {
+      "Id": 95422,
+      "Title": " Бахши 70 - расӣдани шаҳриёр ба бешаи нуҳуму разм ӯ бо сгсор гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh70"
+    },
+    {
+      "Id": 95423,
+      "Title": " Бахши 71 - рафтани шаҳриёр дар қалъаи мизроби деву озод кардан длором гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh71"
+    },
+    {
+      "Id": 95424,
+      "Title": " Бахши 72 - разми шаҳриёр бо мизроби дев ва гирифтан ӯро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh72"
+    },
+    {
+      "Id": 95425,
+      "Title": " Бахши 73 - банди пора кардани мизроби дев ва рафтан аз банд шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh73"
+    },
+    {
+      "Id": 95426,
+      "Title": " Бахши 74 - разми зангӣ зуаш бо лашкари сурхи пӯш ниқобдор гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh74"
+    },
+    {
+      "Id": 95427,
+      "Title": " Бахши 75 - разми знгӣии зўши бониқоби дори сияҳ пӯш гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh75"
+    },
+    {
+      "Id": 95428,
+      "Title": " Бахши 76 - разми шаҳриёр бо ниқобдори сияҳ пӯш гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh76"
+    },
+    {
+      "Id": 95429,
+      "Title": " Бахши 77 - разми зангӣ зуаш бо ниқобдори сурхи пӯш ва гирифтани сурхи пӯш ӯро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh77"
+    },
+    {
+      "Id": 95430,
+      "Title": " Бахши 78 - бркштн ҳар ду лашкари азҳмдигр ва гурехтани зангӣ зуаш аз банди сурх пӯш гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh78"
+    },
+    {
+      "Id": 95431,
+      "Title": " Бахши 79 - разми шаҳриёр бо ниқобдори сурх пӯш гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh79"
+    },
+    {
+      "Id": 95432,
+      "Title": " Бахши 80 - разми шаҳриёр бо ниқобдори сурх пӯш гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh80"
+    },
+    {
+      "Id": 95433,
+      "Title": " Бахши 81 - нома фиристодани шаҳриёр ба наздик Франк гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh81"
+    },
+    {
+      "Id": 95434,
+      "Title": " Бахши 82 - ҷавоби номаи навиштани Франк ба шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh82"
+    },
+    {
+      "Id": 95435,
+      "Title": " Бахши 83 - омадани арҷоспи шоҳ бо лашкар бар сари лҳросп шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh83"
+    },
+    {
+      "Id": 95436,
+      "Title": " Бахши 84 - хабардор шудани золи руз аз омадани арҳнг дев гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh84"
+    },
+    {
+      "Id": 95437,
+      "Title": " Бахши 85 - разми хуршеди минӯ бо сипоҳи арҳнг дев гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh85"
+    },
+    {
+      "Id": 95438,
+      "Title": " Бахши 86 - омадани арҳнг ба майдони хуршед минӯ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh86"
+    },
+    {
+      "Id": 95439,
+      "Title": " Бахши 87 - разми сом бо арҳнги деву гирифтор шудан сом гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh87"
+    },
+    {
+      "Id": 95440,
+      "Title": " Бахши 88 - ҷавоби номаи навиштани золи зар ба назд зуввора гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh88"
+    },
+    {
+      "Id": 95441,
+      "Title": " Бахши 89 - ҷанги зўроаҳ бо арҳнг дев гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh89"
+    },
+    {
+      "Id": 95442,
+      "Title": " Бахши 90 - нома фиристодани золи зар ба назд ардаи шер ва ба мадад талабидан гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh90"
+    },
+    {
+      "Id": 95443,
+      "Title": " Бахши 91 - нома фиристодани золи зар ба назд вазири арҷосб шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh91"
+    },
+    {
+      "Id": 95444,
+      "Title": " Бахши 92 - омадани арҳнг ба пои ҳисори систону берун омадани зол зар гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh92"
+    },
+    {
+      "Id": 95445,
+      "Title": " Бахши 93 - разми золи зар бо арҳнги деву шикаста шудан арҳнг гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh93"
+    },
+    {
+      "Id": 95446,
+      "Title": " Бахши 94 - гурехтани арҳнг аз золи зар ба ҷониби Балх ва рафтан гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh94"
+    },
+    {
+      "Id": 95447,
+      "Title": " Бахши 95 - бурун омадани Гӯдарз бо чаҳор сад марди ҷанговар ба пой дор гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh95"
+    },
+    {
+      "Id": 95448,
+      "Title": " Бахши 96 - нома фиристодани лҳросп ба наздик Гуштосп гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh96"
+    },
+    {
+      "Id": 95449,
+      "Title": " Бахши 97 - дрхёнти басараму гушӯда шудани шаҳр Балх гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh97"
+    },
+    {
+      "Id": 95450,
+      "Title": " Бахши 98 - гурехтани лҳросп аз Балху гирифтор омадан Гӯдарз гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh98"
+    },
+    {
+      "Id": 95451,
+      "Title": " Бахши 99 - разми зани лҳросп бо таркон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh99"
+    },
+    {
+      "Id": 95452,
+      "Title": " Бахши 100 - расӣдани тҳмоспи бародари арҷоспу разм ӯ бо лҳросп гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh100"
+    },
+    {
+      "Id": 95453,
+      "Title": " Бахши 101 - расӣдани фаромарз аз Ҳиндӯстону ҷанг ӯ бо таркон гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh101"
+    },
+    {
+      "Id": 95454,
+      "Title": " Бахши 102 - куштани фаромарзи бародари Гуштоспи тҳмоспро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh102"
+    },
+    {
+      "Id": 95455,
+      "Title": " Бахши 103 - дар хоб дидани золи Кайхусравро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh103"
+    },
+    {
+      "Id": 95456,
+      "Title": " Бахши 104 - фиристодани арҷоспи арҳнги девро баҷанг лҳросп ва омадани арҷосп ба систону огоҳ шудан лҳросп гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh104"
+    },
+    {
+      "Id": 95457,
+      "Title": " Бахши 105 - фиристодани арҷоспи арҳнгро барӣ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh105"
+    },
+    {
+      "Id": 95458,
+      "Title": " Бахши 106 - разми Гуштосп бо арҳнг дев гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh106"
+    },
+    {
+      "Id": 95459,
+      "Title": " Бахши 107 - ҷанги модари Гуштосп бо Гуштосп гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh107"
+    },
+    {
+      "Id": 95460,
+      "Title": " Бахши 108 - сафи ороӣӣ кардани лҳросп дар баробар арҷосп гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh108"
+    },
+    {
+      "Id": 95461,
+      "Title": " Бахши 109 - достони халос шудани шаҳриёр аз банд Франк гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh109"
+    },
+    {
+      "Id": 95462,
+      "Title": " Бахши 110 - макр кардани длором дар халосии шаҳриёр аз банд Франк гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh110"
+    },
+    {
+      "Id": 95463,
+      "Title": " Бахши 111 - рафтани Франк ба меҳмонӣ длором гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh111"
+    },
+    {
+      "Id": 95464,
+      "Title": " Бахши 112 - рафтани Франк бо длором дар шикоргоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh112"
+    },
+    {
+      "Id": 95465,
+      "Title": " Бахши 113 - додани шаҳриёри Франкро ба Аржанг шоҳ гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh113"
+    },
+    {
+      "Id": 95466,
+      "Title": " Бахши 114 - расӣдани номаи золи зар ба шаҳриёру хашм кардан шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh114"
+    },
+    {
+      "Id": 95467,
+      "Title": " Бахши 115 - достони ҷанги лҳросп бо арҷосп гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh115"
+    },
+    {
+      "Id": 95468,
+      "Title": " Бахши 116 - дор задани арҷоспи Гӯдарзи перро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh116"
+    },
+    {
+      "Id": 95469,
+      "Title": " Бахши 117 - нома фиристодани золи зар ба наздик арҷосп гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh117"
+    },
+    {
+      "Id": 95470,
+      "Title": " Бахши 118 - пайдо шудани абри тирау бурдан фаромарз гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh118"
+    },
+    {
+      "Id": 95471,
+      "Title": " Бахши 119 - кушта шудани гргўӣ ва гургин бадасти арҳнгу гирифтор шудани Ардашер бежан гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh119"
+    },
+    {
+      "Id": 95472,
+      "Title": " Бахши 120 - фиристодани арҷоспи гргўии гургину ардаи шеру поси парҳезгорро рўӣин ҳисор гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh120"
+    },
+    {
+      "Id": 95473,
+      "Title": " Бахши 121 - захм задани арҳнги бонӯи гшспро гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh121"
+    },
+    {
+      "Id": 95474,
+      "Title": " Бахши 122 - расӣдани шаҳриёр ба дарбанди чину разм ӯ бо мнқош чин гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh122"
+    },
+    {
+      "Id": 95475,
+      "Title": " Бахши 123 - кушта шудани шер дар нахҷӣри гоҳи бадаст шаҳриёр гуяд",
+      "FullUrl": "/mokhtari/shahriarname/sh123"
+    }
+  ]
+}

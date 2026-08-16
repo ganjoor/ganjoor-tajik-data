@@ -1,0 +1,20 @@
+{
+  "Id": 775,
+  "PoetId": 9,
+  "ParentId": 727,
+  "TajikTitle": " Бахши дувум",
+  "FullUrl": "/attar/asrarname/abkhsh2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33702,
+      "Title": " Бахши 1 - алмқолаҳи ассонӣаи фии наъти расӯли аллоҳи слии аллоҳи алайҳу силам",
+      "FullUrl": "/attar/asrarname/abkhsh2/sh1"
+    },
+    {
+      "Id": 33703,
+      "Title": " Бахши 2 - дар сифати миъроҷи расӯли слии аллоҳи алайҳу силам",
+      "FullUrl": "/attar/asrarname/abkhsh2/sh2"
+    }
+  ]
+}

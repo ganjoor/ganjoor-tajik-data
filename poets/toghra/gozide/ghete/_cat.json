@@ -1,0 +1,30 @@
+{
+  "Id": 3101,
+  "PoetId": 184,
+  "ParentId": 3099,
+  "TajikTitle": " Қасоиду мақтаот",
+  "FullUrl": "/toghra/gozide/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 137323,
+      "Title": " Шумораи 1 : замзамаи кайфияти мақом тариқат гузинӣу таронаи ҳақиқати айёми гӯшаи нишинӣ",
+      "FullUrl": "/toghra/gozide/ghete/sh1"
+    },
+    {
+      "Id": 137324,
+      "Title": " Шумораи 2",
+      "FullUrl": "/toghra/gozide/ghete/sh2"
+    },
+    {
+      "Id": 137325,
+      "Title": " Шумораи 3",
+      "FullUrl": "/toghra/gozide/ghete/sh3"
+    },
+    {
+      "Id": 137326,
+      "Title": " Шумораи 4",
+      "FullUrl": "/toghra/gozide/ghete/sh4"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "Id": 349,
+  "PoetId": 33,
+  "ParentId": 346,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/obeyd/divan-obeyd/gheteo",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 23699,
+      "Title": " Шумораи 1 - дар ҳал фол гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh1"
+    },
+    {
+      "Id": 23700,
+      "Title": " Шумораи 2 - дар ибрат аз оқибати кори шоҳи шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh2"
+    },
+    {
+      "Id": 23701,
+      "Title": " Шумораи 3 - дар шикоят аз қарз",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh3"
+    },
+    {
+      "Id": 23702,
+      "Title": " Шумораи 4 - дар мадҳи рукни аддӣни ъмидолмлки вазир",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh4"
+    },
+    {
+      "Id": 23703,
+      "Title": " Шумораи 5 - аизо дар мадҳи ҳамӯ",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh5"
+    },
+    {
+      "Id": 23704,
+      "Title": " Шумораи 6 - аизо дар мадҳи ҳамӯ",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh6"
+    },
+    {
+      "Id": 23705,
+      "Title": " Шумораи 7 - дар ёс аз халқу таваккул ба худо",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh7"
+    },
+    {
+      "Id": 23706,
+      "Title": " Шумораи 8 - дар киноя ба касе",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh8"
+    },
+    {
+      "Id": 23707,
+      "Title": " Шумораи 9 - дар ҳасрат бар умри гузашта",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh9"
+    },
+    {
+      "Id": 23708,
+      "Title": " Шумораи 10 - дар ибрат",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh10"
+    },
+    {
+      "Id": 23709,
+      "Title": " Шумораи 11 - дар таъриз",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh11"
+    },
+    {
+      "Id": 23710,
+      "Title": " Шумораи 12 - дар тазкияи нафаси худ",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh12"
+    },
+    {
+      "Id": 23711,
+      "Title": " Шумораи 13 - дар сифати қасри шайхи Абӯисҳоқ",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh13"
+    },
+    {
+      "Id": 23712,
+      "Title": " Шумораи 14 - дар тазмини матлаъи яке аз қасоид саъдӣ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh14"
+    },
+    {
+      "Id": 23713,
+      "Title": " Шумораи 15 - дар муноҷот гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh15"
+    },
+    {
+      "Id": 23714,
+      "Title": " Шумораи 16 - дар шикоят аз қарз гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh16"
+    },
+    {
+      "Id": 23715,
+      "Title": " Шумораи 17 - аизо дар шикоят аз қарз гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh17"
+    },
+    {
+      "Id": 23716,
+      "Title": " Шумораи 18 - дар васф маъшуқа гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh18"
+    },
+    {
+      "Id": 23717,
+      "Title": " Шумораи 19 - дар васфи айвон султонӣ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh19"
+    },
+    {
+      "Id": 23718,
+      "Title": " Шумораи 20 - дар насиҳат",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh20"
+    },
+    {
+      "Id": 23719,
+      "Title": " Шумораи 21 - дар ҳақиқати аҳвол худ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh21"
+    },
+    {
+      "Id": 23720,
+      "Title": " Шумораи 22 - дар ҳасрат бепӯлӣ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh22"
+    },
+    {
+      "Id": 23721,
+      "Title": " Шумораи 23 - дар васфи кох султонӣ гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh23"
+    },
+    {
+      "Id": 23722,
+      "Title": " Шумораи 24 - дар васфи қалъаи дороломон Кирмон гуяд",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh24"
+    },
+    {
+      "Id": 23723,
+      "Title": " Шумораи 25 - дар муноҷот гуяд ба вазъи мутояба",
+      "FullUrl": "/obeyd/divan-obeyd/gheteo/sh25"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 3035,
+  "PoetId": 177,
+  "ParentId": 3033,
+  "TajikTitle": " Бахши дувуми қасоид",
+  "FullUrl": "/soozani/divan/hazl/ghaside2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 132363,
+      "Title": " Шумораи 1 - дар мутоябау мадҳи ълоءи аддӣн",
+      "FullUrl": "/soozani/divan/hazl/ghaside2/sh1"
+    },
+    {
+      "Id": 132364,
+      "Title": " Шумораи 2 - дар ҳаҷви дилдорӣ",
+      "FullUrl": "/soozani/divan/hazl/ghaside2/sh2"
+    },
+    {
+      "Id": 132365,
+      "Title": " Шумораи 3 - дар ҳазлу мадҳи ълоءи аддӣн",
+      "FullUrl": "/soozani/divan/hazl/ghaside2/sh3"
+    }
+  ]
+}

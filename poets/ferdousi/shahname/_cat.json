@@ -1,0 +1,315 @@
+{
+  "Id": 33,
+  "PoetId": 4,
+  "ParentId": 32,
+  "TajikTitle": " шоҳнома",
+  "FullUrl": "/ferdousi/shahname",
+  "ChildCats": [
+    {
+      "Id": 34,
+      "Title": " Оғози китоб",
+      "FullUrl": "/ferdousi/shahname/aghaz"
+    },
+    {
+      "Id": 35,
+      "Title": " Каюмарс",
+      "FullUrl": "/ferdousi/shahname/qmars"
+    },
+    {
+      "Id": 36,
+      "Title": " Ҳушанг",
+      "FullUrl": "/ferdousi/shahname/hushang"
+    },
+    {
+      "Id": 37,
+      "Title": " тҳмўрс",
+      "FullUrl": "/ferdousi/shahname/tahmoores"
+    },
+    {
+      "Id": 38,
+      "Title": " ҷамшед",
+      "FullUrl": "/ferdousi/shahname/jamshid"
+    },
+    {
+      "Id": 39,
+      "Title": " заҳҳок",
+      "FullUrl": "/ferdousi/shahname/zahak"
+    },
+    {
+      "Id": 40,
+      "Title": " Фаридун",
+      "FullUrl": "/ferdousi/shahname/fereydoon"
+    },
+    {
+      "Id": 41,
+      "Title": " манӯчеҳр",
+      "FullUrl": "/ferdousi/shahname/manoochehr"
+    },
+    {
+      "Id": 42,
+      "Title": " Подшоҳии навзар",
+      "FullUrl": "/ferdousi/shahname/nozar"
+    },
+    {
+      "Id": 43,
+      "Title": " Подшоҳии зўтҳмосп",
+      "FullUrl": "/ferdousi/shahname/zutahmasb"
+    },
+    {
+      "Id": 44,
+      "Title": " Подшоҳии гршосп",
+      "FullUrl": "/ferdousi/shahname/garshasp"
+    },
+    {
+      "Id": 45,
+      "Title": " киқбод",
+      "FullUrl": "/ferdousi/shahname/kqobad"
+    },
+    {
+      "Id": 46,
+      "Title": " Подшоҳӣ кӣ Ковӯс ва рафтан ӯ ба Мозандарон",
+      "FullUrl": "/ferdousi/shahname/kkavoos"
+    },
+    {
+      "Id": 47,
+      "Title": " Разми Ковӯс бо шоҳи ҳомоўрон",
+      "FullUrl": "/ferdousi/shahname/hamavaran"
+    },
+    {
+      "Id": 48,
+      "Title": " Суҳроб",
+      "FullUrl": "/ferdousi/shahname/sohrab"
+    },
+    {
+      "Id": 49,
+      "Title": " Достони Сиёвуш",
+      "FullUrl": "/ferdousi/shahname/siavosh"
+    },
+    {
+      "Id": 50,
+      "Title": " Подшоҳии Кайхусрави шаст сол буд",
+      "FullUrl": "/ferdousi/shahname/kkhosro"
+    },
+    {
+      "Id": 51,
+      "Title": " Гуфтори андари достони фурӯди Сиёвуш",
+      "FullUrl": "/ferdousi/shahname/forood"
+    },
+    {
+      "Id": 52,
+      "Title": " Достони комуси кашоне",
+      "FullUrl": "/ferdousi/shahname/kamoos"
+    },
+    {
+      "Id": 53,
+      "Title": " Достони хоқони чин",
+      "FullUrl": "/ferdousi/shahname/khaghan"
+    },
+    {
+      "Id": 54,
+      "Title": " Достони акуони дев",
+      "FullUrl": "/ferdousi/shahname/akvan"
+    },
+    {
+      "Id": 55,
+      "Title": " Достони бежану Манижа",
+      "FullUrl": "/ferdousi/shahname/bizhan"
+    },
+    {
+      "Id": 56,
+      "Title": " Достони дувоздаҳ рух",
+      "FullUrl": "/ferdousi/shahname/12rokh"
+    },
+    {
+      "Id": 57,
+      "Title": " Ҷанги бузурги Кайхусрав бо афросйоб",
+      "FullUrl": "/ferdousi/shahname/mahmood"
+    },
+    {
+      "Id": 58,
+      "Title": " Подшоҳии лҳросп",
+      "FullUrl": "/ferdousi/shahname/lohrasp"
+    },
+    {
+      "Id": 59,
+      "Title": " Подшоҳии Гуштоспи сад ва бист сол буд",
+      "FullUrl": "/ferdousi/shahname/goshtasp"
+    },
+    {
+      "Id": 60,
+      "Title": " Достони ҳФтхўони Исфандиёр",
+      "FullUrl": "/ferdousi/shahname/7esfandyar"
+    },
+    {
+      "Id": 61,
+      "Title": " Достони рустаму Исфандиёр",
+      "FullUrl": "/ferdousi/shahname/esfandyar"
+    },
+    {
+      "Id": 62,
+      "Title": " Достони рустаму шғод",
+      "FullUrl": "/ferdousi/shahname/shqad"
+    },
+    {
+      "Id": 63,
+      "Title": " Подшоҳии баҳмани Исфандиёри сад ва дувоздаҳ сол буд",
+      "FullUrl": "/ferdousi/shahname/bahman"
+    },
+    {
+      "Id": 64,
+      "Title": " Подшоҳӣ эй чҳрзоди сӣ ва ду сол буд",
+      "FullUrl": "/ferdousi/shahname/homa"
+    },
+    {
+      "Id": 65,
+      "Title": " Подшоҳии дороби дувоздаҳ сол буд",
+      "FullUrl": "/ferdousi/shahname/darab"
+    },
+    {
+      "Id": 66,
+      "Title": " Подшоҳии дорои дороби чаҳордаҳи сол буд",
+      "FullUrl": "/ferdousi/shahname/dara"
+    },
+    {
+      "Id": 67,
+      "Title": " Подшоҳии Искандар",
+      "FullUrl": "/ferdousi/shahname/eskandar"
+    },
+    {
+      "Id": 68,
+      "Title": " Подшоҳии ашкониён",
+      "FullUrl": "/ferdousi/shahname/ashkanian"
+    },
+    {
+      "Id": 69,
+      "Title": " Подшоҳии Ардашер",
+      "FullUrl": "/ferdousi/shahname/ardeshir"
+    },
+    {
+      "Id": 70,
+      "Title": " Подшоҳии шопӯри писари Ардашери сӣ ва як сол буд",
+      "FullUrl": "/ferdousi/shahname/shapoor"
+    },
+    {
+      "Id": 71,
+      "Title": " Подшоҳии аўрмзд",
+      "FullUrl": "/ferdousi/shahname/oormazd"
+    },
+    {
+      "Id": 72,
+      "Title": " Подшоҳии баҳроми аўрмзд",
+      "FullUrl": "/ferdousi/shahname/bahram"
+    },
+    {
+      "Id": 73,
+      "Title": " Подшоҳии баҳроми нӯздаҳи сол буд",
+      "FullUrl": "/ferdousi/shahname/bahram19"
+    },
+    {
+      "Id": 74,
+      "Title": " Подшоҳии баҳроми баҳромён",
+      "FullUrl": "/ferdousi/shahname/bahramian"
+    },
+    {
+      "Id": 75,
+      "Title": " Подшоҳӣ нарисӣ баҳром",
+      "FullUrl": "/ferdousi/shahname/nrsi"
+    },
+    {
+      "Id": 76,
+      "Title": " Подшоҳӣ аўрмзд нарисӣ",
+      "FullUrl": "/ferdousi/shahname/oorner"
+    },
+    {
+      "Id": 77,
+      "Title": " Подшоҳии шопӯри зўолоктоФ",
+      "FullUrl": "/ferdousi/shahname/zolaktaf"
+    },
+    {
+      "Id": 79,
+      "Title": " Подшоҳии Ардашери накукор",
+      "FullUrl": "/ferdousi/shahname/nekookar"
+    },
+    {
+      "Id": 80,
+      "Title": " Подшоҳии шопӯри сеюм",
+      "FullUrl": "/ferdousi/shahname/shapoor3"
+    },
+    {
+      "Id": 81,
+      "Title": " Подшоҳии баҳроми шопӯр",
+      "FullUrl": "/ferdousi/shahname/bahpoor"
+    },
+    {
+      "Id": 82,
+      "Title": " Подшоҳии яздгирди буза гар",
+      "FullUrl": "/ferdousi/shahname/bezehgar"
+    },
+    {
+      "Id": 83,
+      "Title": " Подшоҳии баҳроми гӯр",
+      "FullUrl": "/ferdousi/shahname/bahgoor"
+    },
+    {
+      "Id": 84,
+      "Title": " Подшоҳии яздгирди ҳаждаҳи сол буд",
+      "FullUrl": "/ferdousi/shahname/yazdgerd"
+    },
+    {
+      "Id": 85,
+      "Title": " Подшоҳии Қубоди чиҳил ва се сол буд",
+      "FullUrl": "/ferdousi/shahname/qobad"
+    },
+    {
+      "Id": 86,
+      "Title": " Подшоҳии касрии нӯшин равони чиҳил ва ҳашт сол буд",
+      "FullUrl": "/ferdousi/shahname/anooshirvan"
+    },
+    {
+      "Id": 87,
+      "Title": " Подшоҳии ҳурмузади дувоздаҳ сол буд",
+      "FullUrl": "/ferdousi/shahname/hormozd"
+    },
+    {
+      "Id": 88,
+      "Title": " Подшоҳии хусрави парвиз",
+      "FullUrl": "/ferdousi/shahname/parviz"
+    },
+    {
+      "Id": 89,
+      "Title": " Подшоҳии шируия",
+      "FullUrl": "/ferdousi/shahname/shirooye"
+    },
+    {
+      "Id": 90,
+      "Title": " Подшоҳии Ардашери ширўӣ",
+      "FullUrl": "/ferdousi/shahname/ardeshiroo"
+    },
+    {
+      "Id": 92,
+      "Title": " Подшоҳии Фроиин",
+      "FullUrl": "/ferdousi/shahname/farayeen"
+    },
+    {
+      "Id": 93,
+      "Title": " Подшоҳии пӯрони духт",
+      "FullUrl": "/ferdousi/shahname/pooran"
+    },
+    {
+      "Id": 94,
+      "Title": " Подшоҳии озарми духт",
+      "FullUrl": "/ferdousi/shahname/azarmdokht"
+    },
+    {
+      "Id": 95,
+      "Title": " Подшоҳии фаррухи зод",
+      "FullUrl": "/ferdousi/shahname/farrokh"
+    },
+    {
+      "Id": 96,
+      "Title": " Подшоҳии яздгирд",
+      "FullUrl": "/ferdousi/shahname/yazdgerd3"
+    }
+  ],
+  "Poems": []
+}

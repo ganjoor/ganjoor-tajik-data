@@ -1,0 +1,24 @@
+{
+  "Id": 2358,
+  "PoetId": 97,
+  "TajikTitle": " Асирии Лоҳиҷӣ",
+  "FullUrl": "/asiri",
+  "ChildCats": [
+    {
+      "Id": 2359,
+      "Title": " Асрори алшҳўд",
+      "FullUrl": "/asiri/asrarolshohood"
+    },
+    {
+      "Id": 2360,
+      "Title": " расоъл",
+      "FullUrl": "/asiri/rasael"
+    },
+    {
+      "Id": 2382,
+      "Title": " Девони ашъор",
+      "FullUrl": "/asiri/divan"
+    }
+  ],
+  "Poems": []
+}

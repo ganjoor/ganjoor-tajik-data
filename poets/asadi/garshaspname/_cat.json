@@ -1,0 +1,730 @@
+{
+  "Id": 1737,
+  "PoetId": 52,
+  "ParentId": 1736,
+  "TajikTitle": " Гршоспи нома",
+  "FullUrl": "/asadi/garshaspname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49127,
+      "Title": " Бахши 1 - оғоз",
+      "FullUrl": "/asadi/garshaspname/sh1"
+    },
+    {
+      "Id": 49128,
+      "Title": " Бахши 2 - дар наъти набии алайҳи ассалом",
+      "FullUrl": "/asadi/garshaspname/sh2"
+    },
+    {
+      "Id": 49129,
+      "Title": " Бахши 3 - дар ситоиш дайн гуяд",
+      "FullUrl": "/asadi/garshaspname/sh3"
+    },
+    {
+      "Id": 49130,
+      "Title": " Бахши 4 - дар нкўҳидн ҷаҳон гуяд",
+      "FullUrl": "/asadi/garshaspname/sh4"
+    },
+    {
+      "Id": 49131,
+      "Title": " Бахши 5 - дар сифат осмон гуяд",
+      "FullUrl": "/asadi/garshaspname/sh5"
+    },
+    {
+      "Id": 49132,
+      "Title": " Бахши 6 - дар сифати табоиъ чаҳоргона гуяд",
+      "FullUrl": "/asadi/garshaspname/sh6"
+    },
+    {
+      "Id": 49133,
+      "Title": " Бахши 7 - дар ситоиш мардум гуяд",
+      "FullUrl": "/asadi/garshaspname/sh7"
+    },
+    {
+      "Id": 49134,
+      "Title": " Бахши 8 - дар сифати ҷон ва тан гуяд",
+      "FullUrl": "/asadi/garshaspname/sh8"
+    },
+    {
+      "Id": 49135,
+      "Title": " Бахши 9 - дар сабаби гуфтан қисса гуяд",
+      "FullUrl": "/asadi/garshaspname/sh9"
+    },
+    {
+      "Id": 49136,
+      "Title": " Бахши 10 - дар ситоиши шоҳ бўдлФ гуяд",
+      "FullUrl": "/asadi/garshaspname/sh10"
+    },
+    {
+      "Id": 49137,
+      "Title": " Бахши 11 - дар мардонагӣ Гаршосб гуяд",
+      "FullUrl": "/asadi/garshaspname/sh11"
+    },
+    {
+      "Id": 49138,
+      "Title": " Бахши 12 - оғози достон",
+      "FullUrl": "/asadi/garshaspname/sh12"
+    },
+    {
+      "Id": 49139,
+      "Title": " Бахши 13 - тазвиҷи духтари шоҳи зобул бо ҷамшед",
+      "FullUrl": "/asadi/garshaspname/sh13"
+    },
+    {
+      "Id": 49140,
+      "Title": " Бахши 14 - маломат кардани падари духтари хеш ро",
+      "FullUrl": "/asadi/garshaspname/sh14"
+    },
+    {
+      "Id": 49141,
+      "Title": " Бахши 15 - дар мавлуди писар ҷамшед гуяд",
+      "FullUrl": "/asadi/garshaspname/sh15"
+    },
+    {
+      "Id": 49142,
+      "Title": " Бахши 16 - подшоҳии шидсбу ҷанги кобул",
+      "FullUrl": "/asadi/garshaspname/sh16"
+    },
+    {
+      "Id": 49143,
+      "Title": " Бахши 17 - дар мавлуди паҳлавон Гаршосб гуяд",
+      "FullUrl": "/asadi/garshaspname/sh17"
+    },
+    {
+      "Id": 49144,
+      "Title": " Бахши 18 - омадани заҳҳок ба меҳмонии асрт ва дидани Гаршосб ро",
+      "FullUrl": "/asadi/garshaspname/sh18"
+    },
+    {
+      "Id": 49145,
+      "Title": " Бахши 19 - ҳунарҳо намӯдани Гаршосби пеши заҳҳок",
+      "FullUrl": "/asadi/garshaspname/sh19"
+    },
+    {
+      "Id": 49146,
+      "Title": " Бахши 20 - трсонидни Гаршосб аз ҷодӯӣ",
+      "FullUrl": "/asadi/garshaspname/sh20"
+    },
+    {
+      "Id": 49147,
+      "Title": " Бахши 21 - разми паҳлавони Гаршосб бо аждаҳоу куштани аждаҳо",
+      "FullUrl": "/asadi/garshaspname/sh21"
+    },
+    {
+      "Id": 49148,
+      "Title": " Бахши 22 - хабар фиристодани кршосби пеши падар",
+      "FullUrl": "/asadi/garshaspname/sh22"
+    },
+    {
+      "Id": 49149,
+      "Title": " Бахши 23 - ҳадиси бҳў ки бо меҳроҷ осӣ шуд ва хабар ёфтан заҳҳок",
+      "FullUrl": "/asadi/garshaspname/sh23"
+    },
+    {
+      "Id": 49150,
+      "Title": " Бахши 24 - номаи заҳҳок ба асрту хондани паҳлавони Гаршосб ро",
+      "FullUrl": "/asadi/garshaspname/sh24"
+    },
+    {
+      "Id": 49151,
+      "Title": " Бахши 25 - панд додани асрти Гаршосб ро",
+      "FullUrl": "/asadi/garshaspname/sh25"
+    },
+    {
+      "Id": 49152,
+      "Title": " Бахши 26 - рафтани Гаршосб ба назд заҳҳок",
+      "FullUrl": "/asadi/garshaspname/sh26"
+    },
+    {
+      "Id": 49153,
+      "Title": " Бахши 27 - ҷанги Гаршосб бо бабри жён",
+      "FullUrl": "/asadi/garshaspname/sh27"
+    },
+    {
+      "Id": 49154,
+      "Title": " Бахши 28 - нома фиристодани Гаршосб ба назд бҳў",
+      "FullUrl": "/asadi/garshaspname/sh28"
+    },
+    {
+      "Id": 49155,
+      "Title": " Бахши 29 - ҷанги аввали Гаршосб бо лашкари бҳў",
+      "FullUrl": "/asadi/garshaspname/sh29"
+    },
+    {
+      "Id": 49156,
+      "Title": " Бахши 30 - ҷанги дувуми Гаршосб бо солорони бҳў",
+      "FullUrl": "/asadi/garshaspname/sh30"
+    },
+    {
+      "Id": 49157,
+      "Title": " Бахши 31 - пайғоми бҳў ба наздики Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh31"
+    },
+    {
+      "Id": 49158,
+      "Title": " Бахши 32 - посухи Гаршосб ба назд бҳў",
+      "FullUrl": "/asadi/garshaspname/sh32"
+    },
+    {
+      "Id": 49159,
+      "Title": " Бахши 33 - разми сеюм Гаршосб бо хусрави ҳиндӯон",
+      "FullUrl": "/asadi/garshaspname/sh33"
+    },
+    {
+      "Id": 49160,
+      "Title": " Бахши 34 - разми чаҳоруми Гаршосб бо ҳиндӯон",
+      "FullUrl": "/asadi/garshaspname/sh34"
+    },
+    {
+      "Id": 49161,
+      "Title": " Бахши 35 - қиссаи зангӣ бо паҳлавони Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh35"
+    },
+    {
+      "Id": 49162,
+      "Title": " Бахши 36 - посух додани бҳўи меҳроҷ ро",
+      "FullUrl": "/asadi/garshaspname/sh36"
+    },
+    {
+      "Id": 49163,
+      "Title": " Бахши 37 - рафтани Гаршосб ба замини срндиб",
+      "FullUrl": "/asadi/garshaspname/sh37"
+    },
+    {
+      "Id": 49164,
+      "Title": " Бахши 38 - хабар ёфтан писари бҳў аз кори падар",
+      "FullUrl": "/asadi/garshaspname/sh38"
+    },
+    {
+      "Id": 49165,
+      "Title": " Бахши 39 - баргаштани писари бҳў ба Зангбор",
+      "FullUrl": "/asadi/garshaspname/sh39"
+    },
+    {
+      "Id": 49166,
+      "Title": " Бахши 40 - рафтани меҳроҷ бо Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh40"
+    },
+    {
+      "Id": 49167,
+      "Title": " Бахши 41 - дидани Гаршосби брҳмн ро",
+      "FullUrl": "/asadi/garshaspname/sh41"
+    },
+    {
+      "Id": 49168,
+      "Title": " Бахши 42 - дигари пурсиши Гаршосб аз брҳмн",
+      "FullUrl": "/asadi/garshaspname/sh42"
+    },
+    {
+      "Id": 49169,
+      "Title": " Бахши 43 - дигари пурсиши Гаршосб аз сиришти ҷаҳон",
+      "FullUrl": "/asadi/garshaspname/sh43"
+    },
+    {
+      "Id": 49170,
+      "Title": " Бахши 44 - накӯҳиши мазҳаби даҳрён",
+      "FullUrl": "/asadi/garshaspname/sh44"
+    },
+    {
+      "Id": 49171,
+      "Title": " Бахши 45 - дар мазҳаб фалосифа гуяд",
+      "FullUrl": "/asadi/garshaspname/sh45"
+    },
+    {
+      "Id": 49172,
+      "Title": " Бахши 46 - пурсишҳои дигар аз брҳмн",
+      "FullUrl": "/asadi/garshaspname/sh46"
+    },
+    {
+      "Id": 49173,
+      "Title": " Бахши 47 - пурсишҳои дигару посухи брҳмн",
+      "FullUrl": "/asadi/garshaspname/sh47"
+    },
+    {
+      "Id": 49174,
+      "Title": " Бахши 48 - гаштани Гаршосб бо меҳроҷи гирди ҳинд",
+      "FullUrl": "/asadi/garshaspname/sh48"
+    },
+    {
+      "Id": 49175,
+      "Title": " Бахши 49 - сифати ҷазираи дигар",
+      "FullUrl": "/asadi/garshaspname/sh49"
+    },
+    {
+      "Id": 49176,
+      "Title": " Бахши 50 - омадани Гаршосб ба ҷазираи ҳрнҷ",
+      "FullUrl": "/asadi/garshaspname/sh50"
+    },
+    {
+      "Id": 49177,
+      "Title": " Бахши 51 - дигари ҷазира ки он ромнӣ хонанд",
+      "FullUrl": "/asadi/garshaspname/sh51"
+    },
+    {
+      "Id": 49178,
+      "Title": " Бахши 52 - шигифтии ҷазира ҳар ду зӯру хушии ҳавоу замин",
+      "FullUrl": "/asadi/garshaspname/sh52"
+    },
+    {
+      "Id": 49179,
+      "Title": " Бахши 53 - шигифтии дигари ҷазира",
+      "FullUrl": "/asadi/garshaspname/sh53"
+    },
+    {
+      "Id": 49180,
+      "Title": " Бахши 54 - шигифтии дигари ҷазира",
+      "FullUrl": "/asadi/garshaspname/sh54"
+    },
+    {
+      "Id": 49181,
+      "Title": " Бахши 55 - сифати ҷазираи аскўнаҳ",
+      "FullUrl": "/asadi/garshaspname/sh55"
+    },
+    {
+      "Id": 49182,
+      "Title": " Бахши 56 - ба киштии нишастан",
+      "FullUrl": "/asadi/garshaspname/sh56"
+    },
+    {
+      "Id": 49183,
+      "Title": " Бахши 57 - шигифтии дигари ҷазира ки каргадан дошт",
+      "FullUrl": "/asadi/garshaspname/sh57"
+    },
+    {
+      "Id": 49184,
+      "Title": " Бахши 58 - омадани Гаршосб ба ҷазираи ҳдкир",
+      "FullUrl": "/asadi/garshaspname/sh58"
+    },
+    {
+      "Id": 49185,
+      "Title": " Бахши 59 - сифати ҷризаҳи деви мардумон",
+      "FullUrl": "/asadi/garshaspname/sh59"
+    },
+    {
+      "Id": 49186,
+      "Title": " Бахши 60 - ҷанги Гаршосб бо аждаҳоу шигифтии моҳии вол",
+      "FullUrl": "/asadi/garshaspname/sh60"
+    },
+    {
+      "Id": 49187,
+      "Title": " Бахши 61 - шигифтии ҷазирае ки астрнг дошт",
+      "FullUrl": "/asadi/garshaspname/sh61"
+    },
+    {
+      "Id": 49188,
+      "Title": " Бахши 62 - шигифтии ҷазирае ки мардуми србинӣ бурӣда дошт",
+      "FullUrl": "/asadi/garshaspname/sh62"
+    },
+    {
+      "Id": 49189,
+      "Title": " Бахши 63 - шигифтии ҷазираи дарахти воқи воқ",
+      "FullUrl": "/asadi/garshaspname/sh63"
+    },
+    {
+      "Id": 49190,
+      "Title": " Бахши 64 - шигифтии ҷазираи қолўну ҷанги Гаршосб бо сгсор",
+      "FullUrl": "/asadi/garshaspname/sh64"
+    },
+    {
+      "Id": 49191,
+      "Title": " Бахши 65 - дидани Гаршосби дахмаи сиёмак ро",
+      "FullUrl": "/asadi/garshaspname/sh65"
+    },
+    {
+      "Id": 49192,
+      "Title": " Бахши 66 - шигифтии ҷазираи банди об",
+      "FullUrl": "/asadi/garshaspname/sh66"
+    },
+    {
+      "Id": 49193,
+      "Title": " Бахши 67 - шигифтии ҷазираи тааммулӣ",
+      "FullUrl": "/asadi/garshaspname/sh67"
+    },
+    {
+      "Id": 49194,
+      "Title": " Бахши 68 - шигифтии ҷазираи раванда",
+      "FullUrl": "/asadi/garshaspname/sh68"
+    },
+    {
+      "Id": 49195,
+      "Title": " Бахши 69 - берун шудани Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh69"
+    },
+    {
+      "Id": 49196,
+      "Title": " Бахши 70 - сифати бути муъаллақ дар ҳаво",
+      "FullUrl": "/asadi/garshaspname/sh70"
+    },
+    {
+      "Id": 49197,
+      "Title": " Бахши 71 - дарахтӣ ки ҳафт гӯнаи бориш буд",
+      "FullUrl": "/asadi/garshaspname/sh71"
+    },
+    {
+      "Id": 49198,
+      "Title": " Бахши 72 - шигифтии дигари бтхонаҳ ҳо",
+      "FullUrl": "/asadi/garshaspname/sh72"
+    },
+    {
+      "Id": 49199,
+      "Title": " Бахши 73 - сифати ҳлолзодаҳу ҳромзодаҳу дигари шигифтӣ ҳо",
+      "FullUrl": "/asadi/garshaspname/sh73"
+    },
+    {
+      "Id": 49200,
+      "Title": " Бахши 74 - бозгашти Гаршосбу сифати хоста",
+      "FullUrl": "/asadi/garshaspname/sh74"
+    },
+    {
+      "Id": 49201,
+      "Title": " Бахши 75 - бозгашти Гаршосб аз ҳинд ба Эрон",
+      "FullUrl": "/asadi/garshaspname/sh75"
+    },
+    {
+      "Id": 49202,
+      "Title": " Бахши 76 - достони шоҳи рӯму духтараш",
+      "FullUrl": "/asadi/garshaspname/sh76"
+    },
+    {
+      "Id": 49203,
+      "Title": " Бахши 77 - дар сифати сафар",
+      "FullUrl": "/asadi/garshaspname/sh77"
+    },
+    {
+      "Id": 49204,
+      "Title": " Бахши 78 - рафтани Гаршосб ба шом",
+      "FullUrl": "/asadi/garshaspname/sh78"
+    },
+    {
+      "Id": 49205,
+      "Title": " Бахши 79 - омадани духтари қайсар ба дидори Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh79"
+    },
+    {
+      "Id": 49206,
+      "Title": " Бахши 80 - рафтани Гаршосб ба даргоҳи шоҳи рӯм ва камон кашӣдан",
+      "FullUrl": "/asadi/garshaspname/sh80"
+    },
+    {
+      "Id": 49207,
+      "Title": " Бахши 81 - васфи биёбону разми Гаршосб бо зангӣ",
+      "FullUrl": "/asadi/garshaspname/sh81"
+    },
+    {
+      "Id": 49208,
+      "Title": " Бахши 82 - сохтани шаҳри зрнҷ",
+      "FullUrl": "/asadi/garshaspname/sh82"
+    },
+    {
+      "Id": 49209,
+      "Title": " Бахши 83 - ҷанги нўшёр бо анборсӣ",
+      "FullUrl": "/asadi/garshaspname/sh83"
+    },
+    {
+      "Id": 49210,
+      "Title": " Бахши 84 - ҷанги шоҳи кобул бо зобулёни вшкстаҳ шудани асрт",
+      "FullUrl": "/asadi/garshaspname/sh84"
+    },
+    {
+      "Id": 49211,
+      "Title": " Бахши 85 - нома ӣ асрт ба Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh85"
+    },
+    {
+      "Id": 49212,
+      "Title": " Бахши 86 - ҷанги асрт бо шоҳи кобул",
+      "FullUrl": "/asadi/garshaspname/sh86"
+    },
+    {
+      "Id": 49213,
+      "Title": " Бахши 87 - расӣдани Гаршосб ба ёрии асрту шабихун ӯ",
+      "FullUrl": "/asadi/garshaspname/sh87"
+    },
+    {
+      "Id": 49214,
+      "Title": " Бахши 88 - омадани Гаршосб ба бтхонаҳ ӣ сўбҳор",
+      "FullUrl": "/asadi/garshaspname/sh88"
+    },
+    {
+      "Id": 49215,
+      "Title": " Бахши 89 - нишастани Гаршосб бар тахти кобул",
+      "FullUrl": "/asadi/garshaspname/sh89"
+    },
+    {
+      "Id": 49216,
+      "Title": " Бахши 90 - панд додани асрти Гаршосб ро",
+      "FullUrl": "/asadi/garshaspname/sh90"
+    },
+    {
+      "Id": 49217,
+      "Title": " Бахши 91 - рафтани Гаршосб ба сохтани систону итмоми он",
+      "FullUrl": "/asadi/garshaspname/sh91"
+    },
+    {
+      "Id": 49218,
+      "Title": " Бахши 92 - омадани заҳҳок ба дидани Гаршосбу сифати нахчиргоҳ",
+      "FullUrl": "/asadi/garshaspname/sh92"
+    },
+    {
+      "Id": 49219,
+      "Title": " Бахши 93 - рафтани Гаршосб ба ҷанги шоҳи лоқтаҳ ва дидани шигифтӣ ҳо",
+      "FullUrl": "/asadi/garshaspname/sh93"
+    },
+    {
+      "Id": 49220,
+      "Title": " Бахши 94 - разми Гаршосб бо мнҳрос",
+      "FullUrl": "/asadi/garshaspname/sh94"
+    },
+    {
+      "Id": 49221,
+      "Title": " Бахши 95 - расӣдани Гаршосб ба ҷазираи қоқраҳ",
+      "FullUrl": "/asadi/garshaspname/sh95"
+    },
+    {
+      "Id": 49222,
+      "Title": " Бахши 96 - огоҳии шоҳи қирвон аз расӣдани Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh96"
+    },
+    {
+      "Id": 49223,
+      "Title": " Бахши 97 - ҷанг дар шаби моҳтоб",
+      "FullUrl": "/asadi/garshaspname/sh97"
+    },
+    {
+      "Id": 49224,
+      "Title": " Бахши 98 - номаи Гаршосб ба шоҳи қирвон",
+      "FullUrl": "/asadi/garshaspname/sh98"
+    },
+    {
+      "Id": 49225,
+      "Title": " Бахши 99 - бурун овардани шоҳи қирвони лашгар ба ҷанг",
+      "FullUrl": "/asadi/garshaspname/sh99"
+    },
+    {
+      "Id": 49226,
+      "Title": " Бахши 100 - бозгаштани Гаршосб ва дидани шигифтӣ ҳо",
+      "FullUrl": "/asadi/garshaspname/sh100"
+    },
+    {
+      "Id": 49227,
+      "Title": " Бахши 101 - расӣдани Гаршосб ба қртбаҳ",
+      "FullUrl": "/asadi/garshaspname/sh101"
+    },
+    {
+      "Id": 49228,
+      "Title": " Бахши 102 - дидани Гаршосб бар ҳамНи рӯмиро ва пурсидани азу",
+      "FullUrl": "/asadi/garshaspname/sh102"
+    },
+    {
+      "Id": 49229,
+      "Title": " Бахши 103 - пурсиши дигар аз ҷон",
+      "FullUrl": "/asadi/garshaspname/sh103"
+    },
+    {
+      "Id": 49230,
+      "Title": " Бахши 104 - пурсишии дигар аз брҳмн",
+      "FullUrl": "/asadi/garshaspname/sh104"
+    },
+    {
+      "Id": 49231,
+      "Title": " Бахши 105 - расӣдани Гаршосб ба майли санг",
+      "FullUrl": "/asadi/garshaspname/sh105"
+    },
+    {
+      "Id": 49232,
+      "Title": " Бахши 106 -пазира шудани шоҳи рӯми Гаршосб ро",
+      "FullUrl": "/asadi/garshaspname/sh106"
+    },
+    {
+      "Id": 49233,
+      "Title": " Бахши 107 - бозгашти Гаршосб ба Эрон",
+      "FullUrl": "/asadi/garshaspname/sh107"
+    },
+    {
+      "Id": 49234,
+      "Title": " Бахши 108 - сипарӣ шудани рӯзгори асрт",
+      "FullUrl": "/asadi/garshaspname/sh108"
+    },
+    {
+      "Id": 49235,
+      "Title": " Бахши 109 - подшоҳии Фаридуну нома фиристодани Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh109"
+    },
+    {
+      "Id": 49236,
+      "Title": " Бахши 110 - рафтани Гаршосб бо Наримон ба турон",
+      "FullUrl": "/asadi/garshaspname/sh110"
+    },
+    {
+      "Id": 49237,
+      "Title": " Бахши 111 - сифат равад",
+      "FullUrl": "/asadi/garshaspname/sh111"
+    },
+    {
+      "Id": 49238,
+      "Title": " Бахши 112 - номаи Гаршосб ба хоқон",
+      "FullUrl": "/asadi/garshaspname/sh112"
+    },
+    {
+      "Id": 49239,
+      "Title": " Бахши 113 - қиссаи хоқон бо бродрзодаҳ",
+      "FullUrl": "/asadi/garshaspname/sh113"
+    },
+    {
+      "Id": 49240,
+      "Title": " Бахши 114 - ҷанги Наримон бо такин тоаш",
+      "FullUrl": "/asadi/garshaspname/sh114"
+    },
+    {
+      "Id": 49241,
+      "Title": " Бахши 115 - рафтани Гаршосб ба ҷанги фағфур ва дидани шигифтӣ ҳо",
+      "FullUrl": "/asadi/garshaspname/sh115"
+    },
+    {
+      "Id": 49242,
+      "Title": " Бахши 116 - панд додани Гаршосби Наримон ро",
+      "FullUrl": "/asadi/garshaspname/sh116"
+    },
+    {
+      "Id": 49243,
+      "Title": " Бахши 117 - рафтани Наримон ба турон ва дидани шигифтӣ ҳо",
+      "FullUrl": "/asadi/garshaspname/sh117"
+    },
+    {
+      "Id": 49244,
+      "Title": " Бахши 118 - номаи Гаршосб ба фағфури чин",
+      "FullUrl": "/asadi/garshaspname/sh118"
+    },
+    {
+      "Id": 49245,
+      "Title": " Бахши 119 - ҷанги Наримон бо писари фағфури чин",
+      "FullUrl": "/asadi/garshaspname/sh119"
+    },
+    {
+      "Id": 49246,
+      "Title": " Бахши 120 - огаҳ шудани фағфур аз куштани писар",
+      "FullUrl": "/asadi/garshaspname/sh120"
+    },
+    {
+      "Id": 49247,
+      "Title": " Бахши 121 - достони Қубод",
+      "FullUrl": "/asadi/garshaspname/sh121"
+    },
+    {
+      "Id": 49248,
+      "Title": " Бахши 122 - рафтани Наримон ба шаҳри Фғншўр",
+      "FullUrl": "/asadi/garshaspname/sh122"
+    },
+    {
+      "Id": 49249,
+      "Title": " Бахши 123 - хабар ёфтан фағфур аз куштани ҷрмосу қло",
+      "FullUrl": "/asadi/garshaspname/sh123"
+    },
+    {
+      "Id": 49250,
+      "Title": " Бахши 124 - разми Гаршосб бо солори фағфур",
+      "FullUrl": "/asadi/garshaspname/sh124"
+    },
+    {
+      "Id": 49251,
+      "Title": " Бахши 125 - ҷодуӣ кардани таркон бар эрониён",
+      "FullUrl": "/asadi/garshaspname/sh125"
+    },
+    {
+      "Id": 49252,
+      "Title": " Бахши 126 - достони деҳқони тавонгар",
+      "FullUrl": "/asadi/garshaspname/sh126"
+    },
+    {
+      "Id": 49253,
+      "Title": " Бахши 127 - омадани фағфур ба ҷанги Наримон",
+      "FullUrl": "/asadi/garshaspname/sh127"
+    },
+    {
+      "Id": 49254,
+      "Title": " Бахши 128 - расӣдани Гаршосб ба назд Наримону гирифтории фағфур",
+      "FullUrl": "/asadi/garshaspname/sh128"
+    },
+    {
+      "Id": 49255,
+      "Title": " Бахши 129 - номаи Гаршосб ба назд Фаридун",
+      "FullUrl": "/asadi/garshaspname/sh129"
+    },
+    {
+      "Id": 49256,
+      "Title": " Бахши 130 - хабар ёфтан Фаридун аз омадани Наримон",
+      "FullUrl": "/asadi/garshaspname/sh130"
+    },
+    {
+      "Id": 49257,
+      "Title": " Бахши 131 - посухи номаи Гаршосб аз Фаридун",
+      "FullUrl": "/asadi/garshaspname/sh131"
+    },
+    {
+      "Id": 49258,
+      "Title": " Бахши 132",
+      "FullUrl": "/asadi/garshaspname/sh132"
+    },
+    {
+      "Id": 49259,
+      "Title": " Бахши 133 - зодани соми Наримон",
+      "FullUrl": "/asadi/garshaspname/sh133"
+    },
+    {
+      "Id": 49260,
+      "Title": " Бахши 134 - достони Қубоди Кова",
+      "FullUrl": "/asadi/garshaspname/sh134"
+    },
+    {
+      "Id": 49261,
+      "Title": " Бахши 135 - достони Гаршосб бо шоҳи тнҷаҳ",
+      "FullUrl": "/asadi/garshaspname/sh135"
+    },
+    {
+      "Id": 49262,
+      "Title": " Бахши 136 - разми дигари Гаршосб бо шоҳи тнҷаҳ",
+      "FullUrl": "/asadi/garshaspname/sh136"
+    },
+    {
+      "Id": 49263,
+      "Title": " Бахши 137 - ҷанги дигари Гаршосб бо шоҳи тнҷаҳ",
+      "FullUrl": "/asadi/garshaspname/sh137"
+    },
+    {
+      "Id": 49264,
+      "Title": " Бахши 138 - гардидани Гаршосбу аҷоиб дидан",
+      "FullUrl": "/asadi/garshaspname/sh138"
+    },
+    {
+      "Id": 49265,
+      "Title": " Бахши 139",
+      "FullUrl": "/asadi/garshaspname/sh139"
+    },
+    {
+      "Id": 49266,
+      "Title": " Бахши 140 - сипарӣ шудани рӯзгори Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh140"
+    },
+    {
+      "Id": 49267,
+      "Title": " Бахши 141 - панд додани Гаршосби Наримон ро",
+      "FullUrl": "/asadi/garshaspname/sh141"
+    },
+    {
+      "Id": 49268,
+      "Title": " Бахши 142 - вафоти Гаршосбу мӯя бар ӯ",
+      "FullUrl": "/asadi/garshaspname/sh142"
+    },
+    {
+      "Id": 49269,
+      "Title": " Бахши 143 - хабар ёфтан Фаридун аз марги Гаршосб",
+      "FullUrl": "/asadi/garshaspname/sh143"
+    },
+    {
+      "Id": 49270,
+      "Title": " Бахши 144 - дар хотамати китоб",
+      "FullUrl": "/asadi/garshaspname/sh144"
+    }
+  ]
+}

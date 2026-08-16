@@ -1,0 +1,55 @@
+{
+  "Id": 1752,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " муқаддамот",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49784,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh1"
+    },
+    {
+      "Id": 49785,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh2"
+    },
+    {
+      "Id": 49786,
+      "Title": " Бахши 3 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh3"
+    },
+    {
+      "Id": 49787,
+      "Title": " Бахши 4 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh4"
+    },
+    {
+      "Id": 49788,
+      "Title": " Бахши 5 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh5"
+    },
+    {
+      "Id": 49789,
+      "Title": " Бахши 6 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh6"
+    },
+    {
+      "Id": 49790,
+      "Title": " Бахши 7 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh7"
+    },
+    {
+      "Id": 49791,
+      "Title": " Бахши 8 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh8"
+    },
+    {
+      "Id": 49792,
+      "Title": " Бахши 9 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab01/sh9"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "Id": 160,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Дртъсб гуяд",
+  "FullUrl": "/attar/manteghotteyr/taassob",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11867,
+      "Title": " Дртъсб гуяд",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh1"
+    },
+    {
+      "Id": 11868,
+      "Title": " Ҳикояти умр ки май хости хилофатро бифурӯшад",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh2"
+    },
+    {
+      "Id": 11869,
+      "Title": " Ҳикояти шафқат кардани Муртазо бар душман",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh3"
+    },
+    {
+      "Id": 11870,
+      "Title": " Ҳикояти гуфтани Муртазои асрори хешро бо чоҳу пари хӯн шудани чоҳ",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh4"
+    },
+    {
+      "Id": 11871,
+      "Title": " Ҳикояти чӯб хӯрдани балол",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh5"
+    },
+    {
+      "Id": 11872,
+      "Title": " Ҳикоят рафтани Мустафои басӯии ғор ва хуфтани алӣ дар бистараш",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh6"
+    },
+    {
+      "Id": 11873,
+      "Title": " Суханӣ аз робиъа",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh7"
+    },
+    {
+      "Id": 11874,
+      "Title": " Дархости пайғамбар ( с ) аз парвардгор ки кори умматашро ба ӯ сипорад",
+      "FullUrl": "/attar/manteghotteyr/taassob/sh8"
+    }
+  ]
+}

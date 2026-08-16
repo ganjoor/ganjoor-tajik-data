@@ -1,0 +1,25 @@
+{
+  "Id": 2832,
+  "PoetId": 157,
+  "ParentId": 2829,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/naziri/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 123551,
+      "Title": " Шумораи 1 - оғоз",
+      "FullUrl": "/naziri/divan/ghete/sh1"
+    },
+    {
+      "Id": 123552,
+      "Title": " Шумораи 2 - ин қитъа дар таърихи фӯти ҷалоли аддӣни Акбар подшоҳ гуфта шуда",
+      "FullUrl": "/naziri/divan/ghete/sh2"
+    },
+    {
+      "Id": 123553,
+      "Title": " Шумораи 3 - ин қитъа дар таърихи мавлуди соҳиби зодаи бархӯрдори мирзои дороби бен абдураҳими хон хонон гуфта шуда",
+      "FullUrl": "/naziri/divan/ghete/sh3"
+    }
+  ]
+}

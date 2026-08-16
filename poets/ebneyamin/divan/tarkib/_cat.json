@@ -1,0 +1,70 @@
+{
+  "Id": 2429,
+  "PoetId": 106,
+  "ParentId": 2425,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/ebneyamin/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 93743,
+      "Title": " Шумораи 1 - дар таърифи баҳору мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh1"
+    },
+    {
+      "Id": 93744,
+      "Title": " Шумораи 2 - таркиби банди хзониаҳ дар мадҳи алоиддини Муҳамади вазир",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh2"
+    },
+    {
+      "Id": 93745,
+      "Title": " Шумораи 3 - тарҷеъи банди таҳнияти иду мадҳи амири тўколи қтлғ",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh3"
+    },
+    {
+      "Id": 93746,
+      "Title": " Шумораи 4 - вела аизои мхмс",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh4"
+    },
+    {
+      "Id": 93747,
+      "Title": " Шумораи 5 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh5"
+    },
+    {
+      "Id": 93748,
+      "Title": " Шумораи 6 - аизои ?лаи мхмс дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh6"
+    },
+    {
+      "Id": 93749,
+      "Title": " Шумораи 7 - аизои ?ла дар мадҳи шамси аддӣни алӣ",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh7"
+    },
+    {
+      "Id": 93750,
+      "Title": " Шумораи 8 - вела мустазод дар мадҳи ямини аддавлаи умдаи алмалики ҳасан",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh8"
+    },
+    {
+      "Id": 93751,
+      "Title": " Шумораи 9 - мустазод",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh9"
+    },
+    {
+      "Id": 93752,
+      "Title": " Шумораи 10 - мустазод",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh10"
+    },
+    {
+      "Id": 93753,
+      "Title": " Шумораи 11 - мхмс",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh11"
+    },
+    {
+      "Id": 93754,
+      "Title": " Шумораи 12 - вела таркиб дар марсияи фӯти мавлонои баҳоуддӣну таърихи фӯт ӯ",
+      "FullUrl": "/ebneyamin/divan/tarkib/sh12"
+    }
+  ]
+}

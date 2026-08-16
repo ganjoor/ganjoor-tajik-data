@@ -1,0 +1,35 @@
+{
+  "Id": 2864,
+  "PoetId": 161,
+  "ParentId": 2863,
+  "TajikTitle": " муқаддама",
+  "FullUrl": "/khajenasir/akhlagh/dibache",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125372,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/khajenasir/akhlagh/dibache/sh1"
+    },
+    {
+      "Id": 125373,
+      "Title": " Бахши 2 - зикри сабабӣ ки боис шуд бар таълӣфи ин китоб",
+      "FullUrl": "/khajenasir/akhlagh/dibache/sh2"
+    },
+    {
+      "Id": 125374,
+      "Title": " Бахши 3 - фасл дар зикри муқаддамае ки тақдими он бар хавз дар ин матлӯби воҷиб буд",
+      "FullUrl": "/khajenasir/akhlagh/dibache/sh3"
+    },
+    {
+      "Id": 125375,
+      "Title": " Бахши 4 - ибтидои хавз дар матлӯбу феҳристи фусӯли китоб",
+      "FullUrl": "/khajenasir/akhlagh/dibache/sh4"
+    },
+    {
+      "Id": 125376,
+      "Title": " Бахши 5 - феҳристи китоб ва он муштамил бар се мақола ва сӣ фасл аст",
+      "FullUrl": "/khajenasir/akhlagh/dibache/sh5"
+    }
+  ]
+}

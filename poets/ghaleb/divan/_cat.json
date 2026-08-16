@@ -1,0 +1,20 @@
+{
+  "Id": 2571,
+  "PoetId": 123,
+  "ParentId": 2570,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/ghaleb/divan",
+  "ChildCats": [
+    {
+      "Id": 2572,
+      "Title": " ғазалиёт",
+      "FullUrl": "/ghaleb/divan/ghazal"
+    },
+    {
+      "Id": 2573,
+      "Title": " рубоиёт",
+      "FullUrl": "/ghaleb/divan/robaee"
+    }
+  ],
+  "Poems": []
+}

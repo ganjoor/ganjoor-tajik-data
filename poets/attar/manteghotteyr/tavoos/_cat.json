@@ -1,0 +1,20 @@
+{
+  "Id": 166,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҳикояти товус",
+  "FullUrl": "/attar/manteghotteyr/tavoos",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11881,
+      "Title": " Ҳикояти товус",
+      "FullUrl": "/attar/manteghotteyr/tavoos/sh1"
+    },
+    {
+      "Id": 11882,
+      "Title": " Қиссаи ронда шудани одам аз биҳишт",
+      "FullUrl": "/attar/manteghotteyr/tavoos/sh2"
+    }
+  ]
+}

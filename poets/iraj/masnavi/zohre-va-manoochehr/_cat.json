@@ -1,0 +1,30 @@
+{
+  "Id": 2276,
+  "PoetId": 88,
+  "ParentId": 2274,
+  "TajikTitle": " Зуҳрау манӯчеҳр",
+  "FullUrl": "/iraj/masnavi/zohre-va-manoochehr",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86432,
+      "Title": " Бахши 1",
+      "FullUrl": "/iraj/masnavi/zohre-va-manoochehr/sh1"
+    },
+    {
+      "Id": 86433,
+      "Title": " Бахши 2",
+      "FullUrl": "/iraj/masnavi/zohre-va-manoochehr/sh2"
+    },
+    {
+      "Id": 86434,
+      "Title": " Бахши 3",
+      "FullUrl": "/iraj/masnavi/zohre-va-manoochehr/sh3"
+    },
+    {
+      "Id": 86435,
+      "Title": " Бахши 4",
+      "FullUrl": "/iraj/masnavi/zohre-va-manoochehr/sh4"
+    }
+  ]
+}

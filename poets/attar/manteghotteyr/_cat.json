@@ -1,0 +1,155 @@
+{
+  "Id": 156,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " Мантиқи алтир",
+  "FullUrl": "/attar/manteghotteyr",
+  "ChildCats": [
+    {
+      "Id": 157,
+      "Title": " Фии алтўҳиди бории таъолии ҷлу ъло",
+      "FullUrl": "/attar/manteghotteyr/touhid"
+    },
+    {
+      "Id": 158,
+      "Title": " Дар наъти расӯл",
+      "FullUrl": "/attar/manteghotteyr/naat"
+    },
+    {
+      "Id": 159,
+      "Title": " Фии фазоъили хулафо",
+      "FullUrl": "/attar/manteghotteyr/kholafa"
+    },
+    {
+      "Id": 160,
+      "Title": " Дртъсб гуяд",
+      "FullUrl": "/attar/manteghotteyr/taassob"
+    },
+    {
+      "Id": 161,
+      "Title": " оғозктоб",
+      "FullUrl": "/attar/manteghotteyr/aghazm"
+    },
+    {
+      "Id": 163,
+      "Title": " Ҳикояти симурғ",
+      "FullUrl": "/attar/manteghotteyr/30morgh"
+    },
+    {
+      "Id": 164,
+      "Title": " Ҳикояти булбул",
+      "FullUrl": "/attar/manteghotteyr/bolbol"
+    },
+    {
+      "Id": 165,
+      "Title": " Ҳикояти тӯтӣ",
+      "FullUrl": "/attar/manteghotteyr/2t"
+    },
+    {
+      "Id": 166,
+      "Title": " Ҳикояти товус",
+      "FullUrl": "/attar/manteghotteyr/tavoos"
+    },
+    {
+      "Id": 167,
+      "Title": " Ҳикояти бт",
+      "FullUrl": "/attar/manteghotteyr/bat"
+    },
+    {
+      "Id": 168,
+      "Title": " Достони Кебек",
+      "FullUrl": "/attar/manteghotteyr/kabk"
+    },
+    {
+      "Id": 169,
+      "Title": " Достон ҳамЭй",
+      "FullUrl": "/attar/manteghotteyr/homay"
+    },
+    {
+      "Id": 170,
+      "Title": " Ҳикояти боз",
+      "FullUrl": "/attar/manteghotteyr/baaz"
+    },
+    {
+      "Id": 171,
+      "Title": " Ҳикояти бутемор",
+      "FullUrl": "/attar/manteghotteyr/bootimar"
+    },
+    {
+      "Id": 172,
+      "Title": " Ҳикояти кўФ",
+      "FullUrl": "/attar/manteghotteyr/koof"
+    },
+    {
+      "Id": 173,
+      "Title": " Ҳикояти съўаҳ",
+      "FullUrl": "/attar/manteghotteyr/saawe"
+    },
+    {
+      "Id": 174,
+      "Title": " Пурсиши мурғон",
+      "FullUrl": "/attar/manteghotteyr/porsesh"
+    },
+    {
+      "Id": 175,
+      "Title": " Ҷавоби ҳудҳуд",
+      "FullUrl": "/attar/manteghotteyr/hodhod"
+    },
+    {
+      "Id": 176,
+      "Title": " Азми роҳ кардани мурғон",
+      "FullUrl": "/attar/manteghotteyr/azm-rah"
+    },
+    {
+      "Id": 177,
+      "Title": " Узр овардани мурғон",
+      "FullUrl": "/attar/manteghotteyr/ozr-morghan"
+    },
+    {
+      "Id": 178,
+      "Title": " Баёни водии талаб",
+      "FullUrl": "/attar/manteghotteyr/vadi-talab"
+    },
+    {
+      "Id": 179,
+      "Title": " Баёни водии ишқ",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh"
+    },
+    {
+      "Id": 180,
+      "Title": " Баёни водии маърифат",
+      "FullUrl": "/attar/manteghotteyr/vadi-marefat"
+    },
+    {
+      "Id": 181,
+      "Title": " Баёни водии истиғно",
+      "FullUrl": "/attar/manteghotteyr/vadi-esteghna"
+    },
+    {
+      "Id": 183,
+      "Title": " Баёни водии тавҳид",
+      "FullUrl": "/attar/manteghotteyr/vad-towhid"
+    },
+    {
+      "Id": 184,
+      "Title": " Баёни водии ҳайрат",
+      "FullUrl": "/attar/manteghotteyr/vadi-heyrat"
+    },
+    {
+      "Id": 185,
+      "Title": " Баёни водии фақр",
+      "FullUrl": "/attar/manteghotteyr/vadi-faghr"
+    },
+    {
+      "Id": 186,
+      "Title": " Сӣ мурғ дар пешгоҳи симурғ",
+      "FullUrl": "/attar/manteghotteyr/30-morgh"
+    },
+    {
+      "Id": 187,
+      "Title": " Фии васфи ҳола",
+      "FullUrl": "/attar/manteghotteyr/haaleh"
+    }
+  ],
+  "Poems": []
+}

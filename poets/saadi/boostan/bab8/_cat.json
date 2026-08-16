@@ -1,0 +1,85 @@
+{
+  "Id": 132,
+  "PoetId": 7,
+  "ParentId": 123,
+  "TajikTitle": " Боби ҳаштум дар шукр бар офият",
+  "FullUrl": "/saadi/boostan/bab8",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10398,
+      "Title": " Бахши 1 - сароғоз",
+      "FullUrl": "/saadi/boostan/bab8/sh1"
+    },
+    {
+      "Id": 10399,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab8/sh2"
+    },
+    {
+      "Id": 10400,
+      "Title": " Бахши 3 - гуфтори андари сунъи бории ъзи исма дар таркиби хилқати инсон",
+      "FullUrl": "/saadi/boostan/bab8/sh3"
+    },
+    {
+      "Id": 10401,
+      "Title": " Бахши 4 - ҳикояти андари маънии шукри манъам",
+      "FullUrl": "/saadi/boostan/bab8/sh4"
+    },
+    {
+      "Id": 10402,
+      "Title": " Бахши 5 - гуфтор андар гузордан шукри неъматҳо",
+      "FullUrl": "/saadi/boostan/bab8/sh5"
+    },
+    {
+      "Id": 10403,
+      "Title": " Бахши 6 - гуфтори андари бахшоиш бар нотавонону шукри неъмати ҳақ дар тавоноӣ",
+      "FullUrl": "/saadi/boostan/bab8/sh6"
+    },
+    {
+      "Id": 10404,
+      "Title": " Бахши 7 - ҳикояти султони туғрулу ҳиндӯии посбон",
+      "FullUrl": "/saadi/boostan/bab8/sh7"
+    },
+    {
+      "Id": 10405,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab8/sh8"
+    },
+    {
+      "Id": 10406,
+      "Title": " Бахши 9 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab8/sh9"
+    },
+    {
+      "Id": 10407,
+      "Title": " Бахши 10 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab8/sh10"
+    },
+    {
+      "Id": 10408,
+      "Title": " Бахши 11 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab8/sh11"
+    },
+    {
+      "Id": 10409,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab8/sh12"
+    },
+    {
+      "Id": 10410,
+      "Title": " Бахши 13 - назар дар асбоби вуҷӯди олам",
+      "FullUrl": "/saadi/boostan/bab8/sh13"
+    },
+    {
+      "Id": 10411,
+      "Title": " Бахши 14 - дар собиқаи ҳукми азалу тавфиқи хайр",
+      "FullUrl": "/saadi/boostan/bab8/sh14"
+    },
+    {
+      "Id": 10412,
+      "Title": " Бахши 15 - ҳикояти сафари Ҳиндӯстону залолат бут прессатон",
+      "FullUrl": "/saadi/boostan/bab8/sh15"
+    }
+  ]
+}

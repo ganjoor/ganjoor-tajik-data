@@ -1,0 +1,200 @@
+{
+  "Id": 2166,
+  "PoetId": 13,
+  "ParentId": 212,
+  "TajikTitle": " Ҷомеъи алҳакамаин",
+  "FullUrl": "/naserkhosro/jame-ol-hekmatayn",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 81660,
+      "Title": " Бахши 1 - дебоча",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh1"
+    },
+    {
+      "Id": 81661,
+      "Title": " Бахши 2 - фасли андари зикри сабаби таснифи ин китобу ном ӯ",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh2"
+    },
+    {
+      "Id": 81662,
+      "Title": " Бахши 3 - қасидаи Аҳмади бен ҳасани ҷорҷоне",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh3"
+    },
+    {
+      "Id": 81663,
+      "Title": " Бахши 4 - фасли андари исботи сонеъу зикри тавҳид ӯ субҳона",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh4"
+    },
+    {
+      "Id": 81664,
+      "Title": " Бахши 5 - қавли мутакаллимони мазҳаби киромии андари тавҳид",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh5"
+    },
+    {
+      "Id": 81665,
+      "Title": " Бахши 6 - қавли мутакаллимони мазҳаби эътизоли андари тавҳид",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh6"
+    },
+    {
+      "Id": 81666,
+      "Title": " Бахши 7 - қавли мтолҳони фалосифаи андари тавҳид",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh7"
+    },
+    {
+      "Id": 81667,
+      "Title": " Бахши 8 - андари қавли арсттои лӣс",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh8"
+    },
+    {
+      "Id": 81668,
+      "Title": " Бахши 9 - андари ҳайату хоссау расму ҳад",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh9"
+    },
+    {
+      "Id": 81669,
+      "Title": " Бахши 10 - андари таъриф « ман »",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh10"
+    },
+    {
+      "Id": 81670,
+      "Title": " Бахши 11 - андари ҷасаду нафасу ақл",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh11"
+    },
+    {
+      "Id": 81671,
+      "Title": " Бахши 12 - андари ҳафт нур",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh12"
+    },
+    {
+      "Id": 81672,
+      "Title": " Бахши 13 - андари даҳру ҳақу сарвару ҳаёти рӯзи гузору камолу ғайбат",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh13"
+    },
+    {
+      "Id": 81673,
+      "Title": " Бахши 14 - андари табиати куллӣ",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh14"
+    },
+    {
+      "Id": 81674,
+      "Title": " Бахши 15 - андари фириштау парӣу дев",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh15"
+    },
+    {
+      "Id": 81675,
+      "Title": " Бахши 16 - андари шарҳ ( яке )",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh16"
+    },
+    {
+      "Id": 81676,
+      "Title": " Бахши 17 - андари ҷинсу навъ",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh17"
+    },
+    {
+      "Id": 81677,
+      "Title": " Бахши 18 - андари саъду наҳсу андари имрӯзу дайу фардо",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh18"
+    },
+    {
+      "Id": 81678,
+      "Title": " Бахши 19 - андари баъзи хавоси ҷамодоту ҳайвоноту амкина",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh19"
+    },
+    {
+      "Id": 81679,
+      "Title": " Бахши 20 - андари нутқу калому қавл",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh20"
+    },
+    {
+      "Id": 81680,
+      "Title": " Бахши 21 - андари азалу димўмту хлўду абад",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh21"
+    },
+    {
+      "Id": 81681,
+      "Title": " Бахши 22 - андари хавоси моҳ",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh22"
+    },
+    {
+      "Id": 81682,
+      "Title": " Бахши 23 - андари ниёзмандии мардуми бпрўрш",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh23"
+    },
+    {
+      "Id": 81683,
+      "Title": " Бахши 24 - андари ибдоъ",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh24"
+    },
+    {
+      "Id": 81684,
+      "Title": " Бахши 25 - андари падед омадани анвоъ аз шахс",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh25"
+    },
+    {
+      "Id": 81685,
+      "Title": " Бахши 26 - андари ақлу илм",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh26"
+    },
+    {
+      "Id": 81686,
+      "Title": " Бахши 27 - андари фарқи миёни мадраку идрок",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh27"
+    },
+    {
+      "Id": 81687,
+      "Title": " Бахши 28 - андари офариниши осмону замин",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh28"
+    },
+    {
+      "Id": 81688,
+      "Title": " Бахши 29 - андари доӣраҳу мурғу хоя",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh29"
+    },
+    {
+      "Id": 81689,
+      "Title": " Бахши 30 - андари кулу ҷузв",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh30"
+    },
+    {
+      "Id": 81690,
+      "Title": " Бахши 31 - андари Зуҳалу андари тухми баҳор",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh31"
+    },
+    {
+      "Id": 81691,
+      "Title": " Бахши 32 - андари хонаҳои хуршеду моҳу дигари сайёрот",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh32"
+    },
+    {
+      "Id": 81692,
+      "Title": " Бахши 33 - андари таъсироти кавокиби саъду наҳс дар нафасу ҷасад",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh33"
+    },
+    {
+      "Id": 81693,
+      "Title": " Бахши 34 - андари падару модари нафсонӣ",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh34"
+    },
+    {
+      "Id": 81694,
+      "Title": " Бахши 35 - андари саволҳои беҷавоб аз хавоси аносир",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh35"
+    },
+    {
+      "Id": 81695,
+      "Title": " Бахши 36 - андари азми шоири бҷўоб додани саволоти хеш",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh36"
+    },
+    {
+      "Id": 81696,
+      "Title": " Бахши 37 - андари зинда бӯдани оламу мурда бӯдани ҷоҳил",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh37"
+    },
+    {
+      "Id": 81697,
+      "Title": " Бахши 38 - фасли андари тамомии китоб",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn/sh38"
+    }
+  ]
+}

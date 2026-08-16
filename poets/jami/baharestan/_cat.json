@@ -1,0 +1,61 @@
+{
+  "Id": 2184,
+  "PoetId": 24,
+  "ParentId": 285,
+  "TajikTitle": " баҳористон",
+  "FullUrl": "/jami/baharestan",
+  "ChildCats": [
+    {
+      "Id": 2185,
+      "Title": " Равзаи нахустин ( дар зикри аҳволи машойихи сӯфия )",
+      "FullUrl": "/jami/baharestan/rowze1"
+    },
+    {
+      "Id": 2186,
+      "Title": " Равзаи дувум ( дар зикри ҳикмати ҳукамо )",
+      "FullUrl": "/jami/baharestan/rowze2"
+    },
+    {
+      "Id": 2187,
+      "Title": " Равзаи сеюм ( дар зикри подшоҳон )",
+      "FullUrl": "/jami/baharestan/rowze3"
+    },
+    {
+      "Id": 2188,
+      "Title": " Равзаи чаҳорум ( дар зикри бахшандагон )",
+      "FullUrl": "/jami/baharestan/rowze4"
+    },
+    {
+      "Id": 2189,
+      "Title": " Равзаи панҷум ( дар ишқу зикри ҳоли ошиқон )",
+      "FullUrl": "/jami/baharestan/rowze5"
+    },
+    {
+      "Id": 2190,
+      "Title": " Равзаи шашум ( дар мутояба )",
+      "FullUrl": "/jami/baharestan/rowze6"
+    },
+    {
+      "Id": 2191,
+      "Title": " Равзаи ҳафтум ( дар шеъру баёни шоирон )",
+      "FullUrl": "/jami/baharestan/rowze7"
+    },
+    {
+      "Id": 2192,
+      "Title": " Равзаи ҳаштум ( дар ҳикоёти ҳайвонот )",
+      "FullUrl": "/jami/baharestan/rowze8"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 83671,
+      "Title": " дебоча",
+      "FullUrl": "/jami/baharestan/dibache"
+    },
+    {
+      "Id": 83888,
+      "Title": " Хотимаи китоб",
+      "FullUrl": "/jami/baharestan/khateme"
+    }
+  ]
+}

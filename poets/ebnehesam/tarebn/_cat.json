@@ -1,0 +1,20 @@
+{
+  "Id": 2047,
+  "PoetId": 57,
+  "ParentId": 1870,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/ebnehesam/tarebn",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 71135,
+      "Title": " Маноқиби ҳафт гул дар мадҳи эмоми замон ( аҷ )",
+      "FullUrl": "/ebnehesam/tarebn/sh1"
+    },
+    {
+      "Id": 73701,
+      "Title": " Маноқиби ҳафт маъдан дар мадҳи эмоми замон ( аҷ )",
+      "FullUrl": "/ebnehesam/tarebn/sh2"
+    }
+  ]
+}

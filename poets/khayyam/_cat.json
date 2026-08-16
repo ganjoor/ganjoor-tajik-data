@@ -1,0 +1,24 @@
+{
+  "Id": 30,
+  "PoetId": 3,
+  "TajikTitle": " хайём",
+  "FullUrl": "/khayyam",
+  "ChildCats": [
+    {
+      "Id": 31,
+      "Title": " рубоиёт",
+      "FullUrl": "/khayyam/robaee"
+    },
+    {
+      "Id": 1811,
+      "Title": " Таронаҳои хайём ( содиқи ҳидоят )",
+      "FullUrl": "/khayyam/tarane"
+    },
+    {
+      "Id": 2157,
+      "Title": " нўрўзномаҳ",
+      "FullUrl": "/khayyam/nouroozname"
+    }
+  ],
+  "Poems": []
+}

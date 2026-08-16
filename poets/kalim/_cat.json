@@ -1,0 +1,14 @@
+{
+  "Id": 2374,
+  "PoetId": 100,
+  "TajikTitle": " кулем",
+  "FullUrl": "/kalim",
+  "ChildCats": [
+    {
+      "Id": 2375,
+      "Title": " Девони ашъор",
+      "FullUrl": "/kalim/divan"
+    }
+  ],
+  "Poems": []
+}

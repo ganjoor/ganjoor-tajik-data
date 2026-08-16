@@ -1,0 +1,65 @@
+{
+  "Id": 755,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши шашум",
+  "FullUrl": "/attar/elahiname/ebkhsh6",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33281,
+      "Title": " Алмқолаҳи алсодсаҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh1"
+    },
+    {
+      "Id": 33282,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh2"
+    },
+    {
+      "Id": 33283,
+      "Title": " ( 1 ) ҳикояти ъзроӣилу сулаймони ъалиҳумо ассалом ва он мард",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh3"
+    },
+    {
+      "Id": 33284,
+      "Title": " ( 2 ) ҳикояти он ҷавон ки аз захми санги мнҷиқи биФтод",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh4"
+    },
+    {
+      "Id": 33285,
+      "Title": " ( 3 ) ҳикояти девона ба шаҳри Миср",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh5"
+    },
+    {
+      "Id": 33286,
+      "Title": " ( 4 ) ҳикояти фахриддини гургонеу ғуломи султон",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh6"
+    },
+    {
+      "Id": 33287,
+      "Title": " ( 5 ) ҳикояти ҳусайни Мансури ҳаллоҷ бар сари дор",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh7"
+    },
+    {
+      "Id": 33288,
+      "Title": " ( 6 ) ҳикояти ғалабаи ишқи маҷнӯн бар Лайлӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh8"
+    },
+    {
+      "Id": 33289,
+      "Title": " ( 7 ) ҳикояти писари моҳ рӯй бо дарвеши соҳиби назар",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh9"
+    },
+    {
+      "Id": 33290,
+      "Title": " ( 8 ) ҳикояти нобӣно бо шайхи нурии раҳмаи аллоҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh10"
+    },
+    {
+      "Id": 33291,
+      "Title": " ( 9 ) ҳикояти шайхи Абулқосими ҳамадонӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh6/sh11"
+    }
+  ]
+}

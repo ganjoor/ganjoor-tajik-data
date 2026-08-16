@@ -1,0 +1,730 @@
+{
+  "Id": 1864,
+  "PoetId": 17,
+  "ParentId": 238,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/masood/divan-masood/ghetemk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 63865,
+      "Title": " Шумораи 1 - нола аз қалъа ноӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh1"
+    },
+    {
+      "Id": 63866,
+      "Title": " Шумораи 2 - шоирони бенаво",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh2"
+    },
+    {
+      "Id": 63867,
+      "Title": " Шумораи 3 - андарз",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh3"
+    },
+    {
+      "Id": 63868,
+      "Title": " Шумораи 4 - ҳиҷо",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh4"
+    },
+    {
+      "Id": 63869,
+      "Title": " Шумораи 5 - ба хоҷаи Носир",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh5"
+    },
+    {
+      "Id": 63870,
+      "Title": " Шумораи 6 - шикоят",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh6"
+    },
+    {
+      "Id": 63871,
+      "Title": " Шумораи 7 - мадҳи Абӯсаид",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh7"
+    },
+    {
+      "Id": 63872,
+      "Title": " Шумораи 8 - шиква",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh8"
+    },
+    {
+      "Id": 63873,
+      "Title": " Шумораи 9 - ба хоҷаи Абулқосими фиристода",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh9"
+    },
+    {
+      "Id": 63874,
+      "Title": " Шумораи 10 - ситоишгарӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh10"
+    },
+    {
+      "Id": 63875,
+      "Title": " Шумораи 11 - нола аз рӯзгор",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh11"
+    },
+    {
+      "Id": 63876,
+      "Title": " Шумораи 12 - таъассуф бар сипед шудани мӯӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh12"
+    },
+    {
+      "Id": 63877,
+      "Title": " Шумораи 13 - мдиҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh13"
+    },
+    {
+      "Id": 63878,
+      "Title": " Шумораи 14 - насиҳат",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh14"
+    },
+    {
+      "Id": 63879,
+      "Title": " Шумораи 15 - васфи хурӯс",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh15"
+    },
+    {
+      "Id": 63880,
+      "Title": " Шумораи 16 - перӣу ҷавонӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh16"
+    },
+    {
+      "Id": 63881,
+      "Title": " Шумораи 17 - ҳасби улҳол",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh17"
+    },
+    {
+      "Id": 63882,
+      "Title": " Шумораи 18 - арзи бечорагӣу орзӯии гармоба",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh18"
+    },
+    {
+      "Id": 63883,
+      "Title": " Шумораи 19 - ба умри коки фиристода",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh19"
+    },
+    {
+      "Id": 63884,
+      "Title": " Шумораи 20 - мадҳи сқаҳи алмалики тоҳир",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh20"
+    },
+    {
+      "Id": 63885,
+      "Title": " Шумораи 21 - мадҳи Абурушди рашид",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh21"
+    },
+    {
+      "Id": 63886,
+      "Title": " Шумораи 22 - мавъиза",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh22"
+    },
+    {
+      "Id": 63887,
+      "Title": " Шумораи 23 - мрсит",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh23"
+    },
+    {
+      "Id": 63888,
+      "Title": " Шумораи 24 - ситоиш",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh24"
+    },
+    {
+      "Id": 63889,
+      "Title": " Шумораи 25 - нола аз ҳисор маранҷ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh25"
+    },
+    {
+      "Id": 63890,
+      "Title": " Шумораи 26 - пишгўӣии мунаҷҷим",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh26"
+    },
+    {
+      "Id": 63891,
+      "Title": " Шумораи 27 - дар панҷоҳ ва ҳафт солагӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh27"
+    },
+    {
+      "Id": 63892,
+      "Title": " Шумораи 28 - мдиҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh28"
+    },
+    {
+      "Id": 63893,
+      "Title": " Шумораи 29 - сано",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh29"
+    },
+    {
+      "Id": 63894,
+      "Title": " Шумораи 30 - ифроту тафрити рӯзгор",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh30"
+    },
+    {
+      "Id": 63895,
+      "Title": " Шумораи 31 - чистон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh31"
+    },
+    {
+      "Id": 63896,
+      "Title": " Шумораи 32 - дидаи наргис",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh32"
+    },
+    {
+      "Id": 63897,
+      "Title": " Шумораи 33 - смнзор",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh33"
+    },
+    {
+      "Id": 63898,
+      "Title": " Шумораи 34 - мадҳи соҳиби девони мўлтон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh34"
+    },
+    {
+      "Id": 63899,
+      "Title": " Шумораи 35 - мавъизат",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh35"
+    },
+    {
+      "Id": 63900,
+      "Title": " Шумораи 36 - нола аз гирифторӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh36"
+    },
+    {
+      "Id": 63901,
+      "Title": " Шумораи 37 - ҳасби ҳол",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh37"
+    },
+    {
+      "Id": 63902,
+      "Title": " Шумораи 38 - дар мадҳи Музаффари бен бўсъид",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh38"
+    },
+    {
+      "Id": 63903,
+      "Title": " Шумораи 39 - бадрӯд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh39"
+    },
+    {
+      "Id": 63904,
+      "Title": " Шумораи 40 - мавъиза",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh40"
+    },
+    {
+      "Id": 63905,
+      "Title": " Шумораи 41 - мдиҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh41"
+    },
+    {
+      "Id": 63906,
+      "Title": " Шумораи 42 - мрсит",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh42"
+    },
+    {
+      "Id": 63907,
+      "Title": " Шумораи 43 - асири хубон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh43"
+    },
+    {
+      "Id": 63908,
+      "Title": " Шумораи 44 - мутояба",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh44"
+    },
+    {
+      "Id": 63909,
+      "Title": " Шумораи 45 - ҳиҷо",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh45"
+    },
+    {
+      "Id": 63910,
+      "Title": " Шумораи 46 - дурӯғ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh46"
+    },
+    {
+      "Id": 63911,
+      "Title": " Шумораи 47 - марсия",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh47"
+    },
+    {
+      "Id": 63912,
+      "Title": " Шумораи 48 - ҳасби улҳол",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh48"
+    },
+    {
+      "Id": 63913,
+      "Title": " Шумораи 49 - ситоиш",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh49"
+    },
+    {
+      "Id": 63914,
+      "Title": " Шумораи 50 - сифати гули раъно",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh50"
+    },
+    {
+      "Id": 63915,
+      "Title": " Шумораи 51 - васфи гурзи подшоҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh51"
+    },
+    {
+      "Id": 63916,
+      "Title": " Шумораи 52 - сипедии мӯӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh52"
+    },
+    {
+      "Id": 63917,
+      "Title": " Шумораи 53 - мадҳи султони масъӯд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh53"
+    },
+    {
+      "Id": 63918,
+      "Title": " Шумораи 54 - ситоиши подшоҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh54"
+    },
+    {
+      "Id": 63919,
+      "Title": " Шумораи 55 - мдиҳи масъӯд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh55"
+    },
+    {
+      "Id": 63920,
+      "Title": " Шумораи 56 - таҳнияти ҷашни меҳргон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh56"
+    },
+    {
+      "Id": 63921,
+      "Title": " Шумораи 57 - ҳасби ҳол",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh57"
+    },
+    {
+      "Id": 63922,
+      "Title": " Шумораи 58 - хайри боди шуғлу сафар",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh58"
+    },
+    {
+      "Id": 63923,
+      "Title": " Шумораи 59 - мадҳи Сайиди Муҳамади Носир",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh59"
+    },
+    {
+      "Id": 63924,
+      "Title": " Шумораи 60 - шиква аз даврии Музаффар",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh60"
+    },
+    {
+      "Id": 63925,
+      "Title": " Шумораи 61 - ба абўолФрҷи навишта",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh61"
+    },
+    {
+      "Id": 63926,
+      "Title": " Шумораи 62 - мадҳи хоҷаи бўсъд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh62"
+    },
+    {
+      "Id": 63927,
+      "Title": " Шумораи 63 - айёми шодхўорӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh63"
+    },
+    {
+      "Id": 63928,
+      "Title": " Шумораи 64 - мадҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh64"
+    },
+    {
+      "Id": 63929,
+      "Title": " Шумораи 65 - хандаи ҷому гиряи шамшер",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh65"
+    },
+    {
+      "Id": 63930,
+      "Title": " Шумораи 66 - саногарӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh66"
+    },
+    {
+      "Id": 63931,
+      "Title": " Шумораи 67 - андарз",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh67"
+    },
+    {
+      "Id": 63932,
+      "Title": " Шумораи 68 - ситоиш",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh68"
+    },
+    {
+      "Id": 63933,
+      "Title": " Шумораи 69 - ситоишу тшҷиъи хеш",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh69"
+    },
+    {
+      "Id": 63934,
+      "Title": " Шумораи 70 - ҳасби улҳол",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh70"
+    },
+    {
+      "Id": 63935,
+      "Title": " Шумораи 71 - марсияи атои ёқӯб",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh71"
+    },
+    {
+      "Id": 63936,
+      "Title": " Шумораи 72 - бар фӯти Муҳамади алавӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh72"
+    },
+    {
+      "Id": 63937,
+      "Title": " Шумораи 73 - тавсифи пел",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh73"
+    },
+    {
+      "Id": 63938,
+      "Title": " Шумораи 74 - нбштни зи гуфтани муҳимтар шинос",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh74"
+    },
+    {
+      "Id": 63939,
+      "Title": " Шумораи 75 - як замон дар биҳишт",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh75"
+    },
+    {
+      "Id": 63940,
+      "Title": " Шумораи 76 - тлўни чарх",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh76"
+    },
+    {
+      "Id": 63941,
+      "Title": " Шумораи 77 - мрсит",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh77"
+    },
+    {
+      "Id": 63942,
+      "Title": " Шумораи 78 - мадҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh78"
+    },
+    {
+      "Id": 63943,
+      "Title": " Шумораи 79 - тақозои тиўл",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh79"
+    },
+    {
+      "Id": 63944,
+      "Title": " Шумораи 80 - бартарии қалам ба теғ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh80"
+    },
+    {
+      "Id": 63945,
+      "Title": " Шумораи 81 - дар даҳ равшани рҳиқ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh81"
+    },
+    {
+      "Id": 63946,
+      "Title": " Шумораи 82 - перӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh82"
+    },
+    {
+      "Id": 63947,
+      "Title": " Шумораи 83 - хушку холӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh83"
+    },
+    {
+      "Id": 63948,
+      "Title": " Шумораи 84 - бо ин ҳамаи шӯҳрат",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh84"
+    },
+    {
+      "Id": 63949,
+      "Title": " Шумораи 85 - чашм ва бинӣ бибаст ъзроӣил",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh85"
+    },
+    {
+      "Id": 63950,
+      "Title": " Шумораи 86 - бўолФзоил",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh86"
+    },
+    {
+      "Id": 63951,
+      "Title": " Шумораи 87 - даст бидон қабза ханҷар задем",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh87"
+    },
+    {
+      "Id": 63952,
+      "Title": " Шумораи 88 - аз бахт ҳамеша сарнигӯнам",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh88"
+    },
+    {
+      "Id": 63953,
+      "Title": " Шумораи 89 - надонад ҳақиқат ки ман кистам",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh89"
+    },
+    {
+      "Id": 63954,
+      "Title": " Шумораи 90 - зи бими бало ончӣ донам нагӯям",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh90"
+    },
+    {
+      "Id": 63955,
+      "Title": " Шумораи 91 - эй ҷавонии туро куҷо ҷӯям",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh91"
+    },
+    {
+      "Id": 63956,
+      "Title": " Шумораи 92 - шиква аз мӯӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh92"
+    },
+    {
+      "Id": 63957,
+      "Title": " Шумораи 93 - ҳқгзорӣ аз хоҷаи Музаффар",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh93"
+    },
+    {
+      "Id": 63958,
+      "Title": " Шумораи 94 - ҳазл",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh94"
+    },
+    {
+      "Id": 63959,
+      "Title": " Шумораи 95 - аз забони малик Арсалон гуяд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh95"
+    },
+    {
+      "Id": 63960,
+      "Title": " Шумораи 96 - мадҳу шукрон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh96"
+    },
+    {
+      "Id": 63961,
+      "Title": " Шумораи 97 - ситоиш",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh97"
+    },
+    {
+      "Id": 63962,
+      "Title": " Шумораи 98 - сногстрӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh98"
+    },
+    {
+      "Id": 63963,
+      "Title": " Шумораи 99 - ситоишгарӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh99"
+    },
+    {
+      "Id": 63964,
+      "Title": " Шумораи 100 - мадҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh100"
+    },
+    {
+      "Id": 63965,
+      "Title": " Шумораи 101 - эй бахти бад",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh101"
+    },
+    {
+      "Id": 63966,
+      "Title": " Шумораи 102 - ба хоҷаи иброҳӣм",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh102"
+    },
+    {
+      "Id": 63967,
+      "Title": " Шумораи 103 - мрсити амири ёқӯб",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh103"
+    },
+    {
+      "Id": 63968,
+      "Title": " Шумораи 104 - мутояба",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh104"
+    },
+    {
+      "Id": 63969,
+      "Title": " Шумораи 105 - мдиҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh105"
+    },
+    {
+      "Id": 63970,
+      "Title": " Шумораи 106 - саногарӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh106"
+    },
+    {
+      "Id": 63971,
+      "Title": " Шумораи 107 - мутояба",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh107"
+    },
+    {
+      "Id": 63972,
+      "Title": " Шумораи 108 - эй хушо дар бӯстон бо дӯстон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh108"
+    },
+    {
+      "Id": 63973,
+      "Title": " Шумораи 109 - бухли кӯҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh109"
+    },
+    {
+      "Id": 63974,
+      "Title": " Шумораи 110 - панд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh110"
+    },
+    {
+      "Id": 63975,
+      "Title": " Шумораи 111 - васфи ночхи шоҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh111"
+    },
+    {
+      "Id": 63976,
+      "Title": " Шумораи 112 - мадҳи Сайиди раиси ибни ҳасан",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh112"
+    },
+    {
+      "Id": 63977,
+      "Title": " Шумораи 113 - ба абўолФрҷ рунӣ нависад",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh113"
+    },
+    {
+      "Id": 63978,
+      "Title": " Шумораи 114 - чун бидидам ба дидаи таҳқиқ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh114"
+    },
+    {
+      "Id": 63979,
+      "Title": " Шумораи 115 - ситоиш",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh115"
+    },
+    {
+      "Id": 63980,
+      "Title": " Шумораи 116 - баҳори нав",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh116"
+    },
+    {
+      "Id": 63981,
+      "Title": " Шумораи 117 - санохонӣ дар кӯҳсор",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh117"
+    },
+    {
+      "Id": 63982,
+      "Title": " Шумораи 118 - зарурат",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh118"
+    },
+    {
+      "Id": 63983,
+      "Title": " Шумораи 119 - табораки аллоҳи азин бахту зиндагонии ман",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh119"
+    },
+    {
+      "Id": 63984,
+      "Title": " Шумораи 120 - дархости ҳузури яке аз дӯстон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh120"
+    },
+    {
+      "Id": 63985,
+      "Title": " Шумораи 121 - асари бахту толеъ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh121"
+    },
+    {
+      "Id": 63986,
+      "Title": " Шумораи 122 - мадҳи сайфи аддавлаи Маҳмӯд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh122"
+    },
+    {
+      "Id": 63987,
+      "Title": " Шумораи 123 - дар зиндон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh123"
+    },
+    {
+      "Id": 63988,
+      "Title": " Шумораи 124 - васфи китоб",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh124"
+    },
+    {
+      "Id": 63989,
+      "Title": " Шумораи 125 - ба ғробии шоири фиристода",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh125"
+    },
+    {
+      "Id": 63990,
+      "Title": " Шумораи 126 - мадҳи абдулҳамиди бен Аҳмад",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh126"
+    },
+    {
+      "Id": 63991,
+      "Title": " Шумораи 127 - тавассул",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh127"
+    },
+    {
+      "Id": 63992,
+      "Title": " Шумораи 128 - мадҳи хоҷаи Абулқосим",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh128"
+    },
+    {
+      "Id": 63993,
+      "Title": " Шумораи 129 - мдиҳи хоҷаи абўолФтҳ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh129"
+    },
+    {
+      "Id": 63994,
+      "Title": " Шумораи 130 - Фромши гашти расми шодмонӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh130"
+    },
+    {
+      "Id": 63995,
+      "Title": " Шумораи 131 - мрсити яке аз суханварон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh131"
+    },
+    {
+      "Id": 63996,
+      "Title": " Шумораи 132 - офати мардумӣ пушаймонӣ аст",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh132"
+    },
+    {
+      "Id": 63997,
+      "Title": " Шумораи 133 - эй хурӯс",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh133"
+    },
+    {
+      "Id": 63998,
+      "Title": " Шумораи 134 - хитоб ба равзани зиндон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh134"
+    },
+    {
+      "Id": 63999,
+      "Title": " Шумораи 135 - сухан бе такаллуф",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh135"
+    },
+    {
+      "Id": 64000,
+      "Title": " Шумораи 136 - шукри мар ӯро ки нае зишт рӯй",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh136"
+    },
+    {
+      "Id": 64001,
+      "Title": " Шумораи 137 - васфи табиат",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh137"
+    },
+    {
+      "Id": 64002,
+      "Title": " Шумораи 138 - гӯшти қурбон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh138"
+    },
+    {
+      "Id": 64003,
+      "Title": " Шумораи 139 - дар мадҳи сайфи аддавлаи Маҳмӯд",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh139"
+    },
+    {
+      "Id": 64004,
+      "Title": " Шумораи 140 - шукрон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh140"
+    },
+    {
+      "Id": 64005,
+      "Title": " Шумораи 141 - эй шеъри Муҳамади хатибӣ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh141"
+    },
+    {
+      "Id": 64006,
+      "Title": " Шумораи 142 - муҷозоти боди хазон",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh142"
+    },
+    {
+      "Id": 64007,
+      "Title": " Шумораи 143 - шиква аз съоити абўолФрҷ",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh143"
+    },
+    {
+      "Id": 64008,
+      "Title": " Шумораи 144 - қитъа",
+      "FullUrl": "/masood/divan-masood/ghetemk/sh144"
+    }
+  ]
+}

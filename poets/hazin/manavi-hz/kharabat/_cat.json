@@ -1,0 +1,115 @@
+{
+  "Id": 2181,
+  "PoetId": 76,
+  "ParentId": 2176,
+  "TajikTitle": " харобот",
+  "FullUrl": "/hazin/manavi-hz/kharabat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 83584,
+      "Title": " Бахши 1 - мухтасарӣ аз китоби маснавии мсмӣ ба харобот",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh1"
+    },
+    {
+      "Id": 83585,
+      "Title": " Бахши 2 - дар гушоиши ин номаи номӣу дарҷ гиромӣ гуяд",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh2"
+    },
+    {
+      "Id": 83586,
+      "Title": " Бахши 3 - дар сифати дунёии нопойдор ки қиблаи каҷи назарону доми фиреб бехабаронасту мазаммати аҳл он гуяд",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh3"
+    },
+    {
+      "Id": 83587,
+      "Title": " Бахши 4 - дар тҳсри фурқати рафтагону тазаккури ҳол гузаштагон гуяд",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh4"
+    },
+    {
+      "Id": 83588,
+      "Title": " Бахши 5 - дар самоъи сухан аз шайхи муслеҳи аддӣни саъдии широзӣу таъсири он нағмаи пардозӣ",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh5"
+    },
+    {
+      "Id": 83589,
+      "Title": " Бахши 6 - зикри талқини аршодмоби устодии нури аллоҳи мзҷъаҳ",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh6"
+    },
+    {
+      "Id": 83590,
+      "Title": " Бахши 7 - дар хитоби подшоҳ ки салоҳи ваии салоҳи ин коргоҳу фасодаши табоҳии низом аном аст гуяд",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh7"
+    },
+    {
+      "Id": 83591,
+      "Title": " Бахши 8 - ҳикоят дар муҳофизати ҳолу муроқибати мол",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh8"
+    },
+    {
+      "Id": 83592,
+      "Title": " Бахши 9 - ҳикоят дар тавассулии куллӣ ба ҳарими ҷалоли қодир беҳамтоу тҷоФӣ аз мосўо",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh9"
+    },
+    {
+      "Id": 83593,
+      "Title": " Бахши 10 - ҳикояти даройин футуввату шеваи мурувват",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh10"
+    },
+    {
+      "Id": 83594,
+      "Title": " Бахши 11 - муколамаи шайхи алрӣис бо кнос дар қаноату тарки таҳаммули миннат аз нос дар мазаммати тамаъу зиштӣ он гуяд",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh11"
+    },
+    {
+      "Id": 83595,
+      "Title": " Бахши 12 - бе арзишии дунёу мисоли аҳли дунё",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh12"
+    },
+    {
+      "Id": 83596,
+      "Title": " Бахши 13 - шармандагӣ аз ситоишгарон",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh13"
+    },
+    {
+      "Id": 83597,
+      "Title": " Бахши 14 - дар ситоиши озодагӣу зми тамаъ",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh14"
+    },
+    {
+      "Id": 83598,
+      "Title": " Бахши 15 - ҳикояти сирати баҳром бо адл ва дод дар шафқату инсоф бо ибод",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh15"
+    },
+    {
+      "Id": 83599,
+      "Title": " Бахши 16 - ҳикоят аз таърихи деҳқон дар съўбти суҳбати аҳмақон",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh16"
+    },
+    {
+      "Id": 83600,
+      "Title": " Бахши 17 - дар нўоӣби замону мъотбаҳ сифлагон гуяд",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh17"
+    },
+    {
+      "Id": 83601,
+      "Title": " Бахши 18 - ҳикоят аз воридоти хеш",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh18"
+    },
+    {
+      "Id": 83602,
+      "Title": " Бахши 19 - ҳикоят дар мукофоти дурусти кирдорону муҷозоти некӯкорон",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh19"
+    },
+    {
+      "Id": 83603,
+      "Title": " Бахши 20 - ҳикоят дар таҳзир аз инс ба захорифи кӯдаки фиреб",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh20"
+    },
+    {
+      "Id": 83604,
+      "Title": " Бахши 21 - дар фасли хитобу хотима китоб гуяд",
+      "FullUrl": "/hazin/manavi-hz/kharabat/sh21"
+    }
+  ]
+}

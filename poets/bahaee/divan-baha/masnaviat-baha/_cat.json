@@ -1,0 +1,65 @@
+{
+  "Id": 329,
+  "PoetId": 30,
+  "ParentId": 327,
+  "TajikTitle": " Маснавӣоти пароканда",
+  "FullUrl": "/bahaee/divan-baha/masnaviat-baha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 22654,
+      "Title": " Шумораи 1",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh1"
+    },
+    {
+      "Id": 22655,
+      "Title": " Шумораи 2",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh2"
+    },
+    {
+      "Id": 22656,
+      "Title": " Шумораи 3",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh3"
+    },
+    {
+      "Id": 22657,
+      "Title": " Шумораи 4",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh4"
+    },
+    {
+      "Id": 22658,
+      "Title": " Шумораи 5",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh5"
+    },
+    {
+      "Id": 22659,
+      "Title": " Шумораи 6",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh6"
+    },
+    {
+      "Id": 22660,
+      "Title": " Шумораи 7",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh7"
+    },
+    {
+      "Id": 22661,
+      "Title": " Шумораи 8",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh8"
+    },
+    {
+      "Id": 22662,
+      "Title": " Шумораи 9",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh9"
+    },
+    {
+      "Id": 22663,
+      "Title": " Шумораи 10",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh10"
+    },
+    {
+      "Id": 22664,
+      "Title": " Шумораи 11 - дар накӯҳиш касе ки авқоти хешро ба мутолиаи кутуби пардозад ва аз мбдоء ғофил монад",
+      "FullUrl": "/bahaee/divan-baha/masnaviat-baha/sh11"
+    }
+  ]
+}

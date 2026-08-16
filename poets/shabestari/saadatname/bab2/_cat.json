@@ -1,0 +1,45 @@
+{
+  "Id": 2338,
+  "PoetId": 23,
+  "ParentId": 2332,
+  "TajikTitle": " Боби дувум",
+  "FullUrl": "/shabestari/saadatname/bab2",
+  "ChildCats": [
+    {
+      "Id": 2339,
+      "Title": " Фасли аввал",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl1"
+    },
+    {
+      "Id": 2340,
+      "Title": " Фасли дувум",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl2"
+    },
+    {
+      "Id": 2341,
+      "Title": " Фасли сеюм",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl3"
+    },
+    {
+      "Id": 2342,
+      "Title": " Фасли чаҳорум",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl4"
+    },
+    {
+      "Id": 2343,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl5"
+    },
+    {
+      "Id": 2344,
+      "Title": " Фасли шашум",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl6"
+    },
+    {
+      "Id": 2345,
+      "Title": " Фасли ҳафтум",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl7"
+    }
+  ],
+  "Poems": []
+}

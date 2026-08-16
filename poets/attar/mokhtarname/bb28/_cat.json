@@ -1,0 +1,100 @@
+{
+  "Id": 829,
+  "PoetId": 9,
+  "ParentId": 748,
+  "TajikTitle": " Боби бисту ҳаштум : дар умедвории намӯдан",
+  "FullUrl": "/attar/mokhtarname/bb28",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 35168,
+      "Title": " Шумораи 1",
+      "FullUrl": "/attar/mokhtarname/bb28/sh1"
+    },
+    {
+      "Id": 35169,
+      "Title": " Шумораи 2",
+      "FullUrl": "/attar/mokhtarname/bb28/sh2"
+    },
+    {
+      "Id": 35170,
+      "Title": " Шумораи 3",
+      "FullUrl": "/attar/mokhtarname/bb28/sh3"
+    },
+    {
+      "Id": 35171,
+      "Title": " Шумораи 4",
+      "FullUrl": "/attar/mokhtarname/bb28/sh4"
+    },
+    {
+      "Id": 35172,
+      "Title": " Шумораи 5",
+      "FullUrl": "/attar/mokhtarname/bb28/sh5"
+    },
+    {
+      "Id": 35173,
+      "Title": " Шумораи 6",
+      "FullUrl": "/attar/mokhtarname/bb28/sh6"
+    },
+    {
+      "Id": 35174,
+      "Title": " Шумораи 7",
+      "FullUrl": "/attar/mokhtarname/bb28/sh7"
+    },
+    {
+      "Id": 35175,
+      "Title": " Шумораи 8",
+      "FullUrl": "/attar/mokhtarname/bb28/sh8"
+    },
+    {
+      "Id": 35176,
+      "Title": " Шумораи 9",
+      "FullUrl": "/attar/mokhtarname/bb28/sh9"
+    },
+    {
+      "Id": 35177,
+      "Title": " Шумораи 10",
+      "FullUrl": "/attar/mokhtarname/bb28/sh10"
+    },
+    {
+      "Id": 35178,
+      "Title": " Шумораи 11",
+      "FullUrl": "/attar/mokhtarname/bb28/sh11"
+    },
+    {
+      "Id": 35179,
+      "Title": " Шумораи 12",
+      "FullUrl": "/attar/mokhtarname/bb28/sh12"
+    },
+    {
+      "Id": 35180,
+      "Title": " Шумораи 13",
+      "FullUrl": "/attar/mokhtarname/bb28/sh13"
+    },
+    {
+      "Id": 35181,
+      "Title": " Шумораи 14",
+      "FullUrl": "/attar/mokhtarname/bb28/sh14"
+    },
+    {
+      "Id": 35182,
+      "Title": " Шумораи 15",
+      "FullUrl": "/attar/mokhtarname/bb28/sh15"
+    },
+    {
+      "Id": 35183,
+      "Title": " Шумораи 16",
+      "FullUrl": "/attar/mokhtarname/bb28/sh16"
+    },
+    {
+      "Id": 35184,
+      "Title": " Шумораи 17",
+      "FullUrl": "/attar/mokhtarname/bb28/sh17"
+    },
+    {
+      "Id": 35185,
+      "Title": " Шумораи 18",
+      "FullUrl": "/attar/mokhtarname/bb28/sh18"
+    }
+  ]
+}

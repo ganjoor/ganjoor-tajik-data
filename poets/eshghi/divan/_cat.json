@@ -1,0 +1,35 @@
+{
+  "Id": 2785,
+  "PoetId": 153,
+  "ParentId": 2784,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/eshghi/divan",
+  "ChildCats": [
+    {
+      "Id": 2786,
+      "Title": " Қолабҳои нав",
+      "FullUrl": "/eshghi/divan/no"
+    },
+    {
+      "Id": 2787,
+      "Title": " Ғазалиёту қасоид",
+      "FullUrl": "/eshghi/divan/gh"
+    },
+    {
+      "Id": 2788,
+      "Title": " маснавӣот",
+      "FullUrl": "/eshghi/divan/masnavi"
+    },
+    {
+      "Id": 2789,
+      "Title": " мақтаот",
+      "FullUrl": "/eshghi/divan/ghete"
+    },
+    {
+      "Id": 2790,
+      "Title": " ҳзлёт",
+      "FullUrl": "/eshghi/divan/hazl"
+    }
+  ],
+  "Poems": []
+}

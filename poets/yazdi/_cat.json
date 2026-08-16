@@ -1,0 +1,14 @@
+{
+  "Id": 2628,
+  "PoetId": 134,
+  "TajikTitle": " Фаррухии яздӣ",
+  "FullUrl": "/yazdi",
+  "ChildCats": [
+    {
+      "Id": 2629,
+      "Title": " Девони ашъор",
+      "FullUrl": "/yazdi/divan"
+    }
+  ],
+  "Poems": []
+}

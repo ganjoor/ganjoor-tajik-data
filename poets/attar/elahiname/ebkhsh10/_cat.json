@@ -1,0 +1,90 @@
+{
+  "Id": 759,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши даҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh10",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33342,
+      "Title": " Алмқолаҳи алъошраҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh1"
+    },
+    {
+      "Id": 33343,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh2"
+    },
+    {
+      "Id": 33344,
+      "Title": " ( 1 ) ҳикояти султони санҷар бо аббосаи тӯсӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh3"
+    },
+    {
+      "Id": 33345,
+      "Title": " ( 2 ) муноҷоти Мӯсо бо ҳақи таъолии вдр хостан ӯ яке аз авлиё",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh4"
+    },
+    {
+      "Id": 33346,
+      "Title": " ( 3 ) ҳикоят дар ҳоли арвоҳи пеш аз офаридани аҷсом",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh5"
+    },
+    {
+      "Id": 33347,
+      "Title": " ( 4 ) ҳикояти занони пайғомбар",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh6"
+    },
+    {
+      "Id": 33348,
+      "Title": " ( 5 ) ҳикояти робиъаи раҳмҳо аллоҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh7"
+    },
+    {
+      "Id": 33349,
+      "Title": " ( 6 ) ҳикояти буҳлул",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh8"
+    },
+    {
+      "Id": 33350,
+      "Title": " ( 7 ) ҳикояти Лайси бўснҷаҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh9"
+    },
+    {
+      "Id": 33351,
+      "Title": " ( 8 ) ҳикояти Мӯсоу марди обид",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh10"
+    },
+    {
+      "Id": 33352,
+      "Title": " ( 9 ) ҳикояти пери бухорӣу мхнс",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh11"
+    },
+    {
+      "Id": 33353,
+      "Title": " ( 10 ) ҳикояти Ғаззолӣу мулҳид",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh12"
+    },
+    {
+      "Id": 33354,
+      "Title": " ( 11 ) ҳикояти дуъогӯӣу девона",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh13"
+    },
+    {
+      "Id": 33355,
+      "Title": " ( 12 ) ҳикояти девона ки мегирист",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh14"
+    },
+    {
+      "Id": 33356,
+      "Title": " ( 13 ) мноҷоаҳи девона бо ҳақи таъолӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh15"
+    },
+    {
+      "Id": 33357,
+      "Title": " ( 14 ) гуфтори шайх дар даромадани давлат",
+      "FullUrl": "/attar/elahiname/ebkhsh10/sh16"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "Id": 236,
+  "PoetId": 16,
+  "ParentId": 229,
+  "TajikTitle": " Қасоиду қатаъоти арабӣ",
+  "FullUrl": "/khaghani/divankh/arabikh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 15492,
+      "Title": " қасида",
+      "FullUrl": "/khaghani/divankh/arabikh/sh1"
+    },
+    {
+      "Id": 15493,
+      "Title": " Таҷдиди матлаъ",
+      "FullUrl": "/khaghani/divankh/arabikh/sh2"
+    },
+    {
+      "Id": 15494,
+      "Title": " Матлаъи сеюм",
+      "FullUrl": "/khaghani/divankh/arabikh/sh3"
+    },
+    {
+      "Id": 15495,
+      "Title": " Дар васфи Бағдод",
+      "FullUrl": "/khaghani/divankh/arabikh/sh4"
+    },
+    {
+      "Id": 15496,
+      "Title": " Матлаъи дувум",
+      "FullUrl": "/khaghani/divankh/arabikh/sh5"
+    },
+    {
+      "Id": 15497,
+      "Title": " Дар васфи султони одили шоҳи Музаффари бен Муҳамад",
+      "FullUrl": "/khaghani/divankh/arabikh/sh6"
+    },
+    {
+      "Id": 15498,
+      "Title": " Вела аизои имдҳи алмалики алаъзами ълоءи аддӣн",
+      "FullUrl": "/khaghani/divankh/arabikh/sh7"
+    },
+    {
+      "Id": 15499,
+      "Title": " Дар мадҳи садри аҳли тоҷи алоФозли иззуддин",
+      "FullUrl": "/khaghani/divankh/arabikh/sh8"
+    },
+    {
+      "Id": 15500,
+      "Title": " Дар мадҳи Халифаи алмҳтдии биллоҳ",
+      "FullUrl": "/khaghani/divankh/arabikh/sh9"
+    },
+    {
+      "Id": 15501,
+      "Title": " Хоқонии ин ду байтро дар Мадина бар дар ҳарам навишта аст",
+      "FullUrl": "/khaghani/divankh/arabikh/sh10"
+    }
+  ]
+}

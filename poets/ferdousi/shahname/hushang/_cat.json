@@ -1,0 +1,25 @@
+{
+  "Id": 36,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Ҳушанг",
+  "FullUrl": "/ferdousi/shahname/hushang",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1337,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/hushang/sh1"
+    },
+    {
+      "Id": 1338,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/hushang/sh2"
+    },
+    {
+      "Id": 1339,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/hushang/sh3"
+    }
+  ]
+}

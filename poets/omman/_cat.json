@@ -1,0 +1,24 @@
+{
+  "Id": 1901,
+  "PoetId": 59,
+  "TajikTitle": " Аммони сомонӣ",
+  "FullUrl": "/omman",
+  "ChildCats": [
+    {
+      "Id": 1902,
+      "Title": " Ганҷинаи алосрор",
+      "FullUrl": "/omman/ganjinatolasrar"
+    },
+    {
+      "Id": 3093,
+      "Title": " Гузидаи ашъор",
+      "FullUrl": "/omman/gozide"
+    },
+    {
+      "Id": 3097,
+      "Title": " Миъроҷи нома",
+      "FullUrl": "/omman/meraj"
+    }
+  ],
+  "Poems": []
+}

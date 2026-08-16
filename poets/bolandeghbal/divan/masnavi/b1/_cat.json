@@ -1,0 +1,50 @@
+{
+  "Id": 2999,
+  "PoetId": 173,
+  "ParentId": 2998,
+  "TajikTitle": " Бахши аввал - гузидае аз каромоту фазойили ҳазрати амӣралмуъминӣни алии ибни абитолб ( ъ )",
+  "FullUrl": "/bolandeghbal/divan/masnavi/b1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131489,
+      "Title": " Бахши 1 - дар тавҳид",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh1"
+    },
+    {
+      "Id": 131490,
+      "Title": " Бахши 2 - дар наъти расӯли акрам",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh2"
+    },
+    {
+      "Id": 131491,
+      "Title": " Бахши 3 - дар мадҳи ҳазрати алии ибни абии толиб",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh3"
+    },
+    {
+      "Id": 131492,
+      "Title": " Бахши 4 - достони модару фарзандӣ ки модараши фарзандӣ ӯро инкор ме намӯд",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh4"
+    },
+    {
+      "Id": 131493,
+      "Title": " Бахши 5 - омадани ҳорӯни алрашед ба шикоргоҳу паноҳи бурдани оҳӯон ба турбати поки ҳайдари сафдар",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh5"
+    },
+    {
+      "Id": 131494,
+      "Title": " Бахши 6 - ҳикоят аз аъамаш дарбора зании аъамии вчгўнгии он",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh6"
+    },
+    {
+      "Id": 131495,
+      "Title": " Бахши 7 - ҳадис аз зайди нассоҷ дарбора пермардӣ ки захмӣ амиқ дошт",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh7"
+    },
+    {
+      "Id": 131496,
+      "Title": " Бахши 8 - омадани мардӣ барои куштани мавлои муттақеони вчгўнгии он",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1/sh8"
+    }
+  ]
+}

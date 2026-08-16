@@ -1,0 +1,45 @@
+{
+  "Id": 179,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Баёни водии ишқ",
+  "FullUrl": "/attar/manteghotteyr/vadi-eshgh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12011,
+      "Title": " Баёни водии ишқ",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh/sh1"
+    },
+    {
+      "Id": 12012,
+      "Title": " Ҳикояти хоҷае ки ошиқи кӯдакии Фқоъ фуруш шуд",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh/sh2"
+    },
+    {
+      "Id": 12013,
+      "Title": " Ҳикояти маҷнӯн ки пӯсти пӯшед ва бо гӯсфандон ба кӯй Лайлӣ рафт",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh/sh3"
+    },
+    {
+      "Id": 12014,
+      "Title": " Ҳикояти муфлисӣ ки ошиқ Аёз шуду гуфтугӯӣ ӯ бо Маҳмӯд",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh/sh4"
+    },
+    {
+      "Id": 12015,
+      "Title": " Ҳикояти арабӣ ки дар аҷам афтоду сари гузашт ӯ бо қаландарон",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh/sh5"
+    },
+    {
+      "Id": 12016,
+      "Title": " Ҳикояти ошиқӣ ки қасди куштани маъшӯқи беморро кард",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh/sh6"
+    },
+    {
+      "Id": 12017,
+      "Title": " Ҳикояти халили аллоҳ ки ҷон ба ъзроӣил наме дод",
+      "FullUrl": "/attar/manteghotteyr/vadi-eshgh/sh7"
+    }
+  ]
+}

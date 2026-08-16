@@ -1,0 +1,245 @@
+{
+  "Id": 67,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии Искандар",
+  "FullUrl": "/ferdousi/shahname/eskandar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1640,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh1"
+    },
+    {
+      "Id": 1641,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh2"
+    },
+    {
+      "Id": 1642,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh3"
+    },
+    {
+      "Id": 1643,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh4"
+    },
+    {
+      "Id": 1644,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh5"
+    },
+    {
+      "Id": 1645,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh6"
+    },
+    {
+      "Id": 1646,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh7"
+    },
+    {
+      "Id": 1647,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh8"
+    },
+    {
+      "Id": 1648,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh9"
+    },
+    {
+      "Id": 1649,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh10"
+    },
+    {
+      "Id": 1650,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh11"
+    },
+    {
+      "Id": 1651,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh12"
+    },
+    {
+      "Id": 1652,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh13"
+    },
+    {
+      "Id": 1653,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh14"
+    },
+    {
+      "Id": 1654,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh15"
+    },
+    {
+      "Id": 1655,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh16"
+    },
+    {
+      "Id": 1656,
+      "Title": " Бахши 17",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh17"
+    },
+    {
+      "Id": 1657,
+      "Title": " Бахши 18",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh18"
+    },
+    {
+      "Id": 1658,
+      "Title": " Бахши 19",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh19"
+    },
+    {
+      "Id": 1659,
+      "Title": " Бахши 20",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh20"
+    },
+    {
+      "Id": 1660,
+      "Title": " Бахши 21",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh21"
+    },
+    {
+      "Id": 1661,
+      "Title": " Бахши 22",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh22"
+    },
+    {
+      "Id": 1662,
+      "Title": " Бахши 23",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh23"
+    },
+    {
+      "Id": 1663,
+      "Title": " Бахши 24",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh24"
+    },
+    {
+      "Id": 1664,
+      "Title": " Бахши 25",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh25"
+    },
+    {
+      "Id": 1665,
+      "Title": " Бахши 26",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh26"
+    },
+    {
+      "Id": 1666,
+      "Title": " Бахши 27",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh27"
+    },
+    {
+      "Id": 1667,
+      "Title": " Бахши 28",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh28"
+    },
+    {
+      "Id": 1668,
+      "Title": " Бахши 29",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh29"
+    },
+    {
+      "Id": 1669,
+      "Title": " Бахши 30",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh30"
+    },
+    {
+      "Id": 1670,
+      "Title": " Бахши 31",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh31"
+    },
+    {
+      "Id": 1671,
+      "Title": " Бахши 32",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh32"
+    },
+    {
+      "Id": 1672,
+      "Title": " Бахши 33",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh33"
+    },
+    {
+      "Id": 1673,
+      "Title": " Бахши 34",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh34"
+    },
+    {
+      "Id": 1674,
+      "Title": " Бахши 35",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh35"
+    },
+    {
+      "Id": 1675,
+      "Title": " Бахши 36",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh36"
+    },
+    {
+      "Id": 1676,
+      "Title": " Бахши 37",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh37"
+    },
+    {
+      "Id": 1677,
+      "Title": " Бахши 38",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh38"
+    },
+    {
+      "Id": 1678,
+      "Title": " Бахши 39",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh39"
+    },
+    {
+      "Id": 1679,
+      "Title": " Бахши 40",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh40"
+    },
+    {
+      "Id": 1680,
+      "Title": " Бахши 41",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh41"
+    },
+    {
+      "Id": 1681,
+      "Title": " Бахши 42",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh42"
+    },
+    {
+      "Id": 1682,
+      "Title": " Бахши 43",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh43"
+    },
+    {
+      "Id": 1683,
+      "Title": " Бахши 44",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh44"
+    },
+    {
+      "Id": 1684,
+      "Title": " Бахши 45",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh45"
+    },
+    {
+      "Id": 1685,
+      "Title": " Бахши 46",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh46"
+    },
+    {
+      "Id": 1686,
+      "Title": " Бахши 47",
+      "FullUrl": "/ferdousi/shahname/eskandar/sh47"
+    }
+  ]
+}

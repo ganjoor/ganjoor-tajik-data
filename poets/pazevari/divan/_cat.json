@@ -1,0 +1,55 @@
+{
+  "Id": 3173,
+  "PoetId": 195,
+  "ParentId": 3172,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/pazevari/divan",
+  "ChildCats": [
+    {
+      "Id": 3174,
+      "Title": " Дубайтӣ ҳо",
+      "FullUrl": "/pazevari/divan/2beyti"
+    },
+    {
+      "Id": 3175,
+      "Title": " Се байтӣ ҳо",
+      "FullUrl": "/pazevari/divan/3beyti"
+    },
+    {
+      "Id": 3176,
+      "Title": " Чҳорбитӣ ҳо",
+      "FullUrl": "/pazevari/divan/4beyti"
+    },
+    {
+      "Id": 3177,
+      "Title": " Панҷ байтӣ ҳо",
+      "FullUrl": "/pazevari/divan/5beyti"
+    },
+    {
+      "Id": 3178,
+      "Title": " Шаш байтӣ ҳо",
+      "FullUrl": "/pazevari/divan/6beyti"
+    },
+    {
+      "Id": 3179,
+      "Title": " Ҳафт байтӣ ҳо",
+      "FullUrl": "/pazevari/divan/7beyti"
+    },
+    {
+      "Id": 3180,
+      "Title": " Ҳашт байтӣ ҳо",
+      "FullUrl": "/pazevari/divan/8beyti"
+    },
+    {
+      "Id": 3181,
+      "Title": " На байтӣ ҳо",
+      "FullUrl": "/pazevari/divan/9beyti"
+    },
+    {
+      "Id": 3182,
+      "Title": " Даҳу бештар аз даҳ байтӣ ҳо",
+      "FullUrl": "/pazevari/divan/xbeyti"
+    }
+  ],
+  "Poems": []
+}

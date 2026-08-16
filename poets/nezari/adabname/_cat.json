@@ -1,0 +1,75 @@
+{
+  "Id": 2897,
+  "PoetId": 65,
+  "ParentId": 2045,
+  "TajikTitle": " Адаби нома",
+  "FullUrl": "/nezari/adabname",
+  "ChildCats": [
+    {
+      "Id": 2898,
+      "Title": " дебоча",
+      "FullUrl": "/nezari/adabname/dibache"
+    },
+    {
+      "Id": 2899,
+      "Title": " Боби аввал - дар мтобъту мтоўъти подшоҳ",
+      "FullUrl": "/nezari/adabname/bab1"
+    },
+    {
+      "Id": 2900,
+      "Title": " Боби дувум - дар одоби содиқу эҳтимол бар муҷоҳида",
+      "FullUrl": "/nezari/adabname/bab2"
+    },
+    {
+      "Id": 2901,
+      "Title": " Боби сеюм - дар эҳтироми фармони подшоҳи доштан ва ба ризоӣ ӯ таслим бӯдан",
+      "FullUrl": "/nezari/adabname/bab3"
+    },
+    {
+      "Id": 2902,
+      "Title": " Боби чаҳорум - дар ростӣу амонати дорӣ",
+      "FullUrl": "/nezari/adabname/bab4"
+    },
+    {
+      "Id": 2903,
+      "Title": " Боби панҷум - дар иҷтиҳоду эҳтиёт кардан",
+      "FullUrl": "/nezari/adabname/bab5"
+    },
+    {
+      "Id": 2904,
+      "Title": " Боби шашум - дар фурсати нигоҳи доштану ҳоҷат хостан",
+      "FullUrl": "/nezari/adabname/bab6"
+    },
+    {
+      "Id": 2905,
+      "Title": " Боби ҳафтум - дар ҳсоду ақрону муонидони даргоҳ",
+      "FullUrl": "/nezari/adabname/bab7"
+    },
+    {
+      "Id": 2906,
+      "Title": " Боби ҳаштум - дар накӯҳиши ғуруру аҷабу дурӯғу шукри эҳсони худовандгор ба ҷой овардан",
+      "FullUrl": "/nezari/adabname/bab8"
+    },
+    {
+      "Id": 2907,
+      "Title": " Боби нуҳум - дар саховату тартиби он нигоҳи доштану исроф нокардан",
+      "FullUrl": "/nezari/adabname/bab9"
+    },
+    {
+      "Id": 2908,
+      "Title": " Боби даҳум - дар одати наздикони ҳазрату арбоби рисолат",
+      "FullUrl": "/nezari/adabname/bab10"
+    },
+    {
+      "Id": 2909,
+      "Title": " Боби ёздаҳум - дар тамҳиди маъзират аз гуноҳу кайфияти он",
+      "FullUrl": "/nezari/adabname/bab11"
+    },
+    {
+      "Id": 2910,
+      "Title": " Боби давоздаҳум - дар тазаррӯъу хотамати китоб",
+      "FullUrl": "/nezari/adabname/bab12"
+    }
+  ],
+  "Poems": []
+}

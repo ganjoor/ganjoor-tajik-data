@@ -1,0 +1,35 @@
+{
+  "Id": 2909,
+  "PoetId": 65,
+  "ParentId": 2897,
+  "TajikTitle": " Боби ёздаҳум - дар тамҳиди маъзират аз гуноҳу кайфияти он",
+  "FullUrl": "/nezari/adabname/bab11",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126527,
+      "Title": " Бахши 1",
+      "FullUrl": "/nezari/adabname/bab11/sh1"
+    },
+    {
+      "Id": 126528,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab11/sh2"
+    },
+    {
+      "Id": 126529,
+      "Title": " Бахши 3 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab11/sh3"
+    },
+    {
+      "Id": 126530,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab11/sh4"
+    },
+    {
+      "Id": 126531,
+      "Title": " Бахши 5 - ҳикоят",
+      "FullUrl": "/nezari/adabname/bab11/sh5"
+    }
+  ]
+}

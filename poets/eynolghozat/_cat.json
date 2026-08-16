@@ -1,0 +1,19 @@
+{
+  "Id": 2307,
+  "PoetId": 94,
+  "TajikTitle": " Айни алқазти ҳамадонӣ",
+  "FullUrl": "/eynolghozat",
+  "ChildCats": [
+    {
+      "Id": 2308,
+      "Title": " тамҳидот",
+      "FullUrl": "/eynolghozat/tamhidat"
+    },
+    {
+      "Id": 2309,
+      "Title": " лавойиҳ",
+      "FullUrl": "/eynolghozat/lavayeh"
+    }
+  ],
+  "Poems": []
+}

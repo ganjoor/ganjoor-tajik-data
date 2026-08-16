@@ -1,0 +1,60 @@
+{
+  "Id": 2712,
+  "PoetId": 146,
+  "ParentId": 2710,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/nasimi/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 117587,
+      "Title": " Шумораи 1",
+      "FullUrl": "/nasimi/divan/ghaside/sh1"
+    },
+    {
+      "Id": 117588,
+      "Title": " Шумораи 2",
+      "FullUrl": "/nasimi/divan/ghaside/sh2"
+    },
+    {
+      "Id": 117589,
+      "Title": " Шумораи 3 - футуввати нома",
+      "FullUrl": "/nasimi/divan/ghaside/sh3"
+    },
+    {
+      "Id": 117590,
+      "Title": " Шумораи 4",
+      "FullUrl": "/nasimi/divan/ghaside/sh4"
+    },
+    {
+      "Id": 117591,
+      "Title": " Шумораи 5 - бҳролосрор",
+      "FullUrl": "/nasimi/divan/ghaside/sh5"
+    },
+    {
+      "Id": 117592,
+      "Title": " Шумораи 6 - таҷдиди матлаъ",
+      "FullUrl": "/nasimi/divan/ghaside/sh6"
+    },
+    {
+      "Id": 117593,
+      "Title": " Шумораи 7 - таҷдиди матлаъ",
+      "FullUrl": "/nasimi/divan/ghaside/sh7"
+    },
+    {
+      "Id": 117594,
+      "Title": " Шумораи 8",
+      "FullUrl": "/nasimi/divan/ghaside/sh8"
+    },
+    {
+      "Id": 117595,
+      "Title": " Шумораи 9",
+      "FullUrl": "/nasimi/divan/ghaside/sh9"
+    },
+    {
+      "Id": 117596,
+      "Title": " Шумораи 10 - таҷдиди матлаъ",
+      "FullUrl": "/nasimi/divan/ghaside/sh10"
+    }
+  ]
+}

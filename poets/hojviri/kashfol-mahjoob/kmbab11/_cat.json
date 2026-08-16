@@ -1,0 +1,30 @@
+{
+  "Id": 1763,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби фии зикри аӣмтҳми ман алтобъин , ризвони аллоҳи алайҳим",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab11",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49826,
+      "Title": " Бахши 1 - 1 Увайси қарнӣ , разии аллоҳи анҳу",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab11/sh1"
+    },
+    {
+      "Id": 49827,
+      "Title": " Бахши 2 - 2 ҳирами бен ҳён , разии аллоҳи анҳу",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab11/sh2"
+    },
+    {
+      "Id": 49828,
+      "Title": " Бахши 3 - 3 Абӯалии алҳсни бен абии алҳсни албсрӣ , рҳмҳоллаҳи алайҳ",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab11/sh3"
+    },
+    {
+      "Id": 49829,
+      "Title": " Бахши 4 - 4 Саиди бен мсиб , раҳмаи аллоҳи алайҳ",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab11/sh4"
+    }
+  ]
+}

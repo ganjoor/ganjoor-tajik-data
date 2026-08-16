@@ -1,0 +1,95 @@
+{
+  "Id": 2636,
+  "PoetId": 135,
+  "ParentId": 2634,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/sahab/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 112269,
+      "Title": " Шумораи 1 - Фариди замон",
+      "FullUrl": "/sahab/divan/ghaside/sh1"
+    },
+    {
+      "Id": 112270,
+      "Title": " Шумораи 2 - ҷашну оташи бозӣ",
+      "FullUrl": "/sahab/divan/ghaside/sh2"
+    },
+    {
+      "Id": 112271,
+      "Title": " Шумораи 3 - дар васфи баҳору мадҳ",
+      "FullUrl": "/sahab/divan/ghaside/sh3"
+    },
+    {
+      "Id": 112272,
+      "Title": " Шумораи 4 - анвори ғайб",
+      "FullUrl": "/sahab/divan/ghaside/sh4"
+    },
+    {
+      "Id": 112273,
+      "Title": " Шумораи 5 - Зуҳра ӣ Заҳро",
+      "FullUrl": "/sahab/divan/ghaside/sh5"
+    },
+    {
+      "Id": 112274,
+      "Title": " Шумораи 6 - ба муносибати маросими ҳамсарӣу оташи бозӣ сурӯда аст",
+      "FullUrl": "/sahab/divan/ghaside/sh6"
+    },
+    {
+      "Id": 112275,
+      "Title": " Шумораи 7 - муаммо дар васфи шамшеру мадҳ",
+      "FullUrl": "/sahab/divan/ghaside/sh7"
+    },
+    {
+      "Id": 112276,
+      "Title": " Шумораи 8",
+      "FullUrl": "/sahab/divan/ghaside/sh8"
+    },
+    {
+      "Id": 112277,
+      "Title": " Шумораи 9",
+      "FullUrl": "/sahab/divan/ghaside/sh9"
+    },
+    {
+      "Id": 112278,
+      "Title": " Шумораи 10",
+      "FullUrl": "/sahab/divan/ghaside/sh10"
+    },
+    {
+      "Id": 112279,
+      "Title": " Шумораи 11",
+      "FullUrl": "/sahab/divan/ghaside/sh11"
+    },
+    {
+      "Id": 112280,
+      "Title": " Шумораи 12",
+      "FullUrl": "/sahab/divan/ghaside/sh12"
+    },
+    {
+      "Id": 112281,
+      "Title": " Шумораи 13",
+      "FullUrl": "/sahab/divan/ghaside/sh13"
+    },
+    {
+      "Id": 112282,
+      "Title": " Шумораи 14",
+      "FullUrl": "/sahab/divan/ghaside/sh14"
+    },
+    {
+      "Id": 112283,
+      "Title": " Шумораи 15",
+      "FullUrl": "/sahab/divan/ghaside/sh15"
+    },
+    {
+      "Id": 112284,
+      "Title": " Шумораи 16",
+      "FullUrl": "/sahab/divan/ghaside/sh16"
+    },
+    {
+      "Id": 112285,
+      "Title": " Шумораи 17",
+      "FullUrl": "/sahab/divan/ghaside/sh17"
+    }
+  ]
+}

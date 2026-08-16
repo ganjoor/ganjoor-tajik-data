@@ -1,0 +1,14 @@
+{
+  "Id": 242,
+  "PoetId": 18,
+  "TajikTitle": " анварӣ",
+  "FullUrl": "/anvari",
+  "ChildCats": [
+    {
+      "Id": 243,
+      "Title": " Девони ашъор",
+      "FullUrl": "/anvari/divan-anvari"
+    }
+  ],
+  "Poems": []
+}

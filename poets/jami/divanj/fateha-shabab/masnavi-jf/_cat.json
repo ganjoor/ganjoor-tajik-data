@@ -1,0 +1,50 @@
+{
+  "Id": 2129,
+  "PoetId": 24,
+  "ParentId": 2125,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 79604,
+      "Title": " Шумораи 1 - як маснавӣ",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh1"
+    },
+    {
+      "Id": 79605,
+      "Title": " Шумораи 2 - бошад ин дар мадҳи султони бўсъид",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh2"
+    },
+    {
+      "Id": 79606,
+      "Title": " Шумораи 3 - дар сифати иморат шаҳаст ин",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh3"
+    },
+    {
+      "Id": 79607,
+      "Title": " Шумораи 4 - ин ҳам сифат иморат ӯст",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh4"
+    },
+    {
+      "Id": 79608,
+      "Title": " Шумораи 5 - шуд ин навишта ба султони Муҳамади рӯмӣ",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh5"
+    },
+    {
+      "Id": 79609,
+      "Title": " Шумораи 6 - баҳри шоҳи ҷаҳони ҷаҳон шоҳ аст",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh6"
+    },
+    {
+      "Id": 79610,
+      "Title": " Шумораи 7 - ин маснавии сет дар қаноат",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh7"
+    },
+    {
+      "Id": 79611,
+      "Title": " Шумораи 8 - як маснавӣ",
+      "FullUrl": "/jami/divanj/fateha-shabab/masnavi-jf/sh8"
+    }
+  ]
+}

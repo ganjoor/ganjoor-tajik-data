@@ -1,0 +1,19 @@
+{
+  "Id": 2067,
+  "PoetId": 68,
+  "TajikTitle": " Орифи қазвӣнӣ",
+  "FullUrl": "/aref",
+  "ChildCats": [
+    {
+      "Id": 2068,
+      "Title": " Тасниф ҳо",
+      "FullUrl": "/aref/tasnifha"
+    },
+    {
+      "Id": 2287,
+      "Title": " Девони ашъор",
+      "FullUrl": "/aref/divan"
+    }
+  ],
+  "Poems": []
+}

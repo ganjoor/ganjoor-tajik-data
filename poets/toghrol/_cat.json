@@ -1,0 +1,14 @@
+{
+  "Id": 2758,
+  "PoetId": 150,
+  "TajikTitle": " Туғрули аҳрорӣ",
+  "FullUrl": "/toghrol",
+  "ChildCats": [
+    {
+      "Id": 2759,
+      "Title": " Девони ашъор",
+      "FullUrl": "/toghrol/divan"
+    }
+  ],
+  "Poems": []
+}

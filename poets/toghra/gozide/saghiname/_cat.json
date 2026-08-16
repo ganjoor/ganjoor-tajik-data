@@ -1,0 +1,75 @@
+{
+  "Id": 3103,
+  "PoetId": 184,
+  "ParentId": 3099,
+  "TajikTitle": " Соқии нома",
+  "FullUrl": "/toghra/gozide/saghiname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 137331,
+      "Title": " Бахши 1 - абётӣ аз сароғоз",
+      "FullUrl": "/toghra/gozide/saghiname/sh1"
+    },
+    {
+      "Id": 137332,
+      "Title": " Бахши 2 - дар Исфаҳони воломақомӣ бар бисоти гавҳари фикр ба қонӯни дилхоҳи гардидан",
+      "FullUrl": "/toghra/gozide/saghiname/sh2"
+    },
+    {
+      "Id": 137333,
+      "Title": " Бахши 3 - ғазал",
+      "FullUrl": "/toghra/gozide/saghiname/sh3"
+    },
+    {
+      "Id": 137334,
+      "Title": " Бахши 4 - ба сироҳнгии васфи он Арабистони қавл",
+      "FullUrl": "/toghra/gozide/saghiname/sh4"
+    },
+    {
+      "Id": 137335,
+      "Title": " Бахши 5 - ба ҳавои сарманзили султони хуросон",
+      "FullUrl": "/toghra/gozide/saghiname/sh5"
+    },
+    {
+      "Id": 137336,
+      "Title": " Бахши 6 - кайфияти схнсозӣ",
+      "FullUrl": "/toghra/gozide/saghiname/sh6"
+    },
+    {
+      "Id": 137337,
+      "Title": " Бахши 7 - ғзлсроиӣ",
+      "FullUrl": "/toghra/gozide/saghiname/sh7"
+    },
+    {
+      "Id": 137338,
+      "Title": " Бахши 8 - мухолифи ангезии сухан",
+      "FullUrl": "/toghra/gozide/saghiname/sh8"
+    },
+    {
+      "Id": 137339,
+      "Title": " Бахши 9 - сози сафар",
+      "FullUrl": "/toghra/gozide/saghiname/sh9"
+    },
+    {
+      "Id": 137340,
+      "Title": " Бахши 10 - дар мақоми саҷдау рукӯъ , тори нафас ба сарояндагии муноҷоти гузоштан ва ба оҳанги хузўъу хушўъ , аз созандаи корҳо таваққуъи иҷобати доштан",
+      "FullUrl": "/toghra/gozide/saghiname/sh10"
+    },
+    {
+      "Id": 137341,
+      "Title": " Бахши 11 - ба замзамаи таърифи соҳибқирони рангинӣ , дафи гул ба ҳавои омехтан ва ба таронаи тавсифи хдиўи ҷаҳони тозагӣ , чанги сунбул ба фазои рехтан",
+      "FullUrl": "/toghra/gozide/saghiname/sh11"
+    },
+    {
+      "Id": 137342,
+      "Title": " Бахши 12 - ғазал",
+      "FullUrl": "/toghra/gozide/saghiname/sh12"
+    },
+    {
+      "Id": 137343,
+      "Title": " Бахши 13 - савти дуоу оҳанги омин",
+      "FullUrl": "/toghra/gozide/saghiname/sh13"
+    }
+  ]
+}

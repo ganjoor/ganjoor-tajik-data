@@ -1,0 +1,65 @@
+{
+  "Id": 374,
+  "PoetId": 30,
+  "ParentId": 327,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/bahaee/divan-baha/moghattaat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 28027,
+      "Title": " Шумораи 1",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh1"
+    },
+    {
+      "Id": 28028,
+      "Title": " Шумораи 2",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh2"
+    },
+    {
+      "Id": 28029,
+      "Title": " Шумораи 3",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh3"
+    },
+    {
+      "Id": 28030,
+      "Title": " Шумораи 4",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh4"
+    },
+    {
+      "Id": 28031,
+      "Title": " Шумораи 5",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh5"
+    },
+    {
+      "Id": 28032,
+      "Title": " Шумораи 6",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh6"
+    },
+    {
+      "Id": 28033,
+      "Title": " Шумораи 7",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh7"
+    },
+    {
+      "Id": 28034,
+      "Title": " Шумораи 8",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh8"
+    },
+    {
+      "Id": 28035,
+      "Title": " Шумораи 9",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh9"
+    },
+    {
+      "Id": 28036,
+      "Title": " Шумораи 10",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh10"
+    },
+    {
+      "Id": 28037,
+      "Title": " Шумораи 11",
+      "FullUrl": "/bahaee/divan-baha/moghattaat/sh11"
+    }
+  ]
+}

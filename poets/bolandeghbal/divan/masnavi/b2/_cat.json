@@ -1,0 +1,210 @@
+{
+  "Id": 3000,
+  "PoetId": 173,
+  "ParentId": 2998,
+  "TajikTitle": " Бахши дувум - достони гулу булбул",
+  "FullUrl": "/bolandeghbal/divan/masnavi/b2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131498,
+      "Title": " Бахши 1",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh1"
+    },
+    {
+      "Id": 131499,
+      "Title": " Бахши 2 - дар наъти ҳазрати Муҳамади слии аллоҳи алайҳу ?ала",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh2"
+    },
+    {
+      "Id": 131500,
+      "Title": " Бахши 3 - дар васфи мавлои муттақеони алӣ ( ъ )",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh3"
+    },
+    {
+      "Id": 131501,
+      "Title": " Бахши 4 - баҳорӣа",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh4"
+    },
+    {
+      "Id": 131502,
+      "Title": " Бахши 5 - шгФтни гул дар гулшан",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh5"
+    },
+    {
+      "Id": 131503,
+      "Title": " Бахши 6 - муждаи зоғ ба булбул аз омадани гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh6"
+    },
+    {
+      "Id": 131504,
+      "Title": " Бахши 7 - шкргзории булбул аз омадани гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh7"
+    },
+    {
+      "Id": 131505,
+      "Title": " Бахши 8 - рафтани булбул ба гулшан барои дидани гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh8"
+    },
+    {
+      "Id": 131506,
+      "Title": " Бахши 9 - аҳволи пурсӣ гул аз булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh9"
+    },
+    {
+      "Id": 131507,
+      "Title": " Бахши 10 - гуфтугӯии гул бо булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh10"
+    },
+    {
+      "Id": 131508,
+      "Title": " Бахши 11 - таъриф кардани гул аз сифати ушшоқ",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh11"
+    },
+    {
+      "Id": 131509,
+      "Title": " Бахши 12 - шикояти булбул аз гул ба фохта",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh12"
+    },
+    {
+      "Id": 131510,
+      "Title": " Бахши 13 - ғайбат кардани фохта аз гули пеши булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh13"
+    },
+    {
+      "Id": 131511,
+      "Title": " Бахши 14 - тавсиф кардани фохта аз сарви пеши булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh14"
+    },
+    {
+      "Id": 131512,
+      "Title": " Бахши 15 - гила кардани булбул ба гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh15"
+    },
+    {
+      "Id": 131513,
+      "Title": " Бахши 16 - ҷавоби гул ба булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh16"
+    },
+    {
+      "Id": 131514,
+      "Title": " Бахши 17 - пушаймон шудани булбул аз гилаи худ",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh17"
+    },
+    {
+      "Id": 131515,
+      "Title": " Бахши 18 - нола кардани булбул ва пурсидани токи шарҳи ҳол ӯ ро",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh18"
+    },
+    {
+      "Id": 131516,
+      "Title": " Бахши 19 - шарҳи ҳоли гуфтани булбул ба ток",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh19"
+    },
+    {
+      "Id": 131517,
+      "Title": " Бахши 20 - насиҳат кардани ток ба булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh20"
+    },
+    {
+      "Id": 131518,
+      "Title": " Бахши 21 - шафиъ кардани булбули токро назд гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh21"
+    },
+    {
+      "Id": 131519,
+      "Title": " Бахши 22 - дилдорӣ додани токи булбул ро",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh22"
+    },
+    {
+      "Id": 131520,
+      "Title": " Бахши 23 - гуфтугӯии ток бо гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh23"
+    },
+    {
+      "Id": 131521,
+      "Title": " Бахши 24 - ҷавоби гул ба току шикоят аз булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh24"
+    },
+    {
+      "Id": 131522,
+      "Title": " Бахши 25 - изҳори иродату ихлоси ток ба гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh25"
+    },
+    {
+      "Id": 131523,
+      "Title": " Бахши 26 - ҷавоби гул ба ток",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh26"
+    },
+    {
+      "Id": 131524,
+      "Title": " Бахши 27 - истидъои ток аз гул барои бахшӣдани ҷурми булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh27"
+    },
+    {
+      "Id": 131525,
+      "Title": " Бахши 28 - ҷавоби гул ба ток",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh28"
+    },
+    {
+      "Id": 131526,
+      "Title": " Бахши 29 - панд додани токи гул ро",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh29"
+    },
+    {
+      "Id": 131527,
+      "Title": " Бахши 30 - ҳикоят",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh30"
+    },
+    {
+      "Id": 131528,
+      "Title": " Бахши 31 - ҳикоят",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh31"
+    },
+    {
+      "Id": 131529,
+      "Title": " Бахши 32 - муноҷот кардани гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh32"
+    },
+    {
+      "Id": 131530,
+      "Title": " Бахши 33 - омадани гулчин ба боғ ва чидани гулу бурдан ӯ ро",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh33"
+    },
+    {
+      "Id": 131531,
+      "Title": " Бахши 34 - рафтани гул аз боғи вондўаҳи раёҳин",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh34"
+    },
+    {
+      "Id": 131532,
+      "Title": " Бахши 35 - ҳалок шудани булбул аз рафтани гул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh35"
+    },
+    {
+      "Id": 131533,
+      "Title": " Бахши 36 - дар сифати бории таъолии ҷли ҷалола",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh36"
+    },
+    {
+      "Id": 131534,
+      "Title": " Бахши 37 - дар сидшдни фохта",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh37"
+    },
+    {
+      "Id": 131535,
+      "Title": " Бахши 38 - дрмкоФот",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh38"
+    },
+    {
+      "Id": 131536,
+      "Title": " Бахши 39 - муноҷот",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh39"
+    },
+    {
+      "Id": 131537,
+      "Title": " Бахши 40 - талаби омурзиш аз даргоҳи илоҳӣ",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2/sh40"
+    }
+  ]
+}

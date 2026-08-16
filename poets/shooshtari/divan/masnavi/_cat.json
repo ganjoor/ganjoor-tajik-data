@@ -1,0 +1,35 @@
+{
+  "Id": 3021,
+  "PoetId": 176,
+  "ParentId": 3018,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/shooshtari/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131925,
+      "Title": " Шумораи 1 - муноҷот",
+      "FullUrl": "/shooshtari/divan/masnavi/sh1"
+    },
+    {
+      "Id": 131926,
+      "Title": " Шумораи 2 - манзӯмаи ҳадиси шарифи ксоء",
+      "FullUrl": "/shooshtari/divan/masnavi/sh2"
+    },
+    {
+      "Id": 131927,
+      "Title": " Шумораи 3 - баҳорӣау мусӣбати ҳазрати Сайидошуҳадо ( ъ )",
+      "FullUrl": "/shooshtari/divan/masnavi/sh3"
+    },
+    {
+      "Id": 131928,
+      "Title": " Шумораи 4 - итмоми ҳуҷҷат кардани ҳазрати Сайидошуҳадо ( ъ )",
+      "FullUrl": "/shooshtari/divan/masnavi/sh4"
+    },
+    {
+      "Id": 131929,
+      "Title": " Шумораи 5 - ҳикоят",
+      "FullUrl": "/shooshtari/divan/masnavi/sh5"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "Id": 2883,
+  "PoetId": 163,
+  "ParentId": 2882,
+  "TajikTitle": " Хулосаи алоФтзоҳ",
+  "FullUrl": "/yaghma/divan/masnavi/eftezah",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125817,
+      "Title": " Бахши 1",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh1"
+    },
+    {
+      "Id": 125818,
+      "Title": " Бахши 2 - навҳа",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh2"
+    },
+    {
+      "Id": 125819,
+      "Title": " Бахши 3 - ҳикоят",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh3"
+    },
+    {
+      "Id": 125820,
+      "Title": " Бахши 4 - саргузашти ширин",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh4"
+    },
+    {
+      "Id": 125821,
+      "Title": " Бахши 5 - ҳикоят",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh5"
+    },
+    {
+      "Id": 125822,
+      "Title": " Бахши 6 - ҳикоят",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh6"
+    },
+    {
+      "Id": 125823,
+      "Title": " Бахши 7",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh7"
+    },
+    {
+      "Id": 125824,
+      "Title": " Бахши 8 - хотима",
+      "FullUrl": "/yaghma/divan/masnavi/eftezah/sh8"
+    }
+  ]
+}

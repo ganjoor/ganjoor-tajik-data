@@ -1,0 +1,35 @@
+{
+  "Id": 1753,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби исботи алълм",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab02",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49793,
+      "Title": " Бахши 1 - боби исботи алълм",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab02/sh1"
+    },
+    {
+      "Id": 49794,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab02/sh2"
+    },
+    {
+      "Id": 49795,
+      "Title": " Бахши 3 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab02/sh3"
+    },
+    {
+      "Id": 49796,
+      "Title": " Бахши 4 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab02/sh4"
+    },
+    {
+      "Id": 49797,
+      "Title": " Бахши 5 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab02/sh5"
+    }
+  ]
+}

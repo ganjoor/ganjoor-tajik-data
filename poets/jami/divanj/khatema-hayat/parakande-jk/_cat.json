@@ -1,0 +1,30 @@
+{
+  "Id": 2145,
+  "PoetId": 24,
+  "ParentId": 2138,
+  "TajikTitle": " Ашъори пароканда",
+  "FullUrl": "/jami/divanj/khatema-hayat/parakande-jk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 80880,
+      "Title": " Шумораи 1",
+      "FullUrl": "/jami/divanj/khatema-hayat/parakande-jk/sh1"
+    },
+    {
+      "Id": 80881,
+      "Title": " Шумораи 2",
+      "FullUrl": "/jami/divanj/khatema-hayat/parakande-jk/sh2"
+    },
+    {
+      "Id": 80882,
+      "Title": " Шумораи 3",
+      "FullUrl": "/jami/divanj/khatema-hayat/parakande-jk/sh3"
+    },
+    {
+      "Id": 80883,
+      "Title": " Шумораи 4",
+      "FullUrl": "/jami/divanj/khatema-hayat/parakande-jk/sh4"
+    }
+  ]
+}

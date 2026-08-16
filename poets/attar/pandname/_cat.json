@@ -1,0 +1,405 @@
+{
+  "Id": 876,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " панднома",
+  "FullUrl": "/attar/pandname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 37204,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/attar/pandname/sh1"
+    },
+    {
+      "Id": 37205,
+      "Title": " Бахши 2 - дар неъмати Сайиди алмрслин",
+      "FullUrl": "/attar/pandname/sh2"
+    },
+    {
+      "Id": 37206,
+      "Title": " Бахши 3 - дар фазилати аъиммаи дайн",
+      "FullUrl": "/attar/pandname/sh3"
+    },
+    {
+      "Id": 37207,
+      "Title": " Бахши 4 - дар муноҷот",
+      "FullUrl": "/attar/pandname/sh4"
+    },
+    {
+      "Id": 37208,
+      "Title": " Бахши 5 - дар баёни мухолифати нафаси аммора",
+      "FullUrl": "/attar/pandname/sh5"
+    },
+    {
+      "Id": 37209,
+      "Title": " Бахши 6 - дар баёни фавойиди хомӯшӣ",
+      "FullUrl": "/attar/pandname/sh6"
+    },
+    {
+      "Id": 37210,
+      "Title": " Бахши 7 - дар баёни сифати аҳли имон ва дар амали холис",
+      "FullUrl": "/attar/pandname/sh7"
+    },
+    {
+      "Id": 37211,
+      "Title": " Бахши 8 - дар баёни асли имон",
+      "FullUrl": "/attar/pandname/sh8"
+    },
+    {
+      "Id": 37212,
+      "Title": " Бахши 9 - дар сирати мулӯк",
+      "FullUrl": "/attar/pandname/sh9"
+    },
+    {
+      "Id": 37213,
+      "Title": " Бахши 10 - дар сифати аломатҳои бузургӣ",
+      "FullUrl": "/attar/pandname/sh10"
+    },
+    {
+      "Id": 37214,
+      "Title": " Бахши 11 - дар баёни чорчиз ки андари хатар буд",
+      "FullUrl": "/attar/pandname/sh11"
+    },
+    {
+      "Id": 37215,
+      "Title": " Бахши 12 - дар баёни неки бахтӣ",
+      "FullUrl": "/attar/pandname/sh12"
+    },
+    {
+      "Id": 37216,
+      "Title": " Бахши 13 - дар баёни сабаби офият",
+      "FullUrl": "/attar/pandname/sh13"
+    },
+    {
+      "Id": 37217,
+      "Title": " Бахши 14 - дар тавозуъу суҳбати даравишон",
+      "FullUrl": "/attar/pandname/sh14"
+    },
+    {
+      "Id": 37218,
+      "Title": " Бахши 15 - дар сифати бадбахтӣ",
+      "FullUrl": "/attar/pandname/sh15"
+    },
+    {
+      "Id": 37219,
+      "Title": " Бахши 16 - дар сифати риёзати нафасу тарки дунё",
+      "FullUrl": "/attar/pandname/sh16"
+    },
+    {
+      "Id": 37220,
+      "Title": " Бахши 17 - дар сифати муҷоҳиди нафас",
+      "FullUrl": "/attar/pandname/sh17"
+    },
+    {
+      "Id": 37221,
+      "Title": " Бахши 18 - дар сифати фақру сабр",
+      "FullUrl": "/attar/pandname/sh18"
+    },
+    {
+      "Id": 37222,
+      "Title": " Бахши 19 - дар баёни тавозуъу тарки такаллуф",
+      "FullUrl": "/attar/pandname/sh19"
+    },
+    {
+      "Id": 37223,
+      "Title": " Бахши 20 - дар баёни аломатҳои аблаҳӣ",
+      "FullUrl": "/attar/pandname/sh20"
+    },
+    {
+      "Id": 37224,
+      "Title": " Бахши 21 - дар баёни оқибати андешӣ",
+      "FullUrl": "/attar/pandname/sh21"
+    },
+    {
+      "Id": 37225,
+      "Title": " Бахши 22 - дар баёни чорчиз ки соҳиби ақлу донишро азинҳои давр бояд буд",
+      "FullUrl": "/attar/pandname/sh22"
+    },
+    {
+      "Id": 37226,
+      "Title": " Бахши 23 - дар санъати растгорӣ",
+      "FullUrl": "/attar/pandname/sh23"
+    },
+    {
+      "Id": 37227,
+      "Title": " Бахши 24 - дар сифати зикри аллоҳи таъолӣ",
+      "FullUrl": "/attar/pandname/sh24"
+    },
+    {
+      "Id": 37228,
+      "Title": " Бахши 25 - дар баёни чори хислат ки мардумро некӯаст",
+      "FullUrl": "/attar/pandname/sh25"
+    },
+    {
+      "Id": 37229,
+      "Title": " Бахши 26 - дар сифати ахлоқи змимаҳ",
+      "FullUrl": "/attar/pandname/sh26"
+    },
+    {
+      "Id": 37230,
+      "Title": " Бахши 27 - дар ъломоти мудаббир",
+      "FullUrl": "/attar/pandname/sh27"
+    },
+    {
+      "Id": 37231,
+      "Title": " Бахши 28 - дар баёни онкии ҳақир доштан набояд",
+      "FullUrl": "/attar/pandname/sh28"
+    },
+    {
+      "Id": 37232,
+      "Title": " Бахши 29 - дар баёни чори чиз ки чори чизи дигарро ме зояд",
+      "FullUrl": "/attar/pandname/sh29"
+    },
+    {
+      "Id": 37233,
+      "Title": " Бахши 30 - дар чори чиз ки кам бақо дорад",
+      "FullUrl": "/attar/pandname/sh30"
+    },
+    {
+      "Id": 37234,
+      "Title": " Бахши 31 - дар баёни чори чиз ки аз чори чизи дигар тамом бошад",
+      "FullUrl": "/attar/pandname/sh31"
+    },
+    {
+      "Id": 37235,
+      "Title": " Бахши 32 - дар баёни чори чиз ки бозгрдонидн онҳо маҳоласт",
+      "FullUrl": "/attar/pandname/sh32"
+    },
+    {
+      "Id": 37236,
+      "Title": " Бахши 33 - дар сифати чори чиз ки аз чори чиз дигар ме ояд",
+      "FullUrl": "/attar/pandname/sh33"
+    },
+    {
+      "Id": 37237,
+      "Title": " Бахши 34 - дар баёни ҳосил шудани чори чиз аз чори чиз",
+      "FullUrl": "/attar/pandname/sh34"
+    },
+    {
+      "Id": 37238,
+      "Title": " Бахши 35 - дар баёни чори чиз ки одамиро шикасти орад",
+      "FullUrl": "/attar/pandname/sh35"
+    },
+    {
+      "Id": 37239,
+      "Title": " Бахши 36 - дар баёни чори чиз ки аз хтоҳост",
+      "FullUrl": "/attar/pandname/sh36"
+    },
+    {
+      "Id": 37240,
+      "Title": " Бахши 37 - дар баёни чори чиз ки аз атоҳои худост",
+      "FullUrl": "/attar/pandname/sh37"
+    },
+    {
+      "Id": 37241,
+      "Title": " Бахши 38 - дар баёни чорчиз ки умрро зиёд кунад",
+      "FullUrl": "/attar/pandname/sh38"
+    },
+    {
+      "Id": 37242,
+      "Title": " Бахши 39 - дар баёни панҷ чиз ки умр аз ӯ бакоҳад",
+      "FullUrl": "/attar/pandname/sh39"
+    },
+    {
+      "Id": 37243,
+      "Title": " Бахши 40 - дар баёни панҷ чиз ки обрӯиро бирезад",
+      "FullUrl": "/attar/pandname/sh40"
+    },
+    {
+      "Id": 37244,
+      "Title": " Бахши 41 - дар баёни панҷ чиз ки об рӯй аз он ме афзоед",
+      "FullUrl": "/attar/pandname/sh41"
+    },
+    {
+      "Id": 37245,
+      "Title": " Бахши 42 - насоеҳ",
+      "FullUrl": "/attar/pandname/sh42"
+    },
+    {
+      "Id": 37246,
+      "Title": " Бахши 43 - дар баёни он ки аз ду каси эҳтироз мебояд кард",
+      "FullUrl": "/attar/pandname/sh43"
+    },
+    {
+      "Id": 37247,
+      "Title": " Бахши 44 - дар баёни онкӣ хорӣ оварад",
+      "FullUrl": "/attar/pandname/sh44"
+    },
+    {
+      "Id": 37248,
+      "Title": " Бахши 45 - дар баёни шаш чиз ки бакор ояд",
+      "FullUrl": "/attar/pandname/sh45"
+    },
+    {
+      "Id": 37249,
+      "Title": " Бахши 46 - дар сифати панҷ кас ки панҷ чиз аз эшон наёяд",
+      "FullUrl": "/attar/pandname/sh46"
+    },
+    {
+      "Id": 37250,
+      "Title": " Бахши 47 - дар баёни аҳли саодат",
+      "FullUrl": "/attar/pandname/sh47"
+    },
+    {
+      "Id": 37251,
+      "Title": " Бахши 48 - дар баёни растгорӣ",
+      "FullUrl": "/attar/pandname/sh48"
+    },
+    {
+      "Id": 37252,
+      "Title": " Бахши 49 - дар баёни чаҳор чиз ки аз каромот ҳақ аст",
+      "FullUrl": "/attar/pandname/sh49"
+    },
+    {
+      "Id": 37253,
+      "Title": " Бахши 50 - дар чори хислат ки тарк кардан май бояд",
+      "FullUrl": "/attar/pandname/sh50"
+    },
+    {
+      "Id": 37254,
+      "Title": " Бахши 51 - дар баён бе вафоеи ҷаҳон",
+      "FullUrl": "/attar/pandname/sh51"
+    },
+    {
+      "Id": 37255,
+      "Title": " Бахши 52 - дар баёни маърифати аллоҳ",
+      "FullUrl": "/attar/pandname/sh52"
+    },
+    {
+      "Id": 37256,
+      "Title": " Бахши 53 - дар баёни вараъ",
+      "FullUrl": "/attar/pandname/sh53"
+    },
+    {
+      "Id": 37257,
+      "Title": " Бахши 54 - дар баёни фавойиди хизмат",
+      "FullUrl": "/attar/pandname/sh54"
+    },
+    {
+      "Id": 37258,
+      "Title": " Бахши 55 - дар баёни таъзими меҳмон",
+      "FullUrl": "/attar/pandname/sh55"
+    },
+    {
+      "Id": 37259,
+      "Title": " Бахши 56 - дар баёни аломатҳои аҳмақ",
+      "FullUrl": "/attar/pandname/sh56"
+    },
+    {
+      "Id": 37260,
+      "Title": " Бахши 57 - дар сифати аломатҳои фосиқ",
+      "FullUrl": "/attar/pandname/sh57"
+    },
+    {
+      "Id": 37261,
+      "Title": " Бахши 58 - дар баёни ъломоти шқӣ",
+      "FullUrl": "/attar/pandname/sh58"
+    },
+    {
+      "Id": 37262,
+      "Title": " Бахши 59 - дар баёни аломатҳои бахил",
+      "FullUrl": "/attar/pandname/sh59"
+    },
+    {
+      "Id": 37263,
+      "Title": " Бахши 60 - дар баёни ҳоҷат хостан",
+      "FullUrl": "/attar/pandname/sh60"
+    },
+    {
+      "Id": 37264,
+      "Title": " Бахши 61 - дар баёни қаноат",
+      "FullUrl": "/attar/pandname/sh61"
+    },
+    {
+      "Id": 37265,
+      "Title": " Бахши 62 - дар баёни саховат",
+      "FullUrl": "/attar/pandname/sh62"
+    },
+    {
+      "Id": 37266,
+      "Title": " Бахши 63 - дар баёни чори хислат ки корҳои шайтон аст",
+      "FullUrl": "/attar/pandname/sh63"
+    },
+    {
+      "Id": 37267,
+      "Title": " Бахши 64 - дар аломатҳои сахти дил",
+      "FullUrl": "/attar/pandname/sh64"
+    },
+    {
+      "Id": 37268,
+      "Title": " Бахши 65 - дар баёни аломатҳои мунофиқ",
+      "FullUrl": "/attar/pandname/sh65"
+    },
+    {
+      "Id": 37269,
+      "Title": " Бахши 66 - дар баёни аломатҳои муттақе",
+      "FullUrl": "/attar/pandname/sh66"
+    },
+    {
+      "Id": 37270,
+      "Title": " Бахши 67 - дар аломатҳои аҳли ҷинат",
+      "FullUrl": "/attar/pandname/sh67"
+    },
+    {
+      "Id": 37271,
+      "Title": " Бахши 68 - дар баёни садақа додан",
+      "FullUrl": "/attar/pandname/sh68"
+    },
+    {
+      "Id": 37272,
+      "Title": " Бахши 69 - дар насоеҳ",
+      "FullUrl": "/attar/pandname/sh69"
+    },
+    {
+      "Id": 37273,
+      "Title": " Бахши 70 - дар баёни сабр",
+      "FullUrl": "/attar/pandname/sh70"
+    },
+    {
+      "Id": 37274,
+      "Title": " Бахши 71 - дар баёни таҷреду тФрид",
+      "FullUrl": "/attar/pandname/sh71"
+    },
+    {
+      "Id": 37275,
+      "Title": " Бахши 72 - дар фавойиди суҳбати солеҳону иҷтиноби аҳли зулм",
+      "FullUrl": "/attar/pandname/sh72"
+    },
+    {
+      "Id": 37276,
+      "Title": " Бахши 73 - дар баёни он кас ки дӯстиро нишоед",
+      "FullUrl": "/attar/pandname/sh73"
+    },
+    {
+      "Id": 37277,
+      "Title": " Бахши 74 - дар баёни риояти ятему насоеҳи дигар",
+      "FullUrl": "/attar/pandname/sh74"
+    },
+    {
+      "Id": 37278,
+      "Title": " Бахши 75 - дар баёни салаи раҳму зиёрати хешовандон",
+      "FullUrl": "/attar/pandname/sh75"
+    },
+    {
+      "Id": 37279,
+      "Title": " Бахши 76 - дар баёни футувват",
+      "FullUrl": "/attar/pandname/sh76"
+    },
+    {
+      "Id": 37280,
+      "Title": " Бахши 77 - дар баёни фақру суҳбати даравишон",
+      "FullUrl": "/attar/pandname/sh77"
+    },
+    {
+      "Id": 37281,
+      "Title": " Бахши 78 - дар баёни антбоаҳ аз ғифлат",
+      "FullUrl": "/attar/pandname/sh78"
+    },
+    {
+      "Id": 37282,
+      "Title": " Бахши 79 - хотимаи алкитоб",
+      "FullUrl": "/attar/pandname/sh79"
+    }
+  ]
+}

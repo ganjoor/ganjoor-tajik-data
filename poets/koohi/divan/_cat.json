@@ -1,0 +1,15 @@
+{
+  "Id": 2987,
+  "PoetId": 171,
+  "ParentId": 2986,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/koohi/divan",
+  "ChildCats": [
+    {
+      "Id": 2988,
+      "Title": " ғазалиёт",
+      "FullUrl": "/koohi/divan/ghazal"
+    }
+  ],
+  "Poems": []
+}

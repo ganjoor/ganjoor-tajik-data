@@ -1,0 +1,24 @@
+{
+  "Id": 1674,
+  "PoetId": 45,
+  "TajikTitle": " ксоиӣ",
+  "FullUrl": "/kesayee",
+  "ChildCats": [
+    {
+      "Id": 1675,
+      "Title": " Девони ашъор",
+      "FullUrl": "/kesayee/divank"
+    },
+    {
+      "Id": 1676,
+      "Title": " Абёти пароканда аз фарҳангҳои луғат",
+      "FullUrl": "/kesayee/abyat-kf"
+    },
+    {
+      "Id": 1677,
+      "Title": " рубоӣҳо",
+      "FullUrl": "/kesayee/robaeek"
+    }
+  ],
+  "Poems": []
+}

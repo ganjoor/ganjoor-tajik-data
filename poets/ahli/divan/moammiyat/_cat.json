@@ -1,0 +1,350 @@
+{
+  "Id": 2551,
+  "PoetId": 122,
+  "ParentId": 2544,
+  "TajikTitle": " мъмёт",
+  "FullUrl": "/ahli/divan/moammiyat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105440,
+      "Title": " Бахши 1 - дувоздаҳ эмом",
+      "FullUrl": "/ahli/divan/moammiyat/sh1"
+    },
+    {
+      "Id": 105441,
+      "Title": " Бахши 2 - одам",
+      "FullUrl": "/ahli/divan/moammiyat/sh2"
+    },
+    {
+      "Id": 105442,
+      "Title": " Бахши 3 - оташӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh3"
+    },
+    {
+      "Id": 105443,
+      "Title": " Бахши 4 - Аёз",
+      "FullUrl": "/ahli/divan/moammiyat/sh4"
+    },
+    {
+      "Id": 105444,
+      "Title": " Бахши 5 - асъад",
+      "FullUrl": "/ahli/divan/moammiyat/sh5"
+    },
+    {
+      "Id": 105445,
+      "Title": " Бахши 6 - аллоҳи вирдӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh6"
+    },
+    {
+      "Id": 105446,
+      "Title": " Бахши 7 - ?агаӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh7"
+    },
+    {
+      "Id": 105447,
+      "Title": " Бахши 8 - асил",
+      "FullUrl": "/ahli/divan/moammiyat/sh8"
+    },
+    {
+      "Id": 105448,
+      "Title": " Бахши 9 - аФсҳ",
+      "FullUrl": "/ahli/divan/moammiyat/sh9"
+    },
+    {
+      "Id": 105449,
+      "Title": " Бахши 10 - ихтиёр",
+      "FullUrl": "/ahli/divan/moammiyat/sh10"
+    },
+    {
+      "Id": 105450,
+      "Title": " Бахши 11 - инс",
+      "FullUrl": "/ahli/divan/moammiyat/sh11"
+    },
+    {
+      "Id": 105451,
+      "Title": " Бахши 12 - бобир",
+      "FullUrl": "/ahli/divan/moammiyat/sh12"
+    },
+    {
+      "Id": 105452,
+      "Title": " Бахши 13 - собит",
+      "FullUrl": "/ahli/divan/moammiyat/sh13"
+    },
+    {
+      "Id": 105453,
+      "Title": " Бахши 14 - бҳоءи мейр",
+      "FullUrl": "/ahli/divan/moammiyat/sh14"
+    },
+    {
+      "Id": 105454,
+      "Title": " Бахши 15 - перӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh15"
+    },
+    {
+      "Id": 105455,
+      "Title": " Бахши 16 - баҳо",
+      "FullUrl": "/ahli/divan/moammiyat/sh16"
+    },
+    {
+      "Id": 105456,
+      "Title": " Бахши 17 - балол",
+      "FullUrl": "/ahli/divan/moammiyat/sh17"
+    },
+    {
+      "Id": 105457,
+      "Title": " Бахши 18 - тоҷ",
+      "FullUrl": "/ahli/divan/moammiyat/sh18"
+    },
+    {
+      "Id": 105458,
+      "Title": " Бахши 19 - перӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh19"
+    },
+    {
+      "Id": 105459,
+      "Title": " Бахши 20 - паҳлавон",
+      "FullUrl": "/ahli/divan/moammiyat/sh20"
+    },
+    {
+      "Id": 105460,
+      "Title": " Бахши 21 - пер",
+      "FullUrl": "/ahli/divan/moammiyat/sh21"
+    },
+    {
+      "Id": 105461,
+      "Title": " Бахши 22 - ҷунайд",
+      "FullUrl": "/ahli/divan/moammiyat/sh22"
+    },
+    {
+      "Id": 105462,
+      "Title": " Бахши 23 - ҷамшед",
+      "FullUrl": "/ahli/divan/moammiyat/sh23"
+    },
+    {
+      "Id": 105463,
+      "Title": " Бахши 24 - ҳоле",
+      "FullUrl": "/ahli/divan/moammiyat/sh24"
+    },
+    {
+      "Id": 105464,
+      "Title": " Бахши 25 - ҳамид",
+      "FullUrl": "/ahli/divan/moammiyat/sh25"
+    },
+    {
+      "Id": 105465,
+      "Title": " Бахши 26 - ҳоҷиб",
+      "FullUrl": "/ahli/divan/moammiyat/sh26"
+    },
+    {
+      "Id": 105466,
+      "Title": " Бахши 27 - ҳайдар",
+      "FullUrl": "/ahli/divan/moammiyat/sh27"
+    },
+    {
+      "Id": 105467,
+      "Title": " Бахши 28 - ҳисом",
+      "FullUrl": "/ahli/divan/moammiyat/sh28"
+    },
+    {
+      "Id": 105468,
+      "Title": " Бахши 29 - ҳисом",
+      "FullUrl": "/ahli/divan/moammiyat/sh29"
+    },
+    {
+      "Id": 105469,
+      "Title": " Бахши 30 - Ҳамза",
+      "FullUrl": "/ahli/divan/moammiyat/sh30"
+    },
+    {
+      "Id": 105470,
+      "Title": " Бахши 31 - ҳисом",
+      "FullUrl": "/ahli/divan/moammiyat/sh31"
+    },
+    {
+      "Id": 105471,
+      "Title": " Бахши 32 - ҳусайнӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh32"
+    },
+    {
+      "Id": 105472,
+      "Title": " Бахши 33 - хуррам",
+      "FullUrl": "/ahli/divan/moammiyat/sh33"
+    },
+    {
+      "Id": 105473,
+      "Title": " Бахши 34 - зҳбӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh34"
+    },
+    {
+      "Id": 105474,
+      "Title": " Бахши 35 - рафеъ",
+      "FullUrl": "/ahli/divan/moammiyat/sh35"
+    },
+    {
+      "Id": 105475,
+      "Title": " Бахши 36 - зирак",
+      "FullUrl": "/ahli/divan/moammiyat/sh36"
+    },
+    {
+      "Id": 105476,
+      "Title": " Бахши 37 - сайфӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh37"
+    },
+    {
+      "Id": 105477,
+      "Title": " Бахши 38 - Суҳроб",
+      "FullUrl": "/ahli/divan/moammiyat/sh38"
+    },
+    {
+      "Id": 105478,
+      "Title": " Бахши 39 - шоҳи мулло",
+      "FullUrl": "/ahli/divan/moammiyat/sh39"
+    },
+    {
+      "Id": 105479,
+      "Title": " Бахши 40 - зин",
+      "FullUrl": "/ahli/divan/moammiyat/sh40"
+    },
+    {
+      "Id": 105480,
+      "Title": " Бахши 41 - Суҳроб",
+      "FullUrl": "/ahli/divan/moammiyat/sh41"
+    },
+    {
+      "Id": 105481,
+      "Title": " Бахши 42 - саъду Саид",
+      "FullUrl": "/ahli/divan/moammiyat/sh42"
+    },
+    {
+      "Id": 105482,
+      "Title": " Бахши 43 - шопӯр",
+      "FullUrl": "/ahli/divan/moammiyat/sh43"
+    },
+    {
+      "Id": 105483,
+      "Title": " Бахши 44 - шамс",
+      "FullUrl": "/ahli/divan/moammiyat/sh44"
+    },
+    {
+      "Id": 105484,
+      "Title": " Бахши 45 - шайхи амин",
+      "FullUrl": "/ahli/divan/moammiyat/sh45"
+    },
+    {
+      "Id": 105485,
+      "Title": " Бахши 46 - шайхи зин",
+      "FullUrl": "/ahli/divan/moammiyat/sh46"
+    },
+    {
+      "Id": 105486,
+      "Title": " Бахши 47 - афиф",
+      "FullUrl": "/ahli/divan/moammiyat/sh47"
+    },
+    {
+      "Id": 105487,
+      "Title": " Бахши 48 - Абдуллоҳ",
+      "FullUrl": "/ahli/divan/moammiyat/sh48"
+    },
+    {
+      "Id": 105488,
+      "Title": " Бахши 49 - ғариб",
+      "FullUrl": "/ahli/divan/moammiyat/sh49"
+    },
+    {
+      "Id": 105489,
+      "Title": " Бахши 50 - ғанӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh50"
+    },
+    {
+      "Id": 105490,
+      "Title": " Бахши 51 - қутби аддӣн",
+      "FullUrl": "/ahli/divan/moammiyat/sh51"
+    },
+    {
+      "Id": 105491,
+      "Title": " Бахши 52 - коко",
+      "FullUrl": "/ahli/divan/moammiyat/sh52"
+    },
+    {
+      "Id": 105492,
+      "Title": " Бахши 53 - Карими мурод",
+      "FullUrl": "/ahli/divan/moammiyat/sh53"
+    },
+    {
+      "Id": 105493,
+      "Title": " Бахши 54 - қулӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh54"
+    },
+    {
+      "Id": 105494,
+      "Title": " Бахши 55 - Мансур",
+      "FullUrl": "/ahli/divan/moammiyat/sh55"
+    },
+    {
+      "Id": 105495,
+      "Title": " Бахши 56 - муршид",
+      "FullUrl": "/ahli/divan/moammiyat/sh56"
+    },
+    {
+      "Id": 105496,
+      "Title": " Бахши 57 - мускир",
+      "FullUrl": "/ahli/divan/moammiyat/sh57"
+    },
+    {
+      "Id": 105497,
+      "Title": " Бахши 58 - Маҳмӯд",
+      "FullUrl": "/ahli/divan/moammiyat/sh58"
+    },
+    {
+      "Id": 105498,
+      "Title": " Бахши 59 - мейри шайхи алӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh59"
+    },
+    {
+      "Id": 105499,
+      "Title": " Бахши 60 - миръто",
+      "FullUrl": "/ahli/divan/moammiyat/sh60"
+    },
+    {
+      "Id": 105500,
+      "Title": " Бахши 61 - мудомӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh61"
+    },
+    {
+      "Id": 105501,
+      "Title": " Бахши 62 - муайян",
+      "FullUrl": "/ahli/divan/moammiyat/sh62"
+    },
+    {
+      "Id": 105502,
+      "Title": " Бахши 63 - мақсӯд",
+      "FullUrl": "/ahli/divan/moammiyat/sh63"
+    },
+    {
+      "Id": 105503,
+      "Title": " Бахши 64 - вромӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh64"
+    },
+    {
+      "Id": 105504,
+      "Title": " Бахши 65 - номӣ",
+      "FullUrl": "/ahli/divan/moammiyat/sh65"
+    },
+    {
+      "Id": 105505,
+      "Title": " Бахши 66 - Нӯҳ",
+      "FullUrl": "/ahli/divan/moammiyat/sh66"
+    },
+    {
+      "Id": 105506,
+      "Title": " Бахши 67 - вале",
+      "FullUrl": "/ahli/divan/moammiyat/sh67"
+    },
+    {
+      "Id": 105507,
+      "Title": " Бахши 68 - исо",
+      "FullUrl": "/ahli/divan/moammiyat/sh68"
+    }
+  ]
+}

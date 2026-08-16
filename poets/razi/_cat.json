@@ -1,0 +1,34 @@
+{
+  "Id": 1681,
+  "PoetId": 47,
+  "TajikTitle": " Разии аддӣни ортимонӣ",
+  "FullUrl": "/razi",
+  "ChildCats": [
+    {
+      "Id": 1682,
+      "Title": " ғазалиёт",
+      "FullUrl": "/razi/ghazalar"
+    },
+    {
+      "Id": 1683,
+      "Title": " қасоид",
+      "FullUrl": "/razi/ghasidear"
+    },
+    {
+      "Id": 1684,
+      "Title": " рубоиёт",
+      "FullUrl": "/razi/robaeear"
+    },
+    {
+      "Id": 1685,
+      "Title": " Мақтаоту ғазалиёти нотамом",
+      "FullUrl": "/razi/ghatghaz"
+    },
+    {
+      "Id": 1686,
+      "Title": " муфрадот",
+      "FullUrl": "/razi/mofrar"
+    }
+  ],
+  "Poems": []
+}

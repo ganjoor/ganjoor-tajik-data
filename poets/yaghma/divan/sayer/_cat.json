@@ -1,0 +1,20 @@
+{
+  "Id": 2892,
+  "PoetId": 163,
+  "ParentId": 2879,
+  "TajikTitle": " Соири ашъор",
+  "FullUrl": "/yaghma/divan/sayer",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126149,
+      "Title": " Рубоӣ дар мазолими зулфиқори хон",
+      "FullUrl": "/yaghma/divan/sayer/sh1"
+    },
+    {
+      "Id": 126150,
+      "Title": " Рубоӣ дар васфи ҳоҷи мирзои оқосӣ",
+      "FullUrl": "/yaghma/divan/sayer/sh2"
+    }
+  ]
+}

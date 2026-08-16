@@ -1,0 +1,75 @@
+{
+  "Id": 2201,
+  "PoetId": 65,
+  "ParentId": 2045,
+  "TajikTitle": " сафарнома",
+  "FullUrl": "/nezari/safarnamen",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84287,
+      "Title": " Бахши 1 - сафарнома",
+      "FullUrl": "/nezari/safarnamen/sh1"
+    },
+    {
+      "Id": 84288,
+      "Title": " Бахши 2 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh2"
+    },
+    {
+      "Id": 84289,
+      "Title": " Бахши 3 - оғози китоб",
+      "FullUrl": "/nezari/safarnamen/sh3"
+    },
+    {
+      "Id": 84290,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh4"
+    },
+    {
+      "Id": 84291,
+      "Title": " Бахши 5 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh5"
+    },
+    {
+      "Id": 84292,
+      "Title": " Бахши 6 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh6"
+    },
+    {
+      "Id": 84293,
+      "Title": " Бахши 7 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh7"
+    },
+    {
+      "Id": 84294,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh8"
+    },
+    {
+      "Id": 84295,
+      "Title": " Бахши 9 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh9"
+    },
+    {
+      "Id": 84296,
+      "Title": " Бахши 10 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh10"
+    },
+    {
+      "Id": 84297,
+      "Title": " Бахши 11 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh11"
+    },
+    {
+      "Id": 84298,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/nezari/safarnamen/sh12"
+    },
+    {
+      "Id": 84299,
+      "Title": " Бахши 13 - муроҷиат кардан аз сафар ва омадан ба ватан",
+      "FullUrl": "/nezari/safarnamen/sh13"
+    }
+  ]
+}

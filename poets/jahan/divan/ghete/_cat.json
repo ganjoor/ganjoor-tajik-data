@@ -1,0 +1,70 @@
+{
+  "Id": 2648,
+  "PoetId": 137,
+  "ParentId": 2645,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/jahan/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 113861,
+      "Title": " Шумораи 1",
+      "FullUrl": "/jahan/divan/ghete/sh1"
+    },
+    {
+      "Id": 113862,
+      "Title": " Шумораи 2",
+      "FullUrl": "/jahan/divan/ghete/sh2"
+    },
+    {
+      "Id": 113863,
+      "Title": " Шумораи 3",
+      "FullUrl": "/jahan/divan/ghete/sh3"
+    },
+    {
+      "Id": 113864,
+      "Title": " Шумораи 4",
+      "FullUrl": "/jahan/divan/ghete/sh4"
+    },
+    {
+      "Id": 113865,
+      "Title": " Шумораи 5",
+      "FullUrl": "/jahan/divan/ghete/sh5"
+    },
+    {
+      "Id": 113866,
+      "Title": " Шумораи 6",
+      "FullUrl": "/jahan/divan/ghete/sh6"
+    },
+    {
+      "Id": 113867,
+      "Title": " Шумораи 7",
+      "FullUrl": "/jahan/divan/ghete/sh7"
+    },
+    {
+      "Id": 113868,
+      "Title": " Шумораи 8",
+      "FullUrl": "/jahan/divan/ghete/sh8"
+    },
+    {
+      "Id": 113869,
+      "Title": " Шумораи 9",
+      "FullUrl": "/jahan/divan/ghete/sh9"
+    },
+    {
+      "Id": 113870,
+      "Title": " Шумораи 10",
+      "FullUrl": "/jahan/divan/ghete/sh10"
+    },
+    {
+      "Id": 113871,
+      "Title": " Шумораи 11",
+      "FullUrl": "/jahan/divan/ghete/sh11"
+    },
+    {
+      "Id": 113872,
+      "Title": " Шумораи 12",
+      "FullUrl": "/jahan/divan/ghete/sh12"
+    }
+  ]
+}

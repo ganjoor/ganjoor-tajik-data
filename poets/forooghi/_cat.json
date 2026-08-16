@@ -1,0 +1,14 @@
+{
+  "Id": 339,
+  "PoetId": 32,
+  "TajikTitle": " Фурӯғии бастомӣ",
+  "FullUrl": "/forooghi",
+  "ChildCats": [
+    {
+      "Id": 340,
+      "Title": " Девони ашъор",
+      "FullUrl": "/forooghi/divan-forooghi"
+    }
+  ],
+  "Poems": []
+}

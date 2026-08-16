@@ -1,0 +1,180 @@
+{
+  "Id": 25,
+  "PoetId": 2,
+  "ParentId": 9,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/hafez/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 2093,
+      "Title": " Қитъаи шумораи 1",
+      "FullUrl": "/hafez/ghete/sh1"
+    },
+    {
+      "Id": 2094,
+      "Title": " Қитъаи шумораи 2",
+      "FullUrl": "/hafez/ghete/sh2"
+    },
+    {
+      "Id": 2095,
+      "Title": " Қитъаи шумораи 3 - модаи таърихи вафоти тўроншоаҳ ( майли биҳишт = 787 )",
+      "FullUrl": "/hafez/ghete/sh3"
+    },
+    {
+      "Id": 2096,
+      "Title": " Қитъаи шумораи 4 - модаи таърихи вафот ( қурби тоъат = 782 )",
+      "FullUrl": "/hafez/ghete/sh4"
+    },
+    {
+      "Id": 2097,
+      "Title": " Қитъаи шумораи 5",
+      "FullUrl": "/hafez/ghete/sh5"
+    },
+    {
+      "Id": 2098,
+      "Title": " Қитъаи шумораи 6 - модаи таърих ( раҳмони лоямут = 786 )",
+      "FullUrl": "/hafez/ghete/sh6"
+    },
+    {
+      "Id": 2099,
+      "Title": " Қитъаи шумораи 7",
+      "FullUrl": "/hafez/ghete/sh7"
+    },
+    {
+      "Id": 2100,
+      "Title": " Қитъаи шумораи 8",
+      "FullUrl": "/hafez/ghete/sh8"
+    },
+    {
+      "Id": 2101,
+      "Title": " Қитъаи шумораи 9",
+      "FullUrl": "/hafez/ghete/sh9"
+    },
+    {
+      "Id": 2102,
+      "Title": " Қитъаи шумораи 10",
+      "FullUrl": "/hafez/ghete/sh10"
+    },
+    {
+      "Id": 2103,
+      "Title": " Қитъаи шумораи 11",
+      "FullUrl": "/hafez/ghete/sh11"
+    },
+    {
+      "Id": 2104,
+      "Title": " Қитъаи шумораи 12",
+      "FullUrl": "/hafez/ghete/sh12"
+    },
+    {
+      "Id": 2105,
+      "Title": " Қитъаи шумораи 13 - модаи таърихи вафот ( умеди ҷӯад )",
+      "FullUrl": "/hafez/ghete/sh13"
+    },
+    {
+      "Id": 2106,
+      "Title": " Қитъаи шумораи 14",
+      "FullUrl": "/hafez/ghete/sh14"
+    },
+    {
+      "Id": 2107,
+      "Title": " Қитъаи шумораи 15",
+      "FullUrl": "/hafez/ghete/sh15"
+    },
+    {
+      "Id": 2108,
+      "Title": " Қитъаи шумораи 16 - модаи таърихи вафот ( халили одил = 775 )",
+      "FullUrl": "/hafez/ghete/sh16"
+    },
+    {
+      "Id": 2109,
+      "Title": " Қитъаи шумораи 17",
+      "FullUrl": "/hafez/ghete/sh17"
+    },
+    {
+      "Id": 2110,
+      "Title": " Қитъаи шумораи 18",
+      "FullUrl": "/hafez/ghete/sh18"
+    },
+    {
+      "Id": 2111,
+      "Title": " Қитъаи шумораи 19 - модаи таърихи вафот ( раҳмати ҳақ = 756 )",
+      "FullUrl": "/hafez/ghete/sh19"
+    },
+    {
+      "Id": 2112,
+      "Title": " Қитъаи шумораи 20 - модаи таърихи вафот ( булбул , сарв , саман , ёсуман , лола , гул = 757 )",
+      "FullUrl": "/hafez/ghete/sh20"
+    },
+    {
+      "Id": 2113,
+      "Title": " Қитъаи шумораи 21",
+      "FullUrl": "/hafez/ghete/sh21"
+    },
+    {
+      "Id": 2114,
+      "Title": " Қитъаи шумораи 22",
+      "FullUrl": "/hafez/ghete/sh22"
+    },
+    {
+      "Id": 2115,
+      "Title": " Қитъаи шумораи 23",
+      "FullUrl": "/hafez/ghete/sh23"
+    },
+    {
+      "Id": 2116,
+      "Title": " Қитъаи шумораи 24",
+      "FullUrl": "/hafez/ghete/sh24"
+    },
+    {
+      "Id": 2117,
+      "Title": " Қитъаи шумораи 25",
+      "FullUrl": "/hafez/ghete/sh25"
+    },
+    {
+      "Id": 2118,
+      "Title": " Қитъаи шумораи 26",
+      "FullUrl": "/hafez/ghete/sh26"
+    },
+    {
+      "Id": 2119,
+      "Title": " Қитъаи шумораи 27",
+      "FullUrl": "/hafez/ghete/sh27"
+    },
+    {
+      "Id": 2120,
+      "Title": " Қитъаи шумораи 28",
+      "FullUrl": "/hafez/ghete/sh28"
+    },
+    {
+      "Id": 2121,
+      "Title": " Қитъаи шумораи 29",
+      "FullUrl": "/hafez/ghete/sh29"
+    },
+    {
+      "Id": 2122,
+      "Title": " Қитъаи шумораи 30",
+      "FullUrl": "/hafez/ghete/sh30"
+    },
+    {
+      "Id": 2123,
+      "Title": " Қитъаи шумораи 31 - модаи таърих ( миваи биҳиштӣ = 778 )",
+      "FullUrl": "/hafez/ghete/sh31"
+    },
+    {
+      "Id": 2124,
+      "Title": " Қитъаи шумораи 32",
+      "FullUrl": "/hafez/ghete/sh32"
+    },
+    {
+      "Id": 2125,
+      "Title": " Қитъаи шумораи 33",
+      "FullUrl": "/hafez/ghete/sh33"
+    },
+    {
+      "Id": 2126,
+      "Title": " Қитъаи шумораи 34",
+      "FullUrl": "/hafez/ghete/sh34"
+    }
+  ]
+}

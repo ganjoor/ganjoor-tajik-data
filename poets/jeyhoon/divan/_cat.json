@@ -1,0 +1,45 @@
+{
+  "Id": 3049,
+  "PoetId": 178,
+  "ParentId": 3048,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/jeyhoon/divan",
+  "ChildCats": [
+    {
+      "Id": 3050,
+      "Title": " қасоид",
+      "FullUrl": "/jeyhoon/divan/ghaside"
+    },
+    {
+      "Id": 3051,
+      "Title": " мусамматот",
+      "FullUrl": "/jeyhoon/divan/mosammat"
+    },
+    {
+      "Id": 3052,
+      "Title": " таркибот",
+      "FullUrl": "/jeyhoon/divan/tarkib"
+    },
+    {
+      "Id": 3053,
+      "Title": " ғазалиёт",
+      "FullUrl": "/jeyhoon/divan/ghazal"
+    },
+    {
+      "Id": 3054,
+      "Title": " қатаъот",
+      "FullUrl": "/jeyhoon/divan/ghete"
+    },
+    {
+      "Id": 3055,
+      "Title": " рубоиёт",
+      "FullUrl": "/jeyhoon/divan/robaee"
+    },
+    {
+      "Id": 3056,
+      "Title": " мросӣ",
+      "FullUrl": "/jeyhoon/divan/marsie"
+    }
+  ],
+  "Poems": []
+}

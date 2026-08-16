@@ -1,0 +1,20 @@
+{
+  "Id": 3102,
+  "PoetId": 184,
+  "ParentId": 3099,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/toghra/gozide/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 137328,
+      "Title": " Айёми чеҳра харошидани сафаҳот ба нохуни қалам -у ҳангоми сияҳи пӯши гардидани абёт ба нили мотам",
+      "FullUrl": "/toghra/gozide/tarkib/sh1"
+    },
+    {
+      "Id": 137329,
+      "Title": " Сайди шиква ба банди тарҷеъ дар овардан - ва ҳар ғазалро доми ғизоли шикоят кардан",
+      "FullUrl": "/toghra/gozide/tarkib/sh2"
+    }
+  ]
+}

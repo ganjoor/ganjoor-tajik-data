@@ -1,0 +1,120 @@
+{
+  "Id": 133,
+  "PoetId": 7,
+  "ParentId": 123,
+  "TajikTitle": " Боби нуҳум дар тавбау роҳи савоб",
+  "FullUrl": "/saadi/boostan/bab9",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10413,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/saadi/boostan/bab9/sh1"
+    },
+    {
+      "Id": 10414,
+      "Title": " Бахши 2 - ҳикояти пермарду тҳср ӯ бар рӯзгори ҷавонӣ",
+      "FullUrl": "/saadi/boostan/bab9/sh2"
+    },
+    {
+      "Id": 10415,
+      "Title": " Бахши 3 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh3"
+    },
+    {
+      "Id": 10416,
+      "Title": " Бахши 4 - гуфтори андари ғанимат шумурдани ҷавонии пеш аз перӣ",
+      "FullUrl": "/saadi/boostan/bab9/sh4"
+    },
+    {
+      "Id": 10417,
+      "Title": " Бахши 5 - ҳикоят дар маънии идроки пеш аз фӯт",
+      "FullUrl": "/saadi/boostan/bab9/sh5"
+    },
+    {
+      "Id": 10418,
+      "Title": " Бахши 6 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh6"
+    },
+    {
+      "Id": 10419,
+      "Title": " Бахши 7 - ҳикоят дар маънии бедорӣ аз хоби ғифлат",
+      "FullUrl": "/saadi/boostan/bab9/sh7"
+    },
+    {
+      "Id": 10420,
+      "Title": " Бахши 8 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh8"
+    },
+    {
+      "Id": 10421,
+      "Title": " Бахши 9 - ҳикояти адоват дар миёни ду шахс",
+      "FullUrl": "/saadi/boostan/bab9/sh9"
+    },
+    {
+      "Id": 10422,
+      "Title": " Бахши 10 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh10"
+    },
+    {
+      "Id": 10423,
+      "Title": " Бахши 11 - мавъизау танбеҳ",
+      "FullUrl": "/saadi/boostan/bab9/sh11"
+    },
+    {
+      "Id": 10424,
+      "Title": " Бахши 12 - ҳикоят дар олами туфулият",
+      "FullUrl": "/saadi/boostan/bab9/sh12"
+    },
+    {
+      "Id": 10425,
+      "Title": " Бахши 13 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh13"
+    },
+    {
+      "Id": 10426,
+      "Title": " Бахши 14 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh14"
+    },
+    {
+      "Id": 10427,
+      "Title": " Бахши 15 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh15"
+    },
+    {
+      "Id": 10428,
+      "Title": " Бахши 16 - ҳикояти масти хирмани сӯз",
+      "FullUrl": "/saadi/boostan/bab9/sh16"
+    },
+    {
+      "Id": 10429,
+      "Title": " Бахши 17 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh17"
+    },
+    {
+      "Id": 10430,
+      "Title": " Бахши 18 - ҳикояти Зулайхо бо Юсуф ( ъ )",
+      "FullUrl": "/saadi/boostan/bab9/sh18"
+    },
+    {
+      "Id": 10431,
+      "Title": " Бахши 19 - мисл",
+      "FullUrl": "/saadi/boostan/bab9/sh19"
+    },
+    {
+      "Id": 10432,
+      "Title": " Бахши 20 - ҳикояти сафари ҳабаша",
+      "FullUrl": "/saadi/boostan/bab9/sh20"
+    },
+    {
+      "Id": 10433,
+      "Title": " Бахши 21 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh21"
+    },
+    {
+      "Id": 10434,
+      "Title": " Бахши 22 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab9/sh22"
+    }
+  ]
+}

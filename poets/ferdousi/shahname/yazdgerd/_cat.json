@@ -1,0 +1,30 @@
+{
+  "Id": 84,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии яздгирди ҳаждаҳи сол буд",
+  "FullUrl": "/ferdousi/shahname/yazdgerd",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1816,
+      "Title": " Бахши 1 - подшоҳии яздгирди ҳаждаҳи сол буд",
+      "FullUrl": "/ferdousi/shahname/yazdgerd/sh1"
+    },
+    {
+      "Id": 1817,
+      "Title": " Бахши 2 - подшоҳии ҳурмузи як сол буд",
+      "FullUrl": "/ferdousi/shahname/yazdgerd/sh2"
+    },
+    {
+      "Id": 1818,
+      "Title": " Бахши 3 - подшоҳии пирӯзи бист ва ҳафт сол буд",
+      "FullUrl": "/ferdousi/shahname/yazdgerd/sh3"
+    },
+    {
+      "Id": 1819,
+      "Title": " Бахши 4 - подшоҳии Балоши пирӯзи чаҳор сол буд",
+      "FullUrl": "/ferdousi/shahname/yazdgerd/sh4"
+    }
+  ]
+}

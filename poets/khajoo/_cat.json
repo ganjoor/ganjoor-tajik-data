@@ -1,0 +1,19 @@
+{
+  "Id": 257,
+  "PoetId": 20,
+  "TajikTitle": " Хоҷуии кирмонӣ",
+  "FullUrl": "/khajoo",
+  "ChildCats": [
+    {
+      "Id": 2387,
+      "Title": " Соми нома - сарояндаи номаълӯми мансӯб ба хоҷу",
+      "FullUrl": "/khajoo/samname"
+    },
+    {
+      "Id": 2920,
+      "Title": " Девони ашъор",
+      "FullUrl": "/khajoo/divan"
+    }
+  ],
+  "Poems": []
+}

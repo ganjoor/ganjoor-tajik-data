@@ -1,0 +1,35 @@
+{
+  "Id": 2981,
+  "PoetId": 170,
+  "ParentId": 2979,
+  "TajikTitle": " Соири ашъор",
+  "FullUrl": "/habib/divan/b1/sayer",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 130164,
+      "Title": " Шумораи 26 - муноҷоти нома",
+      "FullUrl": "/habib/divan/b1/sayer/sh1"
+    },
+    {
+      "Id": 130165,
+      "Title": " Шумораи 27 - таркиби банд",
+      "FullUrl": "/habib/divan/b1/sayer/sh2"
+    },
+    {
+      "Id": 130166,
+      "Title": " Шумораи 28 - таркиби дигар",
+      "FullUrl": "/habib/divan/b1/sayer/sh3"
+    },
+    {
+      "Id": 130167,
+      "Title": " Шумораи 29 - тарҷеъи банд",
+      "FullUrl": "/habib/divan/b1/sayer/sh4"
+    },
+    {
+      "Id": 130168,
+      "Title": " Шумораи 30 - таркиби банд",
+      "FullUrl": "/habib/divan/b1/sayer/sh5"
+    }
+  ]
+}

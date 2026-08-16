@@ -1,0 +1,65 @@
+{
+  "Id": 2234,
+  "PoetId": 85,
+  "ParentId": 2233,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/jalal/divanj/ghasayed",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 85315,
+      "Title": " Шумораи 1",
+      "FullUrl": "/jalal/divanj/ghasayed/sh1"
+    },
+    {
+      "Id": 85316,
+      "Title": " Шумораи 2",
+      "FullUrl": "/jalal/divanj/ghasayed/sh2"
+    },
+    {
+      "Id": 85317,
+      "Title": " Шумораи 3",
+      "FullUrl": "/jalal/divanj/ghasayed/sh3"
+    },
+    {
+      "Id": 85318,
+      "Title": " Шумораи 4 - фии мадеҳаи пирҳсин",
+      "FullUrl": "/jalal/divanj/ghasayed/sh4"
+    },
+    {
+      "Id": 85319,
+      "Title": " Шумораи 5 - ман латоифи афкораи фии мадҳи султони абўосҳқи тоби сроаҳ",
+      "FullUrl": "/jalal/divanj/ghasayed/sh5"
+    },
+    {
+      "Id": 85320,
+      "Title": " Шумораи 6",
+      "FullUrl": "/jalal/divanj/ghasayed/sh6"
+    },
+    {
+      "Id": 85321,
+      "Title": " Шумораи 7",
+      "FullUrl": "/jalal/divanj/ghasayed/sh7"
+    },
+    {
+      "Id": 85322,
+      "Title": " Шумораи 8",
+      "FullUrl": "/jalal/divanj/ghasayed/sh8"
+    },
+    {
+      "Id": 85323,
+      "Title": " Шумораи 9 - фии мадҳи алслтони абўосҳқи анороллаҳи барраона",
+      "FullUrl": "/jalal/divanj/ghasayed/sh9"
+    },
+    {
+      "Id": 85324,
+      "Title": " Шумораи 10 -у ?лаи фии мадҳи дилшоди шоҳ",
+      "FullUrl": "/jalal/divanj/ghasayed/sh10"
+    },
+    {
+      "Id": 85325,
+      "Title": " Шумораи 11",
+      "FullUrl": "/jalal/divanj/ghasayed/sh11"
+    }
+  ]
+}

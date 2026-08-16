@@ -1,0 +1,90 @@
+{
+  "Id": 2273,
+  "PoetId": 88,
+  "ParentId": 2271,
+  "TajikTitle": " Ғазал ҳо",
+  "FullUrl": "/iraj/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86402,
+      "Title": " Шумораи 1",
+      "FullUrl": "/iraj/ghazal/sh1"
+    },
+    {
+      "Id": 86403,
+      "Title": " Шумораи 2",
+      "FullUrl": "/iraj/ghazal/sh2"
+    },
+    {
+      "Id": 86404,
+      "Title": " Шумораи 3",
+      "FullUrl": "/iraj/ghazal/sh3"
+    },
+    {
+      "Id": 86405,
+      "Title": " Шумораи 4",
+      "FullUrl": "/iraj/ghazal/sh4"
+    },
+    {
+      "Id": 86406,
+      "Title": " Шумораи 5",
+      "FullUrl": "/iraj/ghazal/sh5"
+    },
+    {
+      "Id": 86407,
+      "Title": " Шумораи 6",
+      "FullUrl": "/iraj/ghazal/sh6"
+    },
+    {
+      "Id": 86408,
+      "Title": " Шумораи 7",
+      "FullUrl": "/iraj/ghazal/sh7"
+    },
+    {
+      "Id": 86409,
+      "Title": " Шумораи 8",
+      "FullUrl": "/iraj/ghazal/sh8"
+    },
+    {
+      "Id": 86410,
+      "Title": " Шумораи 9",
+      "FullUrl": "/iraj/ghazal/sh9"
+    },
+    {
+      "Id": 86411,
+      "Title": " Шумораи 10",
+      "FullUrl": "/iraj/ghazal/sh10"
+    },
+    {
+      "Id": 86412,
+      "Title": " Шумораи 11",
+      "FullUrl": "/iraj/ghazal/sh11"
+    },
+    {
+      "Id": 86413,
+      "Title": " Шумораи 12",
+      "FullUrl": "/iraj/ghazal/sh12"
+    },
+    {
+      "Id": 86414,
+      "Title": " Шумораи 13",
+      "FullUrl": "/iraj/ghazal/sh13"
+    },
+    {
+      "Id": 86415,
+      "Title": " Шумораи 14",
+      "FullUrl": "/iraj/ghazal/sh14"
+    },
+    {
+      "Id": 86416,
+      "Title": " Шумораи 15",
+      "FullUrl": "/iraj/ghazal/sh15"
+    },
+    {
+      "Id": 86417,
+      "Title": " Шумораи 16",
+      "FullUrl": "/iraj/ghazal/sh16"
+    }
+  ]
+}

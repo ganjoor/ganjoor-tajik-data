@@ -1,0 +1,655 @@
+{
+  "Id": 210,
+  "PoetId": 12,
+  "ParentId": 209,
+  "TajikTitle": " Қасоиду қатаъот",
+  "FullUrl": "/roodaki/baghimande",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 13835,
+      "Title": " Шумораи 1",
+      "FullUrl": "/roodaki/baghimande/sh1"
+    },
+    {
+      "Id": 13836,
+      "Title": " Шумораи 2",
+      "FullUrl": "/roodaki/baghimande/sh2"
+    },
+    {
+      "Id": 13837,
+      "Title": " Шумораи 3",
+      "FullUrl": "/roodaki/baghimande/sh3"
+    },
+    {
+      "Id": 13838,
+      "Title": " Шумораи 4",
+      "FullUrl": "/roodaki/baghimande/sh4"
+    },
+    {
+      "Id": 13839,
+      "Title": " Шумораи 5",
+      "FullUrl": "/roodaki/baghimande/sh5"
+    },
+    {
+      "Id": 13840,
+      "Title": " Шумораи 6",
+      "FullUrl": "/roodaki/baghimande/sh6"
+    },
+    {
+      "Id": 13841,
+      "Title": " Шумораи 7",
+      "FullUrl": "/roodaki/baghimande/sh7"
+    },
+    {
+      "Id": 13842,
+      "Title": " Шумораи 8",
+      "FullUrl": "/roodaki/baghimande/sh8"
+    },
+    {
+      "Id": 13843,
+      "Title": " Шумораи 9",
+      "FullUrl": "/roodaki/baghimande/sh9"
+    },
+    {
+      "Id": 13844,
+      "Title": " Шумораи 10",
+      "FullUrl": "/roodaki/baghimande/sh10"
+    },
+    {
+      "Id": 13845,
+      "Title": " Шумораи 11",
+      "FullUrl": "/roodaki/baghimande/sh11"
+    },
+    {
+      "Id": 13846,
+      "Title": " Шумораи 12",
+      "FullUrl": "/roodaki/baghimande/sh12"
+    },
+    {
+      "Id": 13847,
+      "Title": " Шумораи 13",
+      "FullUrl": "/roodaki/baghimande/sh13"
+    },
+    {
+      "Id": 13848,
+      "Title": " Шумораи 14",
+      "FullUrl": "/roodaki/baghimande/sh14"
+    },
+    {
+      "Id": 25198,
+      "Title": " Шумораи 15",
+      "FullUrl": "/roodaki/baghimande/sh15"
+    },
+    {
+      "Id": 25199,
+      "Title": " Шумораи 16",
+      "FullUrl": "/roodaki/baghimande/sh16"
+    },
+    {
+      "Id": 25201,
+      "Title": " Шумораи 17",
+      "FullUrl": "/roodaki/baghimande/sh17"
+    },
+    {
+      "Id": 25202,
+      "Title": " Шумораи 18 - замона",
+      "FullUrl": "/roodaki/baghimande/sh18"
+    },
+    {
+      "Id": 25203,
+      "Title": " Шумораи 19",
+      "FullUrl": "/roodaki/baghimande/sh19"
+    },
+    {
+      "Id": 25204,
+      "Title": " Шумораи 20",
+      "FullUrl": "/roodaki/baghimande/sh20"
+    },
+    {
+      "Id": 25205,
+      "Title": " Шумораи 21",
+      "FullUrl": "/roodaki/baghimande/sh21"
+    },
+    {
+      "Id": 25206,
+      "Title": " Шумораи 22",
+      "FullUrl": "/roodaki/baghimande/sh22"
+    },
+    {
+      "Id": 25207,
+      "Title": " Шумораи 23",
+      "FullUrl": "/roodaki/baghimande/sh23"
+    },
+    {
+      "Id": 25208,
+      "Title": " Шумораи 24",
+      "FullUrl": "/roodaki/baghimande/sh24"
+    },
+    {
+      "Id": 25209,
+      "Title": " Шумораи 25",
+      "FullUrl": "/roodaki/baghimande/sh25"
+    },
+    {
+      "Id": 25210,
+      "Title": " Шумораи 26",
+      "FullUrl": "/roodaki/baghimande/sh26"
+    },
+    {
+      "Id": 25211,
+      "Title": " Шумораи 27",
+      "FullUrl": "/roodaki/baghimande/sh27"
+    },
+    {
+      "Id": 25212,
+      "Title": " Шумораи 28",
+      "FullUrl": "/roodaki/baghimande/sh28"
+    },
+    {
+      "Id": 25213,
+      "Title": " Шумораи 29",
+      "FullUrl": "/roodaki/baghimande/sh29"
+    },
+    {
+      "Id": 25214,
+      "Title": " Шумораи 30 - дар мадҳи насри бен Аҳмади сомонӣ",
+      "FullUrl": "/roodaki/baghimande/sh30"
+    },
+    {
+      "Id": 25215,
+      "Title": " Шумораи 31",
+      "FullUrl": "/roodaki/baghimande/sh31"
+    },
+    {
+      "Id": 25216,
+      "Title": " Шумораи 32 - дар рсои Абулҳасани Муродӣ",
+      "FullUrl": "/roodaki/baghimande/sh32"
+    },
+    {
+      "Id": 25217,
+      "Title": " Шумораи 33",
+      "FullUrl": "/roodaki/baghimande/sh33"
+    },
+    {
+      "Id": 25218,
+      "Title": " Шумораи 34",
+      "FullUrl": "/roodaki/baghimande/sh34"
+    },
+    {
+      "Id": 25219,
+      "Title": " Шумораи 35 - ҷашни меҳргон",
+      "FullUrl": "/roodaki/baghimande/sh35"
+    },
+    {
+      "Id": 25220,
+      "Title": " Шумораи 36",
+      "FullUrl": "/roodaki/baghimande/sh36"
+    },
+    {
+      "Id": 25221,
+      "Title": " Шумораи 37 - дайри зиёди он бузургвори худованд",
+      "FullUrl": "/roodaki/baghimande/sh37"
+    },
+    {
+      "Id": 25222,
+      "Title": " Шумораи 38",
+      "FullUrl": "/roodaki/baghimande/sh38"
+    },
+    {
+      "Id": 25223,
+      "Title": " Шумораи 39",
+      "FullUrl": "/roodaki/baghimande/sh39"
+    },
+    {
+      "Id": 25224,
+      "Title": " Шумораи 40",
+      "FullUrl": "/roodaki/baghimande/sh40"
+    },
+    {
+      "Id": 25225,
+      "Title": " Шумораи 41",
+      "FullUrl": "/roodaki/baghimande/sh41"
+    },
+    {
+      "Id": 25226,
+      "Title": " Шумораи 42",
+      "FullUrl": "/roodaki/baghimande/sh42"
+    },
+    {
+      "Id": 25227,
+      "Title": " Шумораи 43",
+      "FullUrl": "/roodaki/baghimande/sh43"
+    },
+    {
+      "Id": 25228,
+      "Title": " Шумораи 44",
+      "FullUrl": "/roodaki/baghimande/sh44"
+    },
+    {
+      "Id": 25229,
+      "Title": " Шумораи 45 - Асо биор ки вақти Асоу анбон буд",
+      "FullUrl": "/roodaki/baghimande/sh45"
+    },
+    {
+      "Id": 25230,
+      "Title": " Шумораи 46",
+      "FullUrl": "/roodaki/baghimande/sh46"
+    },
+    {
+      "Id": 25231,
+      "Title": " Шумораи 47",
+      "FullUrl": "/roodaki/baghimande/sh47"
+    },
+    {
+      "Id": 25232,
+      "Title": " Шумораи 48",
+      "FullUrl": "/roodaki/baghimande/sh48"
+    },
+    {
+      "Id": 25233,
+      "Title": " Шумораи 49",
+      "FullUrl": "/roodaki/baghimande/sh49"
+    },
+    {
+      "Id": 25234,
+      "Title": " Шумораи 50",
+      "FullUrl": "/roodaki/baghimande/sh50"
+    },
+    {
+      "Id": 25235,
+      "Title": " Шумораи 51",
+      "FullUrl": "/roodaki/baghimande/sh51"
+    },
+    {
+      "Id": 25236,
+      "Title": " Шумораи 52",
+      "FullUrl": "/roodaki/baghimande/sh52"
+    },
+    {
+      "Id": 25237,
+      "Title": " Шумораи 53",
+      "FullUrl": "/roodaki/baghimande/sh53"
+    },
+    {
+      "Id": 25239,
+      "Title": " Шумораи 54 - бар Рахш « зулф » ошиқаст чу ман",
+      "FullUrl": "/roodaki/baghimande/sh54"
+    },
+    {
+      "Id": 25240,
+      "Title": " Шумораи 55",
+      "FullUrl": "/roodaki/baghimande/sh55"
+    },
+    {
+      "Id": 25241,
+      "Title": " Шумораи 56 - дар мадҳи абўолтиби тоҳири мсъбӣ",
+      "FullUrl": "/roodaki/baghimande/sh56"
+    },
+    {
+      "Id": 25242,
+      "Title": " Шумораи 57",
+      "FullUrl": "/roodaki/baghimande/sh57"
+    },
+    {
+      "Id": 25243,
+      "Title": " Шумораи 58",
+      "FullUrl": "/roodaki/baghimande/sh58"
+    },
+    {
+      "Id": 25244,
+      "Title": " Шумораи 59",
+      "FullUrl": "/roodaki/baghimande/sh59"
+    },
+    {
+      "Id": 25245,
+      "Title": " Шумораи 60",
+      "FullUrl": "/roodaki/baghimande/sh60"
+    },
+    {
+      "Id": 25246,
+      "Title": " Шумораи 61",
+      "FullUrl": "/roodaki/baghimande/sh61"
+    },
+    {
+      "Id": 25247,
+      "Title": " Шумораи 62 - дар мазаммати асби худ",
+      "FullUrl": "/roodaki/baghimande/sh62"
+    },
+    {
+      "Id": 25248,
+      "Title": " Шумораи 63",
+      "FullUrl": "/roodaki/baghimande/sh63"
+    },
+    {
+      "Id": 25249,
+      "Title": " Шумораи 64",
+      "FullUrl": "/roodaki/baghimande/sh64"
+    },
+    {
+      "Id": 25250,
+      "Title": " Шумораи 65",
+      "FullUrl": "/roodaki/baghimande/sh65"
+    },
+    {
+      "Id": 25251,
+      "Title": " Шумораи 66",
+      "FullUrl": "/roodaki/baghimande/sh66"
+    },
+    {
+      "Id": 25252,
+      "Title": " Шумораи 67",
+      "FullUrl": "/roodaki/baghimande/sh67"
+    },
+    {
+      "Id": 25253,
+      "Title": " Шумораи 68",
+      "FullUrl": "/roodaki/baghimande/sh68"
+    },
+    {
+      "Id": 25254,
+      "Title": " Шумораи 69",
+      "FullUrl": "/roodaki/baghimande/sh69"
+    },
+    {
+      "Id": 25255,
+      "Title": " Шумораи 70",
+      "FullUrl": "/roodaki/baghimande/sh70"
+    },
+    {
+      "Id": 25256,
+      "Title": " Шумораи 71 - дар мадҳи насри бен Аҳмади сомонӣ",
+      "FullUrl": "/roodaki/baghimande/sh71"
+    },
+    {
+      "Id": 25257,
+      "Title": " Шумораи 72",
+      "FullUrl": "/roodaki/baghimande/sh72"
+    },
+    {
+      "Id": 25258,
+      "Title": " Шумораи 73",
+      "FullUrl": "/roodaki/baghimande/sh73"
+    },
+    {
+      "Id": 25259,
+      "Title": " Шумораи 74 - дар рсои шаҳиди балхӣ",
+      "FullUrl": "/roodaki/baghimande/sh74"
+    },
+    {
+      "Id": 25260,
+      "Title": " Шумораи 75",
+      "FullUrl": "/roodaki/baghimande/sh75"
+    },
+    {
+      "Id": 25261,
+      "Title": " Шумораи 76",
+      "FullUrl": "/roodaki/baghimande/sh76"
+    },
+    {
+      "Id": 25262,
+      "Title": " Шумораи 77",
+      "FullUrl": "/roodaki/baghimande/sh77"
+    },
+    {
+      "Id": 25263,
+      "Title": " Шумораи 78",
+      "FullUrl": "/roodaki/baghimande/sh78"
+    },
+    {
+      "Id": 25264,
+      "Title": " Шумораи 79",
+      "FullUrl": "/roodaki/baghimande/sh79"
+    },
+    {
+      "Id": 25265,
+      "Title": " Шумораи 80",
+      "FullUrl": "/roodaki/baghimande/sh80"
+    },
+    {
+      "Id": 25266,
+      "Title": " Шумораи 81",
+      "FullUrl": "/roodaki/baghimande/sh81"
+    },
+    {
+      "Id": 25267,
+      "Title": " Шумораи 82",
+      "FullUrl": "/roodaki/baghimande/sh82"
+    },
+    {
+      "Id": 25268,
+      "Title": " Шумораи 83",
+      "FullUrl": "/roodaki/baghimande/sh83"
+    },
+    {
+      "Id": 25269,
+      "Title": " Шумораи 84",
+      "FullUrl": "/roodaki/baghimande/sh84"
+    },
+    {
+      "Id": 25270,
+      "Title": " Шумораи 85",
+      "FullUrl": "/roodaki/baghimande/sh85"
+    },
+    {
+      "Id": 25271,
+      "Title": " Шумораи 86",
+      "FullUrl": "/roodaki/baghimande/sh86"
+    },
+    {
+      "Id": 25272,
+      "Title": " Шумораи 87",
+      "FullUrl": "/roodaki/baghimande/sh87"
+    },
+    {
+      "Id": 25273,
+      "Title": " Шумораи 88",
+      "FullUrl": "/roodaki/baghimande/sh88"
+    },
+    {
+      "Id": 25274,
+      "Title": " Шумораи 89 - модар май",
+      "FullUrl": "/roodaki/baghimande/sh89"
+    },
+    {
+      "Id": 25275,
+      "Title": " Шумораи 90",
+      "FullUrl": "/roodaki/baghimande/sh90"
+    },
+    {
+      "Id": 25276,
+      "Title": " Шумораи 91",
+      "FullUrl": "/roodaki/baghimande/sh91"
+    },
+    {
+      "Id": 25277,
+      "Title": " Шумораи 92",
+      "FullUrl": "/roodaki/baghimande/sh92"
+    },
+    {
+      "Id": 25278,
+      "Title": " Шумораи 93",
+      "FullUrl": "/roodaki/baghimande/sh93"
+    },
+    {
+      "Id": 25279,
+      "Title": " Шумораи 94",
+      "FullUrl": "/roodaki/baghimande/sh94"
+    },
+    {
+      "Id": 25280,
+      "Title": " Шумораи 95",
+      "FullUrl": "/roodaki/baghimande/sh95"
+    },
+    {
+      "Id": 25281,
+      "Title": " Шумораи 96",
+      "FullUrl": "/roodaki/baghimande/sh96"
+    },
+    {
+      "Id": 25282,
+      "Title": " Шумораи 97",
+      "FullUrl": "/roodaki/baghimande/sh97"
+    },
+    {
+      "Id": 25283,
+      "Title": " Шумораи 98",
+      "FullUrl": "/roodaki/baghimande/sh98"
+    },
+    {
+      "Id": 25284,
+      "Title": " Шумораи 99",
+      "FullUrl": "/roodaki/baghimande/sh99"
+    },
+    {
+      "Id": 25285,
+      "Title": " Шумораи 100",
+      "FullUrl": "/roodaki/baghimande/sh100"
+    },
+    {
+      "Id": 25286,
+      "Title": " Шумораи 101",
+      "FullUrl": "/roodaki/baghimande/sh101"
+    },
+    {
+      "Id": 25287,
+      "Title": " Шумораи 102",
+      "FullUrl": "/roodaki/baghimande/sh102"
+    },
+    {
+      "Id": 25288,
+      "Title": " Шумораи 103",
+      "FullUrl": "/roodaki/baghimande/sh103"
+    },
+    {
+      "Id": 25289,
+      "Title": " Шумораи 104",
+      "FullUrl": "/roodaki/baghimande/sh104"
+    },
+    {
+      "Id": 25290,
+      "Title": " Шумораи 105",
+      "FullUrl": "/roodaki/baghimande/sh105"
+    },
+    {
+      "Id": 25291,
+      "Title": " Шумораи 106",
+      "FullUrl": "/roodaki/baghimande/sh106"
+    },
+    {
+      "Id": 25292,
+      "Title": " Шумораи 107",
+      "FullUrl": "/roodaki/baghimande/sh107"
+    },
+    {
+      "Id": 25293,
+      "Title": " Шумораи 108",
+      "FullUrl": "/roodaki/baghimande/sh108"
+    },
+    {
+      "Id": 25294,
+      "Title": " Шумораи 109",
+      "FullUrl": "/roodaki/baghimande/sh109"
+    },
+    {
+      "Id": 25295,
+      "Title": " Шумораи 110",
+      "FullUrl": "/roodaki/baghimande/sh110"
+    },
+    {
+      "Id": 25296,
+      "Title": " Шумораи 111",
+      "FullUrl": "/roodaki/baghimande/sh111"
+    },
+    {
+      "Id": 25297,
+      "Title": " Шумораи 112",
+      "FullUrl": "/roodaki/baghimande/sh112"
+    },
+    {
+      "Id": 25298,
+      "Title": " Шумораи 113",
+      "FullUrl": "/roodaki/baghimande/sh113"
+    },
+    {
+      "Id": 25299,
+      "Title": " Шумораи 114",
+      "FullUrl": "/roodaki/baghimande/sh114"
+    },
+    {
+      "Id": 25300,
+      "Title": " Шумораи 115",
+      "FullUrl": "/roodaki/baghimande/sh115"
+    },
+    {
+      "Id": 25301,
+      "Title": " Шумораи 116",
+      "FullUrl": "/roodaki/baghimande/sh116"
+    },
+    {
+      "Id": 25302,
+      "Title": " Шумораи 117 - эй он ки ғмгнӣ",
+      "FullUrl": "/roodaki/baghimande/sh117"
+    },
+    {
+      "Id": 25303,
+      "Title": " Шумораи 118 - гули баҳорӣ ! бути тторӣ !",
+      "FullUrl": "/roodaki/baghimande/sh118"
+    },
+    {
+      "Id": 25304,
+      "Title": " Шумораи 119",
+      "FullUrl": "/roodaki/baghimande/sh119"
+    },
+    {
+      "Id": 25305,
+      "Title": " Шумораи 120 - кандар ҷаҳон ба каси мгрўи ҷуз ба фотимӣ",
+      "FullUrl": "/roodaki/baghimande/sh120"
+    },
+    {
+      "Id": 25306,
+      "Title": " Шумораи 121 - буии ҷӯй мавлоон ояд ҳаме",
+      "FullUrl": "/roodaki/baghimande/sh121"
+    },
+    {
+      "Id": 25307,
+      "Title": " Шумораи 122",
+      "FullUrl": "/roodaki/baghimande/sh122"
+    },
+    {
+      "Id": 25308,
+      "Title": " Шумораи 123",
+      "FullUrl": "/roodaki/baghimande/sh123"
+    },
+    {
+      "Id": 25309,
+      "Title": " Шумораи 124",
+      "FullUrl": "/roodaki/baghimande/sh124"
+    },
+    {
+      "Id": 25310,
+      "Title": " Шумораи 125",
+      "FullUrl": "/roodaki/baghimande/sh125"
+    },
+    {
+      "Id": 25311,
+      "Title": " Шумораи 126",
+      "FullUrl": "/roodaki/baghimande/sh126"
+    },
+    {
+      "Id": 25312,
+      "Title": " Шумораи 127",
+      "FullUrl": "/roodaki/baghimande/sh127"
+    },
+    {
+      "Id": 25315,
+      "Title": " Шумораи 128",
+      "FullUrl": "/roodaki/baghimande/sh128"
+    },
+    {
+      "Id": 25316,
+      "Title": " Шумораи 129",
+      "FullUrl": "/roodaki/baghimande/sh129"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Id": 3018,
+  "PoetId": 176,
+  "ParentId": 3017,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/shooshtari/divan",
+  "ChildCats": [
+    {
+      "Id": 3019,
+      "Title": " Мадоеҳу мросӣ",
+      "FullUrl": "/shooshtari/divan/marasi"
+    },
+    {
+      "Id": 3020,
+      "Title": " мусамматот",
+      "FullUrl": "/shooshtari/divan/mosammat"
+    },
+    {
+      "Id": 3021,
+      "Title": " маснавӣот",
+      "FullUrl": "/shooshtari/divan/masnavi"
+    },
+    {
+      "Id": 3022,
+      "Title": " Чанд марсияи дигар",
+      "FullUrl": "/shooshtari/divan/marasi2"
+    },
+    {
+      "Id": 3023,
+      "Title": " ғазалиёт",
+      "FullUrl": "/shooshtari/divan/ghazal"
+    },
+    {
+      "Id": 3024,
+      "Title": " рубоиёт",
+      "FullUrl": "/shooshtari/divan/robaee"
+    },
+    {
+      "Id": 3025,
+      "Title": " қатаъот",
+      "FullUrl": "/shooshtari/divan/ghete"
+    }
+  ],
+  "Poems": []
+}

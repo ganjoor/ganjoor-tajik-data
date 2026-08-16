@@ -1,0 +1,20 @@
+{
+  "Id": 2280,
+  "PoetId": 88,
+  "ParentId": 2271,
+  "TajikTitle": " Қолабҳои нав",
+  "FullUrl": "/iraj/no",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86575,
+      "Title": " Шумораи 1 - дар рсоءи дарраи алмъолӣ",
+      "FullUrl": "/iraj/no/sh1"
+    },
+    {
+      "Id": 86576,
+      "Title": " Шумораи 2 - бомдод",
+      "FullUrl": "/iraj/no/sh2"
+    }
+  ]
+}

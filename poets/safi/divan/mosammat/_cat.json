@@ -1,0 +1,45 @@
+{
+  "Id": 3129,
+  "PoetId": 187,
+  "ParentId": 3125,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/safi/divan/mosammat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 138665,
+      "Title": " Шумораи 1",
+      "FullUrl": "/safi/divan/mosammat/sh1"
+    },
+    {
+      "Id": 138666,
+      "Title": " Шумораи 2",
+      "FullUrl": "/safi/divan/mosammat/sh2"
+    },
+    {
+      "Id": 138667,
+      "Title": " Шумораи 3",
+      "FullUrl": "/safi/divan/mosammat/sh3"
+    },
+    {
+      "Id": 138668,
+      "Title": " Шумораи 4",
+      "FullUrl": "/safi/divan/mosammat/sh4"
+    },
+    {
+      "Id": 138669,
+      "Title": " Шумораи 5",
+      "FullUrl": "/safi/divan/mosammat/sh5"
+    },
+    {
+      "Id": 138670,
+      "Title": " Шумораи 6",
+      "FullUrl": "/safi/divan/mosammat/sh6"
+    },
+    {
+      "Id": 138671,
+      "Title": " Шумораи 7",
+      "FullUrl": "/safi/divan/mosammat/sh7"
+    }
+  ]
+}

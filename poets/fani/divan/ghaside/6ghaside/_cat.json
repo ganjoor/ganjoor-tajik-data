@@ -1,0 +1,45 @@
+{
+  "Id": 2772,
+  "PoetId": 151,
+  "ParentId": 2770,
+  "TajikTitle": " Сетаи зарурӣа",
+  "FullUrl": "/fani/divan/ghaside/6ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 120313,
+      "Title": " дебоча",
+      "FullUrl": "/fani/divan/ghaside/6ghaside/sh1"
+    },
+    {
+      "Id": 120314,
+      "Title": " Шумораи 1 - рӯҳи алқудс",
+      "FullUrl": "/fani/divan/ghaside/6ghaside/sh2"
+    },
+    {
+      "Id": 120315,
+      "Title": " Шумораи 2 - айни алҳаёт",
+      "FullUrl": "/fani/divan/ghaside/6ghaside/sh3"
+    },
+    {
+      "Id": 120316,
+      "Title": " Шумораи 3 - тӯҳфаи алоФкор",
+      "FullUrl": "/fani/divan/ghaside/6ghaside/sh4"
+    },
+    {
+      "Id": 120317,
+      "Title": " Шумораи 4 - қӯти улқулуб",
+      "FullUrl": "/fani/divan/ghaside/6ghaside/sh5"
+    },
+    {
+      "Id": 120318,
+      "Title": " Шумораи 5 - минҳоҷи алнҷот",
+      "FullUrl": "/fani/divan/ghaside/6ghaside/sh6"
+    },
+    {
+      "Id": 120319,
+      "Title": " Шумораи 6 - насими алхлд",
+      "FullUrl": "/fani/divan/ghaside/6ghaside/sh7"
+    }
+  ]
+}

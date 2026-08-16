@@ -1,0 +1,60 @@
+{
+  "Id": 2675,
+  "PoetId": 141,
+  "ParentId": 2671,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/falaki/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115184,
+      "Title": " Шумораи 1",
+      "FullUrl": "/falaki/divan/ghete/sh1"
+    },
+    {
+      "Id": 115185,
+      "Title": " Шумораи 2",
+      "FullUrl": "/falaki/divan/ghete/sh2"
+    },
+    {
+      "Id": 115186,
+      "Title": " Шумораи 3 - хӯни Сиёвушон",
+      "FullUrl": "/falaki/divan/ghete/sh3"
+    },
+    {
+      "Id": 115187,
+      "Title": " Шумораи 4 - дар тавсифи бода",
+      "FullUrl": "/falaki/divan/ghete/sh4"
+    },
+    {
+      "Id": 115188,
+      "Title": " Шумораи 5",
+      "FullUrl": "/falaki/divan/ghete/sh5"
+    },
+    {
+      "Id": 115189,
+      "Title": " Шумораи 6",
+      "FullUrl": "/falaki/divan/ghete/sh6"
+    },
+    {
+      "Id": 115190,
+      "Title": " Шумораи 7 - аз қитъа Эй",
+      "FullUrl": "/falaki/divan/ghete/sh7"
+    },
+    {
+      "Id": 115191,
+      "Title": " Шумораи 8 - оғози бдондишӣ , фарҷоми гирифторӣ",
+      "FullUrl": "/falaki/divan/ghete/sh8"
+    },
+    {
+      "Id": 115192,
+      "Title": " Шумораи 9 - қитъа",
+      "FullUrl": "/falaki/divan/ghete/sh9"
+    },
+    {
+      "Id": 115193,
+      "Title": " Шумораи 10 - мутояба",
+      "FullUrl": "/falaki/divan/ghete/sh10"
+    }
+  ]
+}

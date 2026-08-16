@@ -1,0 +1,20 @@
+{
+  "Id": 2930,
+  "PoetId": 20,
+  "ParentId": 2925,
+  "TajikTitle": " соир",
+  "FullUrl": "/khajoo/divan/sk/hazar/sayer",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 127486,
+      "Title": " мхмс",
+      "FullUrl": "/khajoo/divan/sk/hazar/sayer/sh1"
+    },
+    {
+      "Id": 127487,
+      "Title": " сурӯд",
+      "FullUrl": "/khajoo/divan/sk/hazar/sayer/sh2"
+    }
+  ]
+}

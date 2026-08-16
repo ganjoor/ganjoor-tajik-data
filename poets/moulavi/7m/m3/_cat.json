@@ -1,0 +1,25 @@
+{
+  "Id": 1877,
+  "PoetId": 5,
+  "ParentId": 1874,
+  "TajikTitle": " Алмҷлси алсолс",
+  "FullUrl": "/moulavi/7m/m3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 65072,
+      "Title": " Ман каломаи аФози аллоҳи ълинои ъмими анъома",
+      "FullUrl": "/moulavi/7m/m3/sh1"
+    },
+    {
+      "Id": 65073,
+      "Title": " муноҷот",
+      "FullUrl": "/moulavi/7m/m3/sh2"
+    },
+    {
+      "Id": 65074,
+      "Title": " ҳикоят",
+      "FullUrl": "/moulavi/7m/m3/sh3"
+    }
+  ]
+}

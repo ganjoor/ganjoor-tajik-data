@@ -1,0 +1,25 @@
+{
+  "Id": 1982,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 77 - сӯраи алмрслот - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s077",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67787,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s077/sh1"
+    },
+    {
+      "Id": 67788,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s077/sh2"
+    },
+    {
+      "Id": 67789,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s077/sh3"
+    }
+  ]
+}

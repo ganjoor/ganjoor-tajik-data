@@ -1,0 +1,215 @@
+{
+  "Id": 125,
+  "PoetId": 7,
+  "ParentId": 123,
+  "TajikTitle": " Боби аввал дар адлу тадбиру рой",
+  "FullUrl": "/saadi/boostan/bab1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10215,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/saadi/boostan/bab1/sh1"
+    },
+    {
+      "Id": 10216,
+      "Title": " Бахши 2 - ҳикоят дар тадбиру таъхир дар сиёсат",
+      "FullUrl": "/saadi/boostan/bab1/sh2"
+    },
+    {
+      "Id": 10217,
+      "Title": " Бахши 3 - гуфтори андари бахшоиш бар заъифон",
+      "FullUrl": "/saadi/boostan/bab1/sh3"
+    },
+    {
+      "Id": 10218,
+      "Title": " Бахши 4 - дар маънии шафқат бар ҳоли раият",
+      "FullUrl": "/saadi/boostan/bab1/sh4"
+    },
+    {
+      "Id": 10219,
+      "Title": " Бахши 5 - ҳикоят дар шинохтани дӯсту душман ро",
+      "FullUrl": "/saadi/boostan/bab1/sh5"
+    },
+    {
+      "Id": 10220,
+      "Title": " Бахши 6 - гуфтори андари назар дар ҳақи раияти мазлӯм",
+      "FullUrl": "/saadi/boostan/bab1/sh6"
+    },
+    {
+      "Id": 10221,
+      "Title": " Бахши 7 - ҳам дар ин маънӣ",
+      "FullUrl": "/saadi/boostan/bab1/sh7"
+    },
+    {
+      "Id": 10222,
+      "Title": " Бахши 8 - ҳикоят дар маънии шафқат",
+      "FullUrl": "/saadi/boostan/bab1/sh8"
+    },
+    {
+      "Id": 10223,
+      "Title": " Бахши 9 - ҳикояти атобаки тклаҳ",
+      "FullUrl": "/saadi/boostan/bab1/sh9"
+    },
+    {
+      "Id": 10224,
+      "Title": " Бахши 10 - ҳикояти малики рӯм бо донишманд",
+      "FullUrl": "/saadi/boostan/bab1/sh10"
+    },
+    {
+      "Id": 10225,
+      "Title": " Бахши 11 - ҳикояти марзбони стмгор бо зоҳид",
+      "FullUrl": "/saadi/boostan/bab1/sh11"
+    },
+    {
+      "Id": 10226,
+      "Title": " Бахши 12 - гуфтори андари нигаҳи доштани хотири даравишон",
+      "FullUrl": "/saadi/boostan/bab1/sh12"
+    },
+    {
+      "Id": 10227,
+      "Title": " Бахши 13 - ҳикоят дар маънии раҳмат бо нотавонон дар ҳоли тавоноӣ",
+      "FullUrl": "/saadi/boostan/bab1/sh13"
+    },
+    {
+      "Id": 10228,
+      "Title": " Бахши 14 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab1/sh14"
+    },
+    {
+      "Id": 10229,
+      "Title": " Бахши 15 - андари маънии адлу зулму самараи он",
+      "FullUrl": "/saadi/boostan/bab1/sh15"
+    },
+    {
+      "Id": 10230,
+      "Title": " Бахши 16 - ҳикояти бародарони золиму одилу оқибати эшон",
+      "FullUrl": "/saadi/boostan/bab1/sh16"
+    },
+    {
+      "Id": 10231,
+      "Title": " Бахши 17 - сифати ҷамъияти авқоти даравишони розӣ",
+      "FullUrl": "/saadi/boostan/bab1/sh17"
+    },
+    {
+      "Id": 10232,
+      "Title": " Бахши 18 - ҳикояти обиду устихони пусида",
+      "FullUrl": "/saadi/boostan/bab1/sh18"
+    },
+    {
+      "Id": 10233,
+      "Title": " Бахши 19 - гуфтори андари накукорӣу бадкорӣу оқибати онҳо",
+      "FullUrl": "/saadi/boostan/bab1/sh19"
+    },
+    {
+      "Id": 10234,
+      "Title": " Бахши 20 - ҳикояти шаҳнаи мардуми озор",
+      "FullUrl": "/saadi/boostan/bab1/sh20"
+    },
+    {
+      "Id": 10235,
+      "Title": " Бахши 21 - ҳикояти ҳуҷҷоҷи Юсуф",
+      "FullUrl": "/saadi/boostan/bab1/sh21"
+    },
+    {
+      "Id": 10236,
+      "Title": " Бахши 22 - дар навохт раияту раҳмат бар афтодагон",
+      "FullUrl": "/saadi/boostan/bab1/sh22"
+    },
+    {
+      "Id": 10237,
+      "Title": " Бахши 23 - ҳикоят дар ин маънӣ",
+      "FullUrl": "/saadi/boostan/bab1/sh23"
+    },
+    {
+      "Id": 10238,
+      "Title": " Бахши 24 - гуфтори андар бе вФоӣии дунё",
+      "FullUrl": "/saadi/boostan/bab1/sh24"
+    },
+    {
+      "Id": 10239,
+      "Title": " Бахши 25 - дар тағайюри рӯзгору интиқоли мамлакат",
+      "FullUrl": "/saadi/boostan/bab1/sh25"
+    },
+    {
+      "Id": 10240,
+      "Title": " Бахши 26 - ҳикояти қизили Арсалон бо донишманд",
+      "FullUrl": "/saadi/boostan/bab1/sh26"
+    },
+    {
+      "Id": 10241,
+      "Title": " Бахши 27 - ҳикоят",
+      "FullUrl": "/saadi/boostan/bab1/sh27"
+    },
+    {
+      "Id": 10242,
+      "Title": " Бахши 28 - ҳикояти подшоҳи ғӯр бо рӯстоӣ",
+      "FullUrl": "/saadi/boostan/bab1/sh28"
+    },
+    {
+      "Id": 10243,
+      "Title": " Бахши 29 - ҳикояти мأмўн бо канизак",
+      "FullUrl": "/saadi/boostan/bab1/sh29"
+    },
+    {
+      "Id": 10244,
+      "Title": " Бахши 30 - ҳикояти дарвеши содиқу подшоҳи бидодгар",
+      "FullUrl": "/saadi/boostan/bab1/sh30"
+    },
+    {
+      "Id": 10245,
+      "Title": " Бахши 31 - ҳикояти зўрозмои тангдаст",
+      "FullUrl": "/saadi/boostan/bab1/sh31"
+    },
+    {
+      "Id": 10246,
+      "Title": " Бахши 32 - ҳикоят дар маънии хомӯшӣ аз насиҳат касе ки панд напазирад",
+      "FullUrl": "/saadi/boostan/bab1/sh32"
+    },
+    {
+      "Id": 10247,
+      "Title": " Бахши 33 - гуфтори андари ройу тадбири малику лашкаркашӣ",
+      "FullUrl": "/saadi/boostan/bab1/sh33"
+    },
+    {
+      "Id": 10248,
+      "Title": " Бахши 34 - гуфтор андар навохт лашкарён дар ҳолати амн",
+      "FullUrl": "/saadi/boostan/bab1/sh34"
+    },
+    {
+      "Id": 10249,
+      "Title": " Бахши 35 - гуфтори андари тақвияти мардони кори озмуда",
+      "FullUrl": "/saadi/boostan/bab1/sh35"
+    },
+    {
+      "Id": 10250,
+      "Title": " Бахши 36 - гуфтори андари дилдории ҳунармандон",
+      "FullUrl": "/saadi/boostan/bab1/sh36"
+    },
+    {
+      "Id": 10251,
+      "Title": " Бахши 37 - гуфтори андари ҳазар кардан аз душманон",
+      "FullUrl": "/saadi/boostan/bab1/sh37"
+    },
+    {
+      "Id": 10252,
+      "Title": " Бахши 38 - гуфтори андари дафъи душман ба ройу тадбир",
+      "FullUrl": "/saadi/boostan/bab1/sh38"
+    },
+    {
+      "Id": 10253,
+      "Title": " Бахши 39 - гуфтори андари мулотафат бо душман аз рӯй оқибати андешӣ",
+      "FullUrl": "/saadi/boostan/bab1/sh39"
+    },
+    {
+      "Id": 10254,
+      "Title": " Бахши 40 - гуфтори андари ҳазар аз душманӣ ки дар тоъат ояд",
+      "FullUrl": "/saadi/boostan/bab1/sh40"
+    },
+    {
+      "Id": 10255,
+      "Title": " Бахши 41 - гуфтори андари пӯшидани рози хеш",
+      "FullUrl": "/saadi/boostan/bab1/sh41"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "Id": 2038,
+  "PoetId": 64,
+  "TajikTitle": " Амири мъзӣ",
+  "FullUrl": "/amir",
+  "ChildCats": [
+    {
+      "Id": 2039,
+      "Title": " қасоид",
+      "FullUrl": "/amir/ghasa"
+    },
+    {
+      "Id": 2040,
+      "Title": " таркибот",
+      "FullUrl": "/amir/taram"
+    },
+    {
+      "Id": 2041,
+      "Title": " тарҷеъот",
+      "FullUrl": "/amir/tarjam"
+    },
+    {
+      "Id": 2042,
+      "Title": " ғазалиёт",
+      "FullUrl": "/amir/ghazam"
+    },
+    {
+      "Id": 2043,
+      "Title": " қатаъот",
+      "FullUrl": "/amir/ghatam"
+    },
+    {
+      "Id": 2044,
+      "Title": " рубоиёт",
+      "FullUrl": "/amir/robam"
+    }
+  ],
+  "Poems": []
+}

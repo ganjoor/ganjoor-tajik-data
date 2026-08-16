@@ -1,0 +1,1510 @@
+{
+  "Id": 1360,
+  "PoetId": 42,
+  "ParentId": 1357,
+  "TajikTitle": " Паёми машриқ",
+  "FullUrl": "/iqbal/payam-mashregh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 39699,
+      "Title": " Бахши 1 - пешкаш ба ҳузури аълоҳазрати амиромони аллоҳи хони фармонравои давлати мустақилаи Афғонистони хулди аллоҳи малакау иҷлола",
+      "FullUrl": "/iqbal/payam-mashregh/sh1"
+    },
+    {
+      "Id": 39700,
+      "Title": " Бахши 2 - шаҳиди ноз ӯ базм вуҷӯд аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh2"
+    },
+    {
+      "Id": 39701,
+      "Title": " Бахши 3 - дили ман равшан аз сӯз дарун аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh3"
+    },
+    {
+      "Id": 39702,
+      "Title": " Бахши 4 - ба боғони бод фарвардин диҳад ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh4"
+    },
+    {
+      "Id": 39703,
+      "Title": " Бахши 5 - уқобонро баҳои кам наад ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh5"
+    },
+    {
+      "Id": 39704,
+      "Title": " Бахши 6 - ббрги лолаи рангомезӣ ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh6"
+    },
+    {
+      "Id": 39705,
+      "Title": " Бахши 7 - на ҳар кас аз муҳаббати моя дор аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh7"
+    },
+    {
+      "Id": 39706,
+      "Title": " Бахши 8 - дарин гулшани парешон мисл бӯем",
+      "FullUrl": "/iqbal/payam-mashregh/sh8"
+    },
+    {
+      "Id": 39707,
+      "Title": " Бахши 9 - ҷаҳони мушти гулу дил ҳосил ӯст",
+      "FullUrl": "/iqbal/payam-mashregh/sh9"
+    },
+    {
+      "Id": 39708,
+      "Title": " Бахши 10 - саҳар мегуфт булбули боғбон ро",
+      "FullUrl": "/iqbal/payam-mashregh/sh10"
+    },
+    {
+      "Id": 39709,
+      "Title": " Бахши 11 - ҷаҳони мо ки нобӯдаст будаш",
+      "FullUrl": "/iqbal/payam-mashregh/sh11"
+    },
+    {
+      "Id": 39710,
+      "Title": " Бахши 12 - навой ишқро созаст одам",
+      "FullUrl": "/iqbal/payam-mashregh/sh12"
+    },
+    {
+      "Id": 39711,
+      "Title": " Бахши 13 - на ман анҷому не оғоз ҷӯям",
+      "FullUrl": "/iqbal/payam-mashregh/sh13"
+    },
+    {
+      "Id": 39712,
+      "Title": " Бахши 14 - дило нороӣии парвона то кӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh14"
+    },
+    {
+      "Id": 39713,
+      "Title": " Бахши 15 - танӣ пайдо кун аз мушти ғуборӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh15"
+    },
+    {
+      "Id": 39714,
+      "Title": " Бахши 16 - зи обу гули худои хуши пайкарии сохт",
+      "FullUrl": "/iqbal/payam-mashregh/sh16"
+    },
+    {
+      "Id": 39715,
+      "Title": " Бахши 17 - ба яздони рӯзи маҳшар брҳмн гуфт",
+      "FullUrl": "/iqbal/payam-mashregh/sh17"
+    },
+    {
+      "Id": 39716,
+      "Title": " Бахши 18 - гузаштии тези гом эй ахтари субҳ",
+      "FullUrl": "/iqbal/payam-mashregh/sh18"
+    },
+    {
+      "Id": 39717,
+      "Title": " Бахши 19 - тиҳӣ азҳоиу ҳўи майхона будӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh19"
+    },
+    {
+      "Id": 39718,
+      "Title": " Бахши 20 - туро эй тоза парвоз офариданд",
+      "FullUrl": "/iqbal/payam-mashregh/sh20"
+    },
+    {
+      "Id": 39719,
+      "Title": " Бахши 21 - чаҳ лиззат ёрб андар ҳаст ва буд аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh21"
+    },
+    {
+      "Id": 39720,
+      "Title": " Бахши 22 - шунидам дар адам парвона мегуфт",
+      "FullUrl": "/iqbal/payam-mashregh/sh22"
+    },
+    {
+      "Id": 39721,
+      "Title": " Бахши 23 - мусулмонони маро ҳарфӣаст дар дил",
+      "FullUrl": "/iqbal/payam-mashregh/sh23"
+    },
+    {
+      "Id": 39722,
+      "Title": " Бахши 24 - ба кӯяши раҳсипорӣ эй дил эй дил",
+      "FullUrl": "/iqbal/payam-mashregh/sh24"
+    },
+    {
+      "Id": 39723,
+      "Title": " Бахши 25 - раҳе дар синаи анҷуми гшоӣӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh25"
+    },
+    {
+      "Id": 39724,
+      "Title": " Бахши 26 - саҳар дар шохсори бӯстонӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh26"
+    },
+    {
+      "Id": 39725,
+      "Title": " Бахши 27 - турои як нуктаи сар баста гӯям",
+      "FullUrl": "/iqbal/payam-mashregh/sh27"
+    },
+    {
+      "Id": 39726,
+      "Title": " Бахши 28 - бҳли афсонаи он пои чароғӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh28"
+    },
+    {
+      "Id": 39727,
+      "Title": " Бахши 29 - туро аз хештан бегона созад",
+      "FullUrl": "/iqbal/payam-mashregh/sh29"
+    },
+    {
+      "Id": 39728,
+      "Title": " Бахши 30 - зиёни бинии зи сайри бӯстонам",
+      "FullUrl": "/iqbal/payam-mashregh/sh30"
+    },
+    {
+      "Id": 39729,
+      "Title": " Бахши 31 - бурун аз варта буду адами шӯ",
+      "FullUrl": "/iqbal/payam-mashregh/sh31"
+    },
+    {
+      "Id": 39730,
+      "Title": " Бахши 32 - зи мурғони чаман но ошноем",
+      "FullUrl": "/iqbal/payam-mashregh/sh32"
+    },
+    {
+      "Id": 39731,
+      "Title": " Бахши 33 - ҷаҳон ёрб чаҳ хуш ҳангома дорад",
+      "FullUrl": "/iqbal/payam-mashregh/sh33"
+    },
+    {
+      "Id": 39732,
+      "Title": " Бахши 34 - Сикандар бо Хизри хуши нукта ӣӣ гуфт",
+      "FullUrl": "/iqbal/payam-mashregh/sh34"
+    },
+    {
+      "Id": 39733,
+      "Title": " Бахши 35 - сарири киқбод , иклили ҷами хок",
+      "FullUrl": "/iqbal/payam-mashregh/sh35"
+    },
+    {
+      "Id": 39734,
+      "Title": " Бахши 36 - агар дар мушти хок ту ниҳоданд",
+      "FullUrl": "/iqbal/payam-mashregh/sh36"
+    },
+    {
+      "Id": 39735,
+      "Title": " Бахши 37 - дамодами нақшҳои тозаи резад",
+      "FullUrl": "/iqbal/payam-mashregh/sh37"
+    },
+    {
+      "Id": 39736,
+      "Title": " Бахши 38 - чу завқ нағмаам дар ҷилавати орад",
+      "FullUrl": "/iqbal/payam-mashregh/sh38"
+    },
+    {
+      "Id": 39737,
+      "Title": " Бахши 39 - чаҳ мипрсии миёни сина дил чист",
+      "FullUrl": "/iqbal/payam-mashregh/sh39"
+    },
+    {
+      "Id": 39738,
+      "Title": " Бахши 40 - хирад гуфт ӯ бичишам андар нагунҷад",
+      "FullUrl": "/iqbal/payam-mashregh/sh40"
+    },
+    {
+      "Id": 39739,
+      "Title": " Бахши 41 - кунишату масҷиду бтхонаҳу дайр",
+      "FullUrl": "/iqbal/payam-mashregh/sh41"
+    },
+    {
+      "Id": 39740,
+      "Title": " Бахши 42 - на пайвастами дарин бустони сарои дил",
+      "FullUrl": "/iqbal/payam-mashregh/sh42"
+    },
+    {
+      "Id": 39741,
+      "Title": " Бахши 43 - ба худ боз оварад ринди куҳан ро",
+      "FullUrl": "/iqbal/payam-mashregh/sh43"
+    },
+    {
+      "Id": 39742,
+      "Title": " Бахши 44 - суфоламро май ӯ ҷом ҷам кард",
+      "FullUrl": "/iqbal/payam-mashregh/sh44"
+    },
+    {
+      "Id": 39743,
+      "Title": " Бахши 45 - хиради занҷирии имрӯз ва дӯш аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh45"
+    },
+    {
+      "Id": 39744,
+      "Title": " Бахши 46 - хиради андари сар ҳар кас ниҳоданд",
+      "FullUrl": "/iqbal/payam-mashregh/sh46"
+    },
+    {
+      "Id": 39745,
+      "Title": " Бахши 47 - гадоӣ ҷилва рафтӣ бар сари тавр",
+      "FullUrl": "/iqbal/payam-mashregh/sh47"
+    },
+    {
+      "Id": 39746,
+      "Title": " Бахши 48 - бигӯ ҷбрилро аз ман паёмӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh48"
+    },
+    {
+      "Id": 39747,
+      "Title": " Бахши 49 - эй илм то уфтад бдомт",
+      "FullUrl": "/iqbal/payam-mashregh/sh49"
+    },
+    {
+      "Id": 39748,
+      "Title": " Бахши 50 - хирад бар чеҳраи ту пардаҳо бофт",
+      "FullUrl": "/iqbal/payam-mashregh/sh50"
+    },
+    {
+      "Id": 39749,
+      "Title": " Бахши 51 - дилат меларзад аз андешаи марг",
+      "FullUrl": "/iqbal/payam-mashregh/sh51"
+    },
+    {
+      "Id": 39750,
+      "Title": " Бахши 52 - зи пайванди тану ҷонам чаҳ пурсӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh52"
+    },
+    {
+      "Id": 39751,
+      "Title": " Бахши 53 - маро фармуд пери нуктаи доне",
+      "FullUrl": "/iqbal/payam-mashregh/sh53"
+    },
+    {
+      "Id": 39752,
+      "Title": " Бахши 54 - зи розии маънии қуръон чаҳ пурсӣ ?",
+      "FullUrl": "/iqbal/payam-mashregh/sh54"
+    },
+    {
+      "Id": 39753,
+      "Title": " Бахши 55 - ман аз буд ва набӯд худ хамӯшам",
+      "FullUrl": "/iqbal/payam-mashregh/sh55"
+    },
+    {
+      "Id": 39754,
+      "Title": " Бахши 56 - зи ман бо шоири рангини баёни гӯй",
+      "FullUrl": "/iqbal/payam-mashregh/sh56"
+    },
+    {
+      "Id": 39755,
+      "Title": " Бахши 57 - зи хубу зишти ту ноошноим",
+      "FullUrl": "/iqbal/payam-mashregh/sh57"
+    },
+    {
+      "Id": 39756,
+      "Title": " Бахши 58 - ту эй шайхи ҳарам шояд ндонӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh58"
+    },
+    {
+      "Id": 39757,
+      "Title": " Бахши 59 - чу тоб аз худ бигирад қатраи об",
+      "FullUrl": "/iqbal/payam-mashregh/sh59"
+    },
+    {
+      "Id": 39758,
+      "Title": " Бахши 60 - ман эй донишварон дар печу тобам",
+      "FullUrl": "/iqbal/payam-mashregh/sh60"
+    },
+    {
+      "Id": 39759,
+      "Title": " Бахши 61 - ме?ера базм бар соҳил ки онҷо",
+      "FullUrl": "/iqbal/payam-mashregh/sh61"
+    },
+    {
+      "Id": 39760,
+      "Title": " Бахши 62 - саропои маънии сар бастаам ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh62"
+    },
+    {
+      "Id": 39761,
+      "Title": " Бахши 63 - магӯ аз муддаои зиндагонӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh63"
+    },
+    {
+      "Id": 39762,
+      "Title": " Бахши 64 - агар кардӣ нигаҳ бар пораи санг",
+      "FullUrl": "/iqbal/payam-mashregh/sh64"
+    },
+    {
+      "Id": 39763,
+      "Title": " Бахши 65 - вафои ноошнои бегонаи ху буд",
+      "FullUrl": "/iqbal/payam-mashregh/sh65"
+    },
+    {
+      "Id": 39764,
+      "Title": " Бахши 66 - мапурс аз ишқ ва аз найрангии ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh66"
+    },
+    {
+      "Id": 39765,
+      "Title": " Бахши 67 - машав эй ғунчаи наврустаи дилгир",
+      "FullUrl": "/iqbal/payam-mashregh/sh67"
+    },
+    {
+      "Id": 39766,
+      "Title": " Бахши 68 - марои рӯзии гули афсурда ӣӣ гуфт",
+      "FullUrl": "/iqbal/payam-mashregh/sh68"
+    },
+    {
+      "Id": 39767,
+      "Title": " Бахши 69 - ҷаҳони мо ки поёнӣ надорад",
+      "FullUrl": "/iqbal/payam-mashregh/sh69"
+    },
+    {
+      "Id": 39768,
+      "Title": " Бахши 70 - ба мурғони чамани ҳмдостонм",
+      "FullUrl": "/iqbal/payam-mashregh/sh70"
+    },
+    {
+      "Id": 39769,
+      "Title": " Бахши 71 - намояд ончӣ ҳаст ин водии гул",
+      "FullUrl": "/iqbal/payam-mashregh/sh71"
+    },
+    {
+      "Id": 39770,
+      "Title": " Бахши 72 - ту хуршедӣ ва ман сайёраи ту",
+      "FullUrl": "/iqbal/payam-mashregh/sh72"
+    },
+    {
+      "Id": 39771,
+      "Title": " Бахши 73 - хаёл ӯ даруни дидаи хуштар",
+      "FullUrl": "/iqbal/payam-mashregh/sh73"
+    },
+    {
+      "Id": 39772,
+      "Title": " Бахши 74 - димоғами кофари зуннор дор аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh74"
+    },
+    {
+      "Id": 39773,
+      "Title": " Бахши 75 - санавбари бандаи озода ӯ",
+      "FullUrl": "/iqbal/payam-mashregh/sh75"
+    },
+    {
+      "Id": 39774,
+      "Title": " Бахши 76 - зи анҷум то ба анҷуми сад ҷаҳон буд",
+      "FullUrl": "/iqbal/payam-mashregh/sh76"
+    },
+    {
+      "Id": 39775,
+      "Title": " Бахши 77 - бпоӣ худ мазан занҷири тақдир",
+      "FullUrl": "/iqbal/payam-mashregh/sh77"
+    },
+    {
+      "Id": 39776,
+      "Title": " Бахши 78 - дили ман дар тилисми худ асир аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh78"
+    },
+    {
+      "Id": 39777,
+      "Title": " Бахши 79 - наво дар сози ҷон аз захмаи ту",
+      "FullUrl": "/iqbal/payam-mashregh/sh79"
+    },
+    {
+      "Id": 39778,
+      "Title": " Бахши 80 - нафаси ошуфтаи мавҷӣ аз ӣам ӯст",
+      "FullUrl": "/iqbal/payam-mashregh/sh80"
+    },
+    {
+      "Id": 39779,
+      "Title": " Бахши 81 - турои дарди яке дар синаи печид",
+      "FullUrl": "/iqbal/payam-mashregh/sh81"
+    },
+    {
+      "Id": 39780,
+      "Title": " Бахши 82 - крои ҷўӣӣ чаро дар печу тобӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh82"
+    },
+    {
+      "Id": 39781,
+      "Title": " Бахши 83 - ту эй кӯдаки маниши худро адаб кун",
+      "FullUrl": "/iqbal/payam-mashregh/sh83"
+    },
+    {
+      "Id": 39782,
+      "Title": " Бахши 84 - на афғонему неи тарку тторим",
+      "FullUrl": "/iqbal/payam-mashregh/sh84"
+    },
+    {
+      "Id": 39783,
+      "Title": " Бахши 85 - ниҳон дар синаи мо олимӣ ҳаст",
+      "FullUrl": "/iqbal/payam-mashregh/sh85"
+    },
+    {
+      "Id": 39784,
+      "Title": " Бахши 86 - дили ман эй дили ман аидли ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh86"
+    },
+    {
+      "Id": 39785,
+      "Title": " Бахши 87 - чаҳ гӯям нуктаи зишт ва накӯ чист",
+      "FullUrl": "/iqbal/payam-mashregh/sh87"
+    },
+    {
+      "Id": 39786,
+      "Title": " Бахши 88 - касе кӯи дард пинҳонӣ надорад",
+      "FullUrl": "/iqbal/payam-mashregh/sh88"
+    },
+    {
+      "Id": 39787,
+      "Title": " Бахши 89 - чаҳ пурсӣ аз куҷоем чистам ман ?",
+      "FullUrl": "/iqbal/payam-mashregh/sh89"
+    },
+    {
+      "Id": 39788,
+      "Title": " Бахши 90 - ба чандини ҷилва дар зери ниқобӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh90"
+    },
+    {
+      "Id": 39789,
+      "Title": " Бахши 91 - дил аз манзил тиҳӣ кун пои барраи дор",
+      "FullUrl": "/iqbal/payam-mashregh/sh91"
+    },
+    {
+      "Id": 39790,
+      "Title": " Бахши 92 - биё эй ишқ эй рамзи дили мо",
+      "FullUrl": "/iqbal/payam-mashregh/sh92"
+    },
+    {
+      "Id": 39791,
+      "Title": " Бахши 93 - сухани дарду ғами орад , дарду ғам ба",
+      "FullUrl": "/iqbal/payam-mashregh/sh93"
+    },
+    {
+      "Id": 39792,
+      "Title": " Бахши 94 - на ман бар мураккаби хтлии саворам",
+      "FullUrl": "/iqbal/payam-mashregh/sh94"
+    },
+    {
+      "Id": 39793,
+      "Title": " Бахши 95 - камоли зиндагии хоҳии биомуз",
+      "FullUrl": "/iqbal/payam-mashregh/sh95"
+    },
+    {
+      "Id": 39794,
+      "Title": " Бахши 96 - ту мигўӣӣ ки одам хокзод аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh96"
+    },
+    {
+      "Id": 39795,
+      "Title": " Бахши 97 - дили бибокро зрғом ранг аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh97"
+    },
+    {
+      "Id": 39796,
+      "Title": " Бахши 98 - надонам бодаам ё соғарами ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh98"
+    },
+    {
+      "Id": 39797,
+      "Title": " Бахши 99 - ту гўӣии тоири мо зер дом аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh99"
+    },
+    {
+      "Id": 39798,
+      "Title": " Бахши 100 - чисон зояд таманно дар дили мо",
+      "FullUrl": "/iqbal/payam-mashregh/sh100"
+    },
+    {
+      "Id": 39799,
+      "Title": " Бахши 101 - чу дар ҷинат хиромедам пас аз марг",
+      "FullUrl": "/iqbal/payam-mashregh/sh101"
+    },
+    {
+      "Id": 39800,
+      "Title": " Бахши 102 - ҷаҳони мо ки ҷузи ингора ӣӣ нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh102"
+    },
+    {
+      "Id": 39801,
+      "Title": " Бахши 103 - чисон эй офтоби осмони гирд",
+      "FullUrl": "/iqbal/payam-mashregh/sh103"
+    },
+    {
+      "Id": 39802,
+      "Title": " Бахши 104 - тарош аз тешаи худ ҷодаи хеш",
+      "FullUrl": "/iqbal/payam-mashregh/sh104"
+    },
+    {
+      "Id": 39803,
+      "Title": " Бахши 105 - бмнзли раҳрави дил дар насозад",
+      "FullUrl": "/iqbal/payam-mashregh/sh105"
+    },
+    {
+      "Id": 39804,
+      "Title": " Бахши 106 - биё бо шоҳиди фитрати назари боз",
+      "FullUrl": "/iqbal/payam-mashregh/sh106"
+    },
+    {
+      "Id": 39805,
+      "Title": " Бахши 107 - миёни обу гул хилват гузидам",
+      "FullUrl": "/iqbal/payam-mashregh/sh107"
+    },
+    {
+      "Id": 39806,
+      "Title": " Бахши 108 - зи оғози худии касро хабар нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh108"
+    },
+    {
+      "Id": 39807,
+      "Title": " Бахши 109 - дило рамзи ҳаёт аз ғунча дарёб",
+      "FullUrl": "/iqbal/payam-mashregh/sh109"
+    },
+    {
+      "Id": 39808,
+      "Title": " Бахши 110 - фурӯғ ӯ ба базми боғ ва роғ аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh110"
+    },
+    {
+      "Id": 39809,
+      "Title": " Бахши 111 - зи хоки нргсстони ғунча ӣӣ раст",
+      "FullUrl": "/iqbal/payam-mashregh/sh111"
+    },
+    {
+      "Id": 39810,
+      "Title": " Бахши 112 - ҷаҳон каз худ надорад дастгоҳӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh112"
+    },
+    {
+      "Id": 39811,
+      "Title": " Бахши 113 - дили ман роздони ҷисм ва ҷон аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh113"
+    },
+    {
+      "Id": 39812,
+      "Title": " Бахши 114 - гули раъно чу ман дар мушкилӣ ҳаст",
+      "FullUrl": "/iqbal/payam-mashregh/sh114"
+    },
+    {
+      "Id": 39813,
+      "Title": " Бахши 115 - мизоҷи лолаи худ рӯ шиносам",
+      "FullUrl": "/iqbal/payam-mashregh/sh115"
+    },
+    {
+      "Id": 39814,
+      "Title": " Бахши 116 - ҷаҳони як нағмаи зори орзўӣӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh116"
+    },
+    {
+      "Id": 39815,
+      "Title": " Бахши 117 - дили ман бе қарори орзўӣӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh117"
+    },
+    {
+      "Id": 39816,
+      "Title": " Бахши 118 - давоми мо зи сӯз нотамом аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh118"
+    },
+    {
+      "Id": 39817,
+      "Title": " Бахши 119 - маранҷ аз брҳмн эй воъизи шаҳр",
+      "FullUrl": "/iqbal/payam-mashregh/sh119"
+    },
+    {
+      "Id": 39818,
+      "Title": " Бахши 120 - ҳакямон гарчи сад пайкари шикастанд",
+      "FullUrl": "/iqbal/payam-mashregh/sh120"
+    },
+    {
+      "Id": 39819,
+      "Title": " Бахши 121 - ҷаҳонҳо равед аз мушти гули ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh121"
+    },
+    {
+      "Id": 39820,
+      "Title": " Бахши 122 - ҳазорон сол бо фитрат нишастам",
+      "FullUrl": "/iqbal/payam-mashregh/sh122"
+    },
+    {
+      "Id": 39821,
+      "Title": " Бахши 123 - ба паҳнои азал пар ме гушӯдам",
+      "FullUrl": "/iqbal/payam-mashregh/sh123"
+    },
+    {
+      "Id": 39822,
+      "Title": " Бахши 124 - дарунами ҷилваи афкор ин чист ?",
+      "FullUrl": "/iqbal/payam-mashregh/sh124"
+    },
+    {
+      "Id": 39823,
+      "Title": " Бахши 125 - бахуди нозами гадоӣ бе ниёзам",
+      "FullUrl": "/iqbal/payam-mashregh/sh125"
+    },
+    {
+      "Id": 39824,
+      "Title": " Бахши 126 - агар огоҳӣ аз Киев ва кам хеш",
+      "FullUrl": "/iqbal/payam-mashregh/sh126"
+    },
+    {
+      "Id": 39825,
+      "Title": " Бахши 127 - чаҳ ғами дорӣ , ҳаёти дили з дам нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh127"
+    },
+    {
+      "Id": 39826,
+      "Title": " Бахши 128 - ту эй дил то нишинӣ дар канорам",
+      "FullUrl": "/iqbal/payam-mashregh/sh128"
+    },
+    {
+      "Id": 39827,
+      "Title": " Бахши 129 - зи ман гӯи суфиён бо сафо ро",
+      "FullUrl": "/iqbal/payam-mashregh/sh129"
+    },
+    {
+      "Id": 39828,
+      "Title": " Бахши 130 - чу наргиси ин чаман нодида магзар",
+      "FullUrl": "/iqbal/payam-mashregh/sh130"
+    },
+    {
+      "Id": 39829,
+      "Title": " Бахши 131 - трошидми санам бар сӯрати хеш",
+      "FullUrl": "/iqbal/payam-mashregh/sh131"
+    },
+    {
+      "Id": 39830,
+      "Title": " Бахши 132 - ба шабнами ғунча навруста ме гуфт",
+      "FullUrl": "/iqbal/payam-mashregh/sh132"
+    },
+    {
+      "Id": 39831,
+      "Title": " Бахши 133 - заминро роздони осмони гир",
+      "FullUrl": "/iqbal/payam-mashregh/sh133"
+    },
+    {
+      "Id": 39832,
+      "Title": " Бахши 134 - замир кун факони ғайр аз ту кас нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh134"
+    },
+    {
+      "Id": 39833,
+      "Title": " Бахши 135 - замини хок дар майхонаи мо",
+      "FullUrl": "/iqbal/payam-mashregh/sh135"
+    },
+    {
+      "Id": 39834,
+      "Title": " Бахши 136 - Сикандар рафту шамшер ва илм рафт",
+      "FullUrl": "/iqbal/payam-mashregh/sh136"
+    },
+    {
+      "Id": 39835,
+      "Title": " Бахши 137 - рабӯдии дили зи чоки синаи ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh137"
+    },
+    {
+      "Id": 39836,
+      "Title": " Бахши 138 - зи пеши ман ҷаҳони ранг ва бӯ рафт",
+      "FullUrl": "/iqbal/payam-mashregh/sh138"
+    },
+    {
+      "Id": 39837,
+      "Title": " Бахши 139 - маро аз пардаи соз огаҳӣ нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh139"
+    },
+    {
+      "Id": 39838,
+      "Title": " Бахши 140 - навои мастона дар маҳфил задам ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh140"
+    },
+    {
+      "Id": 39839,
+      "Title": " Бахши 141 - аҷам аз нағмаҳои ман ҷавон шуд",
+      "FullUrl": "/iqbal/payam-mashregh/sh141"
+    },
+    {
+      "Id": 39840,
+      "Title": " Бахши 142 - аҷам аз нағмаам оташ бҷон аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh142"
+    },
+    {
+      "Id": 39841,
+      "Title": " Бахши 143 - зи ҷони биқрори оташи кушодам",
+      "FullUrl": "/iqbal/payam-mashregh/sh143"
+    },
+    {
+      "Id": 39842,
+      "Title": " Бахши 144 - маро мисли насим овора карданд",
+      "FullUrl": "/iqbal/payam-mashregh/sh144"
+    },
+    {
+      "Id": 39843,
+      "Title": " Бахши 145 - хиради крпосро заррина созад",
+      "FullUrl": "/iqbal/payam-mashregh/sh145"
+    },
+    {
+      "Id": 39844,
+      "Title": " Бахши 146 - зи шохи орзӯ бар хӯрдаам ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh146"
+    },
+    {
+      "Id": 39845,
+      "Title": " Бахши 147 - хаёлами кӯи гул аз фирдавс чӣанд",
+      "FullUrl": "/iqbal/payam-mashregh/sh147"
+    },
+    {
+      "Id": 39846,
+      "Title": " Бахши 148 - аҷам баҳрӣаст нопидои канорӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh148"
+    },
+    {
+      "Id": 39847,
+      "Title": " Бахши 149 - магӯ кори ҷаҳон ноустувор аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh149"
+    },
+    {
+      "Id": 39848,
+      "Title": " Бахши 150 - рамедӣ аз худовандони афранг",
+      "FullUrl": "/iqbal/payam-mashregh/sh150"
+    },
+    {
+      "Id": 39849,
+      "Title": " Бахши 151 - қабои зиндагонии чок то кӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh151"
+    },
+    {
+      "Id": 39850,
+      "Title": " Бахши 152 - миёни лолау гули ошёни гир",
+      "FullUrl": "/iqbal/payam-mashregh/sh152"
+    },
+    {
+      "Id": 39851,
+      "Title": " Бахши 153 - бҷони ман ки ҷони нақш тан ангехт",
+      "FullUrl": "/iqbal/payam-mashregh/sh153"
+    },
+    {
+      "Id": 39852,
+      "Title": " Бахши 154 - ба гӯшам омад аз хоки мазорӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh154"
+    },
+    {
+      "Id": 39853,
+      "Title": " Бахши 155 - машав навмеди азин мушти ғуборӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh155"
+    },
+    {
+      "Id": 39854,
+      "Title": " Бахши 156 - ҷаҳони рангу бӯ фаҳмиданӣ ҳаст",
+      "FullUrl": "/iqbal/payam-mashregh/sh156"
+    },
+    {
+      "Id": 39855,
+      "Title": " Бахши 157 - ту май гўӣӣ ки ман ҳастам худо нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh157"
+    },
+    {
+      "Id": 39856,
+      "Title": " Бахши 158 - бисотами холӣ аз мурғ кабоб аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh158"
+    },
+    {
+      "Id": 39857,
+      "Title": " Бахши 159 - раги мусаллами зи сӯз ман тапид аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh159"
+    },
+    {
+      "Id": 39858,
+      "Title": " Бахши 160 - бҳрФ андар нагирӣ ломконро",
+      "FullUrl": "/iqbal/payam-mashregh/sh160"
+    },
+    {
+      "Id": 39859,
+      "Title": " Бахши 161 - баҳри дили ишқи ранги тоза бар кард",
+      "FullUrl": "/iqbal/payam-mashregh/sh161"
+    },
+    {
+      "Id": 39860,
+      "Title": " Бахши 162 - ҳануз аз банди обу гули нрстӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh162"
+    },
+    {
+      "Id": 39861,
+      "Title": " Бахши 163 - марои завқи сухани хӯн дар ҷигар кард",
+      "FullUrl": "/iqbal/payam-mashregh/sh163"
+    },
+    {
+      "Id": 39862,
+      "Title": " Бахши 164 - гурези охири зи ақл зуфунун кард",
+      "FullUrl": "/iqbal/payam-mashregh/sh164"
+    },
+    {
+      "Id": 39863,
+      "Title": " Бахши 165 - гули нахустин",
+      "FullUrl": "/iqbal/payam-mashregh/sh165"
+    },
+    {
+      "Id": 39864,
+      "Title": " Бахши 166 - дуо",
+      "FullUrl": "/iqbal/payam-mashregh/sh166"
+    },
+    {
+      "Id": 39865,
+      "Title": " Бахши 167 - ҳилоли ид",
+      "FullUrl": "/iqbal/payam-mashregh/sh167"
+    },
+    {
+      "Id": 39866,
+      "Title": " Бахши 168 - тасхири фитрат",
+      "FullUrl": "/iqbal/payam-mashregh/sh168"
+    },
+    {
+      "Id": 39868,
+      "Title": " Бахши 169 - буии гул",
+      "FullUrl": "/iqbal/payam-mashregh/sh169"
+    },
+    {
+      "Id": 39869,
+      "Title": " Бахши 170 - навой вақт",
+      "FullUrl": "/iqbal/payam-mashregh/sh170"
+    },
+    {
+      "Id": 39870,
+      "Title": " Бахши 171 - фасли баҳор",
+      "FullUrl": "/iqbal/payam-mashregh/sh171"
+    },
+    {
+      "Id": 39871,
+      "Title": " Бахши 172 - ҳаёти ҷовид",
+      "FullUrl": "/iqbal/payam-mashregh/sh172"
+    },
+    {
+      "Id": 39872,
+      "Title": " Бахши 173 - афкори анҷум",
+      "FullUrl": "/iqbal/payam-mashregh/sh173"
+    },
+    {
+      "Id": 39873,
+      "Title": " Бахши 174 - зиндагӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh174"
+    },
+    {
+      "Id": 39874,
+      "Title": " Бахши 175 - муҳовираи илму ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh175"
+    },
+    {
+      "Id": 39875,
+      "Title": " Бахши 176 - сурӯди анҷум",
+      "FullUrl": "/iqbal/payam-mashregh/sh176"
+    },
+    {
+      "Id": 39876,
+      "Title": " Бахши 177 - насими субҳ",
+      "FullUrl": "/iqbal/payam-mashregh/sh177"
+    },
+    {
+      "Id": 39877,
+      "Title": " Бахши 178 - панди боз бо бачаи хеш",
+      "FullUrl": "/iqbal/payam-mashregh/sh178"
+    },
+    {
+      "Id": 39878,
+      "Title": " Бахши 179 - карами китобӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh179"
+    },
+    {
+      "Id": 39879,
+      "Title": " Бахши 180 - кибру ноз",
+      "FullUrl": "/iqbal/payam-mashregh/sh180"
+    },
+    {
+      "Id": 39880,
+      "Title": " Бахши 181 - лола",
+      "FullUrl": "/iqbal/payam-mashregh/sh181"
+    },
+    {
+      "Id": 39881,
+      "Title": " Бахши 182 - ҳикмату шеър",
+      "FullUrl": "/iqbal/payam-mashregh/sh182"
+    },
+    {
+      "Id": 39882,
+      "Title": " Бахши 183 - кирмаки шбтоб",
+      "FullUrl": "/iqbal/payam-mashregh/sh183"
+    },
+    {
+      "Id": 39883,
+      "Title": " Бахши 184 - ҳақиқат",
+      "FullUrl": "/iqbal/payam-mashregh/sh184"
+    },
+    {
+      "Id": 39884,
+      "Title": " Бахши 185 - ҳаддӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh185"
+    },
+    {
+      "Id": 39885,
+      "Title": " Бахши 186 - қатраи об",
+      "FullUrl": "/iqbal/payam-mashregh/sh186"
+    },
+    {
+      "Id": 39886,
+      "Title": " Бахши 187 - муҳовираи мо байни худоу инсон",
+      "FullUrl": "/iqbal/payam-mashregh/sh187"
+    },
+    {
+      "Id": 39887,
+      "Title": " Бахши 188 - соқии нома дар нишоти боғи Кашмӣр навишта шуд",
+      "FullUrl": "/iqbal/payam-mashregh/sh188"
+    },
+    {
+      "Id": 39888,
+      "Title": " Бахши 189 - шоҳину моҳӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh189"
+    },
+    {
+      "Id": 39889,
+      "Title": " Бахши 190 - кирмаки шбтоб",
+      "FullUrl": "/iqbal/payam-mashregh/sh190"
+    },
+    {
+      "Id": 39890,
+      "Title": " Бахши 191 - тнҳоӣӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh191"
+    },
+    {
+      "Id": 39891,
+      "Title": " Бахши 192 - шабнам",
+      "FullUrl": "/iqbal/payam-mashregh/sh192"
+    },
+    {
+      "Id": 39892,
+      "Title": " Бахши 193 - ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh193"
+    },
+    {
+      "Id": 39893,
+      "Title": " Бахши 194 - агар хоҳии ҳаёти андари хатари зӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh194"
+    },
+    {
+      "Id": 39894,
+      "Title": " Бахши 195 - ҷаҳони амал",
+      "FullUrl": "/iqbal/payam-mashregh/sh195"
+    },
+    {
+      "Id": 39895,
+      "Title": " Бахши 196 - зиндагӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh196"
+    },
+    {
+      "Id": 39896,
+      "Title": " Бахши 197 - ҳикмати фаранг",
+      "FullUrl": "/iqbal/payam-mashregh/sh197"
+    },
+    {
+      "Id": 39897,
+      "Title": " Бахши 198 - ҳуру шоир дар ҷавоби назми Готеи мавсӯм ба ҳуру шоир",
+      "FullUrl": "/iqbal/payam-mashregh/sh198"
+    },
+    {
+      "Id": 39898,
+      "Title": " Бахши 199 - зиндагӣу амал дар ҷавоби ҳоинаҳи мавсӯм ба « саволот »",
+      "FullUrl": "/iqbal/payam-mashregh/sh199"
+    },
+    {
+      "Id": 39899,
+      "Title": " Бахши 200 - алмалики ﷲ",
+      "FullUrl": "/iqbal/payam-mashregh/sh200"
+    },
+    {
+      "Id": 39900,
+      "Title": " Бахши 201 - ҷӯии об",
+      "FullUrl": "/iqbal/payam-mashregh/sh201"
+    },
+    {
+      "Id": 39901,
+      "Title": " Бахши 202 - номаи оламгир ( ба яке аз фарзандонаш ки дуои марг падар мекард )",
+      "FullUrl": "/iqbal/payam-mashregh/sh202"
+    },
+    {
+      "Id": 39902,
+      "Title": " Бахши 203 - биҳишт",
+      "FullUrl": "/iqbal/payam-mashregh/sh203"
+    },
+    {
+      "Id": 39903,
+      "Title": " Бахши 204 - Кашмӣр",
+      "FullUrl": "/iqbal/payam-mashregh/sh204"
+    },
+    {
+      "Id": 39904,
+      "Title": " Бахши 205 - ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh205"
+    },
+    {
+      "Id": 39905,
+      "Title": " Бахши 206 - бандагӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh206"
+    },
+    {
+      "Id": 39906,
+      "Title": " Бахши 207 - ғуломӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh207"
+    },
+    {
+      "Id": 39907,
+      "Title": " Бахши 208 - чистони шамшер",
+      "FullUrl": "/iqbal/payam-mashregh/sh208"
+    },
+    {
+      "Id": 39908,
+      "Title": " Бахши 209 - ҷумҳӯрият",
+      "FullUrl": "/iqbal/payam-mashregh/sh209"
+    },
+    {
+      "Id": 39909,
+      "Title": " Бахши 210 - ба маблағи ислом дар Фрнгстон",
+      "FullUrl": "/iqbal/payam-mashregh/sh210"
+    },
+    {
+      "Id": 39910,
+      "Title": " Бахши 211 - ғании Кашмӣрӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh211"
+    },
+    {
+      "Id": 39911,
+      "Title": " Бахши 212 - хитоб ба Мустафои камоли пошои идаи аллоҳ",
+      "FullUrl": "/iqbal/payam-mashregh/sh212"
+    },
+    {
+      "Id": 39912,
+      "Title": " Бахши 213 - тайёра",
+      "FullUrl": "/iqbal/payam-mashregh/sh213"
+    },
+    {
+      "Id": 39913,
+      "Title": " Бахши 214 - ишқ",
+      "FullUrl": "/iqbal/payam-mashregh/sh214"
+    },
+    {
+      "Id": 39914,
+      "Title": " Бахши 215 - таҳзиб",
+      "FullUrl": "/iqbal/payam-mashregh/sh215"
+    },
+    {
+      "Id": 39915,
+      "Title": " Бахши 216 - баҳор то ба гулистон кашид базми сурӯд",
+      "FullUrl": "/iqbal/payam-mashregh/sh216"
+    },
+    {
+      "Id": 39916,
+      "Title": " Бахши 217 - ҳалқаи бастанди сари турбати ман навҳаи карон",
+      "FullUrl": "/iqbal/payam-mashregh/sh217"
+    },
+    {
+      "Id": 39917,
+      "Title": " Бахши 218 - май тарошади фикри мо ҳар дами худовандӣ дигар",
+      "FullUrl": "/iqbal/payam-mashregh/sh218"
+    },
+    {
+      "Id": 39918,
+      "Title": " Бахши 219 - марои зи дидаи бинои шикоят дигар аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh219"
+    },
+    {
+      "Id": 39919,
+      "Title": " Бахши 220 - ба ин баҳонаи дарин базм муҳаррамӣ ҷӯям",
+      "FullUrl": "/iqbal/payam-mashregh/sh220"
+    },
+    {
+      "Id": 39920,
+      "Title": " Бахши 221 - хезу ниқоб бар гшои прдгёни соз ро",
+      "FullUrl": "/iqbal/payam-mashregh/sh221"
+    },
+    {
+      "Id": 39921,
+      "Title": " Бахши 222 - ба мулозимони султони хабарии даҳуми зи розӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh222"
+    },
+    {
+      "Id": 39922,
+      "Title": " Бахши 223 - биё ки соқии гулчеҳраи даст бар чанг аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh223"
+    },
+    {
+      "Id": 39923,
+      "Title": " Бахши 224 - сӯрат напарастам ман бтхонаҳи шикастами ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh224"
+    },
+    {
+      "Id": 39924,
+      "Title": " Бахши 225 - ҳавои фурӯдин дар гулистон майхона ме созад",
+      "FullUrl": "/iqbal/payam-mashregh/sh225"
+    },
+    {
+      "Id": 39925,
+      "Title": " Бахши 226 - аз мо бигӯ саломии он тарки тунди ху ро",
+      "FullUrl": "/iqbal/payam-mashregh/sh226"
+    },
+    {
+      "Id": 39926,
+      "Title": " Бахши 227 - ошно ҳар хорро аз қиссаи мо сохтӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh227"
+    },
+    {
+      "Id": 39927,
+      "Title": " Бахши 228 - хуши онкии рахти хирадро ба шуълае май сӯхт",
+      "FullUrl": "/iqbal/payam-mashregh/sh228"
+    },
+    {
+      "Id": 39928,
+      "Title": " Бахши 229 - биор бода ки гардуни бком мо гардид",
+      "FullUrl": "/iqbal/payam-mashregh/sh229"
+    },
+    {
+      "Id": 39929,
+      "Title": " Бахши 230 - тиру синону ханҷар ва шамшерам орзӯаст",
+      "FullUrl": "/iqbal/payam-mashregh/sh230"
+    },
+    {
+      "Id": 39930,
+      "Title": " Бахши 231 - донаи сбҳаҳ ба зуннор кашӣдан омӯз",
+      "FullUrl": "/iqbal/payam-mashregh/sh231"
+    },
+    {
+      "Id": 39931,
+      "Title": " Бахши 232 - зи хоки хеши талаби оташӣ ки пайдо нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh232"
+    },
+    {
+      "Id": 39932,
+      "Title": " Бахши 233 - мавҷро аз синаи дарёи гусастан ме тавон",
+      "FullUrl": "/iqbal/payam-mashregh/sh233"
+    },
+    {
+      "Id": 39933,
+      "Title": " Бахши 234 - сад нолаи шбгирии сад субҳи балои хезӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh234"
+    },
+    {
+      "Id": 39934,
+      "Title": " Бахши 235 - боз ба серумаи тоби даҳ чашми киришмаи зой ро",
+      "FullUrl": "/iqbal/payam-mashregh/sh235"
+    },
+    {
+      "Id": 39935,
+      "Title": " Бахши 236 - фиреби кашмакаши ақл дӣданӣ дорад",
+      "FullUrl": "/iqbal/payam-mashregh/sh236"
+    },
+    {
+      "Id": 39936,
+      "Title": " Бахши 237 - ҳасрати ҷилваи он моҳ тамомӣ дорам",
+      "FullUrl": "/iqbal/payam-mashregh/sh237"
+    },
+    {
+      "Id": 39937,
+      "Title": " Бахши 238 - ба шохи зиндагии мо наме зи ташна лабӣ аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh238"
+    },
+    {
+      "Id": 39938,
+      "Title": " Бахши 239 - фарқӣ наниҳад ошиқ дар каъбау бтхонаҳ",
+      "FullUrl": "/iqbal/payam-mashregh/sh239"
+    },
+    {
+      "Id": 39939,
+      "Title": " Бахши 240 - бе ту аз хоби адами дида гушӯдан натавон",
+      "FullUrl": "/iqbal/payam-mashregh/sh240"
+    },
+    {
+      "Id": 39940,
+      "Title": " Бахши 241 - ин гунбади миноӣии ин пастӣу болоӣӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh241"
+    },
+    {
+      "Id": 39941,
+      "Title": " Бахши 242 - ба яке аз сӯфия навишта шуд",
+      "FullUrl": "/iqbal/payam-mashregh/sh242"
+    },
+    {
+      "Id": 39942,
+      "Title": " Бахши 243 - далели манзили шавқам ба доманами овез",
+      "FullUrl": "/iqbal/payam-mashregh/sh243"
+    },
+    {
+      "Id": 39943,
+      "Title": " Бахши 244 - дар ҷаҳони дили мо даври қамар пайдо нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh244"
+    },
+    {
+      "Id": 39944,
+      "Title": " Бахши 245 - гиряи мо бе асари нолаи мо норсост",
+      "FullUrl": "/iqbal/payam-mashregh/sh245"
+    },
+    {
+      "Id": 39945,
+      "Title": " Бахши 246 - сӯзи сухани зи нолаи мастона дил аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh246"
+    },
+    {
+      "Id": 39946,
+      "Title": " Бахши 247 - стўт аз кӯҳ ситонанд ва бакоҳӣ бахшанд",
+      "FullUrl": "/iqbal/payam-mashregh/sh247"
+    },
+    {
+      "Id": 39947,
+      "Title": " Бахши 248 - на ту андари ҳарами ганҷӣ на дар бтхонаҳ май ое",
+      "FullUrl": "/iqbal/payam-mashregh/sh248"
+    },
+    {
+      "Id": 39948,
+      "Title": " Бахши 249 - табу тоби бткдаҳ аҷам нарасад ба сӯзу гудози ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh249"
+    },
+    {
+      "Id": 39949,
+      "Title": " Бахши 250 - мисли ойина машав маҳви ҷамоли дгарон",
+      "FullUrl": "/iqbal/payam-mashregh/sh250"
+    },
+    {
+      "Id": 39950,
+      "Title": " Бахши 251 - ҷаҳони ишқ на мерай на сарварӣ донад",
+      "FullUrl": "/iqbal/payam-mashregh/sh251"
+    },
+    {
+      "Id": 39951,
+      "Title": " Бахши 252 - хоҷа ӣӣ нест ки чун банда парастораш нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh252"
+    },
+    {
+      "Id": 39952,
+      "Title": " Бахши 253 - биё ки булбули шӯридаи нағма пардоз аст",
+      "FullUrl": "/iqbal/payam-mashregh/sh253"
+    },
+    {
+      "Id": 39953,
+      "Title": " Бахши 254 - хокему тунди сайри мисол ситора ем",
+      "FullUrl": "/iqbal/payam-mashregh/sh254"
+    },
+    {
+      "Id": 39954,
+      "Title": " Бахши 255 - араб аз сиришки хӯнами ҳамаи лолаи зори бодо",
+      "FullUrl": "/iqbal/payam-mashregh/sh255"
+    },
+    {
+      "Id": 39955,
+      "Title": " Бахши 256 - назари ту ҳамаи тақсиру хиради кӯтоҳӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh256"
+    },
+    {
+      "Id": 39956,
+      "Title": " Бахши 257 - сари хуш аз бодаи ту хам шиканӣ нест ки нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh257"
+    },
+    {
+      "Id": 39957,
+      "Title": " Бахши 258 - агарчӣ зеби сараши афсар ва кулоҳӣ нест",
+      "FullUrl": "/iqbal/payam-mashregh/sh258"
+    },
+    {
+      "Id": 39958,
+      "Title": " Бахши 259 - шуъла дар оғӯш дорад ишқ бе пурвои ман",
+      "FullUrl": "/iqbal/payam-mashregh/sh259"
+    },
+    {
+      "Id": 39959,
+      "Title": " Бахши 260 - батон тозаи тарошидае дареғ аз ту",
+      "FullUrl": "/iqbal/payam-mashregh/sh260"
+    },
+    {
+      "Id": 39960,
+      "Title": " Бахши 261 - паём",
+      "FullUrl": "/iqbal/payam-mashregh/sh261"
+    },
+    {
+      "Id": 39961,
+      "Title": " Бахши 262 - ҷамъияти алоқўом",
+      "FullUrl": "/iqbal/payam-mashregh/sh262"
+    },
+    {
+      "Id": 39962,
+      "Title": " Бахши 263 - шўпнҳоўру Ниче",
+      "FullUrl": "/iqbal/payam-mashregh/sh263"
+    },
+    {
+      "Id": 39963,
+      "Title": " Бахши 264 - фалсафау сиёсат",
+      "FullUrl": "/iqbal/payam-mashregh/sh264"
+    },
+    {
+      "Id": 39964,
+      "Title": " Бахши 265 - суҳбати рафтагон ( дар олами боло )",
+      "FullUrl": "/iqbal/payam-mashregh/sh265"
+    },
+    {
+      "Id": 39965,
+      "Title": " Бахши 266 - Ниче",
+      "FullUrl": "/iqbal/payam-mashregh/sh266"
+    },
+    {
+      "Id": 39966,
+      "Title": " Бахши 267 - ҳакими Эйнштейн",
+      "FullUrl": "/iqbal/payam-mashregh/sh267"
+    },
+    {
+      "Id": 39967,
+      "Title": " Бахши 268 - Бавария",
+      "FullUrl": "/iqbal/payam-mashregh/sh268"
+    },
+    {
+      "Id": 39968,
+      "Title": " Бахши 269 - Ниче",
+      "FullUrl": "/iqbal/payam-mashregh/sh269"
+    },
+    {
+      "Id": 39969,
+      "Title": " Бахши 270 - ҷалолу Ҳегел",
+      "FullUrl": "/iqbal/payam-mashregh/sh270"
+    },
+    {
+      "Id": 39970,
+      "Title": " Бахши 271 - птўФӣ",
+      "FullUrl": "/iqbal/payam-mashregh/sh271"
+    },
+    {
+      "Id": 39971,
+      "Title": " Бахши 272 - муҳовираи мо байни ҳакими фаронсавии аўгўсти канту марди муздур",
+      "FullUrl": "/iqbal/payam-mashregh/sh272"
+    },
+    {
+      "Id": 39972,
+      "Title": " Бахши 273 - Ҳегел",
+      "FullUrl": "/iqbal/payam-mashregh/sh273"
+    },
+    {
+      "Id": 39973,
+      "Title": " Бахши 274 - ҷалолу Готе",
+      "FullUrl": "/iqbal/payam-mashregh/sh274"
+    },
+    {
+      "Id": 39974,
+      "Title": " Бахши 275 - пайғоми бргсн",
+      "FullUrl": "/iqbal/payam-mashregh/sh275"
+    },
+    {
+      "Id": 39975,
+      "Title": " Бахши 276 - майхонаи фаранг",
+      "FullUrl": "/iqbal/payam-mashregh/sh276"
+    },
+    {
+      "Id": 39976,
+      "Title": " Бахши 277 - мўсиўлинн ва қайсар велем",
+      "FullUrl": "/iqbal/payam-mashregh/sh277"
+    },
+    {
+      "Id": 39977,
+      "Title": " Бахши 278 - ҳукамо",
+      "FullUrl": "/iqbal/payam-mashregh/sh278"
+    },
+    {
+      "Id": 39978,
+      "Title": " Бахши 279 - шуъаро",
+      "FullUrl": "/iqbal/payam-mashregh/sh279"
+    },
+    {
+      "Id": 39979,
+      "Title": " Бахши 280 - хароботи фаранг",
+      "FullUrl": "/iqbal/payam-mashregh/sh280"
+    },
+    {
+      "Id": 39980,
+      "Title": " Бахши 281 - хитоб ба Англия",
+      "FullUrl": "/iqbal/payam-mashregh/sh281"
+    },
+    {
+      "Id": 39981,
+      "Title": " Бахши 282 - қисмати номаи сармояи дору муздур",
+      "FullUrl": "/iqbal/payam-mashregh/sh282"
+    },
+    {
+      "Id": 39982,
+      "Title": " Бахши 283 - навой муздур",
+      "FullUrl": "/iqbal/payam-mashregh/sh283"
+    },
+    {
+      "Id": 39983,
+      "Title": " Бахши 284 - озодии баҳр",
+      "FullUrl": "/iqbal/payam-mashregh/sh284"
+    },
+    {
+      "Id": 39984,
+      "Title": " Бахши 285 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh285"
+    },
+    {
+      "Id": 39985,
+      "Title": " Бахши 286 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh286"
+    },
+    {
+      "Id": 39986,
+      "Title": " Бахши 287 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh287"
+    },
+    {
+      "Id": 39987,
+      "Title": " Бахши 288 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh288"
+    },
+    {
+      "Id": 39988,
+      "Title": " Бахши 289 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh289"
+    },
+    {
+      "Id": 39989,
+      "Title": " Бахши 290 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh290"
+    },
+    {
+      "Id": 39990,
+      "Title": " Бахши 291 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh291"
+    },
+    {
+      "Id": 39991,
+      "Title": " Бахши 292 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh292"
+    },
+    {
+      "Id": 39992,
+      "Title": " Бахши 293 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh293"
+    },
+    {
+      "Id": 39993,
+      "Title": " Бахши 294 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh294"
+    },
+    {
+      "Id": 39994,
+      "Title": " Бахши 295 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh295"
+    },
+    {
+      "Id": 39995,
+      "Title": " Бахши 296 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh296"
+    },
+    {
+      "Id": 39996,
+      "Title": " Бахши 297 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh297"
+    },
+    {
+      "Id": 39997,
+      "Title": " Бахши 298 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh298"
+    },
+    {
+      "Id": 39998,
+      "Title": " Бахши 299 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh299"
+    },
+    {
+      "Id": 39999,
+      "Title": " Бахши 300 - )",
+      "FullUrl": "/iqbal/payam-mashregh/sh300"
+    }
+  ]
+}

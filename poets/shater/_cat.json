@@ -1,0 +1,24 @@
+{
+  "Id": 1821,
+  "PoetId": 55,
+  "TajikTitle": " Шотири аббоси сабӯҳӣ",
+  "FullUrl": "/shater",
+  "ChildCats": [
+    {
+      "Id": 1822,
+      "Title": " ғазалиёт",
+      "FullUrl": "/shater/ghazalsha"
+    },
+    {
+      "Id": 1824,
+      "Title": " Дубайтӣ ҳо",
+      "FullUrl": "/shater/robsha"
+    },
+    {
+      "Id": 1825,
+      "Title": " Ғазалиёти нотамому ашъори пароканда",
+      "FullUrl": "/shater/parakandesha"
+    }
+  ],
+  "Poems": []
+}

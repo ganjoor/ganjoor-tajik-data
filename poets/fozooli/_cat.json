@@ -1,0 +1,19 @@
+{
+  "Id": 2701,
+  "PoetId": 145,
+  "TajikTitle": " фузулӣ",
+  "FullUrl": "/fozooli",
+  "ChildCats": [
+    {
+      "Id": 2702,
+      "Title": " Девони ашъори форсӣ",
+      "FullUrl": "/fozooli/divan"
+    },
+    {
+      "Id": 2708,
+      "Title": " Соқии нома",
+      "FullUrl": "/fozooli/saghiname"
+    }
+  ],
+  "Poems": []
+}

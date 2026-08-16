@@ -1,0 +1,20 @@
+{
+  "Id": 2891,
+  "PoetId": 163,
+  "ParentId": 2887,
+  "TajikTitle": " Ғазалиёти илҳоқӣ",
+  "FullUrl": "/yaghma/divan/sardarieh/elhaghi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 126146,
+      "Title": " Шумораи 1",
+      "FullUrl": "/yaghma/divan/sardarieh/elhaghi/sh1"
+    },
+    {
+      "Id": 126147,
+      "Title": " Шумораи 2",
+      "FullUrl": "/yaghma/divan/sardarieh/elhaghi/sh2"
+    }
+  ]
+}

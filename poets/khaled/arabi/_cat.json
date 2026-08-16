@@ -1,0 +1,25 @@
+{
+  "Id": 2419,
+  "PoetId": 104,
+  "ParentId": 2412,
+  "TajikTitle": " Ашъори арабӣ",
+  "FullUrl": "/khaled/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92270,
+      "Title": " Шумораи 1 ( абёти мунтахабаи ман қсидиаҳи Алъарабияи ман баҳри алкомли фии мадҳи шайхаи аоншоҳои лайлаи духулаи баладаи ҷаҳони обод )",
+      "FullUrl": "/khaled/arabi/sh1"
+    },
+    {
+      "Id": 92271,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khaled/arabi/sh2"
+    },
+    {
+      "Id": 92272,
+      "Title": " Шумораи 3",
+      "FullUrl": "/khaled/arabi/sh3"
+    }
+  ]
+}

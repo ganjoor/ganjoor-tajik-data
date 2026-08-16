@@ -1,0 +1,90 @@
+{
+  "Id": 768,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши нӯздаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh19",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33481,
+      "Title": " Алмқолаҳи алтосъи ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh1"
+    },
+    {
+      "Id": 33482,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh2"
+    },
+    {
+      "Id": 33483,
+      "Title": " ( 1 ) ҳикояти он ҳайвон ки онро ҳлўъ хонанд",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh3"
+    },
+    {
+      "Id": 33484,
+      "Title": " ( 2 ) ҳикояти исои алайҳи ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh4"
+    },
+    {
+      "Id": 33485,
+      "Title": " ( 3 ) ҳикояти нўшрўони одил",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh5"
+    },
+    {
+      "Id": 33486,
+      "Title": " ( 4 ) ҳикоят дар зми дунё",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh6"
+    },
+    {
+      "Id": 33487,
+      "Title": " ( 5 ) ҳикоят дар зми дунё",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh7"
+    },
+    {
+      "Id": 33488,
+      "Title": " ( 6 ) гуфтори аббосаи тӯсӣ дар дунё",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh8"
+    },
+    {
+      "Id": 33489,
+      "Title": " ( 7 ) гуфтори ҷаъфари содиқ",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh9"
+    },
+    {
+      "Id": 33490,
+      "Title": " ( 8 ) ҳикояти яҳёи маози розӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh10"
+    },
+    {
+      "Id": 33491,
+      "Title": " ( 9 ) ҳикоят дар зми дунё",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh11"
+    },
+    {
+      "Id": 33492,
+      "Title": " ( 10 ) ҳикояти шоҳзодау арӯс",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh12"
+    },
+    {
+      "Id": 33493,
+      "Title": " ( 11 ) ҳикояти абрҳими алайҳи ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh13"
+    },
+    {
+      "Id": 33494,
+      "Title": " ( 12 ) ҳикояти ҳаллоҷ бо писар",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh14"
+    },
+    {
+      "Id": 33495,
+      "Title": " ( 13 ) дар маънии он ки ғайбати гуноҳӣ бузург аст",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh15"
+    },
+    {
+      "Id": 33496,
+      "Title": " ( 14 ) сухани гуфтани он мард дар ғайбат",
+      "FullUrl": "/attar/elahiname/ebkhsh19/sh16"
+    }
+  ]
+}

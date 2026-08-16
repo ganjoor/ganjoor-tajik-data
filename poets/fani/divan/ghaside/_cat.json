@@ -1,0 +1,20 @@
+{
+  "Id": 2770,
+  "PoetId": 151,
+  "ParentId": 2768,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/fani/divan/ghaside",
+  "ChildCats": [
+    {
+      "Id": 2771,
+      "Title": " Фусӯли арбаъа",
+      "FullUrl": "/fani/divan/ghaside/4fasl"
+    },
+    {
+      "Id": 2772,
+      "Title": " Сетаи зарурӣа",
+      "FullUrl": "/fani/divan/ghaside/6ghaside"
+    }
+  ],
+  "Poems": []
+}

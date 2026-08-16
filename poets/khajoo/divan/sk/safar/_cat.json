@@ -1,0 +1,35 @@
+{
+  "Id": 2931,
+  "PoetId": 20,
+  "ParentId": 2921,
+  "TajikTitle": " сФрёт",
+  "FullUrl": "/khajoo/divan/sk/safar",
+  "ChildCats": [
+    {
+      "Id": 2932,
+      "Title": " ғазалиёт",
+      "FullUrl": "/khajoo/divan/sk/safar/ghazal"
+    },
+    {
+      "Id": 2933,
+      "Title": " мхмсот",
+      "FullUrl": "/khajoo/divan/sk/safar/mokhammas"
+    },
+    {
+      "Id": 2934,
+      "Title": " тарҷеъот",
+      "FullUrl": "/khajoo/divan/sk/safar/tarjee"
+    },
+    {
+      "Id": 2935,
+      "Title": " рубоиёт",
+      "FullUrl": "/khajoo/divan/sk/safar/robaee"
+    },
+    {
+      "Id": 2936,
+      "Title": " мъмёт",
+      "FullUrl": "/khajoo/divan/sk/safar/moam"
+    }
+  ],
+  "Poems": []
+}

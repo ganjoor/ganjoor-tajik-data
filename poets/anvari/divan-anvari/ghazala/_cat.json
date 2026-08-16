@@ -1,0 +1,1615 @@
+{
+  "Id": 244,
+  "PoetId": 18,
+  "ParentId": 243,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/anvari/divan-anvari/ghazala",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 15583,
+      "Title": " Ғазали шумораи 1",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh1"
+    },
+    {
+      "Id": 15584,
+      "Title": " Ғазали шумораи 2",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh2"
+    },
+    {
+      "Id": 15585,
+      "Title": " Ғазали шумораи 3",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh3"
+    },
+    {
+      "Id": 15586,
+      "Title": " Ғазали шумораи 4",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh4"
+    },
+    {
+      "Id": 15587,
+      "Title": " Ғазали шумораи 5",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh5"
+    },
+    {
+      "Id": 15588,
+      "Title": " Ғазали шумораи 6",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh6"
+    },
+    {
+      "Id": 15589,
+      "Title": " Ғазали шумораи 7",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh7"
+    },
+    {
+      "Id": 15590,
+      "Title": " Ғазали шумораи 8",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh8"
+    },
+    {
+      "Id": 15591,
+      "Title": " Ғазали шумораи 9",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh9"
+    },
+    {
+      "Id": 15592,
+      "Title": " Ғазали шумораи 10",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh10"
+    },
+    {
+      "Id": 15593,
+      "Title": " Ғазали шумораи 11",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh11"
+    },
+    {
+      "Id": 15594,
+      "Title": " Ғазали шумораи 12",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh12"
+    },
+    {
+      "Id": 15595,
+      "Title": " Ғазали шумораи 13",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh13"
+    },
+    {
+      "Id": 15596,
+      "Title": " Ғазали шумораи 14",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh14"
+    },
+    {
+      "Id": 15597,
+      "Title": " Ғазали шумораи 15",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh15"
+    },
+    {
+      "Id": 15598,
+      "Title": " Ғазали шумораи 16",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh16"
+    },
+    {
+      "Id": 15599,
+      "Title": " Ғазали шумораи 17",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh17"
+    },
+    {
+      "Id": 15600,
+      "Title": " Ғазали шумораи 18",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh18"
+    },
+    {
+      "Id": 15601,
+      "Title": " Ғазали шумораи 19",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh19"
+    },
+    {
+      "Id": 15602,
+      "Title": " Ғазали шумораи 20",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh20"
+    },
+    {
+      "Id": 15603,
+      "Title": " Ғазали шумораи 21",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh21"
+    },
+    {
+      "Id": 15604,
+      "Title": " Ғазали шумораи 22",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh22"
+    },
+    {
+      "Id": 15605,
+      "Title": " Ғазали шумораи 23",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh23"
+    },
+    {
+      "Id": 15606,
+      "Title": " Ғазали шумораи 24",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh24"
+    },
+    {
+      "Id": 15607,
+      "Title": " Ғазали шумораи 25",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh25"
+    },
+    {
+      "Id": 15608,
+      "Title": " Ғазали шумораи 26",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh26"
+    },
+    {
+      "Id": 15609,
+      "Title": " Ғазали шумораи 27",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh27"
+    },
+    {
+      "Id": 15610,
+      "Title": " Ғазали шумораи 28",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh28"
+    },
+    {
+      "Id": 15611,
+      "Title": " Ғазали шумораи 29",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh29"
+    },
+    {
+      "Id": 15612,
+      "Title": " Ғазали шумораи 30",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh30"
+    },
+    {
+      "Id": 15613,
+      "Title": " Ғазали шумораи 31",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh31"
+    },
+    {
+      "Id": 15614,
+      "Title": " Ғазали шумораи 32",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh32"
+    },
+    {
+      "Id": 15615,
+      "Title": " Ғазали шумораи 33",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh33"
+    },
+    {
+      "Id": 15616,
+      "Title": " Ғазали шумораи 34",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh34"
+    },
+    {
+      "Id": 15617,
+      "Title": " Ғазали шумораи 35",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh35"
+    },
+    {
+      "Id": 15618,
+      "Title": " Ғазали шумораи 36",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh36"
+    },
+    {
+      "Id": 15619,
+      "Title": " Ғазали шумораи 37",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh37"
+    },
+    {
+      "Id": 15620,
+      "Title": " Ғазали шумораи 38",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh38"
+    },
+    {
+      "Id": 15621,
+      "Title": " Ғазали шумораи 39",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh39"
+    },
+    {
+      "Id": 15622,
+      "Title": " Ғазали шумораи 40",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh40"
+    },
+    {
+      "Id": 15623,
+      "Title": " Ғазали шумораи 41",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh41"
+    },
+    {
+      "Id": 15624,
+      "Title": " Ғазали шумораи 42",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh42"
+    },
+    {
+      "Id": 15625,
+      "Title": " Ғазали шумораи 43",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh43"
+    },
+    {
+      "Id": 15626,
+      "Title": " Ғазали шумораи 44",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh44"
+    },
+    {
+      "Id": 15627,
+      "Title": " Ғазали шумораи 45",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh45"
+    },
+    {
+      "Id": 15628,
+      "Title": " Ғазали шумораи 46",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh46"
+    },
+    {
+      "Id": 15629,
+      "Title": " Ғазали шумораи 47",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh47"
+    },
+    {
+      "Id": 15630,
+      "Title": " Ғазали шумораи 48",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh48"
+    },
+    {
+      "Id": 15631,
+      "Title": " Ғазали шумораи 49",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh49"
+    },
+    {
+      "Id": 15632,
+      "Title": " Ғазали шумораи 50",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh50"
+    },
+    {
+      "Id": 15633,
+      "Title": " Ғазали шумораи 51",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh51"
+    },
+    {
+      "Id": 15634,
+      "Title": " Ғазали шумораи 52",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh52"
+    },
+    {
+      "Id": 15635,
+      "Title": " Ғазали шумораи 53",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh53"
+    },
+    {
+      "Id": 15636,
+      "Title": " Ғазали шумораи 54",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh54"
+    },
+    {
+      "Id": 15637,
+      "Title": " Ғазали шумораи 55",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh55"
+    },
+    {
+      "Id": 15638,
+      "Title": " Ғазали шумораи 56",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh56"
+    },
+    {
+      "Id": 15639,
+      "Title": " Ғазали шумораи 57",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh57"
+    },
+    {
+      "Id": 15640,
+      "Title": " Ғазали шумораи 58",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh58"
+    },
+    {
+      "Id": 15641,
+      "Title": " Ғазали шумораи 59",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh59"
+    },
+    {
+      "Id": 15642,
+      "Title": " Ғазали шумораи 60",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh60"
+    },
+    {
+      "Id": 15643,
+      "Title": " Ғазали шумораи 61",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh61"
+    },
+    {
+      "Id": 15644,
+      "Title": " Ғазали шумораи 62",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh62"
+    },
+    {
+      "Id": 15645,
+      "Title": " Ғазали шумораи 63",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh63"
+    },
+    {
+      "Id": 15646,
+      "Title": " Ғазали шумораи 64",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh64"
+    },
+    {
+      "Id": 15647,
+      "Title": " Ғазали шумораи 65",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh65"
+    },
+    {
+      "Id": 15648,
+      "Title": " Ғазали шумораи 66",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh66"
+    },
+    {
+      "Id": 15649,
+      "Title": " Ғазали шумораи 67",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh67"
+    },
+    {
+      "Id": 15650,
+      "Title": " Ғазали шумораи 68",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh68"
+    },
+    {
+      "Id": 15651,
+      "Title": " Ғазали шумораи 69",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh69"
+    },
+    {
+      "Id": 15652,
+      "Title": " Ғазали шумораи 70",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh70"
+    },
+    {
+      "Id": 15653,
+      "Title": " Ғазали шумораи 71",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh71"
+    },
+    {
+      "Id": 15654,
+      "Title": " Ғазали шумораи 72",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh72"
+    },
+    {
+      "Id": 15655,
+      "Title": " Ғазали шумораи 73",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh73"
+    },
+    {
+      "Id": 15656,
+      "Title": " Ғазали шумораи 74",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh74"
+    },
+    {
+      "Id": 15657,
+      "Title": " Ғазали шумораи 75",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh75"
+    },
+    {
+      "Id": 15658,
+      "Title": " Ғазали шумораи 76",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh76"
+    },
+    {
+      "Id": 15659,
+      "Title": " Ғазали шумораи 77",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh77"
+    },
+    {
+      "Id": 15660,
+      "Title": " Ғазали шумораи 78",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh78"
+    },
+    {
+      "Id": 15661,
+      "Title": " Ғазали шумораи 79",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh79"
+    },
+    {
+      "Id": 15662,
+      "Title": " Ғазали шумораи 80",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh80"
+    },
+    {
+      "Id": 15663,
+      "Title": " Ғазали шумораи 81",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh81"
+    },
+    {
+      "Id": 15664,
+      "Title": " Ғазали шумораи 82",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh82"
+    },
+    {
+      "Id": 15665,
+      "Title": " Ғазали шумораи 83",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh83"
+    },
+    {
+      "Id": 15666,
+      "Title": " Ғазали шумораи 84",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh84"
+    },
+    {
+      "Id": 15667,
+      "Title": " Ғазали шумораи 85",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh85"
+    },
+    {
+      "Id": 15668,
+      "Title": " Ғазали шумораи 86",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh86"
+    },
+    {
+      "Id": 15669,
+      "Title": " Ғазали шумораи 87",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh87"
+    },
+    {
+      "Id": 15670,
+      "Title": " Ғазали шумораи 88",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh88"
+    },
+    {
+      "Id": 15671,
+      "Title": " Ғазали шумораи 89",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh89"
+    },
+    {
+      "Id": 15672,
+      "Title": " Ғазали шумораи 90",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh90"
+    },
+    {
+      "Id": 15673,
+      "Title": " Ғазали шумораи 91",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh91"
+    },
+    {
+      "Id": 15674,
+      "Title": " Ғазали шумораи 92",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh92"
+    },
+    {
+      "Id": 15675,
+      "Title": " Ғазали шумораи 93",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh93"
+    },
+    {
+      "Id": 15676,
+      "Title": " Ғазали шумораи 94",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh94"
+    },
+    {
+      "Id": 15677,
+      "Title": " Ғазали шумораи 95",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh95"
+    },
+    {
+      "Id": 15678,
+      "Title": " Ғазали шумораи 96",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh96"
+    },
+    {
+      "Id": 15679,
+      "Title": " Ғазали шумораи 97",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh97"
+    },
+    {
+      "Id": 15680,
+      "Title": " Ғазали шумораи 98",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh98"
+    },
+    {
+      "Id": 15681,
+      "Title": " Ғазали шумораи 99",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh99"
+    },
+    {
+      "Id": 15682,
+      "Title": " Ғазали шумораи 100",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh100"
+    },
+    {
+      "Id": 15683,
+      "Title": " Ғазали шумораи 101",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh101"
+    },
+    {
+      "Id": 15684,
+      "Title": " Ғазали шумораи 102",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh102"
+    },
+    {
+      "Id": 15685,
+      "Title": " Ғазали шумораи 103",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh103"
+    },
+    {
+      "Id": 15686,
+      "Title": " Ғазали шумораи 104",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh104"
+    },
+    {
+      "Id": 15687,
+      "Title": " Ғазали шумораи 105",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh105"
+    },
+    {
+      "Id": 15688,
+      "Title": " Ғазали шумораи 106",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh106"
+    },
+    {
+      "Id": 15689,
+      "Title": " Ғазали шумораи 107",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh107"
+    },
+    {
+      "Id": 15690,
+      "Title": " Ғазали шумораи 108",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh108"
+    },
+    {
+      "Id": 15691,
+      "Title": " Ғазали шумораи 109",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh109"
+    },
+    {
+      "Id": 15692,
+      "Title": " Ғазали шумораи 110",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh110"
+    },
+    {
+      "Id": 15693,
+      "Title": " Ғазали шумораи 111",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh111"
+    },
+    {
+      "Id": 15694,
+      "Title": " Ғазали шумораи 112",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh112"
+    },
+    {
+      "Id": 15695,
+      "Title": " Ғазали шумораи 113",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh113"
+    },
+    {
+      "Id": 15696,
+      "Title": " Ғазали шумораи 114",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh114"
+    },
+    {
+      "Id": 15697,
+      "Title": " Ғазали шумораи 115",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh115"
+    },
+    {
+      "Id": 15698,
+      "Title": " Ғазали шумораи 116",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh116"
+    },
+    {
+      "Id": 15699,
+      "Title": " Ғазали шумораи 117",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh117"
+    },
+    {
+      "Id": 15700,
+      "Title": " Ғазали шумораи 118",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh118"
+    },
+    {
+      "Id": 15701,
+      "Title": " Ғазали шумораи 119",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh119"
+    },
+    {
+      "Id": 15702,
+      "Title": " Ғазали шумораи 120",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh120"
+    },
+    {
+      "Id": 15703,
+      "Title": " Ғазали шумораи 121",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh121"
+    },
+    {
+      "Id": 15704,
+      "Title": " Ғазали шумораи 122",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh122"
+    },
+    {
+      "Id": 15705,
+      "Title": " Ғазали шумораи 123",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh123"
+    },
+    {
+      "Id": 15706,
+      "Title": " Ғазали шумораи 124",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh124"
+    },
+    {
+      "Id": 15707,
+      "Title": " Ғазали шумораи 125",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh125"
+    },
+    {
+      "Id": 15708,
+      "Title": " Ғазали шумораи 126",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh126"
+    },
+    {
+      "Id": 15709,
+      "Title": " Ғазали шумораи 127",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh127"
+    },
+    {
+      "Id": 15710,
+      "Title": " Ғазали шумораи 128",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh128"
+    },
+    {
+      "Id": 15711,
+      "Title": " Ғазали шумораи 129",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh129"
+    },
+    {
+      "Id": 15712,
+      "Title": " Ғазали шумораи 130",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh130"
+    },
+    {
+      "Id": 15713,
+      "Title": " Ғазали шумораи 131",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh131"
+    },
+    {
+      "Id": 15714,
+      "Title": " Ғазали шумораи 132",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh132"
+    },
+    {
+      "Id": 15715,
+      "Title": " Ғазали шумораи 133",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh133"
+    },
+    {
+      "Id": 15716,
+      "Title": " Ғазали шумораи 134",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh134"
+    },
+    {
+      "Id": 15717,
+      "Title": " Ғазали шумораи 135",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh135"
+    },
+    {
+      "Id": 15718,
+      "Title": " Ғазали шумораи 136",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh136"
+    },
+    {
+      "Id": 15719,
+      "Title": " Ғазали шумораи 137",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh137"
+    },
+    {
+      "Id": 15720,
+      "Title": " Ғазали шумораи 138",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh138"
+    },
+    {
+      "Id": 15721,
+      "Title": " Ғазали шумораи 139",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh139"
+    },
+    {
+      "Id": 15722,
+      "Title": " Ғазали шумораи 140",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh140"
+    },
+    {
+      "Id": 15723,
+      "Title": " Ғазали шумораи 141",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh141"
+    },
+    {
+      "Id": 15724,
+      "Title": " Ғазали шумораи 142",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh142"
+    },
+    {
+      "Id": 15725,
+      "Title": " Ғазали шумораи 143",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh143"
+    },
+    {
+      "Id": 15726,
+      "Title": " Ғазали шумораи 144",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh144"
+    },
+    {
+      "Id": 15727,
+      "Title": " Ғазали шумораи 145",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh145"
+    },
+    {
+      "Id": 15728,
+      "Title": " Ғазали шумораи 146",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh146"
+    },
+    {
+      "Id": 15729,
+      "Title": " Ғазали шумораи 147",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh147"
+    },
+    {
+      "Id": 15730,
+      "Title": " Ғазали шумораи 148",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh148"
+    },
+    {
+      "Id": 15731,
+      "Title": " Ғазали шумораи 149",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh149"
+    },
+    {
+      "Id": 15732,
+      "Title": " Ғазали шумораи 150",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh150"
+    },
+    {
+      "Id": 15733,
+      "Title": " Ғазали шумораи 151",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh151"
+    },
+    {
+      "Id": 15734,
+      "Title": " Ғазали шумораи 152",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh152"
+    },
+    {
+      "Id": 15735,
+      "Title": " Ғазали шумораи 153",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh153"
+    },
+    {
+      "Id": 15736,
+      "Title": " Ғазали шумораи 154",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh154"
+    },
+    {
+      "Id": 15737,
+      "Title": " Ғазали шумораи 155",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh155"
+    },
+    {
+      "Id": 15738,
+      "Title": " Ғазали шумораи 156",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh156"
+    },
+    {
+      "Id": 15739,
+      "Title": " Ғазали шумораи 157",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh157"
+    },
+    {
+      "Id": 15740,
+      "Title": " Ғазали шумораи 158",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh158"
+    },
+    {
+      "Id": 15741,
+      "Title": " Ғазали шумораи 159",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh159"
+    },
+    {
+      "Id": 15742,
+      "Title": " Ғазали шумораи 160",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh160"
+    },
+    {
+      "Id": 15743,
+      "Title": " Ғазали шумораи 161",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh161"
+    },
+    {
+      "Id": 15744,
+      "Title": " Ғазали шумораи 162",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh162"
+    },
+    {
+      "Id": 15745,
+      "Title": " Ғазали шумораи 163",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh163"
+    },
+    {
+      "Id": 15746,
+      "Title": " Ғазали шумораи 164",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh164"
+    },
+    {
+      "Id": 15747,
+      "Title": " Ғазали шумораи 165",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh165"
+    },
+    {
+      "Id": 15748,
+      "Title": " Ғазали шумораи 166",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh166"
+    },
+    {
+      "Id": 15749,
+      "Title": " Ғазали шумораи 167",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh167"
+    },
+    {
+      "Id": 15750,
+      "Title": " Ғазали шумораи 168",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh168"
+    },
+    {
+      "Id": 15751,
+      "Title": " Ғазали шумораи 169",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh169"
+    },
+    {
+      "Id": 15752,
+      "Title": " Ғазали шумораи 170",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh170"
+    },
+    {
+      "Id": 15753,
+      "Title": " Ғазали шумораи 171",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh171"
+    },
+    {
+      "Id": 15754,
+      "Title": " Ғазали шумораи 172",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh172"
+    },
+    {
+      "Id": 15755,
+      "Title": " Ғазали шумораи 173",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh173"
+    },
+    {
+      "Id": 15756,
+      "Title": " Ғазали шумораи 174",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh174"
+    },
+    {
+      "Id": 15757,
+      "Title": " Ғазали шумораи 175",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh175"
+    },
+    {
+      "Id": 15758,
+      "Title": " Ғазали шумораи 176",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh176"
+    },
+    {
+      "Id": 15759,
+      "Title": " Ғазали шумораи 177",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh177"
+    },
+    {
+      "Id": 15760,
+      "Title": " Ғазали шумораи 178",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh178"
+    },
+    {
+      "Id": 15761,
+      "Title": " Ғазали шумораи 179",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh179"
+    },
+    {
+      "Id": 15762,
+      "Title": " Ғазали шумораи 180",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh180"
+    },
+    {
+      "Id": 15763,
+      "Title": " Ғазали шумораи 181",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh181"
+    },
+    {
+      "Id": 15764,
+      "Title": " Ғазали шумораи 182",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh182"
+    },
+    {
+      "Id": 15765,
+      "Title": " Ғазали шумораи 183",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh183"
+    },
+    {
+      "Id": 15766,
+      "Title": " Ғазали шумораи 184",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh184"
+    },
+    {
+      "Id": 15767,
+      "Title": " Ғазали шумораи 185",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh185"
+    },
+    {
+      "Id": 15768,
+      "Title": " Ғазали шумораи 186",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh186"
+    },
+    {
+      "Id": 15769,
+      "Title": " Ғазали шумораи 187",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh187"
+    },
+    {
+      "Id": 15770,
+      "Title": " Ғазали шумораи 188",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh188"
+    },
+    {
+      "Id": 15771,
+      "Title": " Ғазали шумораи 189",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh189"
+    },
+    {
+      "Id": 15772,
+      "Title": " Ғазали шумораи 190",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh190"
+    },
+    {
+      "Id": 15773,
+      "Title": " Ғазали шумораи 191",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh191"
+    },
+    {
+      "Id": 15774,
+      "Title": " Ғазали шумораи 192",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh192"
+    },
+    {
+      "Id": 15775,
+      "Title": " Ғазали шумораи 193",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh193"
+    },
+    {
+      "Id": 15776,
+      "Title": " Ғазали шумораи 194",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh194"
+    },
+    {
+      "Id": 15777,
+      "Title": " Ғазали шумораи 195",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh195"
+    },
+    {
+      "Id": 15778,
+      "Title": " Ғазали шумораи 196",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh196"
+    },
+    {
+      "Id": 15779,
+      "Title": " Ғазали шумораи 197",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh197"
+    },
+    {
+      "Id": 15780,
+      "Title": " Ғазали шумораи 198",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh198"
+    },
+    {
+      "Id": 15781,
+      "Title": " Ғазали шумораи 199",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh199"
+    },
+    {
+      "Id": 15782,
+      "Title": " Ғазали шумораи 200",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh200"
+    },
+    {
+      "Id": 15783,
+      "Title": " Ғазали шумораи 201",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh201"
+    },
+    {
+      "Id": 15784,
+      "Title": " Ғазали шумораи 202",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh202"
+    },
+    {
+      "Id": 15785,
+      "Title": " Ғазали шумораи 203",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh203"
+    },
+    {
+      "Id": 15786,
+      "Title": " Ғазали шумораи 204",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh204"
+    },
+    {
+      "Id": 15787,
+      "Title": " Ғазали шумораи 205",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh205"
+    },
+    {
+      "Id": 15788,
+      "Title": " Ғазали шумораи 206",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh206"
+    },
+    {
+      "Id": 15789,
+      "Title": " Ғазали шумораи 207",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh207"
+    },
+    {
+      "Id": 15790,
+      "Title": " Ғазали шумораи 208",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh208"
+    },
+    {
+      "Id": 15791,
+      "Title": " Ғазали шумораи 209",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh209"
+    },
+    {
+      "Id": 15792,
+      "Title": " Ғазали шумораи 210",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh210"
+    },
+    {
+      "Id": 15793,
+      "Title": " Ғазали шумораи 211",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh211"
+    },
+    {
+      "Id": 15794,
+      "Title": " Ғазали шумораи 212",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh212"
+    },
+    {
+      "Id": 15795,
+      "Title": " Ғазали шумораи 213",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh213"
+    },
+    {
+      "Id": 15796,
+      "Title": " Ғазали шумораи 214",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh214"
+    },
+    {
+      "Id": 15797,
+      "Title": " Ғазали шумораи 215",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh215"
+    },
+    {
+      "Id": 15798,
+      "Title": " Ғазали шумораи 216",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh216"
+    },
+    {
+      "Id": 15799,
+      "Title": " Ғазали шумораи 217",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh217"
+    },
+    {
+      "Id": 15800,
+      "Title": " Ғазали шумораи 218",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh218"
+    },
+    {
+      "Id": 15801,
+      "Title": " Ғазали шумораи 219",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh219"
+    },
+    {
+      "Id": 15802,
+      "Title": " Ғазали шумораи 220",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh220"
+    },
+    {
+      "Id": 15803,
+      "Title": " Ғазали шумораи 221",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh221"
+    },
+    {
+      "Id": 15804,
+      "Title": " Ғазали шумораи 222",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh222"
+    },
+    {
+      "Id": 15805,
+      "Title": " Ғазали шумораи 223",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh223"
+    },
+    {
+      "Id": 15806,
+      "Title": " Ғазали шумораи 224",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh224"
+    },
+    {
+      "Id": 15807,
+      "Title": " Ғазали шумораи 225",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh225"
+    },
+    {
+      "Id": 15808,
+      "Title": " Ғазали шумораи 226",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh226"
+    },
+    {
+      "Id": 15809,
+      "Title": " Ғазали шумораи 227",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh227"
+    },
+    {
+      "Id": 15810,
+      "Title": " Ғазали шумораи 228",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh228"
+    },
+    {
+      "Id": 15811,
+      "Title": " Ғазали шумораи 229",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh229"
+    },
+    {
+      "Id": 15812,
+      "Title": " Ғазали шумораи 230",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh230"
+    },
+    {
+      "Id": 15813,
+      "Title": " Ғазали шумораи 231",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh231"
+    },
+    {
+      "Id": 15814,
+      "Title": " Ғазали шумораи 232",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh232"
+    },
+    {
+      "Id": 15815,
+      "Title": " Ғазали шумораи 233",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh233"
+    },
+    {
+      "Id": 15816,
+      "Title": " Ғазали шумораи 234",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh234"
+    },
+    {
+      "Id": 15817,
+      "Title": " Ғазали шумораи 235",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh235"
+    },
+    {
+      "Id": 15818,
+      "Title": " Ғазали шумораи 236",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh236"
+    },
+    {
+      "Id": 15819,
+      "Title": " Ғазали шумораи 237",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh237"
+    },
+    {
+      "Id": 15820,
+      "Title": " Ғазали шумораи 238",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh238"
+    },
+    {
+      "Id": 15821,
+      "Title": " Ғазали шумораи 239",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh239"
+    },
+    {
+      "Id": 15822,
+      "Title": " Ғазали шумораи 240",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh240"
+    },
+    {
+      "Id": 15823,
+      "Title": " Ғазали шумораи 241",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh241"
+    },
+    {
+      "Id": 15824,
+      "Title": " Ғазали шумораи 242",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh242"
+    },
+    {
+      "Id": 15825,
+      "Title": " Ғазали шумораи 243",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh243"
+    },
+    {
+      "Id": 15826,
+      "Title": " Ғазали шумораи 244",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh244"
+    },
+    {
+      "Id": 15827,
+      "Title": " Ғазали шумораи 245",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh245"
+    },
+    {
+      "Id": 15828,
+      "Title": " Ғазали шумораи 246",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh246"
+    },
+    {
+      "Id": 15829,
+      "Title": " Ғазали шумораи 247",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh247"
+    },
+    {
+      "Id": 15830,
+      "Title": " Ғазали шумораи 248",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh248"
+    },
+    {
+      "Id": 15831,
+      "Title": " Ғазали шумораи 249",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh249"
+    },
+    {
+      "Id": 15832,
+      "Title": " Ғазали шумораи 250",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh250"
+    },
+    {
+      "Id": 15833,
+      "Title": " Ғазали шумораи 251",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh251"
+    },
+    {
+      "Id": 15834,
+      "Title": " Ғазали шумораи 252",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh252"
+    },
+    {
+      "Id": 15835,
+      "Title": " Ғазали шумораи 253",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh253"
+    },
+    {
+      "Id": 15836,
+      "Title": " Ғазали шумораи 254",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh254"
+    },
+    {
+      "Id": 15837,
+      "Title": " Ғазали шумораи 255",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh255"
+    },
+    {
+      "Id": 15838,
+      "Title": " Ғазали шумораи 256",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh256"
+    },
+    {
+      "Id": 15839,
+      "Title": " Ғазали шумораи 257",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh257"
+    },
+    {
+      "Id": 15840,
+      "Title": " Ғазали шумораи 258",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh258"
+    },
+    {
+      "Id": 15841,
+      "Title": " Ғазали шумораи 259",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh259"
+    },
+    {
+      "Id": 15842,
+      "Title": " Ғазали шумораи 260",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh260"
+    },
+    {
+      "Id": 15843,
+      "Title": " Ғазали шумораи 261",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh261"
+    },
+    {
+      "Id": 15844,
+      "Title": " Ғазали шумораи 262",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh262"
+    },
+    {
+      "Id": 15845,
+      "Title": " Ғазали шумораи 263",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh263"
+    },
+    {
+      "Id": 15846,
+      "Title": " Ғазали шумораи 264",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh264"
+    },
+    {
+      "Id": 15847,
+      "Title": " Ғазали шумораи 265",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh265"
+    },
+    {
+      "Id": 15848,
+      "Title": " Ғазали шумораи 266",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh266"
+    },
+    {
+      "Id": 15849,
+      "Title": " Ғазали шумораи 267",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh267"
+    },
+    {
+      "Id": 15850,
+      "Title": " Ғазали шумораи 268",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh268"
+    },
+    {
+      "Id": 15851,
+      "Title": " Ғазали шумораи 269",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh269"
+    },
+    {
+      "Id": 15852,
+      "Title": " Ғазали шумораи 270",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh270"
+    },
+    {
+      "Id": 15853,
+      "Title": " Ғазали шумораи 271",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh271"
+    },
+    {
+      "Id": 15854,
+      "Title": " Ғазали шумораи 272",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh272"
+    },
+    {
+      "Id": 15855,
+      "Title": " Ғазали шумораи 273",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh273"
+    },
+    {
+      "Id": 15856,
+      "Title": " Ғазали шумораи 274",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh274"
+    },
+    {
+      "Id": 15857,
+      "Title": " Ғазали шумораи 275",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh275"
+    },
+    {
+      "Id": 15858,
+      "Title": " Ғазали шумораи 276",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh276"
+    },
+    {
+      "Id": 15859,
+      "Title": " Ғазали шумораи 277",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh277"
+    },
+    {
+      "Id": 15860,
+      "Title": " Ғазали шумораи 278",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh278"
+    },
+    {
+      "Id": 15861,
+      "Title": " Ғазали шумораи 279",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh279"
+    },
+    {
+      "Id": 15862,
+      "Title": " Ғазали шумораи 280",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh280"
+    },
+    {
+      "Id": 15863,
+      "Title": " Ғазали шумораи 281",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh281"
+    },
+    {
+      "Id": 15864,
+      "Title": " Ғазали шумораи 282",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh282"
+    },
+    {
+      "Id": 15865,
+      "Title": " Ғазали шумораи 283",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh283"
+    },
+    {
+      "Id": 15866,
+      "Title": " Ғазали шумораи 284",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh284"
+    },
+    {
+      "Id": 15867,
+      "Title": " Ғазали шумораи 285",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh285"
+    },
+    {
+      "Id": 15868,
+      "Title": " Ғазали шумораи 286",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh286"
+    },
+    {
+      "Id": 15869,
+      "Title": " Ғазали шумораи 287",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh287"
+    },
+    {
+      "Id": 15870,
+      "Title": " Ғазали шумораи 288",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh288"
+    },
+    {
+      "Id": 15871,
+      "Title": " Ғазали шумораи 289",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh289"
+    },
+    {
+      "Id": 15872,
+      "Title": " Ғазали шумораи 290",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh290"
+    },
+    {
+      "Id": 15873,
+      "Title": " Ғазали шумораи 291",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh291"
+    },
+    {
+      "Id": 15874,
+      "Title": " Ғазали шумораи 292",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh292"
+    },
+    {
+      "Id": 15875,
+      "Title": " Ғазали шумораи 293",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh293"
+    },
+    {
+      "Id": 15876,
+      "Title": " Ғазали шумораи 294",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh294"
+    },
+    {
+      "Id": 15877,
+      "Title": " Ғазали шумораи 295",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh295"
+    },
+    {
+      "Id": 15878,
+      "Title": " Ғазали шумораи 296",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh296"
+    },
+    {
+      "Id": 15879,
+      "Title": " Ғазали шумораи 297",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh297"
+    },
+    {
+      "Id": 15880,
+      "Title": " Ғазали шумораи 298",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh298"
+    },
+    {
+      "Id": 15881,
+      "Title": " Ғазали шумораи 299",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh299"
+    },
+    {
+      "Id": 15882,
+      "Title": " Ғазали шумораи 300",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh300"
+    },
+    {
+      "Id": 15883,
+      "Title": " Ғазали шумораи 301",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh301"
+    },
+    {
+      "Id": 15884,
+      "Title": " Ғазали шумораи 302",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh302"
+    },
+    {
+      "Id": 15885,
+      "Title": " Ғазали шумораи 303",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh303"
+    },
+    {
+      "Id": 15886,
+      "Title": " Ғазали шумораи 304",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh304"
+    },
+    {
+      "Id": 15887,
+      "Title": " Ғазали шумораи 305",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh305"
+    },
+    {
+      "Id": 15888,
+      "Title": " Ғазали шумораи 306",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh306"
+    },
+    {
+      "Id": 15889,
+      "Title": " Ғазали шумораи 307",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh307"
+    },
+    {
+      "Id": 15890,
+      "Title": " Ғазали шумораи 308",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh308"
+    },
+    {
+      "Id": 15891,
+      "Title": " Ғазали шумораи 309",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh309"
+    },
+    {
+      "Id": 15892,
+      "Title": " Ғазали шумораи 310",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh310"
+    },
+    {
+      "Id": 15893,
+      "Title": " Ғазали шумораи 311",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh311"
+    },
+    {
+      "Id": 15894,
+      "Title": " Ғазали шумораи 312",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh312"
+    },
+    {
+      "Id": 15895,
+      "Title": " Ғазали шумораи 313",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh313"
+    },
+    {
+      "Id": 15896,
+      "Title": " Ғазали шумораи 314",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh314"
+    },
+    {
+      "Id": 15897,
+      "Title": " Ғазали шумораи 315",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh315"
+    },
+    {
+      "Id": 15898,
+      "Title": " Ғазали шумораи 316",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh316"
+    },
+    {
+      "Id": 15899,
+      "Title": " Ғазали шумораи 317",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh317"
+    },
+    {
+      "Id": 15900,
+      "Title": " Ғазали шумораи 318",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh318"
+    },
+    {
+      "Id": 15901,
+      "Title": " Ғазали шумораи 319",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh319"
+    },
+    {
+      "Id": 15902,
+      "Title": " Ғазали шумораи 320",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh320"
+    },
+    {
+      "Id": 15903,
+      "Title": " Ғазали шумораи 321",
+      "FullUrl": "/anvari/divan-anvari/ghazala/sh321"
+    }
+  ]
+}

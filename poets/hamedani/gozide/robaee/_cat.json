@@ -1,0 +1,65 @@
+{
+  "Id": 3010,
+  "PoetId": 174,
+  "ParentId": 3007,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/hamedani/gozide/robaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131764,
+      "Title": " Шумораи 1",
+      "FullUrl": "/hamedani/gozide/robaee/sh1"
+    },
+    {
+      "Id": 131765,
+      "Title": " Шумораи 2",
+      "FullUrl": "/hamedani/gozide/robaee/sh2"
+    },
+    {
+      "Id": 131766,
+      "Title": " Шумораи 3",
+      "FullUrl": "/hamedani/gozide/robaee/sh3"
+    },
+    {
+      "Id": 131767,
+      "Title": " Шумораи 4",
+      "FullUrl": "/hamedani/gozide/robaee/sh4"
+    },
+    {
+      "Id": 131768,
+      "Title": " Шумораи 5",
+      "FullUrl": "/hamedani/gozide/robaee/sh5"
+    },
+    {
+      "Id": 131769,
+      "Title": " Шумораи 6",
+      "FullUrl": "/hamedani/gozide/robaee/sh6"
+    },
+    {
+      "Id": 131770,
+      "Title": " Шумораи 7",
+      "FullUrl": "/hamedani/gozide/robaee/sh7"
+    },
+    {
+      "Id": 131771,
+      "Title": " Шумораи 8",
+      "FullUrl": "/hamedani/gozide/robaee/sh8"
+    },
+    {
+      "Id": 131772,
+      "Title": " Шумораи 9",
+      "FullUrl": "/hamedani/gozide/robaee/sh9"
+    },
+    {
+      "Id": 131773,
+      "Title": " Шумораи 10",
+      "FullUrl": "/hamedani/gozide/robaee/sh10"
+    },
+    {
+      "Id": 141768,
+      "Title": " Шумораи 11",
+      "FullUrl": "/hamedani/gozide/robaee/sh11"
+    }
+  ]
+}

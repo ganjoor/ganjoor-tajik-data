@@ -1,0 +1,14 @@
+{
+  "Id": 334,
+  "PoetId": 31,
+  "TajikTitle": " Сайфи фарғонӣ",
+  "FullUrl": "/seyf",
+  "ChildCats": [
+    {
+      "Id": 335,
+      "Title": " Девони ашъор",
+      "FullUrl": "/seyf/divan-seyf"
+    }
+  ],
+  "Poems": []
+}

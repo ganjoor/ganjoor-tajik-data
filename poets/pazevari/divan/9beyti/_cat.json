@@ -1,0 +1,25 @@
+{
+  "Id": 3181,
+  "PoetId": 195,
+  "ParentId": 3173,
+  "TajikTitle": " На байтӣ ҳо",
+  "FullUrl": "/pazevari/divan/9beyti",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 141744,
+      "Title": " Шумораи 1",
+      "FullUrl": "/pazevari/divan/9beyti/sh1"
+    },
+    {
+      "Id": 141745,
+      "Title": " Шумораи 2",
+      "FullUrl": "/pazevari/divan/9beyti/sh2"
+    },
+    {
+      "Id": 141746,
+      "Title": " Шумораи 3",
+      "FullUrl": "/pazevari/divan/9beyti/sh3"
+    }
+  ]
+}

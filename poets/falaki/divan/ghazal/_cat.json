@@ -1,0 +1,60 @@
+{
+  "Id": 2673,
+  "PoetId": 141,
+  "ParentId": 2671,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/falaki/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115162,
+      "Title": " Шумораи 1",
+      "FullUrl": "/falaki/divan/ghazal/sh1"
+    },
+    {
+      "Id": 115163,
+      "Title": " Шумораи 2",
+      "FullUrl": "/falaki/divan/ghazal/sh2"
+    },
+    {
+      "Id": 115164,
+      "Title": " Шумораи 3",
+      "FullUrl": "/falaki/divan/ghazal/sh3"
+    },
+    {
+      "Id": 115165,
+      "Title": " Шумораи 4",
+      "FullUrl": "/falaki/divan/ghazal/sh4"
+    },
+    {
+      "Id": 115166,
+      "Title": " Шумораи 5",
+      "FullUrl": "/falaki/divan/ghazal/sh5"
+    },
+    {
+      "Id": 115167,
+      "Title": " Шумораи 6",
+      "FullUrl": "/falaki/divan/ghazal/sh6"
+    },
+    {
+      "Id": 115168,
+      "Title": " Шумораи 7 - нақл аз сафинаи фаррух",
+      "FullUrl": "/falaki/divan/ghazal/sh7"
+    },
+    {
+      "Id": 115169,
+      "Title": " Шумораи 8",
+      "FullUrl": "/falaki/divan/ghazal/sh8"
+    },
+    {
+      "Id": 115170,
+      "Title": " Шумораи 9",
+      "FullUrl": "/falaki/divan/ghazal/sh9"
+    },
+    {
+      "Id": 115171,
+      "Title": " Шумораи 10",
+      "FullUrl": "/falaki/divan/ghazal/sh10"
+    }
+  ]
+}

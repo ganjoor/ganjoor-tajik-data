@@ -1,0 +1,1050 @@
+{
+  "Id": 245,
+  "PoetId": 18,
+  "ParentId": 243,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/anvari/divan-anvari/ghaside-anvari",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 15910,
+      "Title": " Қасидаи шумораи 1 - дар мадҳи ълоءи аддӣни Абӯалии алҳсни алшариф",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh1"
+    },
+    {
+      "Id": 15911,
+      "Title": " Қасидаи шумораи 2 - дар мадҳи амири аҷали абӯи алии ълоءи аддӣни ҳасан",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh2"
+    },
+    {
+      "Id": 15912,
+      "Title": " Қасидаи шумораи 3 - дар мадҳи шоҳзодаи ъмодолдин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh3"
+    },
+    {
+      "Id": 15913,
+      "Title": " Қасидаи шумораи 4 - дар мадҳи вазир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh4"
+    },
+    {
+      "Id": 15914,
+      "Title": " Қасидаи шумораи 5 - дар мадҳи амири Сайиди мҷдолдини Абӯтолиб",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh5"
+    },
+    {
+      "Id": 15915,
+      "Title": " Қасидаи шумораи 6 - дар мадҳи ъмодолдини фирӯзи шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh6"
+    },
+    {
+      "Id": 15916,
+      "Title": " Қасидаи шумораи 7 - дар мадҳи хоҷаи Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh7"
+    },
+    {
+      "Id": 15917,
+      "Title": " Қасидаи шумораи 8 - дар мадҳи Носириддини абўолФтҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh8"
+    },
+    {
+      "Id": 15918,
+      "Title": " Қасидаи шумораи 9 - дар мадҳи соҳиби мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh9"
+    },
+    {
+      "Id": 15919,
+      "Title": " Қасидаи шумораи 10 - дар мадҳи Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh10"
+    },
+    {
+      "Id": 15920,
+      "Title": " Қасидаи шумораи 11 - дар мадҳи соҳиби Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh11"
+    },
+    {
+      "Id": 15921,
+      "Title": " Қасидаи шумораи 12",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh12"
+    },
+    {
+      "Id": 15922,
+      "Title": " Қасидаи шумораи 13 - дар мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh13"
+    },
+    {
+      "Id": 15923,
+      "Title": " Қасидаи шумораи 14 - дар мадҳи Абулмаъолии мҷдолдини бен Аҳмад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh14"
+    },
+    {
+      "Id": 15924,
+      "Title": " Қасидаи шумораи 15 - дар мадҳи хоқони аъзами камоли аддӣн",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh15"
+    },
+    {
+      "Id": 15925,
+      "Title": " Қасидаи шумораи 16 - дар мадҳи хоқони аъзами ъмодолдини пирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh16"
+    },
+    {
+      "Id": 15926,
+      "Title": " Қасидаи шумораи 17 - дар мадҳи зиёи аддӣни акФии алкФоаҳи мўдўдбни аҳмдолъсмӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh17"
+    },
+    {
+      "Id": 15927,
+      "Title": " Қасидаи шумораи 18 - дар мадҳи носролмлаҳи волидайни абўолФтҳи тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh18"
+    },
+    {
+      "Id": 15928,
+      "Title": " Қасидаи шумораи 19 - дар марсияи сидолсодоти мҷдолдини абии толиб бен наамма",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh19"
+    },
+    {
+      "Id": 15929,
+      "Title": " Қасидаи шумораи 20 - дар мадҳи султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh20"
+    },
+    {
+      "Id": 15930,
+      "Title": " Қасидаи шумораи 21 - дар сифати хазону мадҳи Носириддини абўолФтҳи тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh21"
+    },
+    {
+      "Id": 15931,
+      "Title": " Қасидаи шумораи 22 - дар мадҳи қозии ҳмидолдини балхӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh22"
+    },
+    {
+      "Id": 15932,
+      "Title": " Қасидаи шумораи 23 - дар мадҳи хоқони аъзами пирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh23"
+    },
+    {
+      "Id": 15933,
+      "Title": " Қасидаи шумораи 24 - дар мадҳи мҷдолдини мҳмдбни насри Аҳмад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh24"
+    },
+    {
+      "Id": 15934,
+      "Title": " Қасидаи шумораи 25 - дар мадҳи маликони ғӯри шаҳоби аддӣну Носириддини ҳасани Маҳмӯд",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh25"
+    },
+    {
+      "Id": 15935,
+      "Title": " Қасидаи шумораи 26 - дар мадҳи эмоми аҷали олами сафии аддӣни умри гҳҷўорӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh26"
+    },
+    {
+      "Id": 15936,
+      "Title": " Қасидаи шумораи 27 - дар мадҳи соҳиби Носириддину таҳнияти мансаб",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh27"
+    },
+    {
+      "Id": 15937,
+      "Title": " Қасидаи шумораи 28 - дар мадҳи садри Саиди хоҷаи съдолдини асъаду арзи ихлос",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh28"
+    },
+    {
+      "Id": 15938,
+      "Title": " Қасидаи шумораи 29 - дар мадҳи Носириддини тоҳиру тавсифи иморати вай",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh29"
+    },
+    {
+      "Id": 15939,
+      "Title": " Қасидаи шумораи 30 - аизо дар васфи иморати мамдуҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh30"
+    },
+    {
+      "Id": 15940,
+      "Title": " Қасидаи шумораи 31 - дар мадҳи дастури муаззами Носириддини тоҳрбн алмзФр гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh31"
+    },
+    {
+      "Id": 15941,
+      "Title": " Қасидаи шумораи 32 - дар мадҳи хоқони аъдли абўолмзФри ъмодолдини пирӯзи шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh32"
+    },
+    {
+      "Id": 15942,
+      "Title": " Қасидаи шумораи 33 - дар шикояти фалаку мадҳи садри съдолдин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh33"
+    },
+    {
+      "Id": 15943,
+      "Title": " Қасидаи шумораи 34 - дар мадҳи камоли аддӣни Маҳмӯди хол",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh34"
+    },
+    {
+      "Id": 15944,
+      "Title": " Қасидаи шумораи 35 - дар мадҳи хотуни муаззами сФўҳолдин Марям гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh35"
+    },
+    {
+      "Id": 15945,
+      "Title": " Қасидаи шумораи 36 - дар мадҳи ҷалоли аддӣни Аҳмад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh36"
+    },
+    {
+      "Id": 15946,
+      "Title": " Қасидаи шумораи 37 - дар васфи рабиъу мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh37"
+    },
+    {
+      "Id": 15947,
+      "Title": " Қасидаи шумораи 38 - дар мадҳи мўдўди шоҳи зангӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh38"
+    },
+    {
+      "Id": 15948,
+      "Title": " Қасидаи шумораи 39 - дар мадҳи амири нсиролдини тоҷи алмулуки абўолФўорс",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh39"
+    },
+    {
+      "Id": 15949,
+      "Title": " Қасидаи шумораи 40 - дар мадҳи хоқони аъзами султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh40"
+    },
+    {
+      "Id": 15950,
+      "Title": " Қасидаи шумораи 41 - дар мадҳи малики одили Юсуф",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh41"
+    },
+    {
+      "Id": 15951,
+      "Title": " Қасидаи шумораи 42 - дар мадҳи малики аломрои туғрули тагин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh42"
+    },
+    {
+      "Id": 15952,
+      "Title": " Қасидаи шумораи 43 - дар мадҳи соҳиби садри тоҳрбни Музаффар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh43"
+    },
+    {
+      "Id": 15953,
+      "Title": " Қасидаи шумораи 44 - дар мадҳи малики бдролдини сунқур",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh44"
+    },
+    {
+      "Id": 15954,
+      "Title": " Қасидаи шумораи 45 - дар мадҳи абўолФтҳи Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh45"
+    },
+    {
+      "Id": 15955,
+      "Title": " Қасидаи шумораи 46 - дар васфи иморати мамдуҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh46"
+    },
+    {
+      "Id": 15956,
+      "Title": " Қасидаи шумораи 47 - дар мадҳи амироломрои иззуддини туғрули тагин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh47"
+    },
+    {
+      "Id": 15957,
+      "Title": " Қасидаи шумораи 48 - дар таҳнияти наврӯзу мадҳи ъмодолдини пирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh48"
+    },
+    {
+      "Id": 15958,
+      "Title": " Қасидаи шумораи 49 - дар мадҳи ълоءи аддӣн",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh49"
+    },
+    {
+      "Id": 15959,
+      "Title": " Қасидаи шумораи 50 - дар мадҳи султони алхўотини ъсмҳолдини Марям",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh50"
+    },
+    {
+      "Id": 15960,
+      "Title": " Қасидаи шумораи 51 - дар мадҳи ъмодолдини фирӯзи шоҳи амири хуросон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh51"
+    },
+    {
+      "Id": 15961,
+      "Title": " Қасидаи шумораи 52 - дар мадҳи соҳиби Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh52"
+    },
+    {
+      "Id": 15962,
+      "Title": " Қасидаи шумораи 53 - дар мадҳи султони сулаймони шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh53"
+    },
+    {
+      "Id": 15963,
+      "Title": " Қасидаи шумораи 54 - дар мадҳи султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh54"
+    },
+    {
+      "Id": 15964,
+      "Title": " Қасидаи шумораи 55 - дар таҳнияти иду мадҳи пирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh55"
+    },
+    {
+      "Id": 15965,
+      "Title": " Қасидаи шумораи 56 - дар мадҳи Абулҳасани мҷдолдини алии умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh56"
+    },
+    {
+      "Id": 15966,
+      "Title": " Қасидаи шумораи 57 - дар мадҳи малики муаззами пирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh57"
+    },
+    {
+      "Id": 15967,
+      "Title": " Қасидаи шумораи 58 - дар таърифи қасру иморатӣ ки Носириддин дар боғи сохта буд",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh58"
+    },
+    {
+      "Id": 15968,
+      "Title": " Қасидаи шумораи 59 - дар мадҳи султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh59"
+    },
+    {
+      "Id": 15969,
+      "Title": " Қасидаи шумораи 60 - аизо дар мадҳи султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh60"
+    },
+    {
+      "Id": 15970,
+      "Title": " Қасидаи шумораи 61 - тақозои ташриф аз махдум",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh61"
+    },
+    {
+      "Id": 15971,
+      "Title": " Қасидаи шумораи 62 - дар мадҳи ҷалоли алўзроءи аҳмдбни мухлис",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh62"
+    },
+    {
+      "Id": 15972,
+      "Title": " Қасидаи шумораи 63 - дар мадҳи акФии алкФоти амири зиёи аддӣни Аҳмади ъсмӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh63"
+    },
+    {
+      "Id": 15973,
+      "Title": " Қасидаи шумораи 64 - дар мадҳи рукни аддӣн муфтӣ гуфта дар вақте ки ҳаким бо тоҷи ъмзоди низо ва даъвое дошта ва моил бӯда ки он мурофиаи пеш ӯ баранду тоҷи ъмзод ба муфтии дигар майл дошта аст",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh64"
+    },
+    {
+      "Id": 15974,
+      "Title": " Қасидаи шумораи 65 - дар мадҳи амири иззуддини тӯтии бк",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh65"
+    },
+    {
+      "Id": 15975,
+      "Title": " Қасидаи шумораи 66 - дар мадҳи амири ълоءи аддӣни Муҳамад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh66"
+    },
+    {
+      "Id": 15976,
+      "Title": " Қасидаи шумораи 67 - дар мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh67"
+    },
+    {
+      "Id": 15977,
+      "Title": " Қасидаи шумораи 68 - дар мадҳи низоми алмалики садриддини Муҳамади мироби Марв",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh68"
+    },
+    {
+      "Id": 15978,
+      "Title": " Қасидаи шумораи 69 - дар мадҳи яке аз фарзандони низом алмалик аст",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh69"
+    },
+    {
+      "Id": 15979,
+      "Title": " Қасидаи шумораи 70 - аз забони аҳли хуросон ба хоқони Самарқанди рукни аддӣни қлҷи тмғоҷи хони писархондаи султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh70"
+    },
+    {
+      "Id": 15980,
+      "Title": " Қасидаи шумораи 71 - дар мадҳи Носириддини абўолФтҳи тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh71"
+    },
+    {
+      "Id": 15981,
+      "Title": " Қасидаи шумораи 72 - дар мадҳи мироби Марви соҳиби Саиди садри аддӣни низоми алмалик",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh72"
+    },
+    {
+      "Id": 15982,
+      "Title": " Қасидаи шумораи 73 - дар сифати Бағдоду мадҳи малики аломрои қутби аддӣни мўдўди шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh73"
+    },
+    {
+      "Id": 15983,
+      "Title": " Қасидаи шумораи 74 - дар мадҳи соҳиби Носириддини насраи алисломи абӯи алмноқб",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh74"
+    },
+    {
+      "Id": 15984,
+      "Title": " Қасидаи шумораи 75 - дар мадҳи вазири ълоءи аддӣни бўбўиаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh75"
+    },
+    {
+      "Id": 15985,
+      "Title": " Қасидаи шумораи 76",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh76"
+    },
+    {
+      "Id": 15986,
+      "Title": " Қасидаи шумораи 77",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh77"
+    },
+    {
+      "Id": 15987,
+      "Title": " Қасидаи шумораи 78 - дар мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh78"
+    },
+    {
+      "Id": 15988,
+      "Title": " Қасидаи шумораи 79 - дар мадҳи Амӣркабӣри зиёи аддӣни мўдўди Аҳмади ъсмӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh79"
+    },
+    {
+      "Id": 15989,
+      "Title": " Қасидаи шумораи 80 - дар мадҳи сдролзмони ълоءи аддӣни Маҳмӯди хуросонӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh80"
+    },
+    {
+      "Id": 15990,
+      "Title": " Қасидаи шумораи 81 - дар мадҳи соҳиби Саиди ҷалоли алўзрои ъмрбни мухлис",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh81"
+    },
+    {
+      "Id": 15991,
+      "Title": " Қасидаи шумораи 82 - дар таҳнияти иду мадҳи Носириддини абўолФтҳи тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh82"
+    },
+    {
+      "Id": 15992,
+      "Title": " Қасидаи шумораи 83 - дар таърифи иморату мадҳи соҳиби Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh83"
+    },
+    {
+      "Id": 15993,
+      "Title": " Қасидаи шумораи 84 - дар мадҳи амири Носириддини қтлғи шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh84"
+    },
+    {
+      "Id": 15994,
+      "Title": " Қасидаи шумораи 85 - дар мадҳи султони аъзами санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh85"
+    },
+    {
+      "Id": 15995,
+      "Title": " Қасидаи шумораи 86 - дар мадҳи шамси аддӣни ағли бик",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh86"
+    },
+    {
+      "Id": 15996,
+      "Title": " Қасидаи шумораи 87 - ( гуё дар идомаи қасидаи даии бомдоди ид ки бар садри рӯзгор . . . )",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh87"
+    },
+    {
+      "Id": 15997,
+      "Title": " Қасидаи шумораи 88",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh88"
+    },
+    {
+      "Id": 15998,
+      "Title": " Қасидаи шумораи 89 - дар мадҳи хоқони аъзами пирўзшоаҳи одил",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh89"
+    },
+    {
+      "Id": 15999,
+      "Title": " Қасидаи шумораи 90 - дар мадҳи амири асФҳсолори нсрҳолдини тоҷи алмулуки абўолФўорс",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh90"
+    },
+    {
+      "Id": 16000,
+      "Title": " Қасидаи шумораи 91 - дар мадҳи яке дигар аз бузургон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh91"
+    },
+    {
+      "Id": 16001,
+      "Title": " Қасидаи шумораи 92 - дар мадҳи дастури Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh92"
+    },
+    {
+      "Id": 16002,
+      "Title": " Қасидаи шумораи 93 - дар мадҳи садри аҷали зиёи аддӣни Мансур",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh93"
+    },
+    {
+      "Id": 16003,
+      "Title": " Қасидаи шумораи 94 - дар мадҳи соҳиби носролмлаҳи волидайни абўолФтҳи тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh94"
+    },
+    {
+      "Id": 16004,
+      "Title": " Қасидаи шумораи 95",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh95"
+    },
+    {
+      "Id": 16005,
+      "Title": " Қасидаи шумораи 96 - дар мадҳи султони фирӯзи шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh96"
+    },
+    {
+      "Id": 16006,
+      "Title": " Қасидаи шумораи 97 - дар мадҳи амири шамси аддӣни ағлбк",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh97"
+    },
+    {
+      "Id": 16007,
+      "Title": " Қасидаи шумораи 98 - дар сифати ҷашну мадҳи соҳиби Носириддини тоҳрбни Музаффари ҳангоми мъоўдт ба Найшобӯр",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh98"
+    },
+    {
+      "Id": 16008,
+      "Title": " Қасидаи шумораи 99 - дар мадҳи садри муаззами камоли аддӣни масъӯди ориз",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh99"
+    },
+    {
+      "Id": 16009,
+      "Title": " Қасидаи шумораи 100 - дар мадҳи Носириддини абўолФтҳи тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh100"
+    },
+    {
+      "Id": 16010,
+      "Title": " Қасидаи шумораи 101 - дар сифати маъшӯқу мадҳи амири зиёи аддӣни мўдўди Аҳмади ъсмӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh101"
+    },
+    {
+      "Id": 16011,
+      "Title": " Қасидаи шумораи 102 - дар мадҳи амири фахриддини Муҳамади мейри оби Марв",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh102"
+    },
+    {
+      "Id": 16012,
+      "Title": " Қасидаи шумораи 103 - дар мадҳу таҳнияти худоами соҳиби Носириддини тоҳрбни алмзФри ҳангоми боз омадан аз замини ғӯр ба ҷониби ҳроаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh103"
+    },
+    {
+      "Id": 16013,
+      "Title": " Қасидаи шумораи 104 - дар узр кам хидматии вмдҳи амири мўдўди Аҳмади ъсмӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh104"
+    },
+    {
+      "Id": 16014,
+      "Title": " Қасидаи шумораи 105 - дар мадҳи шамси аддӣни беҳруз",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh105"
+    },
+    {
+      "Id": 16015,
+      "Title": " Қасидаи шумораи 106 - дар мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh106"
+    },
+    {
+      "Id": 16016,
+      "Title": " Қасидаи шумораи 107 - дар мадҳи Носириддини тоҳрбни Музаффар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh107"
+    },
+    {
+      "Id": 16017,
+      "Title": " Қасидаи шумораи 108 - дар мадҳи эмоми бузурги шайхи қутби аддӣни абўолмзФри алъбодӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh108"
+    },
+    {
+      "Id": 16018,
+      "Title": " Қасидаи шумораи 109 - дар мадҳи сФўҳолдини Марями хотун",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh109"
+    },
+    {
+      "Id": 16019,
+      "Title": " Қасидаи шумораи 110 - дар мадҳи соҳиби аўҳдолдини асҳқ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh110"
+    },
+    {
+      "Id": 16020,
+      "Title": " Қасидаи шумораи 111 - дар муноҷоти бории таъолӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh111"
+    },
+    {
+      "Id": 16021,
+      "Title": " Қасидаи шумораи 112 - дар мадҳи амири асФҳсолори фахриддини аинонҷи блкои хосбк",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh112"
+    },
+    {
+      "Id": 16022,
+      "Title": " Қасидаи шумораи 113 - дар мадҳи ҷалоли аддӣни Муҳамад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh113"
+    },
+    {
+      "Id": 16023,
+      "Title": " Қасидаи шумораи 114 - дар васфи кӯшки садри Саиди Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh114"
+    },
+    {
+      "Id": 16024,
+      "Title": " Қасидаи шумораи 115 - дар мадҳи мхдрҳолкбрии ъсмаҳи аддӣни Марями хотун",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh115"
+    },
+    {
+      "Id": 16025,
+      "Title": " Қасидаи шумораи 116 - мадҳи шайхи эмоми ҷамоли алислом",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh116"
+    },
+    {
+      "Id": 16026,
+      "Title": " Қасидаи шумораи 117 - дар мадҳи Носириддини тоҳиру васфи рабиъ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh117"
+    },
+    {
+      "Id": 16027,
+      "Title": " Қасидаи шумораи 118 - дар мадҳи дастури низоми алмалики садриддини Муҳамад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh118"
+    },
+    {
+      "Id": 16028,
+      "Title": " Қасидаи шумораи 119 - душманон аз вай дурӯғӣ гуфта буданд хулӯси худу узри махдумро гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh119"
+    },
+    {
+      "Id": 16029,
+      "Title": " Қасидаи шумораи 120 - дар мадҳи камоли аддӣни абии саъди масъӯди бен аҳмдолмстўФӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh120"
+    },
+    {
+      "Id": 16030,
+      "Title": " Қасидаи шумораи 121 - дар мадҳи сдроломми камоли аддӣни Маҳмӯд",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh121"
+    },
+    {
+      "Id": 16031,
+      "Title": " Қасидаи шумораи 122 - дар мадҳи Носириддини тоҳиру таҳнияти рамазону таҳвили ҳамл",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh122"
+    },
+    {
+      "Id": 16032,
+      "Title": " Қасидаи шумораи 123 - дар мадҳи мтмни алҳзраҳи съдолдини асъади бен Исмоил",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh123"
+    },
+    {
+      "Id": 16033,
+      "Title": " Қасидаи шумораи 124 - дар мадҳи амири зиёи аддӣни мўдўди Аҳмади ъсмӣу таҳният ӯ ба ташрифи султон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh124"
+    },
+    {
+      "Id": 16034,
+      "Title": " Қасидаи шумораи 125 - дар ситоиши асби соҳиби Носири аддӣну тахаллус ба мадҳ ӯ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh125"
+    },
+    {
+      "Id": 16035,
+      "Title": " Қасидаи шумораи 126 - дар мадҳи султони ғиоси аддӣни Абушуҷоъи сулаймони шоҳи бен Муҳамад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh126"
+    },
+    {
+      "Id": 16036,
+      "Title": " Қасидаи шумораи 127 - дар мадҳи ъмодолдини пирўзшоаҳу хоҷаи ҷалоли алўзро",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh127"
+    },
+    {
+      "Id": 16037,
+      "Title": " Қасидаи шумораи 128 - дар мадҳи мФхролсодаҳи мҷдолдин Абӯтолиб наамма",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh128"
+    },
+    {
+      "Id": 16038,
+      "Title": " Қасидаи шумораи 129 - дар мадҳи рзиҳолдини Марям",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh129"
+    },
+    {
+      "Id": 16039,
+      "Title": " Қасидаи шумораи 130 - дар сифати афлоку буруҷу мадҳи Носириддини тоҳрбни алмзФр",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh130"
+    },
+    {
+      "Id": 16040,
+      "Title": " Қасидаи шумораи 131 - дар мадҳи абўолмзФри Носириддини тоҳрбни Музаффар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh131"
+    },
+    {
+      "Id": 16041,
+      "Title": " Қасидаи шумораи 132 - дар мадҳи соҳиби низоми аддӣни Муҳамад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh132"
+    },
+    {
+      "Id": 16042,
+      "Title": " Қасидаи шумораи 133 - дар мадҳи зиёи аддӣни мўдўдбни Аҳмади ъсмӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh133"
+    },
+    {
+      "Id": 16043,
+      "Title": " Қасидаи шумораи 134 - дар сифати афлоку буруҷу мадҳи соҳиби Носириддин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh134"
+    },
+    {
+      "Id": 16044,
+      "Title": " Қасидаи шумораи 135 - дар мадҳи соҳиби ҷалоли аддӣни аҳмдбни мухлис",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh135"
+    },
+    {
+      "Id": 16045,
+      "Title": " Қасидаи шумораи 136 - дар таҳнияти моҳи рамазону мадҳи маҷди аддӣни Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh136"
+    },
+    {
+      "Id": 16046,
+      "Title": " Қасидаи шумораи 137 - қоли фии алтФохру шкоиаҳ алзмон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh137"
+    },
+    {
+      "Id": 16047,
+      "Title": " Қасидаи шумораи 138 - дар шукри маҷлиси соҳиби Носириддин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh138"
+    },
+    {
+      "Id": 16048,
+      "Title": " Қасидаи шумораи 139 - дар сифати боргоҳи малики алўзрои мухлиси аддӣн аз забони сафа",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh139"
+    },
+    {
+      "Id": 16049,
+      "Title": " Қасидаи шумораи 140 - мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh140"
+    },
+    {
+      "Id": 16050,
+      "Title": " Қасидаи шумораи 141 - мадҳи садри тоҷи аддӣни иброҳӣм",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh141"
+    },
+    {
+      "Id": 16051,
+      "Title": " Қасидаи шумораи 142 - дар мадҳи абўолФтҳи тоҳрбни Музаффари вазир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh142"
+    },
+    {
+      "Id": 16052,
+      "Title": " Қасидаи шумораи 143 - дар мадҳи сидоҷли ъмодолдини Абулфазли тавроне",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh143"
+    },
+    {
+      "Id": 16053,
+      "Title": " Қасидаи шумораи 144 - дар мадҳи амири одили зиёи аддӣни мўдўди Аҳмади ъсмӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh144"
+    },
+    {
+      "Id": 16054,
+      "Title": " Қасидаи шумораи 145 - чун садраъзами мҷдолдини Абулҳасани умронӣ аз Самарқанд бозомаду султон ташрифаш фармуд аъдо бар ӯ аФтриҳо карданд дар дафъи он аФтриҳои анварии ин қасида бигуфт",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh145"
+    },
+    {
+      "Id": 16055,
+      "Title": " Қасидаи шумораи 146 - дар мадҳи яке аз амирон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh146"
+    },
+    {
+      "Id": 16056,
+      "Title": " Қасидаи шумораи 147 - мадҳи яке аз ақвом подшоҳ кунад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh147"
+    },
+    {
+      "Id": 16057,
+      "Title": " Қасидаи шумораи 148 - дар мадҳи яке аз бузургон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh148"
+    },
+    {
+      "Id": 16058,
+      "Title": " Қасидаи шумораи 149 - дар мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh149"
+    },
+    {
+      "Id": 16059,
+      "Title": " Қасидаи шумораи 150 - дар мадҳ Фирўзшоаҳ гуфтау илтизоми ончии ҳазрат сулаймон дошта аз маротиби ҷоҳ ва неъмат намӯда",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh150"
+    },
+    {
+      "Id": 16060,
+      "Title": " Қасидаи шумораи 151 - дар мадҳи фахролсодоти мҷдолдин Абӯтолиб наамма",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh151"
+    },
+    {
+      "Id": 16061,
+      "Title": " Қасидаи шумораи 152 - дар мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh152"
+    },
+    {
+      "Id": 16062,
+      "Title": " Қасидаи шумораи 153 - фахриддини холиди қитъае ба матлаъи зер ба анварии навишта ва ӯро мадҳ гуфта анварӣ дар ҷавоби фахриддини қасидаи зайлро гуфтау писар ӯро ки Тифл бӯда сутӯда",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh153"
+    },
+    {
+      "Id": 16063,
+      "Title": " Қасидаи шумораи 154 - мадҳи малики алосхёи абўолмФохри амири фахриддин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh154"
+    },
+    {
+      "Id": 16064,
+      "Title": " Қасидаи шумораи 155 - дар мадҳи ҷалоли алўзрои мҷдолдини алӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh155"
+    },
+    {
+      "Id": 16065,
+      "Title": " Қасидаи шумораи 156 - дар мадҳи Носириддини тоҳрбни Музаффар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh156"
+    },
+    {
+      "Id": 16066,
+      "Title": " Қасидаи шумораи 157 - дар мадҳи малики ъздолдини туғрули такин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh157"
+    },
+    {
+      "Id": 16067,
+      "Title": " Қасидаи шумораи 158 - дар мадҳи амири туғрули такин",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh158"
+    },
+    {
+      "Id": 16068,
+      "Title": " Қасидаи шумораи 159 - дар мадҳи малики муаззами ъмодолдини Фирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh159"
+    },
+    {
+      "Id": 16069,
+      "Title": " Қасидаи шумораи 160 - дар мадҳи амири асФҳсолори фахриддини аинонҷи блкои хосбк",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh160"
+    },
+    {
+      "Id": 16070,
+      "Title": " Қасидаи шумораи 161 - дар мадҳи пирўзшоаҳи одил",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh161"
+    },
+    {
+      "Id": 16071,
+      "Title": " Қасидаи шумораи 162 - дар мадҳи зиёи аддӣни мўдўди Аҳмади ъсмии баъд аз ҳабс",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh162"
+    },
+    {
+      "Id": 16072,
+      "Title": " Қасидаи шумораи 163 - дар мадҳи малики алъодли абўолФтҳи маликшоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh163"
+    },
+    {
+      "Id": 16073,
+      "Title": " Қасидаи шумораи 164 - мадҳи камоли аддӣни абўолмҳосни наср",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh164"
+    },
+    {
+      "Id": 16074,
+      "Title": " Қасидаи шумораи 165 - дар мадҳи садри камоли аддӣни Муҳамад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh165"
+    },
+    {
+      "Id": 16075,
+      "Title": " Қасидаи шумораи 166 - дар мадҳи Фирўзшоаҳи одилу васфи улҳол рафтан ба термаду ситоиши султони алсодаҳи Сайиди термад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh166"
+    },
+    {
+      "Id": 16076,
+      "Title": " Қасидаи шумораи 167 - дар мадҳи садраъзами зини аддӣни абди аллоҳу шукр сиҳҳат ёфтан ӯ аз беморӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh167"
+    },
+    {
+      "Id": 16077,
+      "Title": " Қасидаи шумораи 168 - дар мадҳи амири ълоءи аддӣни исҳоқ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh168"
+    },
+    {
+      "Id": 16078,
+      "Title": " Қасидаи шумораи 169 - дар таҳнияти иду мадҳи соҳиби Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh169"
+    },
+    {
+      "Id": 16079,
+      "Title": " Қасидаи шумораи 170 - мадҳи султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh170"
+    },
+    {
+      "Id": 16080,
+      "Title": " Қасидаи шумораи 171 - дар мадҳи сидҳолхўотини ъсмаҳи алднёи волидайни таркони хотун",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh171"
+    },
+    {
+      "Id": 16081,
+      "Title": " Қасидаи шумораи 172 - мадҳи хоқони алмъзми тФқоҷи хон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh172"
+    },
+    {
+      "Id": 16082,
+      "Title": " Қасидаи шумораи 173 - аз дӯстӣ қадре арзан барои фохтаи хоста",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh173"
+    },
+    {
+      "Id": 16083,
+      "Title": " Қасидаи шумораи 174 - мадҳи султони санҷари анороллаҳи барраона",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh174"
+    },
+    {
+      "Id": 16084,
+      "Title": " Қасидаи шумораи 175 - дар мадҳи султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh175"
+    },
+    {
+      "Id": 16085,
+      "Title": " Қасидаи шумораи 176 - мадҳи султони Саиди снҷрбни маликшоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh176"
+    },
+    {
+      "Id": 16086,
+      "Title": " Қасидаи шумораи 177",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh177"
+    },
+    {
+      "Id": 16087,
+      "Title": " Қасидаи шумораи 178 - дар мадҳи ъмодолдини фирӯзи шоҳи одил",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh178"
+    },
+    {
+      "Id": 16088,
+      "Title": " Қасидаи шумораи 179 - дар мадҳи малики муаззами Фирўшоаҳи одил",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh179"
+    },
+    {
+      "Id": 16089,
+      "Title": " Қасидаи шумораи 180 - дар мадҳи соҳиби ҷалоли аддӣни Аҳмади мухлис",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh180"
+    },
+    {
+      "Id": 16090,
+      "Title": " Қасидаи шумораи 181 - дар мадҳи амири аҷали фахриддини абўолмФохри маърӯф ба обӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh181"
+    },
+    {
+      "Id": 16091,
+      "Title": " Қасидаи шумораи 182 - дар мадҳи сидолсодоти ҷаъфари алавӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh182"
+    },
+    {
+      "Id": 16092,
+      "Title": " Қасидаи шумораи 183",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh183"
+    },
+    {
+      "Id": 16093,
+      "Title": " Қасидаи шумораи 184 - дар сифати қасру боғи мансӯрӣау мадҳи Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh184"
+    },
+    {
+      "Id": 16094,
+      "Title": " Қасидаи шумораи 185 - дар мадҳи Фхролсодаҳи мҷдолдин Абӯтолиб наамма",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh185"
+    },
+    {
+      "Id": 16095,
+      "Title": " Қасидаи шумораи 186 - дар таҳнияти иду мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh186"
+    },
+    {
+      "Id": 16096,
+      "Title": " Қасидаи шумораи 187 - мадҳи абўолмФохри амири фахриддини мироби Марви маърӯф ба обӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh187"
+    },
+    {
+      "Id": 16097,
+      "Title": " Қасидаи шумораи 188 - дар мазаммати шеъру шоирӣу фазилати илму ҳикмат",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh188"
+    },
+    {
+      "Id": 16098,
+      "Title": " Қасидаи шумораи 189 - дар мадҳи дастури ҷалоли аддӣни умр",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh189"
+    },
+    {
+      "Id": 16099,
+      "Title": " Қасидаи шумораи 190 - дар мадҳи садри муаззами фахриддини мҳмдбни иброҳӣми сиррӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh190"
+    },
+    {
+      "Id": 16100,
+      "Title": " Қасидаи шумораи 191 - дар сифати базму мадҳи малики аъзами имоди аддӣни Фирўзшоаҳу дастури бузург",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh191"
+    },
+    {
+      "Id": 16101,
+      "Title": " Қасидаи шумораи 192 - мадҳи хоқони аъзами рукни аддӣни қлҷи тФғоҷи хон",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh192"
+    },
+    {
+      "Id": 16102,
+      "Title": " Қасидаи шумораи 193 - сўгндномаҳ эй ки анварӣ дар нафии ҳаҷви қуббаи ислом Балх гуфтау акобри Балхро мадҳ карда",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh193"
+    },
+    {
+      "Id": 16103,
+      "Title": " Қасидаи шумораи 194 - дар мадҳи садри аҷали хоҷаи мҷиролдини Муҳамад",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh194"
+    },
+    {
+      "Id": 16104,
+      "Title": " Қасидаи шумораи 195 - дар мадҳи султони аъзами снҷрбни маликшоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh195"
+    },
+    {
+      "Id": 16105,
+      "Title": " Қасидаи шумораи 196 - дар мадҳи Носириддини тӯтии бк",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh196"
+    },
+    {
+      "Id": 16106,
+      "Title": " Қасидаи шумораи 197",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh197"
+    },
+    {
+      "Id": 16107,
+      "Title": " Қасидаи шумораи 198 - мадҳи Носириддини тӯтии бику ъздолдини кндкз",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh198"
+    },
+    {
+      "Id": 28321,
+      "Title": " Қасидаи шумораи 199 - дар мадҳи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh199"
+    },
+    {
+      "Id": 28323,
+      "Title": " Қасидаи шумораи 200 - дар мадҳи мҷдолдини Абулҳасани улумронеи азои шарфаи алстони болтшриФ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh200"
+    },
+    {
+      "Id": 28324,
+      "Title": " Қасидаи шумораи 201 - дар мадҳи садри камоли аддӣни ориз",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh201"
+    },
+    {
+      "Id": 28325,
+      "Title": " Қасидаи шумораи 202 - дар узр норафтани иёдату мадҳи садри муаззами мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh202"
+    },
+    {
+      "Id": 28326,
+      "Title": " Қасидаи шумораи 203 - дар мадҳи ъмодолдини пирўзшоаҳи одил",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh203"
+    },
+    {
+      "Id": 28327,
+      "Title": " Қасидаи шумораи 204 - дар мадҳи ъмодолдини пирўзшоаҳи одил",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh204"
+    },
+    {
+      "Id": 28328,
+      "Title": " Қасидаи шумораи 205 - дар мадҳи Сайиди содот",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh205"
+    },
+    {
+      "Id": 28329,
+      "Title": " Қасидаи шумораи 206 - дар мадҳи ъзизолдини тғроӣӣ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh206"
+    },
+    {
+      "Id": 28330,
+      "Title": " Қасидаи шумораи 207 - дар мадҳи сулаймони шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh207"
+    },
+    {
+      "Id": 28331,
+      "Title": " Қасидаи шумораи 208",
+      "FullUrl": "/anvari/divan-anvari/ghaside-anvari/sh208"
+    }
+  ]
+}

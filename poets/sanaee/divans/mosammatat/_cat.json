@@ -1,0 +1,25 @@
+{
+  "Id": 195,
+  "PoetId": 10,
+  "ParentId": 189,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/sanaee/divans/mosammatat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12733,
+      "Title": " Шумораи 1 - афганда дар шӯру шағаби ҷону дили ушшоқ ро",
+      "FullUrl": "/sanaee/divans/mosammatat/sh1"
+    },
+    {
+      "Id": 12735,
+      "Title": " Шумораи 2 - аз ман ҷудо шуд ногаҳон бар ман ҷаҳон шуд чун қафас",
+      "FullUrl": "/sanaee/divans/mosammatat/sh2"
+    },
+    {
+      "Id": 27233,
+      "Title": " Шумораи 3 - дар мадҳи хоҷаи ҳакими ҳасани асъади ғазнавӣ",
+      "FullUrl": "/sanaee/divans/mosammatat/sh3"
+    }
+  ]
+}

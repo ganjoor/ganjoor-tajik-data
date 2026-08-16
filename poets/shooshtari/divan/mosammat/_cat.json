@@ -1,0 +1,30 @@
+{
+  "Id": 3020,
+  "PoetId": 176,
+  "ParentId": 3018,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/shooshtari/divan/mosammat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131920,
+      "Title": " Шумораи 1 - дар мадҳи амири муъминони алӣ ( ъ )",
+      "FullUrl": "/shooshtari/divan/mosammat/sh1"
+    },
+    {
+      "Id": 131921,
+      "Title": " Шумораи 2 - дар мадҳи ҳазрати амир ( ъ )",
+      "FullUrl": "/shooshtari/divan/mosammat/sh2"
+    },
+    {
+      "Id": 131922,
+      "Title": " Шумораи 3 - дар мадҳи амири муъминони алӣ ( ъ )",
+      "FullUrl": "/shooshtari/divan/mosammat/sh3"
+    },
+    {
+      "Id": 131923,
+      "Title": " Шумораи 4 - дар тавассул ба ҳазрати Сайидошуҳадо ( ъ ) ҷиҳати рафъи марази тоъӯн",
+      "FullUrl": "/shooshtari/divan/mosammat/sh4"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Id": 2609,
+  "PoetId": 130,
+  "TajikTitle": " Асири шаҳристонӣ",
+  "FullUrl": "/shahrestani",
+  "ChildCats": [
+    {
+      "Id": 2610,
+      "Title": " Девони ашъор",
+      "FullUrl": "/shahrestani/divan"
+    }
+  ],
+  "Poems": []
+}

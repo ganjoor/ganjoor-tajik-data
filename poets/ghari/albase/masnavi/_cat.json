@@ -1,0 +1,20 @@
+{
+  "Id": 2970,
+  "PoetId": 169,
+  "ParentId": 2966,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/ghari/albase/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 129999,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghari/albase/masnavi/sh1"
+    },
+    {
+      "Id": 130000,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghari/albase/masnavi/sh2"
+    }
+  ]
+}

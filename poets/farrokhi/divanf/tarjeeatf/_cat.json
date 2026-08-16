@@ -1,0 +1,25 @@
+{
+  "Id": 226,
+  "PoetId": 15,
+  "ParentId": 223,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/farrokhi/divanf/tarjeeatf",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 14359,
+      "Title": " Шумораи 1 - дар мадҳи амири Абуёқӯби Юсуфи бен Носириддин",
+      "FullUrl": "/farrokhi/divanf/tarjeeatf/sh1"
+    },
+    {
+      "Id": 14360,
+      "Title": " Шумораи 2 - дар мадҳи амиробўи Муҳамади бен Маҳмӯди ғазнавӣ",
+      "FullUrl": "/farrokhi/divanf/tarjeeatf/sh2"
+    },
+    {
+      "Id": 62836,
+      "Title": " Шумораи 3 - дар мадҳи Абулҳасани алии бен фазли бен Аҳмади маърӯф ба ҳуҷҷоҷ",
+      "FullUrl": "/farrokhi/divanf/tarjeeatf/sh3"
+    }
+  ]
+}

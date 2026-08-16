@@ -1,0 +1,1030 @@
+{
+  "Id": 191,
+  "PoetId": 10,
+  "ParentId": 189,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/sanaee/divans/ghaside-sanaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12540,
+      "Title": " Қасидаи шумораи 1 - дар мадҳи амини алмлаҳи қозии ъбдолўдўдбни Абдуссамад",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh1"
+    },
+    {
+      "Id": 12541,
+      "Title": " Қасидаи шумораи 2 - дар тафсир чанд сӯрау наъти расӯли акраму мадҳи қозии ъбдолўдўд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh2"
+    },
+    {
+      "Id": 12542,
+      "Title": " Қасидаи шумораи 3 - ин қасидаро орифи заргар дар мадҳ сенае гуфта",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh3"
+    },
+    {
+      "Id": 12543,
+      "Title": " Қасидаи шумораи 4 - дар посухи қасидаи орифи заргар",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh4"
+    },
+    {
+      "Id": 12544,
+      "Title": " Қасидаи шумораи 5 - дар наъти расӯли акраму мадҳи орифи заргар",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh5"
+    },
+    {
+      "Id": 12545,
+      "Title": " Қасидаи шумораи 6 - дар шикояти рӯзгор ва бе вафоеи мардум",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh6"
+    },
+    {
+      "Id": 12546,
+      "Title": " Қасидаи шумораи 7 - дар мақоми аҳли тавҳид",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh7"
+    },
+    {
+      "Id": 12547,
+      "Title": " Қасидаи шумораи 8 - дар мадҳи қозии иҳёи соид",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh8"
+    },
+    {
+      "Id": 12548,
+      "Title": " Қасидаи шумораи 9 - дар тавҳид",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh9"
+    },
+    {
+      "Id": 12549,
+      "Title": " Қасидаи шумораи 10 - дар тавозуъи аҳли ҳақ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh10"
+    },
+    {
+      "Id": 12550,
+      "Title": " Қасидаи шумораи 11",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh11"
+    },
+    {
+      "Id": 12551,
+      "Title": " Қасидаи шумораи 12 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh12"
+    },
+    {
+      "Id": 12552,
+      "Title": " Қасидаи шумораи 13",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh13"
+    },
+    {
+      "Id": 12553,
+      "Title": " Қасидаи шумораи 14 - дар насиҳату тарки тамаллуқ аз халқ гуяд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh14"
+    },
+    {
+      "Id": 12554,
+      "Title": " Қасидаи шумораи 15 - ин тавҳид ба ҳазрат ғазнӣн гуфта шуд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh15"
+    },
+    {
+      "Id": 12555,
+      "Title": " Қасидаи шумораи 16 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh16"
+    },
+    {
+      "Id": 12556,
+      "Title": " Қасидаи шумораи 17 - дар мадҳи хоҷаи масъӯди алии бен иброҳӣм",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh17"
+    },
+    {
+      "Id": 12557,
+      "Title": " Қасидаи шумораи 18",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh18"
+    },
+    {
+      "Id": 12558,
+      "Title": " Қасидаи шумораи 19",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh19"
+    },
+    {
+      "Id": 12559,
+      "Title": " Қасидаи шумораи 20 - дар мадҳи Сайиди амиди сидолшърои Абӯтолиби Муҳамади носирии алавӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh20"
+    },
+    {
+      "Id": 12560,
+      "Title": " Қасидаи шумораи 21 - дар мазаммати аҳли рӯзгор",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh21"
+    },
+    {
+      "Id": 12561,
+      "Title": " Қасидаи шумораи 22 - ин қасидаро эмоми алии бен ҳисм дар мадҳ сенае гуфта аст",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh22"
+    },
+    {
+      "Id": 12562,
+      "Title": " Қасидаи шумораи 23 - дар ҷавоби қасидаи алии бен ҳисм",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh23"
+    },
+    {
+      "Id": 12563,
+      "Title": " Қасидаи шумораи 24 - дар мадҳи бҳромшоаҳ аз забон ӯ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh24"
+    },
+    {
+      "Id": 12564,
+      "Title": " Қасидаи шумораи 25 - дар ситоиши султони санҷар",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh25"
+    },
+    {
+      "Id": 12565,
+      "Title": " Қасидаи шумораи 26 - дар мадҳи қозии ъбдолўдўди ғазнавӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh26"
+    },
+    {
+      "Id": 12566,
+      "Title": " Қасидаи шумораи 27 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh27"
+    },
+    {
+      "Id": 12567,
+      "Title": " Қасидаи шумораи 28 - ҳар чаҳ ҳақ бошад беҳуҷҷат ва бурҳон нест",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh28"
+    },
+    {
+      "Id": 12568,
+      "Title": " Қасидаи шумораи 29 - мадҳи Юсуфи бен Аҳмади масъӯди шоҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh29"
+    },
+    {
+      "Id": 12569,
+      "Title": " Қасидаи шумораи 30 - дар мадҳи дўлтшоаҳи ғазнавӣу бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh30"
+    },
+    {
+      "Id": 12570,
+      "Title": " Қасидаи шумораи 31 - дар таълими таии тариқи маърифат",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh31"
+    },
+    {
+      "Id": 12571,
+      "Title": " Қасидаи шумораи 32",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh32"
+    },
+    {
+      "Id": 12572,
+      "Title": " Қасидаи шумораи 33",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh33"
+    },
+    {
+      "Id": 12573,
+      "Title": " Қасидаи шумораи 34 - дар дил набастан ба меҳри дунё",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh34"
+    },
+    {
+      "Id": 12574,
+      "Title": " Қасидаи шумораи 35 - дар ситоиши шеър хеш гуяд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh35"
+    },
+    {
+      "Id": 12575,
+      "Title": " Қасидаи шумораи 36 - дар сифати маъшӯқи рӯҳонӣу таҷаллӣоти нӯронӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh36"
+    },
+    {
+      "Id": 12576,
+      "Title": " Қасидаи шумораи 37 - дар мадҳи хоҷаи ҳакими Абулҳасани алии бен Муҳамади табиб",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh37"
+    },
+    {
+      "Id": 12577,
+      "Title": " Қасидаи шумораи 38",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh38"
+    },
+    {
+      "Id": 12578,
+      "Title": " Қасидаи шумораи 39 - дар мадҳи хоҷаи амиди сқҳолмлк , тоҳир",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh39"
+    },
+    {
+      "Id": 12579,
+      "Title": " Қасидаи шумораи 40 - дар мадҳи амири бори султон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh40"
+    },
+    {
+      "Id": 12580,
+      "Title": " Қасидаи шумораи 41 - суханӣ аз мироси устодон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh41"
+    },
+    {
+      "Id": 12581,
+      "Title": " Қасидаи шумораи 42 - дар зуҳду мавъиза",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh42"
+    },
+    {
+      "Id": 12582,
+      "Title": " Қасидаи шумораи 43 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh43"
+    },
+    {
+      "Id": 12583,
+      "Title": " Қасидаи шумораи 44 - дар мадҳи амири Исмоили бен иброҳӣм",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh44"
+    },
+    {
+      "Id": 12584,
+      "Title": " Қасидаи шумораи 45 - дар тзииФи уламоӣ днёҷўӣ гуфта шуд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh45"
+    },
+    {
+      "Id": 12585,
+      "Title": " Қасидаи шумораи 46 - дар мазаммати душманону ҷоҳилон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh46"
+    },
+    {
+      "Id": 12586,
+      "Title": " Қасидаи шумораи 47",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh47"
+    },
+    {
+      "Id": 12587,
+      "Title": " Қасидаи шумораи 48 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh48"
+    },
+    {
+      "Id": 12588,
+      "Title": " Қасидаи шумораи 49 - дар тағйири аҳволи мардуму дигаргунии рӯзгор",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh49"
+    },
+    {
+      "Id": 12589,
+      "Title": " Қасидаи шумораи 50 - дар васфи баҳор",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh50"
+    },
+    {
+      "Id": 12590,
+      "Title": " Қасидаи шумораи 51 - дар истиғнои маъшӯқи таннозу вафои ошиқ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh51"
+    },
+    {
+      "Id": 12591,
+      "Title": " Қасидаи шумораи 52 -у аизо дар мазаммати дунёи ҷӯён",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh52"
+    },
+    {
+      "Id": 12592,
+      "Title": " Қасидаи шумораи 53 - ин шеърро ҳакими сенае дар посухи яке аз шуъаро гуфта",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh53"
+    },
+    {
+      "Id": 12593,
+      "Title": " Қасидаи шумораи 54 - он шоири ин шеърро дар посухи ҳаким сенае фиристод",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh54"
+    },
+    {
+      "Id": 12594,
+      "Title": " Қасидаи шумораи 55 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh55"
+    },
+    {
+      "Id": 12595,
+      "Title": " Қасидаи шумораи 56 - дар наъти расӯли акраму асҳоби пок ӯ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh56"
+    },
+    {
+      "Id": 12596,
+      "Title": " Қасидаи шумораи 57 - дар мадҳи сайф алҳақ Муҳамади Мансур",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh57"
+    },
+    {
+      "Id": 12597,
+      "Title": " Қасидаи шумораи 58 - дар мазаммати офияти ҷӯӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh58"
+    },
+    {
+      "Id": 12598,
+      "Title": " Қасидаи шумораи 59 - аз роҳи пари мхоФт ишқ гуяд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh59"
+    },
+    {
+      "Id": 12599,
+      "Title": " Қасидаи шумораи 60 - дар мадҳи носеҳи алмалики камоли аддӣни шайхи алҳрмини хатиби нўободӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh60"
+    },
+    {
+      "Id": 12600,
+      "Title": " Қасидаи шумораи 61 - на ҳар ки ба тавр равад Мӯсо умрон шавад",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh61"
+    },
+    {
+      "Id": 12601,
+      "Title": " Қасидаи шумораи 62 - дар иззати азлат ва қаноат гуяд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh62"
+    },
+    {
+      "Id": 12602,
+      "Title": " Қасидаи шумораи 63 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh63"
+    },
+    {
+      "Id": 12603,
+      "Title": " Қасидаи шумораи 64",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh64"
+    },
+    {
+      "Id": 12604,
+      "Title": " Қасидаи шумораи 65 - дар мадҳи тоҷи алъсри ҳасани аҷоибӣ ба ҳасани зишт",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh65"
+    },
+    {
+      "Id": 12605,
+      "Title": " Қасидаи шумораи 66 - дар мадҳи хоҷаи мҳмдбни хоҷаи умр",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh66"
+    },
+    {
+      "Id": 12606,
+      "Title": " Қасидаи шумораи 67 - дар таҳнияти сулҳи хоҷаи эмоми Мансуру сайф алҳақ шайхи алислом",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh67"
+    },
+    {
+      "Id": 12607,
+      "Title": " Қасидаи шумораи 68 - дар андарзи тоҳрбни алии сқаҳи алмалик",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh68"
+    },
+    {
+      "Id": 12608,
+      "Title": " Қасидаи шумораи 69 - дар ваҳдонияти зоти борӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh69"
+    },
+    {
+      "Id": 12609,
+      "Title": " Қасидаи шумораи 70 - дар мадҳи сарҳанги амиди Муҳамади хатиби ҳрўӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh70"
+    },
+    {
+      "Id": 12610,
+      "Title": " Қасидаи шумораи 71 - мавъиза дар иҷтиноб аз ғуруру кибру ҳирс",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh71"
+    },
+    {
+      "Id": 12611,
+      "Title": " Қасидаи шумораи 72 - дар мадҳи Абулмаъолии Юсуфи бен Аҳмад",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh72"
+    },
+    {
+      "Id": 12612,
+      "Title": " Қасидаи шумораи 73 - муноқишаи марди даҳрӣ бо бўҳниФаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh73"
+    },
+    {
+      "Id": 12613,
+      "Title": " Қасидаи шумораи 74 - дар мадҳи алии бен Муҳамади табиб",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh74"
+    },
+    {
+      "Id": 12614,
+      "Title": " Қасидаи шумораи 75 - мавъизау насиҳат дар иҷтиноб аз захорифи дунё",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh75"
+    },
+    {
+      "Id": 12615,
+      "Title": " Қасидаи шумораи 76 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh76"
+    },
+    {
+      "Id": 12616,
+      "Title": " Қасидаи шумораи 77 - дар мадҳи Юсуфи бен ҳаддодӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh77"
+    },
+    {
+      "Id": 12617,
+      "Title": " Қасидаи шумораи 78 - дар мадҳи хоҷаи абӯи насри Мансури Саид",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh78"
+    },
+    {
+      "Id": 12618,
+      "Title": " Қасидаи шумораи 79 - дар таъзияти хоҷаи масъӯду таҳнияти фарзанд ӯ хоҷаи Аҳмад",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh79"
+    },
+    {
+      "Id": 12619,
+      "Title": " Қасидаи шумораи 80 - дар тарғиби мардон ба эҳтироз аз занони длФриб",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh80"
+    },
+    {
+      "Id": 12620,
+      "Title": " Қасидаи шумораи 81",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh81"
+    },
+    {
+      "Id": 12621,
+      "Title": " Қасидаи шумораи 82",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh82"
+    },
+    {
+      "Id": 12622,
+      "Title": " Қасидаи шумораи 83 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh83"
+    },
+    {
+      "Id": 12623,
+      "Title": " Қасидаи шумораи 84 - дар мадҳи Абуумри Усмони Мухтории шоири ғазнавӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh84"
+    },
+    {
+      "Id": 12624,
+      "Title": " Қасидаи шумораи 85 - тааммул бо хештану розу ниёз бо парвардгор",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh85"
+    },
+    {
+      "Id": 12625,
+      "Title": " Қасидаи шумораи 86 - дар мадҳи масъӯди бен абўолФтҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh86"
+    },
+    {
+      "Id": 12626,
+      "Title": " Қасидаи шумораи 87 - дар тарғиби таии тариқи ҳақиқат",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh87"
+    },
+    {
+      "Id": 12627,
+      "Title": " Қасидаи шумораи 88 - дар андарзу тарғиб дар тариқи ҳақиқат",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh88"
+    },
+    {
+      "Id": 12628,
+      "Title": " Қасидаи шумораи 89",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh89"
+    },
+    {
+      "Id": 12629,
+      "Title": " Қасидаи шумораи 90 - ин қасидаро ҳам ҳангоми иқомат дар сарахси сурӯда",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh90"
+    },
+    {
+      "Id": 12630,
+      "Title": " Қасидаи шумораи 91",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh91"
+    },
+    {
+      "Id": 12631,
+      "Title": " Қасидаи шумораи 92 - дар ситоиши қозии абўолбркоти бен мубораки фатҳӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh92"
+    },
+    {
+      "Id": 12632,
+      "Title": " Қасидаи шумораи 93 - дар накӯҳиши асҳоби даъво",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh93"
+    },
+    {
+      "Id": 12633,
+      "Title": " Қасидаи шумораи 94",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh94"
+    },
+    {
+      "Id": 12634,
+      "Title": " Қасидаи шумораи 95 - дар мадҳи қозии абўолФтҳи баракоти бен муборак",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh95"
+    },
+    {
+      "Id": 12635,
+      "Title": " Қасидаи шумораи 96 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh96"
+    },
+    {
+      "Id": 12636,
+      "Title": " Қасидаи шумораи 97 - дар ситоиши яке аз бузургон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh97"
+    },
+    {
+      "Id": 12637,
+      "Title": " Қасидаи шумораи 98 - дар мадҳи сарҳанги амири Муҳамади ҳрўӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh98"
+    },
+    {
+      "Id": 12638,
+      "Title": " Қасидаи шумораи 99 - дар баёни иззату ҷалоли зоти ақдаси илоҳӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh99"
+    },
+    {
+      "Id": 12639,
+      "Title": " Қасидаи шумораи 100 - дар бораи алии бен Муҳамади табиби ғазнавӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh100"
+    },
+    {
+      "Id": 12640,
+      "Title": " Қасидаи шумораи 101 - шикоят аз дигаргунии ҳоли рӯзгор",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh101"
+    },
+    {
+      "Id": 12641,
+      "Title": " Қасидаи шумораи 102 - дар накӯҳиши днёдорон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh102"
+    },
+    {
+      "Id": 12642,
+      "Title": " Қасидаи шумораи 103 - дар наъти расӯли акрам",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh103"
+    },
+    {
+      "Id": 12643,
+      "Title": " Қасидаи шумораи 104 - дар наъти расӯли акрам",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh104"
+    },
+    {
+      "Id": 12644,
+      "Title": " Қасидаи шумораи 105 - дар мадҳи эмоми зкии аддӣни бен Ҳамзаи балхӣу накӯҳиши хоҷаи асъади ҳрўӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh105"
+    },
+    {
+      "Id": 12645,
+      "Title": " Қасидаи шумораи 106 - дар мавъизау насиҳати абнои замон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh106"
+    },
+    {
+      "Id": 12646,
+      "Title": " Қасидаи шумораи 107",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh107"
+    },
+    {
+      "Id": 12647,
+      "Title": " Қасидаи шумораи 108",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh108"
+    },
+    {
+      "Id": 12648,
+      "Title": " Қасидаи шумораи 109",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh109"
+    },
+    {
+      "Id": 12649,
+      "Title": " Қасидаи шумораи 110",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh110"
+    },
+    {
+      "Id": 12650,
+      "Title": " Қасидаи шумораи 111 - дар истиғнои табъ хеш гуяд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh111"
+    },
+    {
+      "Id": 12651,
+      "Title": " Қасидаи шумораи 112 - дар накӯҳишу ибрози норизоӣ аз худ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh112"
+    },
+    {
+      "Id": 12652,
+      "Title": " Қасидаи шумораи 113 - дар аҳвол худ гуяд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh113"
+    },
+    {
+      "Id": 12653,
+      "Title": " Қасидаи шумораи 114 - дар орзӯии марг",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh114"
+    },
+    {
+      "Id": 12654,
+      "Title": " Қасидаи шумораи 115",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh115"
+    },
+    {
+      "Id": 12655,
+      "Title": " Қасидаи шумораи 116 - дар сифоти зоти ақдаси борӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh116"
+    },
+    {
+      "Id": 12656,
+      "Title": " Қасидаи шумораи 117",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh117"
+    },
+    {
+      "Id": 12657,
+      "Title": " Қасидаи шумораи 118",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh118"
+    },
+    {
+      "Id": 12658,
+      "Title": " Қасидаи шумораи 119",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh119"
+    },
+    {
+      "Id": 12659,
+      "Title": " Қасидаи шумораи 120",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh120"
+    },
+    {
+      "Id": 12660,
+      "Title": " Қасидаи шумораи 121",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh121"
+    },
+    {
+      "Id": 12661,
+      "Title": " Қасидаи шумораи 122",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh122"
+    },
+    {
+      "Id": 12662,
+      "Title": " Қасидаи шумораи 123 - дар иштиёқи каъбау сафари ҳаҷ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh123"
+    },
+    {
+      "Id": 12663,
+      "Title": " Қасидаи шумораи 124",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh124"
+    },
+    {
+      "Id": 12664,
+      "Title": " Қасидаи шумораи 125 - дар мадҳи хоҷаи муайяни аддӣни Абунасри аҳмдбни фазли ғазнавӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh125"
+    },
+    {
+      "Id": 12665,
+      "Title": " Қасидаи шумораи 126 - дар наъти алӣ ( ъ )",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh126"
+    },
+    {
+      "Id": 12666,
+      "Title": " Қасидаи шумораи 127 - дар ситоиши алии бен ҳасани баҳрӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh127"
+    },
+    {
+      "Id": 12667,
+      "Title": " Қасидаи шумораи 128 - дар мадҳи насруллоҳи бен Довӯди сарахсӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh128"
+    },
+    {
+      "Id": 12668,
+      "Title": " Қасидаи шумораи 129 - дар мадҳи алии бен ҳасан",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh129"
+    },
+    {
+      "Id": 12669,
+      "Title": " Қасидаи шумораи 130 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh130"
+    },
+    {
+      "Id": 12670,
+      "Title": " Қасидаи шумораи 131 - дар мадҳи қозии наҷми аддӣни ҳасани ғазнавӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh131"
+    },
+    {
+      "Id": 12671,
+      "Title": " Қасидаи шумораи 132 - дар накӯҳиши ҳирсу ҳўӣу ҳавас",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh132"
+    },
+    {
+      "Id": 12672,
+      "Title": " Қасидаи шумораи 133 - дар ситоиши хоҷаи асъади ҳрўӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh133"
+    },
+    {
+      "Id": 12673,
+      "Title": " Қасидаи шумораи 134",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh134"
+    },
+    {
+      "Id": 12674,
+      "Title": " Қасидаи шумораи 135 - дар мадҳи хоҷаи ълоءи аддӣни Абуёқӯби Юсуфи бен Аҳмади ҳаддодии шолнкии ғазнавӣу Абулмаъолии аҳмдбни Юсуф",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh135"
+    },
+    {
+      "Id": 12675,
+      "Title": " Қасидаи шумораи 136 - дар мадҳи амини аддӣни розӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh136"
+    },
+    {
+      "Id": 12676,
+      "Title": " Қасидаи шумораи 137 - маърӯфӣ буд зани салита Эй дошт ӯро ба қозии барда буд ва ранҷ менамӯд дар ҳақ вай гуяд",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh137"
+    },
+    {
+      "Id": 12677,
+      "Title": " Қасидаи шумораи 138 - дар мадҳи Муҳамади таркин бғрохон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh138"
+    },
+    {
+      "Id": 12678,
+      "Title": " Қасидаи шумораи 139 - дар наъти эмоми ҳаштум ( ъ )",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh139"
+    },
+    {
+      "Id": 12679,
+      "Title": " Қасидаи шумораи 140",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh140"
+    },
+    {
+      "Id": 12680,
+      "Title": " Қасидаи шумораи 141 - дар мадҳи сарҳанги мҳмдбни фараҷи нави ободӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh141"
+    },
+    {
+      "Id": 12681,
+      "Title": " Қасидаи шумораи 142",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh142"
+    },
+    {
+      "Id": 12682,
+      "Title": " Қасидаи шумораи 143 - дар посухи пурсиши султони санҷар дарбора мазҳаб",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh143"
+    },
+    {
+      "Id": 12683,
+      "Title": " Қасидаи шумораи 144",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh144"
+    },
+    {
+      "Id": 12684,
+      "Title": " Қасидаи шумораи 145",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh145"
+    },
+    {
+      "Id": 12685,
+      "Title": " Қасидаи шумораи 146",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh146"
+    },
+    {
+      "Id": 12686,
+      "Title": " Қасидаи шумораи 147",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh147"
+    },
+    {
+      "Id": 12687,
+      "Title": " Қасидаи шумораи 148 - мавъиза дар вусӯл ба олами лоҳут",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh148"
+    },
+    {
+      "Id": 27249,
+      "Title": " Қасидаи шумораи 149",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh149"
+    },
+    {
+      "Id": 27250,
+      "Title": " Қасидаи шумораи 150",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh150"
+    },
+    {
+      "Id": 27251,
+      "Title": " Қасидаи шумораи 151 - даъват ба озодагӣу адолати хоҳӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh151"
+    },
+    {
+      "Id": 27252,
+      "Title": " Қасидаи шумораи 152 - манъи кибру ғуруру мазаммати дунё",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh152"
+    },
+    {
+      "Id": 27253,
+      "Title": " Қасидаи шумораи 153 - дар ҳикмату мавъизат",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh153"
+    },
+    {
+      "Id": 27254,
+      "Title": " Қасидаи шумораи 154 - дар тамҷиду тавҳиди ҳазрати борӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh154"
+    },
+    {
+      "Id": 27255,
+      "Title": " Қасидаи шумораи 155 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh155"
+    },
+    {
+      "Id": 27256,
+      "Title": " Қасидаи шумораи 156 - дар наъти расӯли акрам ( с )",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh156"
+    },
+    {
+      "Id": 27257,
+      "Title": " Қасидаи шумораи 157 - даъват ба зуҳду ситоиши Сайиди фазли аллоҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh157"
+    },
+    {
+      "Id": 27258,
+      "Title": " Қасидаи шумораи 158 - аз забони мунаҷҷими моўроءи алнҳр ки тақвим оварда буд гуфта аст",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh158"
+    },
+    {
+      "Id": 27259,
+      "Title": " Қасидаи шумораи 159 - хитоб ба хоҷаи қавоми аддӣни Абулқосим",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh159"
+    },
+    {
+      "Id": 27260,
+      "Title": " Қасидаи шумораи 160",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh160"
+    },
+    {
+      "Id": 27261,
+      "Title": " Қасидаи шумораи 161",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh161"
+    },
+    {
+      "Id": 27262,
+      "Title": " Қасидаи шумораи 162 - дар марсияи тоҷи аддӣни Абубакр",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh162"
+    },
+    {
+      "Id": 27263,
+      "Title": " Қасидаи шумораи 163",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh163"
+    },
+    {
+      "Id": 27264,
+      "Title": " Қасидаи шумораи 164 - дриғогўиӣ аз ноаҳлии рӯзгор",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh164"
+    },
+    {
+      "Id": 27265,
+      "Title": " Қасидаи шумораи 165",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh165"
+    },
+    {
+      "Id": 27266,
+      "Title": " Қасидаи шумораи 166",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh166"
+    },
+    {
+      "Id": 27267,
+      "Title": " Қасидаи шумораи 167",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh167"
+    },
+    {
+      "Id": 27268,
+      "Title": " Қасидаи шумораи 168",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh168"
+    },
+    {
+      "Id": 27269,
+      "Title": " Қасидаи шумораи 169 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh169"
+    },
+    {
+      "Id": 27270,
+      "Title": " Қасидаи шумораи 170 - дар мадҳи бҳромшоаҳи писари масъӯди шоҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh170"
+    },
+    {
+      "Id": 27271,
+      "Title": " Қасидаи шумораи 171 - дар мадҳи хоҷаи мрдоншоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh171"
+    },
+    {
+      "Id": 27272,
+      "Title": " Қасидаи шумораи 172 - дар маротиби мақоми инсон",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh172"
+    },
+    {
+      "Id": 27273,
+      "Title": " Қасидаи шумораи 173 - мавъиза дар таҳияи тӯшаи охират",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh173"
+    },
+    {
+      "Id": 27274,
+      "Title": " Қасидаи шумораи 174 - дар мадҳи бҳромшоаҳи писари масъӯди ғазнавӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh174"
+    },
+    {
+      "Id": 27275,
+      "Title": " Қасидаи шумораи 175",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh175"
+    },
+    {
+      "Id": 27276,
+      "Title": " Қасидаи шумораи 176 - дар мадҳи Аҳмади ориф заргар гуяд ки ба ҳаҷ рафт аз Балх ва ҳаҷ наёфт",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh176"
+    },
+    {
+      "Id": 27277,
+      "Title": " Қасидаи шумораи 177 - дар мадҳи хоҷаи аироншоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh177"
+    },
+    {
+      "Id": 27278,
+      "Title": " Қасидаи шумораи 178",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh178"
+    },
+    {
+      "Id": 27279,
+      "Title": " Қасидаи шумораи 179",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh179"
+    },
+    {
+      "Id": 27280,
+      "Title": " Қасидаи шумораи 180 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh180"
+    },
+    {
+      "Id": 27281,
+      "Title": " Қасидаи шумораи 181 - дар мадҳи тоҷи аддӣни абўолФтҳи исфаҳонӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh181"
+    },
+    {
+      "Id": 27282,
+      "Title": " Қасидаи шумораи 182 - дар мадҳи хоҷаи амиди иброҳӣм бе алии бен иброҳӣми муставфӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh182"
+    },
+    {
+      "Id": 27283,
+      "Title": " Қасидаи шумораи 183 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh183"
+    },
+    {
+      "Id": 27284,
+      "Title": " Қасидаи шумораи 184",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh185"
+    },
+    {
+      "Id": 27285,
+      "Title": " Қасидаи шумораи 185 - ин қасидаи ғро аз зода сарахс аст",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh186"
+    },
+    {
+      "Id": 27286,
+      "Title": " Қасидаи шумораи 186 - дар мадҳи шарафи алмалики амири зангии Муҳсин",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh184"
+    },
+    {
+      "Id": 27287,
+      "Title": " Қасидаи шумораи 187",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh188"
+    },
+    {
+      "Id": 27288,
+      "Title": " Қасидаи шумораи 188",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh189"
+    },
+    {
+      "Id": 27289,
+      "Title": " Қасидаи шумораи 189",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh187"
+    },
+    {
+      "Id": 27290,
+      "Title": " Қасидаи шумораи 190 - дариғо кӯи мусулмонӣ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh190"
+    },
+    {
+      "Id": 27292,
+      "Title": " Қасидаи шумораи 191",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh191"
+    },
+    {
+      "Id": 27294,
+      "Title": " Қасидаи шумораи 192 - дар накӯҳиши бузургони замону мадҳи бўнсри Аҳмади Саид",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh192"
+    },
+    {
+      "Id": 27295,
+      "Title": " Қасидаи шумораи 193 - тавсифи рӯҳ дар бадан",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh193"
+    },
+    {
+      "Id": 27296,
+      "Title": " Қасидаи шумораи 194 - дар мадҳи абўбкрбни Муҳамад",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh194"
+    },
+    {
+      "Id": 27297,
+      "Title": " Қасидаи шумораи 195",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh195"
+    },
+    {
+      "Id": 27298,
+      "Title": " Қасидаи шумораи 196",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh196"
+    },
+    {
+      "Id": 27299,
+      "Title": " Қасидаи шумораи 197",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh197"
+    },
+    {
+      "Id": 27300,
+      "Title": " Қасидаи шумораи 198",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh198"
+    },
+    {
+      "Id": 28041,
+      "Title": " Қасидаи шумораи 199 - дар ҷавоби шеъри фазли бен яҳёу узрхоҳӣ аз рафтану манъи соид аз омадан",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh199"
+    },
+    {
+      "Id": 28042,
+      "Title": " Қасидаи шумораи 200 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh200"
+    },
+    {
+      "Id": 28043,
+      "Title": " Қасидаи шумораи 201 - дар мадҳи бҳромшоаҳ",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh201"
+    },
+    {
+      "Id": 28044,
+      "Title": " Қасидаи шумораи 202 - дар мадҳи хоҷаи абӯи ёқӯби Юсуфи бен Аҳмад",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh202"
+    },
+    {
+      "Id": 28045,
+      "Title": " Қасидаи шумораи 203 - ин чанд байнро фазли бен яҳёи бен соиди ҳрўӣ ба сенае фиристод ва дар он дархост дидор кард",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh203"
+    },
+    {
+      "Id": 28047,
+      "Title": " Қасидаи шумораи 204",
+      "FullUrl": "/sanaee/divans/ghaside-sanaee/sh204"
+    }
+  ]
+}

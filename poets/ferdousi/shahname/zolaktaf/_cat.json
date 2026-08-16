@@ -1,0 +1,90 @@
+{
+  "Id": 77,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии шопӯри зўолоктоФ",
+  "FullUrl": "/ferdousi/shahname/zolaktaf",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1733,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh1"
+    },
+    {
+      "Id": 1734,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh2"
+    },
+    {
+      "Id": 1735,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh3"
+    },
+    {
+      "Id": 1736,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh4"
+    },
+    {
+      "Id": 1737,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh5"
+    },
+    {
+      "Id": 1738,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh6"
+    },
+    {
+      "Id": 1739,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh7"
+    },
+    {
+      "Id": 1740,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh8"
+    },
+    {
+      "Id": 1741,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh9"
+    },
+    {
+      "Id": 1742,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh10"
+    },
+    {
+      "Id": 1743,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh11"
+    },
+    {
+      "Id": 1744,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh12"
+    },
+    {
+      "Id": 1745,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh13"
+    },
+    {
+      "Id": 1746,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh14"
+    },
+    {
+      "Id": 1747,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh15"
+    },
+    {
+      "Id": 1748,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/zolaktaf/sh16"
+    }
+  ]
+}

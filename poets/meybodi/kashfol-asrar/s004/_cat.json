@@ -1,0 +1,400 @@
+{
+  "Id": 1909,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 4 - сӯраи алнсоء - маданӣа",
+  "FullUrl": "/meybodi/kashfol-asrar/s004",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 66836,
+      "Title": " 1 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh1"
+    },
+    {
+      "Id": 66837,
+      "Title": " 1 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh2"
+    },
+    {
+      "Id": 66838,
+      "Title": " 1 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh3"
+    },
+    {
+      "Id": 66839,
+      "Title": " 2 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh4"
+    },
+    {
+      "Id": 66840,
+      "Title": " 2 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh5"
+    },
+    {
+      "Id": 66841,
+      "Title": " 2 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh6"
+    },
+    {
+      "Id": 66842,
+      "Title": " 3 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh7"
+    },
+    {
+      "Id": 66843,
+      "Title": " 3 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh8"
+    },
+    {
+      "Id": 66844,
+      "Title": " 3 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh9"
+    },
+    {
+      "Id": 66845,
+      "Title": " 4 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh10"
+    },
+    {
+      "Id": 66846,
+      "Title": " 4 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh11"
+    },
+    {
+      "Id": 66847,
+      "Title": " 4 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh12"
+    },
+    {
+      "Id": 66848,
+      "Title": " 5 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh13"
+    },
+    {
+      "Id": 66849,
+      "Title": " 5 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh14"
+    },
+    {
+      "Id": 66850,
+      "Title": " 5 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh15"
+    },
+    {
+      "Id": 66851,
+      "Title": " 6 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh16"
+    },
+    {
+      "Id": 66852,
+      "Title": " 6 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh17"
+    },
+    {
+      "Id": 66853,
+      "Title": " 6 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh18"
+    },
+    {
+      "Id": 66854,
+      "Title": " 7 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh19"
+    },
+    {
+      "Id": 66855,
+      "Title": " 7 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh20"
+    },
+    {
+      "Id": 66856,
+      "Title": " 7 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh21"
+    },
+    {
+      "Id": 66857,
+      "Title": " 8 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh22"
+    },
+    {
+      "Id": 66858,
+      "Title": " 8 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh23"
+    },
+    {
+      "Id": 66859,
+      "Title": " 8 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh24"
+    },
+    {
+      "Id": 66860,
+      "Title": " 9 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh25"
+    },
+    {
+      "Id": 66861,
+      "Title": " 9 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh26"
+    },
+    {
+      "Id": 66862,
+      "Title": " 9 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh27"
+    },
+    {
+      "Id": 66863,
+      "Title": " 10 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh28"
+    },
+    {
+      "Id": 66864,
+      "Title": " 10 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh29"
+    },
+    {
+      "Id": 66865,
+      "Title": " 10 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh30"
+    },
+    {
+      "Id": 66866,
+      "Title": " 11 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh31"
+    },
+    {
+      "Id": 66867,
+      "Title": " 11 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh32"
+    },
+    {
+      "Id": 66868,
+      "Title": " 11 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh33"
+    },
+    {
+      "Id": 66869,
+      "Title": " 12 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh34"
+    },
+    {
+      "Id": 66870,
+      "Title": " 12 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh35"
+    },
+    {
+      "Id": 66871,
+      "Title": " 12 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh36"
+    },
+    {
+      "Id": 66872,
+      "Title": " 13 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh37"
+    },
+    {
+      "Id": 66873,
+      "Title": " 13 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh38"
+    },
+    {
+      "Id": 66874,
+      "Title": " 13 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh39"
+    },
+    {
+      "Id": 66875,
+      "Title": " 14 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh40"
+    },
+    {
+      "Id": 66876,
+      "Title": " 14 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh41"
+    },
+    {
+      "Id": 66877,
+      "Title": " 14 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh42"
+    },
+    {
+      "Id": 66878,
+      "Title": " 15 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh43"
+    },
+    {
+      "Id": 66879,
+      "Title": " 15 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh44"
+    },
+    {
+      "Id": 66880,
+      "Title": " 15 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh45"
+    },
+    {
+      "Id": 66881,
+      "Title": " 16 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh46"
+    },
+    {
+      "Id": 66882,
+      "Title": " 16 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh47"
+    },
+    {
+      "Id": 66883,
+      "Title": " 16 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh48"
+    },
+    {
+      "Id": 66884,
+      "Title": " 17 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh49"
+    },
+    {
+      "Id": 66885,
+      "Title": " 17 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh50"
+    },
+    {
+      "Id": 66886,
+      "Title": " 17 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh51"
+    },
+    {
+      "Id": 66887,
+      "Title": " 18 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh52"
+    },
+    {
+      "Id": 66888,
+      "Title": " 18 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh53"
+    },
+    {
+      "Id": 66889,
+      "Title": " 18 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh54"
+    },
+    {
+      "Id": 66890,
+      "Title": " 19 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh55"
+    },
+    {
+      "Id": 66891,
+      "Title": " 19 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh56"
+    },
+    {
+      "Id": 66892,
+      "Title": " 19 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh57"
+    },
+    {
+      "Id": 66893,
+      "Title": " 20 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh58"
+    },
+    {
+      "Id": 66894,
+      "Title": " 20 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh59"
+    },
+    {
+      "Id": 66895,
+      "Title": " 20 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh60"
+    },
+    {
+      "Id": 66896,
+      "Title": " 21 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh61"
+    },
+    {
+      "Id": 66897,
+      "Title": " 21 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh62"
+    },
+    {
+      "Id": 66898,
+      "Title": " 21 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh63"
+    },
+    {
+      "Id": 66899,
+      "Title": " 22 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh64"
+    },
+    {
+      "Id": 66900,
+      "Title": " 22 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh65"
+    },
+    {
+      "Id": 66901,
+      "Title": " 22 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh66"
+    },
+    {
+      "Id": 66902,
+      "Title": " 23 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh67"
+    },
+    {
+      "Id": 66903,
+      "Title": " 23 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh68"
+    },
+    {
+      "Id": 66904,
+      "Title": " 23 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh69"
+    },
+    {
+      "Id": 66905,
+      "Title": " 24 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh70"
+    },
+    {
+      "Id": 66906,
+      "Title": " 24 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh71"
+    },
+    {
+      "Id": 66907,
+      "Title": " 24 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh72"
+    },
+    {
+      "Id": 66908,
+      "Title": " 25 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh73"
+    },
+    {
+      "Id": 66909,
+      "Title": " 25 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh74"
+    },
+    {
+      "Id": 66910,
+      "Title": " 25 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh75"
+    },
+    {
+      "Id": 66911,
+      "Title": " 26 - алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh76"
+    },
+    {
+      "Id": 66912,
+      "Title": " 26 - алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh77"
+    },
+    {
+      "Id": 66913,
+      "Title": " 26 - алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s004/sh78"
+    }
+  ]
+}

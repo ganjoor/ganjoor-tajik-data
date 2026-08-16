@@ -1,0 +1,35 @@
+{
+  "Id": 2557,
+  "PoetId": 122,
+  "ParentId": 2554,
+  "TajikTitle": " Қасидаи сеюм дар мадҳи шоҳи Исмоил",
+  "FullUrl": "/ahli/divan/masnoo/gh3",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105543,
+      "Title": " Бахши 1 - қасидаи маснӯъи солис дар мадҳи шоҳи Исмоил",
+      "FullUrl": "/ahli/divan/masnoo/gh3/sh1"
+    },
+    {
+      "Id": 105544,
+      "Title": " Бахши 2",
+      "FullUrl": "/ahli/divan/masnoo/gh3/sh2"
+    },
+    {
+      "Id": 105545,
+      "Title": " Бахши 3 - доираи мураккаби мудаввар",
+      "FullUrl": "/ahli/divan/masnoo/gh3/sh3"
+    },
+    {
+      "Id": 105546,
+      "Title": " Бахши 4 - доираи мҷтлбаҳ « ҳзҷи рамл , раҷаз »",
+      "FullUrl": "/ahli/divan/masnoo/gh3/sh4"
+    },
+    {
+      "Id": 105547,
+      "Title": " Бахши 5 - доираи мухталифа « тавил , мадид , басит »",
+      "FullUrl": "/ahli/divan/masnoo/gh3/sh5"
+    }
+  ]
+}

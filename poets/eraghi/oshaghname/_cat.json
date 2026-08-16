@@ -1,0 +1,65 @@
+{
+  "Id": 267,
+  "PoetId": 21,
+  "ParentId": 259,
+  "TajikTitle": " Ушшоқи нома",
+  "FullUrl": "/eraghi/oshaghname",
+  "ChildCats": [
+    {
+      "Id": 268,
+      "Title": " Оғози китоб",
+      "FullUrl": "/eraghi/oshaghname/aghazo"
+    },
+    {
+      "Id": 269,
+      "Title": " Фасли аввал",
+      "FullUrl": "/eraghi/oshaghname/fasl1"
+    },
+    {
+      "Id": 270,
+      "Title": " Фасли дувум",
+      "FullUrl": "/eraghi/oshaghname/fasl2"
+    },
+    {
+      "Id": 271,
+      "Title": " Фасли сеюму чаҳорум",
+      "FullUrl": "/eraghi/oshaghname/fasl3-4"
+    },
+    {
+      "Id": 272,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/eraghi/oshaghname/fasl5"
+    },
+    {
+      "Id": 273,
+      "Title": " Фасли шашум",
+      "FullUrl": "/eraghi/oshaghname/fasl6"
+    },
+    {
+      "Id": 274,
+      "Title": " Фасли ҳафтум",
+      "FullUrl": "/eraghi/oshaghname/fasl7"
+    },
+    {
+      "Id": 275,
+      "Title": " Фасли ҳаштум",
+      "FullUrl": "/eraghi/oshaghname/fasl8"
+    },
+    {
+      "Id": 276,
+      "Title": " Фасли нуҳум",
+      "FullUrl": "/eraghi/oshaghname/fasl9"
+    },
+    {
+      "Id": 277,
+      "Title": " Фасли даҳум",
+      "FullUrl": "/eraghi/oshaghname/fasl10"
+    },
+    {
+      "Id": 278,
+      "Title": " Хотимаи алкитоб",
+      "FullUrl": "/eraghi/oshaghname/khatematolketab"
+    }
+  ],
+  "Poems": []
+}

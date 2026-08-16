@@ -1,0 +1,20 @@
+{
+  "Id": 169,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Достон ҳамЭй",
+  "FullUrl": "/attar/manteghotteyr/homay",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11887,
+      "Title": " Достон ҳамЭй",
+      "FullUrl": "/attar/manteghotteyr/homay/sh1"
+    },
+    {
+      "Id": 11888,
+      "Title": " Аҳволи султони Маҳмӯд дар он ҷаҳон",
+      "FullUrl": "/attar/manteghotteyr/homay/sh2"
+    }
+  ]
+}

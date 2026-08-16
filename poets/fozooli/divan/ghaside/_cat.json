@@ -1,0 +1,255 @@
+{
+  "Id": 2703,
+  "PoetId": 145,
+  "ParentId": 2702,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/fozooli/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 116657,
+      "Title": " Шумораи 1",
+      "FullUrl": "/fozooli/divan/ghaside/sh1"
+    },
+    {
+      "Id": 116658,
+      "Title": " Шумораи 2",
+      "FullUrl": "/fozooli/divan/ghaside/sh2"
+    },
+    {
+      "Id": 116659,
+      "Title": " Шумораи 3 - ситоиши қозии рукни аддӣни Бағдод",
+      "FullUrl": "/fozooli/divan/ghaside/sh3"
+    },
+    {
+      "Id": 116660,
+      "Title": " Шумораи 4",
+      "FullUrl": "/fozooli/divan/ghaside/sh4"
+    },
+    {
+      "Id": 116661,
+      "Title": " Шумораи 5",
+      "FullUrl": "/fozooli/divan/ghaside/sh5"
+    },
+    {
+      "Id": 116662,
+      "Title": " Шумораи 6",
+      "FullUrl": "/fozooli/divan/ghaside/sh6"
+    },
+    {
+      "Id": 116663,
+      "Title": " Шумораи 7",
+      "FullUrl": "/fozooli/divan/ghaside/sh7"
+    },
+    {
+      "Id": 116664,
+      "Title": " Шумораи 8",
+      "FullUrl": "/fozooli/divan/ghaside/sh8"
+    },
+    {
+      "Id": 116665,
+      "Title": " Шумораи 9",
+      "FullUrl": "/fozooli/divan/ghaside/sh9"
+    },
+    {
+      "Id": 116666,
+      "Title": " Шумораи 10",
+      "FullUrl": "/fozooli/divan/ghaside/sh10"
+    },
+    {
+      "Id": 116667,
+      "Title": " Шумораи 11",
+      "FullUrl": "/fozooli/divan/ghaside/sh11"
+    },
+    {
+      "Id": 116668,
+      "Title": " Шумораи 12",
+      "FullUrl": "/fozooli/divan/ghaside/sh12"
+    },
+    {
+      "Id": 116669,
+      "Title": " Шумораи 13",
+      "FullUrl": "/fozooli/divan/ghaside/sh13"
+    },
+    {
+      "Id": 116670,
+      "Title": " Шумораи 14",
+      "FullUrl": "/fozooli/divan/ghaside/sh14"
+    },
+    {
+      "Id": 116671,
+      "Title": " Шумораи 15",
+      "FullUrl": "/fozooli/divan/ghaside/sh15"
+    },
+    {
+      "Id": 116672,
+      "Title": " Шумораи 16",
+      "FullUrl": "/fozooli/divan/ghaside/sh16"
+    },
+    {
+      "Id": 116673,
+      "Title": " Шумораи 17",
+      "FullUrl": "/fozooli/divan/ghaside/sh17"
+    },
+    {
+      "Id": 116674,
+      "Title": " Шумораи 18 - ситоиши ҷаъфари беги қозии Бағдод",
+      "FullUrl": "/fozooli/divan/ghaside/sh18"
+    },
+    {
+      "Id": 116675,
+      "Title": " Шумораи 19",
+      "FullUrl": "/fozooli/divan/ghaside/sh19"
+    },
+    {
+      "Id": 116676,
+      "Title": " Шумораи 20",
+      "FullUrl": "/fozooli/divan/ghaside/sh20"
+    },
+    {
+      "Id": 116677,
+      "Title": " Шумораи 21",
+      "FullUrl": "/fozooli/divan/ghaside/sh21"
+    },
+    {
+      "Id": 116678,
+      "Title": " Шумораи 22",
+      "FullUrl": "/fozooli/divan/ghaside/sh22"
+    },
+    {
+      "Id": 116679,
+      "Title": " Шумораи 23",
+      "FullUrl": "/fozooli/divan/ghaside/sh23"
+    },
+    {
+      "Id": 116680,
+      "Title": " Шумораи 24",
+      "FullUrl": "/fozooli/divan/ghaside/sh24"
+    },
+    {
+      "Id": 116681,
+      "Title": " Шумораи 25",
+      "FullUrl": "/fozooli/divan/ghaside/sh25"
+    },
+    {
+      "Id": 116682,
+      "Title": " Шумораи 26",
+      "FullUrl": "/fozooli/divan/ghaside/sh26"
+    },
+    {
+      "Id": 116683,
+      "Title": " Шумораи 27",
+      "FullUrl": "/fozooli/divan/ghaside/sh27"
+    },
+    {
+      "Id": 116684,
+      "Title": " Шумораи 28",
+      "FullUrl": "/fozooli/divan/ghaside/sh28"
+    },
+    {
+      "Id": 116685,
+      "Title": " Шумораи 29 - қасидаи аниси алқлб дар ҷавоби қасидаи баҳри алоброри хоқонӣ",
+      "FullUrl": "/fozooli/divan/ghaside/sh29"
+    },
+    {
+      "Id": 116686,
+      "Title": " Шумораи 30",
+      "FullUrl": "/fozooli/divan/ghaside/sh30"
+    },
+    {
+      "Id": 116687,
+      "Title": " Шумораи 31",
+      "FullUrl": "/fozooli/divan/ghaside/sh31"
+    },
+    {
+      "Id": 116688,
+      "Title": " Шумораи 32",
+      "FullUrl": "/fozooli/divan/ghaside/sh32"
+    },
+    {
+      "Id": 116689,
+      "Title": " Шумораи 33",
+      "FullUrl": "/fozooli/divan/ghaside/sh33"
+    },
+    {
+      "Id": 116690,
+      "Title": " Шумораи 34",
+      "FullUrl": "/fozooli/divan/ghaside/sh34"
+    },
+    {
+      "Id": 116691,
+      "Title": " Шумораи 35",
+      "FullUrl": "/fozooli/divan/ghaside/sh35"
+    },
+    {
+      "Id": 116692,
+      "Title": " Шумораи 36",
+      "FullUrl": "/fozooli/divan/ghaside/sh36"
+    },
+    {
+      "Id": 116693,
+      "Title": " Шумораи 37 - ситоиши Мустафои чалабӣ",
+      "FullUrl": "/fozooli/divan/ghaside/sh37"
+    },
+    {
+      "Id": 116694,
+      "Title": " Шумораи 38",
+      "FullUrl": "/fozooli/divan/ghaside/sh38"
+    },
+    {
+      "Id": 116695,
+      "Title": " Шумораи 39",
+      "FullUrl": "/fozooli/divan/ghaside/sh39"
+    },
+    {
+      "Id": 116696,
+      "Title": " Шумораи 40",
+      "FullUrl": "/fozooli/divan/ghaside/sh40"
+    },
+    {
+      "Id": 116697,
+      "Title": " Шумораи 41",
+      "FullUrl": "/fozooli/divan/ghaside/sh41"
+    },
+    {
+      "Id": 116698,
+      "Title": " Шумораи 42",
+      "FullUrl": "/fozooli/divan/ghaside/sh42"
+    },
+    {
+      "Id": 116699,
+      "Title": " Шумораи 43",
+      "FullUrl": "/fozooli/divan/ghaside/sh43"
+    },
+    {
+      "Id": 116700,
+      "Title": " Шумораи 44",
+      "FullUrl": "/fozooli/divan/ghaside/sh44"
+    },
+    {
+      "Id": 116701,
+      "Title": " Шумораи 45",
+      "FullUrl": "/fozooli/divan/ghaside/sh45"
+    },
+    {
+      "Id": 116702,
+      "Title": " Шумораи 46",
+      "FullUrl": "/fozooli/divan/ghaside/sh46"
+    },
+    {
+      "Id": 116703,
+      "Title": " Шумораи 47",
+      "FullUrl": "/fozooli/divan/ghaside/sh47"
+    },
+    {
+      "Id": 116704,
+      "Title": " Шумораи 48",
+      "FullUrl": "/fozooli/divan/ghaside/sh48"
+    },
+    {
+      "Id": 116705,
+      "Title": " Шумораи 49",
+      "FullUrl": "/fozooli/divan/ghaside/sh49"
+    }
+  ]
+}

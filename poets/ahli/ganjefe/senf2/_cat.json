@@ -1,0 +1,70 @@
+{
+  "Id": 2563,
+  "PoetId": 122,
+  "ParentId": 2561,
+  "TajikTitle": " Синфи дувум ки зар сифедаст ва беш бар аст",
+  "FullUrl": "/ahli/ganjefe/senf2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105738,
+      "Title": " Синфи дувум ки зар сифедаст ва беш бар аст",
+      "FullUrl": "/ahli/ganjefe/senf2/sh1"
+    },
+    {
+      "Id": 105739,
+      "Title": " Барги дувуми вазири зар сифед аст",
+      "FullUrl": "/ahli/ganjefe/senf2/sh2"
+    },
+    {
+      "Id": 105740,
+      "Title": " Барги сими даҳ зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh3"
+    },
+    {
+      "Id": 105741,
+      "Title": " Барги чаҳорум на зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh4"
+    },
+    {
+      "Id": 105742,
+      "Title": " Барги панҷуми ҳашт зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh5"
+    },
+    {
+      "Id": 105743,
+      "Title": " Барги шашуми ҳафт зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh6"
+    },
+    {
+      "Id": 105744,
+      "Title": " Барги ҳафтуми шаш зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh7"
+    },
+    {
+      "Id": 105745,
+      "Title": " Барги ҳаштуми панҷ зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh8"
+    },
+    {
+      "Id": 105746,
+      "Title": " Барги нуҳуми чаҳор зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh9"
+    },
+    {
+      "Id": 105747,
+      "Title": " Барги даҳуми се зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh10"
+    },
+    {
+      "Id": 105748,
+      "Title": " Барги ёздаҳуми ду зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh11"
+    },
+    {
+      "Id": 105749,
+      "Title": " Барги давоздаҳуми як зари сифед",
+      "FullUrl": "/ahli/ganjefe/senf2/sh12"
+    }
+  ]
+}

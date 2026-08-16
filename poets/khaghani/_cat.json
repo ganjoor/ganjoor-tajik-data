@@ -1,0 +1,14 @@
+{
+  "Id": 228,
+  "PoetId": 16,
+  "TajikTitle": " хоқонӣ",
+  "FullUrl": "/khaghani",
+  "ChildCats": [
+    {
+      "Id": 229,
+      "Title": " Девони ашъор",
+      "FullUrl": "/khaghani/divankh"
+    }
+  ],
+  "Poems": []
+}

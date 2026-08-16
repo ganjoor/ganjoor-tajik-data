@@ -1,0 +1,500 @@
+{
+  "Id": 2696,
+  "PoetId": 144,
+  "ParentId": 2695,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/hasan/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 116212,
+      "Title": " Шумораи 1 - дар мадҳи амири тғрӣ тғон фармоед",
+      "FullUrl": "/hasan/divan/ghaside/sh1"
+    },
+    {
+      "Id": 116213,
+      "Title": " Шумораи 2 - дар мадҳи нсиролмлаҳи волидайн носрҳсин фармоед",
+      "FullUrl": "/hasan/divan/ghaside/sh2"
+    },
+    {
+      "Id": 116214,
+      "Title": " Шумораи 3 - дар мадҳи ҷамоли аддӣни Муҳамади вазир ки равзаи мутаҳҳари пайғамбарро иморат карда буд гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh3"
+    },
+    {
+      "Id": 116215,
+      "Title": " Шумораи 4",
+      "FullUrl": "/hasan/divan/ghaside/sh4"
+    },
+    {
+      "Id": 116216,
+      "Title": " Шумораи 5 - дар мадҳи алии бен Усмон гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh5"
+    },
+    {
+      "Id": 116217,
+      "Title": " Шумораи 6 - дар мадҳи мъзолдўлаҳи хусрави шоҳи писари баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh6"
+    },
+    {
+      "Id": 116218,
+      "Title": " Шумораи 7 - дар мадҳи баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh7"
+    },
+    {
+      "Id": 116219,
+      "Title": " Шумораи 8 - дар ин қасидаи баҳроми шоҳро мадҳ кунад",
+      "FullUrl": "/hasan/divan/ghaside/sh8"
+    },
+    {
+      "Id": 116220,
+      "Title": " Шумораи 9 - дар мадҳи баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh9"
+    },
+    {
+      "Id": 116221,
+      "Title": " Шумораи 10 - ин қасида низ дар мадҳи баҳром шоҳ аст",
+      "FullUrl": "/hasan/divan/ghaside/sh10"
+    },
+    {
+      "Id": 116222,
+      "Title": " Шумораи 11 - дар мадҳи баҳроми шоҳ ғазнавӣ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh11"
+    },
+    {
+      "Id": 116223,
+      "Title": " Шумораи 12 - ин қасида дар мадҳи холид мулкӣ аст",
+      "FullUrl": "/hasan/divan/ghaside/sh12"
+    },
+    {
+      "Id": 116224,
+      "Title": " Шумораи 13 - дар мадҳи баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh13"
+    },
+    {
+      "Id": 116225,
+      "Title": " Шумораи 14 - султони санҷарро бад-ӣни қасида мадҳ кунад",
+      "FullUrl": "/hasan/divan/ghaside/sh14"
+    },
+    {
+      "Id": 116226,
+      "Title": " Шумораи 15",
+      "FullUrl": "/hasan/divan/ghaside/sh15"
+    },
+    {
+      "Id": 116227,
+      "Title": " Шумораи 16",
+      "FullUrl": "/hasan/divan/ghaside/sh16"
+    },
+    {
+      "Id": 116228,
+      "Title": " Шумораи 17 - дар мадҳи Абунаср Аҳмад фармоед",
+      "FullUrl": "/hasan/divan/ghaside/sh17"
+    },
+    {
+      "Id": 116229,
+      "Title": " Шумораи 18 - дар мадҳи Аҳмад умр фармоед",
+      "FullUrl": "/hasan/divan/ghaside/sh18"
+    },
+    {
+      "Id": 116230,
+      "Title": " Шумораи 19 - дар мадҳи султони баҳром шоҳ аст",
+      "FullUrl": "/hasan/divan/ghaside/sh19"
+    },
+    {
+      "Id": 116231,
+      "Title": " Шумораи 20",
+      "FullUrl": "/hasan/divan/ghaside/sh20"
+    },
+    {
+      "Id": 116232,
+      "Title": " Шумораи 21 - дар мадҳи баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh21"
+    },
+    {
+      "Id": 116233,
+      "Title": " Шумораи 22 - дар мадҳи баҳроми шоҳу фарзанд ӯ хусрав шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh22"
+    },
+    {
+      "Id": 116234,
+      "Title": " Шумораи 23 - дар ин қасидаи баҳроми шоҳро ситояд",
+      "FullUrl": "/hasan/divan/ghaside/sh23"
+    },
+    {
+      "Id": 116235,
+      "Title": " Шумораи 24 - дар мадҳи баҳром шоҳ аст",
+      "FullUrl": "/hasan/divan/ghaside/sh24"
+    },
+    {
+      "Id": 116236,
+      "Title": " Шумораи 25 - дар мадҳи Сайиди аҷали зхролдини Абулқосими зайди бен ҳасан гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh25"
+    },
+    {
+      "Id": 116237,
+      "Title": " Шумораи 26",
+      "FullUrl": "/hasan/divan/ghaside/sh26"
+    },
+    {
+      "Id": 116238,
+      "Title": " Шумораи 27",
+      "FullUrl": "/hasan/divan/ghaside/sh27"
+    },
+    {
+      "Id": 116239,
+      "Title": " Шумораи 28 - дар мадҳи Маҳмӯд бғрохон гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh28"
+    },
+    {
+      "Id": 116240,
+      "Title": " Шумораи 29 - ва низ дар ситоиши баҳром шоҳ гуфта аст",
+      "FullUrl": "/hasan/divan/ghaside/sh29"
+    },
+    {
+      "Id": 116241,
+      "Title": " Шумораи 30 - дар мадҳи Муҳамад Мансур аст",
+      "FullUrl": "/hasan/divan/ghaside/sh30"
+    },
+    {
+      "Id": 116242,
+      "Title": " Шумораи 31 - дар мадҳи баҳром шоҳ ҳаст",
+      "FullUrl": "/hasan/divan/ghaside/sh31"
+    },
+    {
+      "Id": 116243,
+      "Title": " Шумораи 32 - дар мадҳи султон санҷар гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh32"
+    },
+    {
+      "Id": 116244,
+      "Title": " Шумораи 33 - дар мадҳи қавоми аддӣни ҳасану баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh33"
+    },
+    {
+      "Id": 116245,
+      "Title": " Шумораи 34 - аизо дар мадҳи баҳром шоҳ аст",
+      "FullUrl": "/hasan/divan/ghaside/sh34"
+    },
+    {
+      "Id": 116246,
+      "Title": " Шумораи 35 - аизо дар мадҳи баҳром шоҳ гуфта аст",
+      "FullUrl": "/hasan/divan/ghaside/sh35"
+    },
+    {
+      "Id": 116247,
+      "Title": " Шумораи 36 - дрмдҳи султони баҳроми шоҳ ғазнавӣ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh36"
+    },
+    {
+      "Id": 116248,
+      "Title": " Шумораи 37 - аизо дар мадҳи баҳром шоҳ аст",
+      "FullUrl": "/hasan/divan/ghaside/sh37"
+    },
+    {
+      "Id": 116249,
+      "Title": " Шумораи 38 - дар таҳнияти сиҳҳати млкзодаҳ хсрўшоаҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh38"
+    },
+    {
+      "Id": 116250,
+      "Title": " Шумораи 39 - бад-ӣни қасидаи шарафи алмалики буъалиро рсо кунад",
+      "FullUrl": "/hasan/divan/ghaside/sh39"
+    },
+    {
+      "Id": 116251,
+      "Title": " Шумораи 40 - дар мадҳи баҳроми шоҳ ғазнавӣ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh40"
+    },
+    {
+      "Id": 116252,
+      "Title": " Шумораи 41 - дар мадҳи ъбдолҷборгўид",
+      "FullUrl": "/hasan/divan/ghaside/sh41"
+    },
+    {
+      "Id": 116253,
+      "Title": " Шумораи 42 - дар мадҳу ситоиши баҳроми шоҳу таҳнияти пирӯзӣ ӯ бар сӯрӣ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh42"
+    },
+    {
+      "Id": 116254,
+      "Title": " Шумораи 43 - дар роҳи Макка дар мадҳи амир фахриддин гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh43"
+    },
+    {
+      "Id": 116255,
+      "Title": " Шумораи 44 - дар мадҳи султони Саиди хоразм шоҳ гуяд дар иди азҳӣ",
+      "FullUrl": "/hasan/divan/ghaside/sh44"
+    },
+    {
+      "Id": 116256,
+      "Title": " Шумораи 45 - дар сафи чашму мадҳи қавоми аддӣни АбуМуҳамади тоҳир вазир гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh45"
+    },
+    {
+      "Id": 116257,
+      "Title": " Шумораи 46 - ҳам дар мадҳи баҳром шоҳ гуфт дар шикоргоҳ",
+      "FullUrl": "/hasan/divan/ghaside/sh46"
+    },
+    {
+      "Id": 116258,
+      "Title": " Шумораи 47",
+      "FullUrl": "/hasan/divan/ghaside/sh47"
+    },
+    {
+      "Id": 116259,
+      "Title": " Шумораи 48 - вела",
+      "FullUrl": "/hasan/divan/ghaside/sh48"
+    },
+    {
+      "Id": 116260,
+      "Title": " Шумораи 49 - дар мадҳи баҳроми шоҳ дар ҷавоби рашид втўот гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh49"
+    },
+    {
+      "Id": 116261,
+      "Title": " Шумораи 50 - аизои султони баҳроми шоҳи ғазнавиро мадҳ кунад",
+      "FullUrl": "/hasan/divan/ghaside/sh50"
+    },
+    {
+      "Id": 116262,
+      "Title": " Шумораи 51 - дар мадҳи султони баҳроми шоҳ ғазнавӣ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh51"
+    },
+    {
+      "Id": 116263,
+      "Title": " Шумораи 52 - ҳам дар мадҳ ӯ гуфт дар таҳнияти таҳвили сол",
+      "FullUrl": "/hasan/divan/ghaside/sh52"
+    },
+    {
+      "Id": 116264,
+      "Title": " Шумораи 53 - дар мадҳи амирҳсом аддӣн гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh53"
+    },
+    {
+      "Id": 116265,
+      "Title": " Шумораи 54 - дар мадҳи мунтахаби алмалики Абӯали ҳасан гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh54"
+    },
+    {
+      "Id": 116266,
+      "Title": " Шумораи 55 - ҳам дар мадҳ ӯ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh55"
+    },
+    {
+      "Id": 116267,
+      "Title": " Шумораи 56",
+      "FullUrl": "/hasan/divan/ghaside/sh56"
+    },
+    {
+      "Id": 116268,
+      "Title": " Шумораи 57 - дар мадҳи Маҳмӯди бен Муҳаммадхони хоҳари зодаи султон санҷар гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh57"
+    },
+    {
+      "Id": 116269,
+      "Title": " Шумораи 58 - ин қасида аз сар таъассуф гуфта ба ншобўр фиристод",
+      "FullUrl": "/hasan/divan/ghaside/sh58"
+    },
+    {
+      "Id": 116270,
+      "Title": " Шумораи 59 - дар бодия ба илтимоси амир ҳоҷ гуфта",
+      "FullUrl": "/hasan/divan/ghaside/sh59"
+    },
+    {
+      "Id": 116271,
+      "Title": " Шумораи 60 - дар мадҳи низоми алмалик Муҳамад гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh60"
+    },
+    {
+      "Id": 116272,
+      "Title": " Шумораи 61",
+      "FullUrl": "/hasan/divan/ghaside/sh61"
+    },
+    {
+      "Id": 116273,
+      "Title": " Шумораи 62 - дар сифати Ҳиндӯстону мадҳи султони баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh62"
+    },
+    {
+      "Id": 116274,
+      "Title": " Шумораи 63 - дар марсияи ҷамоли аддӣни Аҳмад қозӣ сарояд",
+      "FullUrl": "/hasan/divan/ghaside/sh63"
+    },
+    {
+      "Id": 116275,
+      "Title": " Шумораи 64 - дар мадҳи отсзи хоразм шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh64"
+    },
+    {
+      "Id": 116276,
+      "Title": " Шумораи 65 - ин марсия аз барои волидаи султони Саиди валади бен баҳром шоҳ гуяд ( кзо )",
+      "FullUrl": "/hasan/divan/ghaside/sh65"
+    },
+    {
+      "Id": 116277,
+      "Title": " Шумораи 66",
+      "FullUrl": "/hasan/divan/ghaside/sh66"
+    },
+    {
+      "Id": 116278,
+      "Title": " Шумораи 67",
+      "FullUrl": "/hasan/divan/ghaside/sh67"
+    },
+    {
+      "Id": 116279,
+      "Title": " Шумораи 68",
+      "FullUrl": "/hasan/divan/ghaside/sh68"
+    },
+    {
+      "Id": 116280,
+      "Title": " Шумораи 69",
+      "FullUrl": "/hasan/divan/ghaside/sh69"
+    },
+    {
+      "Id": 116281,
+      "Title": " Шумораи 70 - дар мадҳи соҳиби низоми алмалики абӯи ҷаъфари мҳмдбни абдулмаҷид",
+      "FullUrl": "/hasan/divan/ghaside/sh70"
+    },
+    {
+      "Id": 116282,
+      "Title": " Шумораи 71 - ин савганди номаи родр Найшобӯр гуфта аст",
+      "FullUrl": "/hasan/divan/ghaside/sh71"
+    },
+    {
+      "Id": 116283,
+      "Title": " Шумораи 72 - дрмдҳи хоҷаи амид Абутоҳир гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh72"
+    },
+    {
+      "Id": 116284,
+      "Title": " Шумораи 73 - дар ин қасидаи абӯи алмъолии насри бен Муҳамадро мадҳ кунад",
+      "FullUrl": "/hasan/divan/ghaside/sh73"
+    },
+    {
+      "Id": 116285,
+      "Title": " Шумораи 74 - дар мадҳи ҳасани бен Аҳмад гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh74"
+    },
+    {
+      "Id": 116286,
+      "Title": " Шумораи 75 - дар мадҳи Аҳмад умр гуфта аз ғазнӣн фиристод",
+      "FullUrl": "/hasan/divan/ghaside/sh75"
+    },
+    {
+      "Id": 116287,
+      "Title": " Шумораи 76 - вела",
+      "FullUrl": "/hasan/divan/ghaside/sh76"
+    },
+    {
+      "Id": 116288,
+      "Title": " Шумораи 77",
+      "FullUrl": "/hasan/divan/ghaside/sh77"
+    },
+    {
+      "Id": 116289,
+      "Title": " Шумораи 78 - дар мадҳи қавоми алмалики Аҳмад умр гуфта ба бдиҳаҳ",
+      "FullUrl": "/hasan/divan/ghaside/sh78"
+    },
+    {
+      "Id": 116290,
+      "Title": " Шумораи 79 - дар мадҳи баҳроми шоҳ ғазнавӣ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh79"
+    },
+    {
+      "Id": 116291,
+      "Title": " Шумораи 80 - дар мадҳи абўолФтҳи давлати шоҳи бен баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh80"
+    },
+    {
+      "Id": 116292,
+      "Title": " Шумораи 81 - дар мадҳи мҷдолмлки ҳасан Аҳмад гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh81"
+    },
+    {
+      "Id": 116293,
+      "Title": " Шумораи 82 - дар мадҳи султони Саиди ълоءи алднёи волидайн аз Макка ба ғазнӣн фиристод",
+      "FullUrl": "/hasan/divan/ghaside/sh82"
+    },
+    {
+      "Id": 116294,
+      "Title": " Шумораи 83 - ин фатҳи нома дар Найшобӯр гуфта",
+      "FullUrl": "/hasan/divan/ghaside/sh83"
+    },
+    {
+      "Id": 116295,
+      "Title": " Шумораи 84 - дар таҳнияти боғи ҳумоюну мадҳи баҳром шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh84"
+    },
+    {
+      "Id": 116296,
+      "Title": " Шумораи 85 - дар марсияи яке аз бузургон гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh85"
+    },
+    {
+      "Id": 116297,
+      "Title": " Шумораи 86 - дар мадҳи ҳасан Аҳмад гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh86"
+    },
+    {
+      "Id": 116298,
+      "Title": " Шумораи 87 - дар мадҳ мҷдолдин гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh87"
+    },
+    {
+      "Id": 116299,
+      "Title": " Шумораи 88 - дар мадҳи худованди зодаи масъӯд шоҳ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh88"
+    },
+    {
+      "Id": 116300,
+      "Title": " Шумораи 89 - дар мадҳи сипаҳсолори алии бен алҳусайн моҳўрӣ гуфта",
+      "FullUrl": "/hasan/divan/ghaside/sh89"
+    },
+    {
+      "Id": 116301,
+      "Title": " Шумораи 90 - дар мадҳи баҳроми шоҳ ғазнавӣ аст",
+      "FullUrl": "/hasan/divan/ghaside/sh90"
+    },
+    {
+      "Id": 116302,
+      "Title": " Шумораи 91 - дар мадҳи худованди зодаи хусрав шоҳ гуяд дар ҷавоби амири мъзӣ",
+      "FullUrl": "/hasan/divan/ghaside/sh91"
+    },
+    {
+      "Id": 116303,
+      "Title": " Шумораи 92 - дар мадҳи хоқони Маҳмӯд хон гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh92"
+    },
+    {
+      "Id": 116304,
+      "Title": " Шумораи 93 - дар мадҳи хоқони Маҳмӯд хон гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh93"
+    },
+    {
+      "Id": 116305,
+      "Title": " Шумораи 94 - низ дар мадҳ ҳамӯ гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh94"
+    },
+    {
+      "Id": 116306,
+      "Title": " Шумораи 95 - дар мадҳи Абӯалии ҳасан Аҳмад гуяд",
+      "FullUrl": "/hasan/divan/ghaside/sh95"
+    },
+    {
+      "Id": 116307,
+      "Title": " Шумораи 96",
+      "FullUrl": "/hasan/divan/ghaside/sh96"
+    },
+    {
+      "Id": 116308,
+      "Title": " Шумораи 97",
+      "FullUrl": "/hasan/divan/ghaside/sh97"
+    },
+    {
+      "Id": 116309,
+      "Title": " Шумораи 98 - қасидаи арабӣ аз Сайиди ҳасани ғазнавии машҳур ба ашраф",
+      "FullUrl": "/hasan/divan/ghaside/sh98"
+    }
+  ]
+}

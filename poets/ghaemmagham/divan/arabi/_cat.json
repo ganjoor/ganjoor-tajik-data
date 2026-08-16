@@ -1,0 +1,55 @@
+{
+  "Id": 2365,
+  "PoetId": 98,
+  "ParentId": 2362,
+  "TajikTitle": " Ашъори арабӣ",
+  "FullUrl": "/ghaemmagham/divan/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89842,
+      "Title": " Дар мадҳи фатҳи алӣ шоҳ гуфта",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh1"
+    },
+    {
+      "Id": 89843,
+      "Title": " Хитоб ба мирзои Муҳамади шафиъ « садри аъзам » ҳангоми таваққуфи урдӯии шоҳ дар чамани авҷон",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh2"
+    },
+    {
+      "Id": 89844,
+      "Title": " Дар накӯҳиши садри аъзами вақт",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh3"
+    },
+    {
+      "Id": 89845,
+      "Title": " Дар шикоят аз рӯзгор",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh4"
+    },
+    {
+      "Id": 89846,
+      "Title": " Қатаъоти тозӣ",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh5"
+    },
+    {
+      "Id": 89847,
+      "Title": " Қоими мақом ба Сайиди алўзроءи волиди моҷди худ навишта аст",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh6"
+    },
+    {
+      "Id": 89848,
+      "Title": " Ба мирзои Муҳамади бурӯҷирдии  набишта",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh7"
+    },
+    {
+      "Id": 89849,
+      "Title": " Арҷўзаҳ дар хоҳиш кардан вале аҳди кашфи рамзи фозили хони грўсии мсмӣ ба бҷхи ҳдрро аз қоими мақом",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh8"
+    },
+    {
+      "Id": 89850,
+      "Title": " Ҳали рамз - бҷхи ҳдр",
+      "FullUrl": "/ghaemmagham/divan/arabi/sh9"
+    }
+  ]
+}

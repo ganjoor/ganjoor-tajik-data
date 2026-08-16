@@ -1,0 +1,25 @@
+{
+  "Id": 2524,
+  "PoetId": 118,
+  "ParentId": 2520,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/khiali/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 99486,
+      "Title": " Шумораи 1",
+      "FullUrl": "/khiali/divan/ghete/sh1"
+    },
+    {
+      "Id": 99487,
+      "Title": " Шумораи 2",
+      "FullUrl": "/khiali/divan/ghete/sh2"
+    },
+    {
+      "Id": 99488,
+      "Title": " Шумораи 3",
+      "FullUrl": "/khiali/divan/ghete/sh3"
+    }
+  ]
+}

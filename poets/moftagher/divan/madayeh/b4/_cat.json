@@ -1,0 +1,25 @@
+{
+  "Id": 2251,
+  "PoetId": 87,
+  "ParentId": 2247,
+  "TajikTitle": " Мадоеҳу мросии аломоми абии Муҳамади алҳсни алмҷтбии алайҳи ассалом",
+  "FullUrl": "/moftagher/divan/madayeh/b4",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86103,
+      "Title": " Шумораи 1 - фии мадҳи аломоми абии Муҳамади алҳсни алмҷтбии алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b4/sh1"
+    },
+    {
+      "Id": 86104,
+      "Title": " Шумораи 2 - фии рсоءи абии Муҳамади алмҷтбии алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b4/sh2"
+    },
+    {
+      "Id": 86105,
+      "Title": " Шумораи 3 - фии рсоءи абии Муҳамади алҳсни алмҷтбии алайҳи ассалом",
+      "FullUrl": "/moftagher/divan/madayeh/b4/sh3"
+    }
+  ]
+}

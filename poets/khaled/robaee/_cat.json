@@ -1,0 +1,25 @@
+{
+  "Id": 2417,
+  "PoetId": 104,
+  "ParentId": 2412,
+  "TajikTitle": " рубоиёт",
+  "FullUrl": "/khaled/robaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92262,
+      "Title": " Рубои аввал - ин шеър дар воқеъ қитъа аст",
+      "FullUrl": "/khaled/robaee/sh1"
+    },
+    {
+      "Id": 92263,
+      "Title": " Рубои дувум",
+      "FullUrl": "/khaled/robaee/sh2"
+    },
+    {
+      "Id": 92264,
+      "Title": " Рубои сеюм",
+      "FullUrl": "/khaled/robaee/sh3"
+    }
+  ]
+}

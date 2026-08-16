@@ -1,0 +1,35 @@
+{
+  "Id": 2195,
+  "PoetId": 77,
+  "ParentId": 2193,
+  "TajikTitle": " Дубайтӣ ҳо",
+  "FullUrl": "/ghobar/2beyti-gh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 84001,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ghobar/2beyti-gh/sh1"
+    },
+    {
+      "Id": 84002,
+      "Title": " Шумораи 2",
+      "FullUrl": "/ghobar/2beyti-gh/sh2"
+    },
+    {
+      "Id": 84003,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ghobar/2beyti-gh/sh3"
+    },
+    {
+      "Id": 84004,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghobar/2beyti-gh/sh4"
+    },
+    {
+      "Id": 84005,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghobar/2beyti-gh/sh5"
+    }
+  ]
+}

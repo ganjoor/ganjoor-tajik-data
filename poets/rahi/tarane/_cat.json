@@ -1,0 +1,270 @@
+{
+  "Id": 3171,
+  "PoetId": 41,
+  "ParentId": 1325,
+  "TajikTitle": " Таронаҳоу нағма ҳо",
+  "FullUrl": "/rahi/tarane",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 140946,
+      "Title": " Шумораи 1 - расвои дил",
+      "FullUrl": "/rahi/tarane/sh1"
+    },
+    {
+      "Id": 140947,
+      "Title": " Шумораи 2 - ёрии ошиқ",
+      "FullUrl": "/rahi/tarane/sh2"
+    },
+    {
+      "Id": 140948,
+      "Title": " Шумораи 3 - домани ошиқ",
+      "FullUrl": "/rahi/tarane/sh3"
+    },
+    {
+      "Id": 140949,
+      "Title": " Шумораи 4 - туро хоҳам",
+      "FullUrl": "/rahi/tarane/sh4"
+    },
+    {
+      "Id": 140950,
+      "Title": " Шумораи 5 - расми ёрӣ",
+      "FullUrl": "/rahi/tarane/sh5"
+    },
+    {
+      "Id": 140951,
+      "Title": " Шумораи 6 - гулбарг",
+      "FullUrl": "/rahi/tarane/sh6"
+    },
+    {
+      "Id": 140952,
+      "Title": " Шумораи 7 - надомати ошиқ",
+      "FullUrl": "/rahi/tarane/sh7"
+    },
+    {
+      "Id": 140953,
+      "Title": " Шумораи 8 - буии ошиқ",
+      "FullUrl": "/rahi/tarane/sh8"
+    },
+    {
+      "Id": 140954,
+      "Title": " Шумораи 9 - оташи ҷон",
+      "FullUrl": "/rahi/tarane/sh9"
+    },
+    {
+      "Id": 140955,
+      "Title": " Шумораи 10 - шикваи ошиқ",
+      "FullUrl": "/rahi/tarane/sh10"
+    },
+    {
+      "Id": 140956,
+      "Title": " Шумораи 11 - мастона",
+      "FullUrl": "/rahi/tarane/sh11"
+    },
+    {
+      "Id": 140957,
+      "Title": " Шумораи 12 - шаби ман",
+      "FullUrl": "/rahi/tarane/sh12"
+    },
+    {
+      "Id": 140958,
+      "Title": " Шумораи 13 - сайрам аз зиндагонӣ ( Абуато )",
+      "FullUrl": "/rahi/tarane/sh13"
+    },
+    {
+      "Id": 140959,
+      "Title": " Шумораи 14 - мурғи ҳақ",
+      "FullUrl": "/rahi/tarane/sh14"
+    },
+    {
+      "Id": 140960,
+      "Title": " Шумораи 15 - дидӣ эй ма ( даштӣ )",
+      "FullUrl": "/rahi/tarane/sh15"
+    },
+    {
+      "Id": 140961,
+      "Title": " Шумораи 16 - ёри рамида",
+      "FullUrl": "/rahi/tarane/sh16"
+    },
+    {
+      "Id": 140962,
+      "Title": " Шумораи 17 - ҳосили ишқ",
+      "FullUrl": "/rahi/tarane/sh17"
+    },
+    {
+      "Id": 140963,
+      "Title": " Шумораи 18 - Озарбойҷон",
+      "FullUrl": "/rahi/tarane/sh18"
+    },
+    {
+      "Id": 140964,
+      "Title": " Шумораи 19 - ашку оҳ",
+      "FullUrl": "/rahi/tarane/sh19"
+    },
+    {
+      "Id": 140965,
+      "Title": " Шумораи 20 - корвони даштӣ",
+      "FullUrl": "/rahi/tarane/sh20"
+    },
+    {
+      "Id": 140966,
+      "Title": " Шумораи 21 - субҳи шодӣ ( доғи ҷудоӣ )",
+      "FullUrl": "/rahi/tarane/sh21"
+    },
+    {
+      "Id": 140967,
+      "Title": " Шумораи 22 - рози наҳуфта ( баёти Исфаҳон )",
+      "FullUrl": "/rahi/tarane/sh22"
+    },
+    {
+      "Id": 140968,
+      "Title": " Шумораи 23 - рози дил",
+      "FullUrl": "/rahi/tarane/sh23"
+    },
+    {
+      "Id": 140969,
+      "Title": " Шумораи 24 - дарёии ғам",
+      "FullUrl": "/rahi/tarane/sh24"
+    },
+    {
+      "Id": 140970,
+      "Title": " Шумораи 25 - маст аз шароб ( дастгоҳи ҳумоюн )",
+      "FullUrl": "/rahi/tarane/sh25"
+    },
+    {
+      "Id": 140971,
+      "Title": " Шумораи 26 - шӯр",
+      "FullUrl": "/rahi/tarane/sh26"
+    },
+    {
+      "Id": 140972,
+      "Title": " Шумораи 27 - ман он нола бе асарам",
+      "FullUrl": "/rahi/tarane/sh27"
+    },
+    {
+      "Id": 140973,
+      "Title": " Шумораи 28 - нола бе асар",
+      "FullUrl": "/rahi/tarane/sh28"
+    },
+    {
+      "Id": 140974,
+      "Title": " Шумораи 29 - вой аз шаби ман",
+      "FullUrl": "/rahi/tarane/sh29"
+    },
+    {
+      "Id": 140975,
+      "Title": " Шумораи 30 - шаби ошиқ",
+      "FullUrl": "/rahi/tarane/sh30"
+    },
+    {
+      "Id": 140976,
+      "Title": " Шумораи 31 - хазони ишқ",
+      "FullUrl": "/rahi/tarane/sh31"
+    },
+    {
+      "Id": 140977,
+      "Title": " Шумораи 32 - лолаи хунин ( Афшорӣ )",
+      "FullUrl": "/rahi/tarane/sh32"
+    },
+    {
+      "Id": 140978,
+      "Title": " Шумораи 33 - гули ман куҷое ( шӯр )",
+      "FullUrl": "/rahi/tarane/sh33"
+    },
+    {
+      "Id": 140979,
+      "Title": " Шумораи 34 - нағмаи наврӯзӣ",
+      "FullUrl": "/rahi/tarane/sh34"
+    },
+    {
+      "Id": 140980,
+      "Title": " Шумораи 35 - ба канорам биншин",
+      "FullUrl": "/rahi/tarane/sh35"
+    },
+    {
+      "Id": 140981,
+      "Title": " Шумораи 36 - умеди зиндагонӣ ( моҳўр )",
+      "FullUrl": "/rahi/tarane/sh36"
+    },
+    {
+      "Id": 140982,
+      "Title": " Шумораи 37 - шаби ҷавонӣ ( ҳумоюн )",
+      "FullUrl": "/rahi/tarane/sh37"
+    },
+    {
+      "Id": 140983,
+      "Title": " Шумораи 38 - навой не",
+      "FullUrl": "/rahi/tarane/sh38"
+    },
+    {
+      "Id": 140984,
+      "Title": " Шумораи 39 - ман аз рӯзи азал девона будам",
+      "FullUrl": "/rahi/tarane/sh39"
+    },
+    {
+      "Id": 140985,
+      "Title": " Шумораи 40 - шаби ҷудоӣ",
+      "FullUrl": "/rahi/tarane/sh40"
+    },
+    {
+      "Id": 140986,
+      "Title": " Шумораи 41 - баҳори ошиқ ( Исфаҳон )",
+      "FullUrl": "/rahi/tarane/sh41"
+    },
+    {
+      "Id": 140987,
+      "Title": " Шумораи 42 - ман бедил ( се гоҳ )",
+      "FullUrl": "/rahi/tarane/sh42"
+    },
+    {
+      "Id": 140988,
+      "Title": " Шумораи 43 - гул бевафо ( баёти тарк )",
+      "FullUrl": "/rahi/tarane/sh43"
+    },
+    {
+      "Id": 140989,
+      "Title": " Шумораи 44 - паймони шикан ( Абуато )",
+      "FullUrl": "/rahi/tarane/sh44"
+    },
+    {
+      "Id": 140990,
+      "Title": " Шумораи 45 - баҳори шодӣ",
+      "FullUrl": "/rahi/tarane/sh45"
+    },
+    {
+      "Id": 140991,
+      "Title": " Шумораи 46 - дидӣ ки расво шуд дилам",
+      "FullUrl": "/rahi/tarane/sh46"
+    },
+    {
+      "Id": 140992,
+      "Title": " Шумораи 47 - озода",
+      "FullUrl": "/rahi/tarane/sh47"
+    },
+    {
+      "Id": 140993,
+      "Title": " Шумораи 48 - ҳастӣ",
+      "FullUrl": "/rahi/tarane/sh48"
+    },
+    {
+      "Id": 140994,
+      "Title": " Шумораи 49 - орзӯ гум карда",
+      "FullUrl": "/rahi/tarane/sh49"
+    },
+    {
+      "Id": 140995,
+      "Title": " Шумораи 50 - доғи ҷудоӣ",
+      "FullUrl": "/rahi/tarane/sh50"
+    },
+    {
+      "Id": 140996,
+      "Title": " Шумораи 51 - эй ғам чаҳ хоҳӣ",
+      "FullUrl": "/rahi/tarane/sh51"
+    },
+    {
+      "Id": 140997,
+      "Title": " Шумораи 52 - барои санги мазорам сурӯда ам",
+      "FullUrl": "/rahi/tarane/sh52"
+    }
+  ]
+}

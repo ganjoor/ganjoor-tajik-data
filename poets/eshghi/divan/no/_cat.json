@@ -1,0 +1,45 @@
+{
+  "Id": 2786,
+  "PoetId": 153,
+  "ParentId": 2785,
+  "TajikTitle": " Қолабҳои нав",
+  "FullUrl": "/eshghi/divan/no",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 121276,
+      "Title": " эҳтиёҷ",
+      "FullUrl": "/eshghi/divan/no/sh1"
+    },
+    {
+      "Id": 121277,
+      "Title": " Ба номи ишқи ватан",
+      "FullUrl": "/eshghi/divan/no/sh2"
+    },
+    {
+      "Id": 121278,
+      "Title": " Дар накӯҳиши рӯзгор",
+      "FullUrl": "/eshghi/divan/no/sh3"
+    },
+    {
+      "Id": 121279,
+      "Title": " Саргузашти тأсроўри шоир",
+      "FullUrl": "/eshghi/divan/no/sh4"
+    },
+    {
+      "Id": 121280,
+      "Title": " эй кулоҳи нмдиҳо !",
+      "FullUrl": "/eshghi/divan/no/sh5"
+    },
+    {
+      "Id": 121281,
+      "Title": " Марги духтари ноком",
+      "FullUrl": "/eshghi/divan/no/sh6"
+    },
+    {
+      "Id": 121282,
+      "Title": " Иди наврӯз",
+      "FullUrl": "/eshghi/divan/no/sh7"
+    }
+  ]
+}

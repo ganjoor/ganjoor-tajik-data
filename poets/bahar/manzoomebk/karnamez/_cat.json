@@ -1,0 +1,450 @@
+{
+  "Id": 1844,
+  "PoetId": 27,
+  "ParentId": 1842,
+  "TajikTitle": " Корномаи зиндон",
+  "FullUrl": "/bahar/manzoomebk/karnamez",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51803,
+      "Title": " Бахши 1 - гуфтори нахуст дар азимати зоти боритъолӣу нақси идроки башар",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh1"
+    },
+    {
+      "Id": 51804,
+      "Title": " Бахши 2 - гуфтори дувум дар хилқати ҷаҳон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh2"
+    },
+    {
+      "Id": 51805,
+      "Title": " Бахши 3 - дар мазаммати мухаддироту мускирот",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh3"
+    },
+    {
+      "Id": 51806,
+      "Title": " Бахши 4 - гуфтори сеюм сабаби назми китоб",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh4"
+    },
+    {
+      "Id": 51807,
+      "Title": " Бахши 5 - сафи идораи таъмӣноту шарҳи зиндон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh5"
+    },
+    {
+      "Id": 51808,
+      "Title": " Бахши 6 - сафи зиндони нумраи ду",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh6"
+    },
+    {
+      "Id": 51809,
+      "Title": " Бахши 7 - сафи зиндони нумраи як",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh7"
+    },
+    {
+      "Id": 51810,
+      "Title": " Бахши 8 - сабаби баннои зиндон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh8"
+    },
+    {
+      "Id": 51811,
+      "Title": " Бахши 9 - тамсил",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh9"
+    },
+    {
+      "Id": 51812,
+      "Title": " Бахши 10 - ҳикояти ҳоҷи воъизи қазвӣнӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh10"
+    },
+    {
+      "Id": 51813,
+      "Title": " Бахши 11 - дар никомӣ ва бадномӣ ме гуяд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh11"
+    },
+    {
+      "Id": 51814,
+      "Title": " Бахши 12 - ҳикояти девонае ки санг ба чоҳи андхт",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh12"
+    },
+    {
+      "Id": 51815,
+      "Title": " Бахши 13 - тағйири зиндон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh13"
+    },
+    {
+      "Id": 51816,
+      "Title": " Бахши 14 - дар сифати маҳбаси таъмӣнот",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh14"
+    },
+    {
+      "Id": 51817,
+      "Title": " Бахши 15 - достони шабӣ аз шабҳои ҷавонӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh15"
+    },
+    {
+      "Id": 51818,
+      "Title": " Бахши 16 - ғазали мродФ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh16"
+    },
+    {
+      "Id": 51819,
+      "Title": " Бахши 17 - хоб дидани баҳори сноӣӣ ро",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh17"
+    },
+    {
+      "Id": 51820,
+      "Title": " Бахши 18 - гуфтори чаҳорум дар сифат устод гуяд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh18"
+    },
+    {
+      "Id": 51821,
+      "Title": " Бахши 19 - дар фоидаи улӯм",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh19"
+    },
+    {
+      "Id": 51822,
+      "Title": " Бахши 20 - дар сифати шайёдони лаффоз ки бо донистан чанд истилоҳи худро олами номидау дрмҷолс сухан ме гӯйанд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh20"
+    },
+    {
+      "Id": 51823,
+      "Title": " Бахши 21 - дар фазилати шогирдӣ кардан",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh21"
+    },
+    {
+      "Id": 51824,
+      "Title": " Бахши 22 - дар фавойиди ихтисосу тақсими корҳо миёни мардуми доно",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh22"
+    },
+    {
+      "Id": 51825,
+      "Title": " Бахши 23 - дар вазифаи шиносӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh23"
+    },
+    {
+      "Id": 51826,
+      "Title": " Бахши 24 - дар васфи боғчаи баҳору шарҳи ҳол ӯ дар хона",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh24"
+    },
+    {
+      "Id": 51827,
+      "Title": " Бахши 25 - ҳабс шудани баҳори бори дигар",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh25"
+    },
+    {
+      "Id": 51828,
+      "Title": " Бахши 26 - хитоб ба наздикони шоҳ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh26"
+    },
+    {
+      "Id": 51829,
+      "Title": " Бахши 27 - гуфтори панҷум дар дайну ойину сифати виҷдон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh27"
+    },
+    {
+      "Id": 51830,
+      "Title": " Бахши 28 - достони рафиқ бе виҷдон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh28"
+    },
+    {
+      "Id": 51831,
+      "Title": " Бахши 29 - дар ахлоқу нуфуси занон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh29"
+    },
+    {
+      "Id": 51832,
+      "Title": " Бахши 30 - даъвати шавҳари занро ба кеши виҷдон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh30"
+    },
+    {
+      "Id": 51833,
+      "Title": " Бахши 31 - найранги рафиқи таррор дар дидан рӯй зани ёр",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh31"
+    },
+    {
+      "Id": 51834,
+      "Title": " Бахши 32 - дуруштӣ кардани шавҳар бо зани худ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh32"
+    },
+    {
+      "Id": 51835,
+      "Title": " Бахши 33 - маҳшур шудан ду хонивода",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh33"
+    },
+    {
+      "Id": 51836,
+      "Title": " Бахши 34 - дар мусофират кардани шавҳару супурдани хонау зани худ ба дасти рафиқи бадгавҳар",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh34"
+    },
+    {
+      "Id": 51837,
+      "Title": " Бахши 35 - ҳикмат",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh35"
+    },
+    {
+      "Id": 51838,
+      "Title": " Бахши 36 - ҷаъли номау гирифтори сохтани марди бигноаҳ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh36"
+    },
+    {
+      "Id": 51839,
+      "Title": " Бахши 37 - ғазал дар баёни мазҳаби нўхостгон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh37"
+    },
+    {
+      "Id": 51840,
+      "Title": " Бахши 38 - достони марди ҳаким",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh38"
+    },
+    {
+      "Id": 51841,
+      "Title": " Бахши 39 - достони ҳабси марди ҳаким",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh39"
+    },
+    {
+      "Id": 51842,
+      "Title": " Бахши 40 - ҳикояти мурғи пер ки ба дом афтод",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh40"
+    },
+    {
+      "Id": 51843,
+      "Title": " Бахши 41 - достони муҳандисӣ ки ганҷи хонаи сохт",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh41"
+    },
+    {
+      "Id": 51844,
+      "Title": " Бахши 42 - оқибати кори виҷдони фурушу раҳо шудани рафиқ аз банд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh42"
+    },
+    {
+      "Id": 51845,
+      "Title": " Бахши 43 - а надарз",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh43"
+    },
+    {
+      "Id": 51846,
+      "Title": " Бахши 44 - омадани сармояи дорӣ ва рафтани дайн",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh44"
+    },
+    {
+      "Id": 51847,
+      "Title": " Бахши 45 - панҷумин моҳ дар зиндон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh45"
+    },
+    {
+      "Id": 51848,
+      "Title": " Бахши 46 - ҳабс шудани мудӣри ноҳид дар утоқи баҳор",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh46"
+    },
+    {
+      "Id": 51849,
+      "Title": " Бахши 47 - шамае аз таърихи хуросон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh47"
+    },
+    {
+      "Id": 51850,
+      "Title": " Бахши 48 - ҳикояти Маҳмӯди ғазнавӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh48"
+    },
+    {
+      "Id": 51851,
+      "Title": " Бахши 49 - гуфтори шашуми азимати баҳор ба Исфаҳону шарҳи он",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh49"
+    },
+    {
+      "Id": 51852,
+      "Title": " Бахши 50 - достони мусофират ба язд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh50"
+    },
+    {
+      "Id": 51853,
+      "Title": " Бахши 51 - қитъа",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh51"
+    },
+    {
+      "Id": 51854,
+      "Title": " Бахши 52 - дар шикоят аз холиқ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh52"
+    },
+    {
+      "Id": 51855,
+      "Title": " Бахши 53 - сайл дар Исфаҳон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh53"
+    },
+    {
+      "Id": 51856,
+      "Title": " Бахши 54 - охири сол",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh54"
+    },
+    {
+      "Id": 51857,
+      "Title": " Бахши 55 - ҳикоят касе ки бо паланг дӯстӣ карду мӯашонро бёзрд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh55"
+    },
+    {
+      "Id": 51858,
+      "Title": " Бахши 56 - гуфтори ҳафтум дар сиёсату шарти раёсат",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh56"
+    },
+    {
+      "Id": 51859,
+      "Title": " Бахши 57 - ҳикоят дар бухлу имсок",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh57"
+    },
+    {
+      "Id": 51860,
+      "Title": " Бахши 58 - ҳикояти пешвои Самарқанд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh58"
+    },
+    {
+      "Id": 51861,
+      "Title": " Бахши 59 - ҳикояти ҷӯаду бахшиши Маҳмӯд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh59"
+    },
+    {
+      "Id": 51862,
+      "Title": " Бахши 60 - ҳикояти ашрафи хар",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh60"
+    },
+    {
+      "Id": 51863,
+      "Title": " Бахши 61 - ҳикояти Аҳмади шоҳи қоҷору мол андӯхтан ӯ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh61"
+    },
+    {
+      "Id": 51864,
+      "Title": " Бахши 62 - сифати адолат",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh62"
+    },
+    {
+      "Id": 51865,
+      "Title": " Бахши 63 - дар ақлу илм",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh63"
+    },
+    {
+      "Id": 51866,
+      "Title": " Бахши 64 - ҳикояти гуроз",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh64"
+    },
+    {
+      "Id": 51867,
+      "Title": " Бахши 65 - хитоб ба дурӯғгӯёни муслеҳи намо",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh65"
+    },
+    {
+      "Id": 51868,
+      "Title": " Бахши 66 - дар мазаммати зулму золим",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh66"
+    },
+    {
+      "Id": 51869,
+      "Title": " Бахши 67 - ҳиўноти мунқариза",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh67"
+    },
+    {
+      "Id": 51870,
+      "Title": " Бахши 68 - ҳикояти ъмолқаҳ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh68"
+    },
+    {
+      "Id": 51871,
+      "Title": " Бахши 69 - ҳикоят дар маънӣ : анноси алии сулӯки млўкҳм",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh69"
+    },
+    {
+      "Id": 51872,
+      "Title": " Бахши 70 - дар мазаммати саркашӣу айби ҷӯӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh70"
+    },
+    {
+      "Id": 51873,
+      "Title": " Бахши 71",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh71"
+    },
+    {
+      "Id": 51874,
+      "Title": " Бахши 72 - шарҳи тафтиш кардани маъмурини давлат дар роҳ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh72"
+    },
+    {
+      "Id": 51875,
+      "Title": " Бахши 73 - шарҳи мулоқоти оирми раиси шаҳрбонӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh73"
+    },
+    {
+      "Id": 51876,
+      "Title": " Бахши 74 - гуфтори нуҳум дар тағйири авзоъ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh74"
+    },
+    {
+      "Id": 51877,
+      "Title": " Бахши 75 - мулоқоти дувум бо оирм",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh75"
+    },
+    {
+      "Id": 51878,
+      "Title": " Бахши 76 - тамсил",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh76"
+    },
+    {
+      "Id": 51879,
+      "Title": " Бахши 77 - достони кордор",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh77"
+    },
+    {
+      "Id": 51880,
+      "Title": " Бахши 78 - фирори оирм аз Эрон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh78"
+    },
+    {
+      "Id": 51881,
+      "Title": " Бахши 79 - дар раёсати српоси Мухторӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh79"
+    },
+    {
+      "Id": 51882,
+      "Title": " Бахши 80 - достони инқилоби хуросон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh80"
+    },
+    {
+      "Id": 51883,
+      "Title": " Бахши 81 - дар сифати посбон",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh81"
+    },
+    {
+      "Id": 51884,
+      "Title": " Бахши 82 - гуфтори даҳум дар сифат зан гуяд",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh82"
+    },
+    {
+      "Id": 51885,
+      "Title": " Бахши 83 - дар сифати зани хуб",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh83"
+    },
+    {
+      "Id": 51886,
+      "Title": " Бахши 84 - сифати зани бад",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh84"
+    },
+    {
+      "Id": 51887,
+      "Title": " Бахши 85 - дар табиати зан",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh85"
+    },
+    {
+      "Id": 51888,
+      "Title": " Бахши 86 - гулу парвона",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh86"
+    },
+    {
+      "Id": 51889,
+      "Title": " Бахши 87 - шуъӯри пинҳону шуъӯри ошкор",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh87"
+    },
+    {
+      "Id": 51890,
+      "Title": " Бахши 88 - хотимаи китоби шаҳиди балхӣ",
+      "FullUrl": "/bahar/manzoomebk/karnamez/sh88"
+    }
+  ]
+}

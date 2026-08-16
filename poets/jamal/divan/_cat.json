@@ -1,0 +1,40 @@
+{
+  "Id": 2436,
+  "PoetId": 107,
+  "ParentId": 2435,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/jamal/divan",
+  "ChildCats": [
+    {
+      "Id": 2437,
+      "Title": " қасоид",
+      "FullUrl": "/jamal/divan/ghaside"
+    },
+    {
+      "Id": 2438,
+      "Title": " таркибот",
+      "FullUrl": "/jamal/divan/tarkib"
+    },
+    {
+      "Id": 2439,
+      "Title": " мақтаот",
+      "FullUrl": "/jamal/divan/ghete"
+    },
+    {
+      "Id": 2440,
+      "Title": " ғазалиёт",
+      "FullUrl": "/jamal/divan/ghazal"
+    },
+    {
+      "Id": 2441,
+      "Title": " рубоиёт",
+      "FullUrl": "/jamal/divan/robaee"
+    },
+    {
+      "Id": 2442,
+      "Title": " мулҳақот",
+      "FullUrl": "/jamal/divan/molhaghat"
+    }
+  ],
+  "Poems": []
+}

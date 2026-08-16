@@ -1,0 +1,2465 @@
+{
+  "Id": 246,
+  "PoetId": 18,
+  "ParentId": 243,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/anvari/divan-anvari/ghetea",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 28332,
+      "Title": " Шумораи 1 - дар таърифи илму шани он",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh1"
+    },
+    {
+      "Id": 28333,
+      "Title": " Шумораи 2",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh2"
+    },
+    {
+      "Id": 28334,
+      "Title": " Шумораи 3 - мавъиза дар рафъи амл",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh3"
+    },
+    {
+      "Id": 28335,
+      "Title": " Шумораи 4 - фии алҳкмаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh4"
+    },
+    {
+      "Id": 28336,
+      "Title": " Шумораи 5 - ҳаким ба дунболи Носириддин ба мансӯрӣа рафт ӯ ро баи базми гоҳ роҳ надоданд ин қитъаро сурӯдаи бори хост",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh5"
+    },
+    {
+      "Id": 28337,
+      "Title": " Шумораи 6 - дар мавъиза",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh6"
+    },
+    {
+      "Id": 28338,
+      "Title": " Шумораи 7 - дар илтимоси шароб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh7"
+    },
+    {
+      "Id": 28339,
+      "Title": " Шумораи 8",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh8"
+    },
+    {
+      "Id": 28340,
+      "Title": " Шумораи 9 - дар таҳдид",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh9"
+    },
+    {
+      "Id": 28341,
+      "Title": " Шумораи 10 - дар маъзирати соҳиб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh10"
+    },
+    {
+      "Id": 28342,
+      "Title": " Шумораи 11 - азли хоҷаи шаҳобро хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh11"
+    },
+    {
+      "Id": 28343,
+      "Title": " Шумораи 12 - вақте анвариро дарди пое ориз гаштау Носириддини тоҳир ба иёдати ваии рафта дар шукри ону узрхоҳии ин қитъа гуфта аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh12"
+    },
+    {
+      "Id": 28344,
+      "Title": " Шумораи 13 - дар шикояти замона",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh13"
+    },
+    {
+      "Id": 28345,
+      "Title": " Шумораи 14 - дар мазаммат фармон бурдорӣ аз зан",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh14"
+    },
+    {
+      "Id": 28346,
+      "Title": " Шумораи 15 - соҳибро ба доштани ду фарзанд ба номи Маҳмӯду масъӯд таҳният гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh15"
+    },
+    {
+      "Id": 28347,
+      "Title": " Шумораи 16 - дар ҳазл гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh16"
+    },
+    {
+      "Id": 28348,
+      "Title": " Шумораи 17 - дар мадҳи малики алўзрои бдролдини тӯтии бки бен мсъўдбни алӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh17"
+    },
+    {
+      "Id": 28349,
+      "Title": " Шумораи 18 - дар ҳиҷо гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh18"
+    },
+    {
+      "Id": 28350,
+      "Title": " Шумораи 19 - дар шикоят гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh19"
+    },
+    {
+      "Id": 28351,
+      "Title": " Шумораи 20 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh20"
+    },
+    {
+      "Id": 28352,
+      "Title": " Шумораи 21 - аизои дархост шароб кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh21"
+    },
+    {
+      "Id": 28353,
+      "Title": " Шумораи 22 - фии алҳҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh22"
+    },
+    {
+      "Id": 28354,
+      "Title": " Шумораи 23 - дар талаб шароб гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh23"
+    },
+    {
+      "Id": 28355,
+      "Title": " Шумораи 24 - аизо шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh24"
+    },
+    {
+      "Id": 28356,
+      "Title": " Шумораи 25 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh25"
+    },
+    {
+      "Id": 28357,
+      "Title": " Шумораи 26 - дар шикояти замону ҳабси мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh26"
+    },
+    {
+      "Id": 28358,
+      "Title": " Шумораи 27 - дар қаноат ва сабр гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh27"
+    },
+    {
+      "Id": 28359,
+      "Title": " Шумораи 28 - дар шукр ва қаноат гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh28"
+    },
+    {
+      "Id": 28360,
+      "Title": " Шумораи 29 - дар мутояба гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh29"
+    },
+    {
+      "Id": 28361,
+      "Title": " Шумораи 30 - дар таърифи китоби мақомоти қозии ҳмидолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh30"
+    },
+    {
+      "Id": 28362,
+      "Title": " Шумораи 31 - соҳиби Носириддинро мадҳ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh31"
+    },
+    {
+      "Id": 28363,
+      "Title": " Шумораи 32 - дар мадҳи мҷдолдин Абӯтолиб наамма",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh32"
+    },
+    {
+      "Id": 28364,
+      "Title": " Шумораи 33 - дар шарҳ иштиёқ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh33"
+    },
+    {
+      "Id": 28365,
+      "Title": " Шумораи 34 - дар ҳаҷви сафии Муҳамади торихӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh34"
+    },
+    {
+      "Id": 28366,
+      "Title": " Шумораи 35 - дар шикояти дунё",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh35"
+    },
+    {
+      "Id": 28367,
+      "Title": " Шумораи 36 - дар шикоят гуяду таваққуъ тлтФ кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh36"
+    },
+    {
+      "Id": 28368,
+      "Title": " Шумораи 37 - дар мадҳ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh37"
+    },
+    {
+      "Id": 28369,
+      "Title": " Шумораи 38 - дар мадҳи мўӣтмни сарахсӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh38"
+    },
+    {
+      "Id": 28370,
+      "Title": " Шумораи 39 - дар Муҳамадати соҳиби Носириддин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh39"
+    },
+    {
+      "Id": 28371,
+      "Title": " Шумораи 40 - фии алҳкмаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh40"
+    },
+    {
+      "Id": 28372,
+      "Title": " Шумораи 41 - дар мадҳи мҷдолдин Абӯтолиб наамма",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh41"
+    },
+    {
+      "Id": 28373,
+      "Title": " Шумораи 42",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh42"
+    },
+    {
+      "Id": 28374,
+      "Title": " Шумораи 43 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh43"
+    },
+    {
+      "Id": 28375,
+      "Title": " Шумораи 44 - дар ҳиҷо гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh44"
+    },
+    {
+      "Id": 28376,
+      "Title": " Шумораи 45 - дар мадҳи мҷдолдини Абулҳасани умронӣу шукри неъмат ӯ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh45"
+    },
+    {
+      "Id": 28377,
+      "Title": " Шумораи 46 - бегоҳ ба ҳазрат рафт дар узр он гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh46"
+    },
+    {
+      "Id": 28378,
+      "Title": " Шумораи 47 - дар талаби ҷӯи ин қитъаи фармӯда",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh47"
+    },
+    {
+      "Id": 28379,
+      "Title": " Шумораи 48",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh48"
+    },
+    {
+      "Id": 28380,
+      "Title": " Шумораи 49 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh49"
+    },
+    {
+      "Id": 28381,
+      "Title": " Шумораи 50 - дар шикояти даврӣ аз базми махдум",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh50"
+    },
+    {
+      "Id": 28382,
+      "Title": " Шумораи 51 - дар орзӯмандӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh51"
+    },
+    {
+      "Id": 28383,
+      "Title": " Шумораи 52",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh52"
+    },
+    {
+      "Id": 28384,
+      "Title": " Шумораи 53 - қитъаи зерро ба хоҷаи исҳоқи падари хондаи худ фиристода",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh53"
+    },
+    {
+      "Id": 28385,
+      "Title": " Шумораи 54 - дар ҳабси мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh54"
+    },
+    {
+      "Id": 28386,
+      "Title": " Шумораи 55 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh55"
+    },
+    {
+      "Id": 28387,
+      "Title": " Шумораи 56 - аз алби арғўни фаршу асбу зину хаймаи хоста",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh56"
+    },
+    {
+      "Id": 28388,
+      "Title": " Шумораи 57 - изҳор иштиёқ кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh57"
+    },
+    {
+      "Id": 28389,
+      "Title": " Шумораи 58 - ҳсод ӯро ба тӯҳматӣ мансӯб карданд қсмёт дар нафии тӯҳмату зми шоирӣ ва истиғфор гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh58"
+    },
+    {
+      "Id": 28390,
+      "Title": " Шумораи 59",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh59"
+    },
+    {
+      "Id": 28391,
+      "Title": " Шумораи 60 - мутояба дар муваффақи сабъӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh60"
+    },
+    {
+      "Id": 28392,
+      "Title": " Шумораи 61",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh61"
+    },
+    {
+      "Id": 28393,
+      "Title": " Шумораи 62",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh62"
+    },
+    {
+      "Id": 28394,
+      "Title": " Шумораи 63 - дар мадҳи султони аъзами санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh63"
+    },
+    {
+      "Id": 28395,
+      "Title": " Шумораи 64 - дар мадҳи ақзии алқзоаҳи қозии ҳмидолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh64"
+    },
+    {
+      "Id": 28396,
+      "Title": " Шумораи 65 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh65"
+    },
+    {
+      "Id": 28397,
+      "Title": " Шумораи 66",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh66"
+    },
+    {
+      "Id": 28398,
+      "Title": " Шумораи 67 - дар шикояту талаби эҳсон аз махдум",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh67"
+    },
+    {
+      "Id": 28399,
+      "Title": " Шумораи 68 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh68"
+    },
+    {
+      "Id": 28400,
+      "Title": " Шумораи 69 - дар марсия",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh69"
+    },
+    {
+      "Id": 28401,
+      "Title": " Шумораи 70 - дар насиҳат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh70"
+    },
+    {
+      "Id": 28402,
+      "Title": " Шумораи 71 - лғзист ки дар талаб харбуза гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh71"
+    },
+    {
+      "Id": 28403,
+      "Title": " Шумораи 72 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh72"
+    },
+    {
+      "Id": 28404,
+      "Title": " Шумораи 73",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh73"
+    },
+    {
+      "Id": 28405,
+      "Title": " Шумораи 74",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh74"
+    },
+    {
+      "Id": 28406,
+      "Title": " Шумораи 75 - дар ҳабси мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh75"
+    },
+    {
+      "Id": 28407,
+      "Title": " Шумораи 76 - латифа",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh76"
+    },
+    {
+      "Id": 28408,
+      "Title": " Шумораи 77 - дар ҳазрати махдум бор хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh77"
+    },
+    {
+      "Id": 28409,
+      "Title": " Шумораи 78",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh78"
+    },
+    {
+      "Id": 28410,
+      "Title": " Шумораи 79 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh79"
+    },
+    {
+      "Id": 28411,
+      "Title": " Шумораи 80 - талаби имдоди муҳим худ кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh80"
+    },
+    {
+      "Id": 28412,
+      "Title": " Шумораи 81 - дар мадҳи Мансури омир",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh81"
+    },
+    {
+      "Id": 28413,
+      "Title": " Шумораи 82 - ситоиши базм махдум кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh82"
+    },
+    {
+      "Id": 28414,
+      "Title": " Шумораи 83",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh83"
+    },
+    {
+      "Id": 28415,
+      "Title": " Шумораи 84 - дар қаноату озодагӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh84"
+    },
+    {
+      "Id": 28416,
+      "Title": " Шумораи 85 - дар мадҳи съдолдину кайфияти сиқтау ҳасби ҳоли худ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh85"
+    },
+    {
+      "Id": 28417,
+      "Title": " Шумораи 86 - дар мадҳи соҳиби ҷамоли аддӣни Муҳамаду шикоят аз рӯзгор",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh86"
+    },
+    {
+      "Id": 28418,
+      "Title": " Шумораи 87",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh87"
+    },
+    {
+      "Id": 28419,
+      "Title": " Шумораи 88 - ҳаким дар авохири умр аз мулозимати дарбори салотин эҳтироз менамӯда , вақте султони ғӯр ӯро талабед ин қитъаро бадв фиристод",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh88"
+    },
+    {
+      "Id": 28420,
+      "Title": " Шумораи 89 - Носириддини тоҳирро дарди дандон ориз гашта анварии ин қитъаи ҳангоми иёдат ӯ гуфта ва дар ҳар байти илтизоми лафз дандон намӯда аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh89"
+    },
+    {
+      "Id": 28421,
+      "Title": " Шумораи 90 - амири Юсуфи ному идда атое кардау вафои нанамуда буд дар таҳдид ӯ гуфта аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh90"
+    },
+    {
+      "Id": 28422,
+      "Title": " Шумораи 91 - дар надомату шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh91"
+    },
+    {
+      "Id": 28423,
+      "Title": " Шумораи 92 - дар мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh92"
+    },
+    {
+      "Id": 28424,
+      "Title": " Шумораи 93 - дар мавъизау шикояти даҳр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh93"
+    },
+    {
+      "Id": 28425,
+      "Title": " Шумораи 94 - латифа",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh94"
+    },
+    {
+      "Id": 28426,
+      "Title": " Шумораи 95 - дар талаби шаробу гӯшту маза ба тариқ лғз гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh95"
+    },
+    {
+      "Id": 28427,
+      "Title": " Шумораи 96 - скнҷбин аз касе ба тарзи лғзи хоста",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh96"
+    },
+    {
+      "Id": 28428,
+      "Title": " Шумораи 97 - дар қаноат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh97"
+    },
+    {
+      "Id": 28429,
+      "Title": " Шумораи 98 - дар мадҳи мўӣидолдини мўдўдшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh98"
+    },
+    {
+      "Id": 28430,
+      "Title": " Шумораи 99",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh99"
+    },
+    {
+      "Id": 28431,
+      "Title": " Шумораи 100",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh100"
+    },
+    {
+      "Id": 28432,
+      "Title": " Шумораи 101",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh101"
+    },
+    {
+      "Id": 28433,
+      "Title": " Шумораи 102 - мунозираи бутаи каду бо дарахти чанор",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh102"
+    },
+    {
+      "Id": 28434,
+      "Title": " Шумораи 103 - дар мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh103"
+    },
+    {
+      "Id": 28435,
+      "Title": " Шумораи 104 - дар мазаммати асҳоби девон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh104"
+    },
+    {
+      "Id": 28436,
+      "Title": " Шумораи 105 - дар фазилати ақлу шарафи инсон ба хирад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh105"
+    },
+    {
+      "Id": 28437,
+      "Title": " Шумораи 106 - дар шикояти замонау мафохирати худ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh106"
+    },
+    {
+      "Id": 28438,
+      "Title": " Шумораи 107 - аз яке акобри ранҷида буд ҳасби ҳоли худу накӯҳиш ӯ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh107"
+    },
+    {
+      "Id": 28439,
+      "Title": " Шумораи 108 - ин қитъаро футуҳӣ гуфт ва ба анварии басту мардуми Балх бар ҳаким мутағаййир шуданд сўгндномаҳ дар нафй он гуфт",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh108"
+    },
+    {
+      "Id": 28440,
+      "Title": " Шумораи 109 - дар талаби шароб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh109"
+    },
+    {
+      "Id": 28441,
+      "Title": " Шумораи 110",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh110"
+    },
+    {
+      "Id": 28442,
+      "Title": " Шумораи 111 - дар мазаммати саворӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh111"
+    },
+    {
+      "Id": 28443,
+      "Title": " Шумораи 112",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh112"
+    },
+    {
+      "Id": 28444,
+      "Title": " Шумораи 113 - дар мазаммати зан хостан",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh113"
+    },
+    {
+      "Id": 28445,
+      "Title": " Шумораи 114 - дар мадҳи бҳоءи аддӣни алӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh114"
+    },
+    {
+      "Id": 28446,
+      "Title": " Шумораи 115 - дар талаби шароб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh115"
+    },
+    {
+      "Id": 28447,
+      "Title": " Шумораи 116 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh116"
+    },
+    {
+      "Id": 28448,
+      "Title": " Шумораи 117 - дар марсияи мўдўдшоаҳ ва бе вафоеи ҷаҳон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh117"
+    },
+    {
+      "Id": 28449,
+      "Title": " Шумораи 118",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh118"
+    },
+    {
+      "Id": 28450,
+      "Title": " Шумораи 119 - дар бе саботии ҷаҳон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh119"
+    },
+    {
+      "Id": 28451,
+      "Title": " Шумораи 120 - дар таърихи фӯти султони санҷар",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh120"
+    },
+    {
+      "Id": 28452,
+      "Title": " Шумораи 121 - дар иштиёқ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh121"
+    },
+    {
+      "Id": 28453,
+      "Title": " Шумораи 122 - мадҳи зини аддӣни Абдуллоҳро гуяду ҳузури мизбонро хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh122"
+    },
+    {
+      "Id": 28454,
+      "Title": " Шумораи 123 - фии алҳкмаҳи волнсиҳаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh123"
+    },
+    {
+      "Id": 28455,
+      "Title": " Шумораи 124 - дар мазаммат касе",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh124"
+    },
+    {
+      "Id": 28456,
+      "Title": " Шумораи 125 - дар мадҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh125"
+    },
+    {
+      "Id": 28457,
+      "Title": " Шумораи 126",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh126"
+    },
+    {
+      "Id": 28458,
+      "Title": " Шумораи 127 - дар шукр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh127"
+    },
+    {
+      "Id": 28459,
+      "Title": " Шумораи 128 - дар узри мастӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh128"
+    },
+    {
+      "Id": 28460,
+      "Title": " Шумораи 129 - мутояба дар узри мастӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh129"
+    },
+    {
+      "Id": 28461,
+      "Title": " Шумораи 130 - аизолаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh130"
+    },
+    {
+      "Id": 28462,
+      "Title": " Шумораи 131 - сафии аддӣни муваффақи ҳизумӣ ба анварӣ ваъда карду ҳакими ғуломи худро ба талаб он фиристод чун ба ваъда вафо накард ин қитъа дар ҳаҷв ӯ гуфт",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh131"
+    },
+    {
+      "Id": 28463,
+      "Title": " Шумораи 132 - дар ҳаҷви хоҷаи салоҳи номӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh132"
+    },
+    {
+      "Id": 28464,
+      "Title": " Шумораи 133 - дар қаноату шикоят аз рӯзгор",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh133"
+    },
+    {
+      "Id": 28465,
+      "Title": " Шумораи 134",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh134"
+    },
+    {
+      "Id": 28466,
+      "Title": " Шумораи 135 - дар мадҳи қозии ҳмидолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh135"
+    },
+    {
+      "Id": 28467,
+      "Title": " Шумораи 136 - дар мадҳи соҳиби Носириддини тоҳир",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh136"
+    },
+    {
+      "Id": 28468,
+      "Title": " Шумораи 137",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh137"
+    },
+    {
+      "Id": 28469,
+      "Title": " Шумораи 138 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh138"
+    },
+    {
+      "Id": 28470,
+      "Title": " Шумораи 139 - аз касе ях хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh139"
+    },
+    {
+      "Id": 28471,
+      "Title": " Шумораи 140 - соҳиби Носириддини доруи хӯрда буд ӯро таҳният гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh140"
+    },
+    {
+      "Id": 28472,
+      "Title": " Шумораи 141 - махдуми ҳакимро дар сарои хос ҷой дод дар шукр он гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh141"
+    },
+    {
+      "Id": 28473,
+      "Title": " Шумораи 142 - дар таҳнияти дору хӯрдани мҷдолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh142"
+    },
+    {
+      "Id": 28474,
+      "Title": " Шумораи 143 - аизо дар таҳнияти дору хӯрдани мҷдолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh143"
+    },
+    {
+      "Id": 28475,
+      "Title": " Шумораи 144 - дар мадҳи малики нсрҳолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh144"
+    },
+    {
+      "Id": 28476,
+      "Title": " Шумораи 145 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh145"
+    },
+    {
+      "Id": 28477,
+      "Title": " Шумораи 146 - дар зми тамаъ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh146"
+    },
+    {
+      "Id": 28478,
+      "Title": " Шумораи 147",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh147"
+    },
+    {
+      "Id": 28479,
+      "Title": " Шумораи 148 - ъмодолдини пирўзшоаҳ вақте ба хонаи ҳаким ба иёдати омада буд анварӣ дар шукр он гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh148"
+    },
+    {
+      "Id": 28480,
+      "Title": " Шумораи 149 - дар ҷавоби мактуби ъмодолдини пирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh149"
+    },
+    {
+      "Id": 28481,
+      "Title": " Шумораи 150",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh150"
+    },
+    {
+      "Id": 28482,
+      "Title": " Шумораи 151",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh151"
+    },
+    {
+      "Id": 28483,
+      "Title": " Шумораи 152 - дар узр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh152"
+    },
+    {
+      "Id": 28484,
+      "Title": " Шумораи 153 - дар мФорқти дӯстӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh153"
+    },
+    {
+      "Id": 28485,
+      "Title": " Шумораи 154 - дар мазаммати хазонаи дор султон гуфта ва чун бо ҳар ганҷӣ Марӣаст таъбир аз хазонаи дор ба ҳиаҳ карда аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh154"
+    },
+    {
+      "Id": 28486,
+      "Title": " Шумораи 155 - дар мадҳи таркони хотун",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh155"
+    },
+    {
+      "Id": 28487,
+      "Title": " Шумораи 156",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh156"
+    },
+    {
+      "Id": 28488,
+      "Title": " Шумораи 157 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh157"
+    },
+    {
+      "Id": 28489,
+      "Title": " Шумораи 158 - дар узри тақсири хизмат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh158"
+    },
+    {
+      "Id": 28490,
+      "Title": " Шумораи 159 - дар мадҳи низоми алмалики бдролдўлаҳи волидайни хосбки тӯтии бен масъӯд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh159"
+    },
+    {
+      "Id": 28491,
+      "Title": " Шумораи 160 - дар шикояти даҳр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh160"
+    },
+    {
+      "Id": 28492,
+      "Title": " Шумораи 161 - Сайиди мҷдолдин бўтолб нааммаро гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh161"
+    },
+    {
+      "Id": 28493,
+      "Title": " Шумораи 162 - китобу кулоҳӣ назд бузургӣ дошт дар тақозоӣ он гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh162"
+    },
+    {
+      "Id": 28494,
+      "Title": " Шумораи 163 - хоҷаи шамси анвариро пўстинӣ ваъда карда ва дар фиристодан он тохир намӯда буд ин қитъа дар таҳдид вай гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh163"
+    },
+    {
+      "Id": 28495,
+      "Title": " Шумораи 164 - дар таҷдиди лақаби мўӣидолдини мўдўдшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh164"
+    },
+    {
+      "Id": 28496,
+      "Title": " Шумораи 165 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh165"
+    },
+    {
+      "Id": 28497,
+      "Title": " Шумораи 166",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh166"
+    },
+    {
+      "Id": 28498,
+      "Title": " Шумораи 167 - дар ваъз",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh167"
+    },
+    {
+      "Id": 28499,
+      "Title": " Шумораи 168 - дар ҳақи сунқур хос гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh168"
+    },
+    {
+      "Id": 28500,
+      "Title": " Шумораи 169",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh169"
+    },
+    {
+      "Id": 28501,
+      "Title": " Шумораи 170",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh170"
+    },
+    {
+      "Id": 28502,
+      "Title": " Шумораи 171",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh171"
+    },
+    {
+      "Id": 28503,
+      "Title": " Шумораи 172 - дар мадҳи пирӯзи шоҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh172"
+    },
+    {
+      "Id": 28504,
+      "Title": " Шумораи 173 - дар насиҳат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh173"
+    },
+    {
+      "Id": 28505,
+      "Title": " Шумораи 174 - шабӣ дар ҳоли мастӣ аз бомай дарафтоди ин қитъаро гуфт",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh174"
+    },
+    {
+      "Id": 28506,
+      "Title": " Шумораи 175 - дар ҳаҷв",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh175"
+    },
+    {
+      "Id": 28507,
+      "Title": " Шумораи 176 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh176"
+    },
+    {
+      "Id": 28508,
+      "Title": " Шумораи 177 - дар сифати касби камоли вмзмти абноءи аср",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh177"
+    },
+    {
+      "Id": 28509,
+      "Title": " Шумораи 178 - дар мадҳи малики ашшарқи ълоءи аддӣни Муҳамади амири кӯҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh178"
+    },
+    {
+      "Id": 28510,
+      "Title": " Шумораи 179 - дршкоити даҳр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh179"
+    },
+    {
+      "Id": 28511,
+      "Title": " Шумораи 180",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh180"
+    },
+    {
+      "Id": 28512,
+      "Title": " Шумораи 181 - табибиро зм кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh181"
+    },
+    {
+      "Id": 28513,
+      "Title": " Шумораи 182 - дар ҳикмату мавъиза",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh182"
+    },
+    {
+      "Id": 28514,
+      "Title": " Шумораи 183 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh183"
+    },
+    {
+      "Id": 28515,
+      "Title": " Шумораи 184",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh184"
+    },
+    {
+      "Id": 28516,
+      "Title": " Шумораи 185",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh185"
+    },
+    {
+      "Id": 28517,
+      "Title": " Шумораи 186",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh186"
+    },
+    {
+      "Id": 28518,
+      "Title": " Шумораи 187 - дар ҳабси мҷдолдини Абулҳасан",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh187"
+    },
+    {
+      "Id": 28519,
+      "Title": " Шумораи 188",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh188"
+    },
+    {
+      "Id": 28520,
+      "Title": " Шумораи 189",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh189"
+    },
+    {
+      "Id": 28521,
+      "Title": " Шумораи 190 - дар талаби эҳсон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh190"
+    },
+    {
+      "Id": 28522,
+      "Title": " Шумораи 191 - дар талаб коғаз гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh191"
+    },
+    {
+      "Id": 28523,
+      "Title": " Шумораи 192 - дар улувва ҳиммат худ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh192"
+    },
+    {
+      "Id": 28524,
+      "Title": " Шумораи 193 - қозии ҳмидолдин аз анварӣ сўӣол кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh193"
+    },
+    {
+      "Id": 28525,
+      "Title": " Шумораи 194 - анварӣ дар ҷавоб қозӣ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh194"
+    },
+    {
+      "Id": 28526,
+      "Title": " Шумораи 195 - султони санҷари анвариро ба маҷлиси худ хонда буд дар шукр он гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh195"
+    },
+    {
+      "Id": 28527,
+      "Title": " Шумораи 196 - мадҳи шаҳоби аддӣн абўолФтҳ кунаду иҷозаи духул ба маҷлис ӯ хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh196"
+    },
+    {
+      "Id": 28528,
+      "Title": " Шумораи 197 - дар тақозои ротбаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh197"
+    },
+    {
+      "Id": 28529,
+      "Title": " Шумораи 198 - мадҳи қозии ҳмидолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh198"
+    },
+    {
+      "Id": 28530,
+      "Title": " Шумораи 199",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh199"
+    },
+    {
+      "Id": 28531,
+      "Title": " Шумораи 200 - шикоят аз даҳр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh200"
+    },
+    {
+      "Id": 28532,
+      "Title": " Шумораи 201 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh201"
+    },
+    {
+      "Id": 28533,
+      "Title": " Шумораи 202",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh202"
+    },
+    {
+      "Id": 28534,
+      "Title": " Шумораи 203 - дар илтимоси барот анъом гуяд ки хабари он бадв расед ва барот нарасида буд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh203"
+    },
+    {
+      "Id": 28535,
+      "Title": " Шумораи 204 - дар оризаи хотуни ъсмҳолдини рзиҳолмлўк",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh204"
+    },
+    {
+      "Id": 28536,
+      "Title": " Шумораи 205 - дар ҳиҷоӣ бахилӣ гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh205"
+    },
+    {
+      "Id": 28537,
+      "Title": " Шумораи 206 - дар тақсири мулоқоти ёрон ба якдигар гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh206"
+    },
+    {
+      "Id": 28538,
+      "Title": " Шумораи 207 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh207"
+    },
+    {
+      "Id": 28539,
+      "Title": " Шумораи 208 - лғз",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh208"
+    },
+    {
+      "Id": 28540,
+      "Title": " Шумораи 209 - дар мдиҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh209"
+    },
+    {
+      "Id": 28541,
+      "Title": " Шумораи 210",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh210"
+    },
+    {
+      "Id": 28542,
+      "Title": " Шумораи 211 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh211"
+    },
+    {
+      "Id": 28543,
+      "Title": " Шумораи 212",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh212"
+    },
+    {
+      "Id": 28544,
+      "Title": " Шумораи 213 - дар васли сарои мҷдолдини Абулҳасан",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh213"
+    },
+    {
+      "Id": 28545,
+      "Title": " Шумораи 214",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh214"
+    },
+    {
+      "Id": 28546,
+      "Title": " Шумораи 215 - дар таҳният мансаб гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh215"
+    },
+    {
+      "Id": 28547,
+      "Title": " Шумораи 216 - дар мадҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh216"
+    },
+    {
+      "Id": 28548,
+      "Title": " Шумораи 217 - дархост равшаноӣ кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh217"
+    },
+    {
+      "Id": 28549,
+      "Title": " Шумораи 218 - мамдуҳ барои ҳакими хлътии фиристода дар шукр он гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh218"
+    },
+    {
+      "Id": 28550,
+      "Title": " Шумораи 219",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh219"
+    },
+    {
+      "Id": 28551,
+      "Title": " Шумораи 220 - шикоят аз фалаку мадҳи соҳиб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh220"
+    },
+    {
+      "Id": 28552,
+      "Title": " Шумораи 221 - махдум ба анварии ҷуфтӣ музей бахшед дар шукр он гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh221"
+    },
+    {
+      "Id": 28553,
+      "Title": " Шумораи 222 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh222"
+    },
+    {
+      "Id": 28554,
+      "Title": " Шумораи 223 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh223"
+    },
+    {
+      "Id": 28555,
+      "Title": " Шумораи 224 - дар ҳабси мҷдолзини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh224"
+    },
+    {
+      "Id": 28556,
+      "Title": " Шумораи 225 - талаби идрору ротбаҳ аз махдум барои як нафар аз шогирдон худ кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh225"
+    },
+    {
+      "Id": 28557,
+      "Title": " Шумораи 226 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh226"
+    },
+    {
+      "Id": 28558,
+      "Title": " Шумораи 227 - аизои талаб шароб кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh227"
+    },
+    {
+      "Id": 28559,
+      "Title": " Шумораи 228 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh228"
+    },
+    {
+      "Id": 28560,
+      "Title": " Шумораи 229",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh229"
+    },
+    {
+      "Id": 28561,
+      "Title": " Шумораи 230 - дар таҳдиду ҳаҷви қозӣ ҳарӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh230"
+    },
+    {
+      "Id": 28562,
+      "Title": " Шумораи 231 - дар накӯҳиши фалак",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh231"
+    },
+    {
+      "Id": 28563,
+      "Title": " Шумораи 232",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh232"
+    },
+    {
+      "Id": 28564,
+      "Title": " Шумораи 233 - дар мазаммати занон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh233"
+    },
+    {
+      "Id": 28565,
+      "Title": " Шумораи 234 - дар илтимоси музей",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh234"
+    },
+    {
+      "Id": 28566,
+      "Title": " Шумораи 235 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh235"
+    },
+    {
+      "Id": 28567,
+      "Title": " Шумораи 236 - дар накӯҳиши рӯзгор",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh236"
+    },
+    {
+      "Id": 28568,
+      "Title": " Шумораи 237",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh237"
+    },
+    {
+      "Id": 28569,
+      "Title": " Шумораи 238 - иҷозат хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh238"
+    },
+    {
+      "Id": 28570,
+      "Title": " Шумораи 239",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh239"
+    },
+    {
+      "Id": 28571,
+      "Title": " Шумораи 240",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh240"
+    },
+    {
+      "Id": 28572,
+      "Title": " Шумораи 241 - дар васфи банноу мадҳи мейри амид",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh241"
+    },
+    {
+      "Id": 28573,
+      "Title": " Шумораи 242 - аз касе дархост пунба кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh242"
+    },
+    {
+      "Id": 28574,
+      "Title": " Шумораи 243 - барои даромадан ба хонаи акФии алкФоаҳ бор хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh243"
+    },
+    {
+      "Id": 28575,
+      "Title": " Шумораи 244 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh244"
+    },
+    {
+      "Id": 28576,
+      "Title": " Шумораи 245 - ҳузури дӯстиро хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh245"
+    },
+    {
+      "Id": 28577,
+      "Title": " Шумораи 246 - дар тақозои анъомӣ ки ҳавола шуд ва наёфт фармоед",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh246"
+    },
+    {
+      "Id": 28578,
+      "Title": " Шумораи 247 - дар қазоу қадар",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh247"
+    },
+    {
+      "Id": 28579,
+      "Title": " Шумораи 248 - ҳакими ранҷур буду дӯстӣ ӯро иёдат накард дар шикояту талаби ҳузур ӯ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh248"
+    },
+    {
+      "Id": 28580,
+      "Title": " Шумораи 249 - изни духул ба маҷлис соҳиб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh249"
+    },
+    {
+      "Id": 28581,
+      "Title": " Шумораи 250 - махдум ба ҳакими ҷоми шаробии бахшида дар шукри ону талаб шароб гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh250"
+    },
+    {
+      "Id": 28582,
+      "Title": " Шумораи 251 - дар ҳаҷви шахсе ки ба алии маҳтоби машҳур буд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh251"
+    },
+    {
+      "Id": 28583,
+      "Title": " Шумораи 252 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh252"
+    },
+    {
+      "Id": 28584,
+      "Title": " Шумораи 253",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh253"
+    },
+    {
+      "Id": 28585,
+      "Title": " Шумораи 254 - дар марсия",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh254"
+    },
+    {
+      "Id": 28586,
+      "Title": " Шумораи 255 - дар мФорқт",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh255"
+    },
+    {
+      "Id": 28587,
+      "Title": " Шумораи 256",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh256"
+    },
+    {
+      "Id": 28588,
+      "Title": " Шумораи 257 - фии алоштёқ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh257"
+    },
+    {
+      "Id": 28589,
+      "Title": " Шумораи 258 - дар узр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh258"
+    },
+    {
+      "Id": 28590,
+      "Title": " Шумораи 259 - дар мазаммати аҳли сӯқ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh259"
+    },
+    {
+      "Id": 28591,
+      "Title": " Шумораи 260",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh260"
+    },
+    {
+      "Id": 28592,
+      "Title": " Шумораи 261 - асби периро мазаммат кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh261"
+    },
+    {
+      "Id": 28593,
+      "Title": " Шумораи 262",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh262"
+    },
+    {
+      "Id": 28594,
+      "Title": " Шумораи 263 - қабо аз бузургии хоста",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh263"
+    },
+    {
+      "Id": 28595,
+      "Title": " Шумораи 264",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh264"
+    },
+    {
+      "Id": 28596,
+      "Title": " Шумораи 265 - мутоябаи маликшоҳи падари султони санҷар бо марди аъробӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh265"
+    },
+    {
+      "Id": 28597,
+      "Title": " Шумораи 266 - дар узри тақсир нарафтани пеши мамдуҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh266"
+    },
+    {
+      "Id": 28598,
+      "Title": " Шумораи 267",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh267"
+    },
+    {
+      "Id": 28599,
+      "Title": " Шумораи 268 - аз мамдуҳи илтимоси кафш ба муаммо карда аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh268"
+    },
+    {
+      "Id": 28600,
+      "Title": " Шумораи 269",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh269"
+    },
+    {
+      "Id": 28601,
+      "Title": " Шумораи 270",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh270"
+    },
+    {
+      "Id": 28602,
+      "Title": " Шумораи 271",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh271"
+    },
+    {
+      "Id": 28603,
+      "Title": " Шумораи 272 - дар мадҳи бдролдини Улуғи ҷондори бки аинонҷи блкои сунқур",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh272"
+    },
+    {
+      "Id": 28604,
+      "Title": " Шумораи 273 - қозӣ ҳарӣ мубтало ба марази ҷрб шудау ҳаким ба иёдат ӯ рафта ва ӯ аз хона берун наёмада ва ин қитъаро дарраҷу ӯ гуфта аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh273"
+    },
+    {
+      "Id": 28605,
+      "Title": " Шумораи 274 - мутояба бо боғбонӣ ки азуи кадуитар хоста",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh274"
+    },
+    {
+      "Id": 28606,
+      "Title": " Шумораи 275 - шикоят аз рӯзгор",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh275"
+    },
+    {
+      "Id": 28607,
+      "Title": " Шумораи 276 - нуктаи писандида",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh276"
+    },
+    {
+      "Id": 28608,
+      "Title": " Шумораи 277 - дар талаби шукру авд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh277"
+    },
+    {
+      "Id": 28609,
+      "Title": " Шумораи 278 - дар мавъиза",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh278"
+    },
+    {
+      "Id": 28610,
+      "Title": " Шумораи 279 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh279"
+    },
+    {
+      "Id": 28611,
+      "Title": " Шумораи 280 - дар иштиёқ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh280"
+    },
+    {
+      "Id": 28612,
+      "Title": " Шумораи 281 - дар марсия",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh281"
+    },
+    {
+      "Id": 28613,
+      "Title": " Шумораи 282",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh282"
+    },
+    {
+      "Id": 28614,
+      "Title": " Шумораи 283 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh283"
+    },
+    {
+      "Id": 28615,
+      "Title": " Шумораи 284",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh284"
+    },
+    {
+      "Id": 28616,
+      "Title": " Шумораи 285",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh285"
+    },
+    {
+      "Id": 28617,
+      "Title": " Шумораи 286 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh286"
+    },
+    {
+      "Id": 28618,
+      "Title": " Шумораи 287",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh287"
+    },
+    {
+      "Id": 28619,
+      "Title": " Шумораи 288",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh288"
+    },
+    {
+      "Id": 28620,
+      "Title": " Шумораи 289 - дар тақозо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh289"
+    },
+    {
+      "Id": 28621,
+      "Title": " Шумораи 290 - дар мдиҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh290"
+    },
+    {
+      "Id": 28622,
+      "Title": " Шумораи 291",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh291"
+    },
+    {
+      "Id": 28623,
+      "Title": " Шумораи 292 - дар ҳаҷви салоҳи солеҳӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh292"
+    },
+    {
+      "Id": 28624,
+      "Title": " Шумораи 293 - дар зли сўӣол",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh293"
+    },
+    {
+      "Id": 28625,
+      "Title": " Шумораи 294 - дар насиҳати нафас",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh294"
+    },
+    {
+      "Id": 28626,
+      "Title": " Шумораи 295",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh295"
+    },
+    {
+      "Id": 28627,
+      "Title": " Шумораи 296 - дрмрсиаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh296"
+    },
+    {
+      "Id": 28628,
+      "Title": " Шумораи 297 - мутояба ба маҳбӯб кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh297"
+    },
+    {
+      "Id": 28629,
+      "Title": " Шумораи 298",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh298"
+    },
+    {
+      "Id": 28630,
+      "Title": " Шумораи 299",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh299"
+    },
+    {
+      "Id": 28631,
+      "Title": " Шумораи 300",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh300"
+    },
+    {
+      "Id": 28632,
+      "Title": " Шумораи 301 - аз наҷиби аддӣни котиб сиёҳӣ хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh301"
+    },
+    {
+      "Id": 28633,
+      "Title": " Шумораи 302 - амири шуҷоъии шоир дар қадаҳ анварӣ гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh302"
+    },
+    {
+      "Id": 28634,
+      "Title": " Шумораи 303 - ҳаким дар ҷавоб шуҷоъӣ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh303"
+    },
+    {
+      "Id": 28635,
+      "Title": " Шумораи 304 - дар мазаммати шуъаро",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh304"
+    },
+    {
+      "Id": 28636,
+      "Title": " Шумораи 305 - дар узри бдмстии хеш",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh305"
+    },
+    {
+      "Id": 28637,
+      "Title": " Шумораи 306",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh306"
+    },
+    {
+      "Id": 28638,
+      "Title": " Шумораи 307 - дар манъи тавзеъ бо ҷамоли аддӣн масъӯд гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh307"
+    },
+    {
+      "Id": 28639,
+      "Title": " Шумораи 308 - дар шикоят аз мамдуҳи хеши ҳмидолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh308"
+    },
+    {
+      "Id": 28640,
+      "Title": " Шумораи 309 - талаб вазифа кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh309"
+    },
+    {
+      "Id": 28641,
+      "Title": " Шумораи 310 - дар мазаммати занон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh310"
+    },
+    {
+      "Id": 28642,
+      "Title": " Шумораи 311",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh311"
+    },
+    {
+      "Id": 28643,
+      "Title": " Шумораи 312 - иззуддини номиро ситоиш кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh312"
+    },
+    {
+      "Id": 28644,
+      "Title": " Шумораи 313 - дар мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh313"
+    },
+    {
+      "Id": 28645,
+      "Title": " Шумораи 314 - таъриф шароб кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh314"
+    },
+    {
+      "Id": 28646,
+      "Title": " Шумораи 315 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh315"
+    },
+    {
+      "Id": 28647,
+      "Title": " Шумораи 316 - дар ҳаҷв",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh316"
+    },
+    {
+      "Id": 28648,
+      "Title": " Шумораи 317 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh317"
+    },
+    {
+      "Id": 28649,
+      "Title": " Шумораи 318 - дар тамсил",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh318"
+    },
+    {
+      "Id": 28650,
+      "Title": " Шумораи 319 - дар шукр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh319"
+    },
+    {
+      "Id": 28651,
+      "Title": " Шумораи 320 - дар таърифи иморату мадҳи соҳиб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh320"
+    },
+    {
+      "Id": 28652,
+      "Title": " Шумораи 321 - дар васфи кӯшку сарои мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh321"
+    },
+    {
+      "Id": 28653,
+      "Title": " Шумораи 322 - қисм бар бе гуноҳӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh322"
+    },
+    {
+      "Id": 28654,
+      "Title": " Шумораи 323 - дар мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh323"
+    },
+    {
+      "Id": 28655,
+      "Title": " Шумораи 324 - сухани камолиро ситояд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh324"
+    },
+    {
+      "Id": 28656,
+      "Title": " Шумораи 325 - дар мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh325"
+    },
+    {
+      "Id": 28657,
+      "Title": " Шумораи 326 - дар баёни ҳоли худ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh326"
+    },
+    {
+      "Id": 28658,
+      "Title": " Шумораи 327 - илтимоси анъом",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh327"
+    },
+    {
+      "Id": 28659,
+      "Title": " Шумораи 328",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh328"
+    },
+    {
+      "Id": 28660,
+      "Title": " Шумораи 329 - ситоиши малики ушшуарои аршдолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh329"
+    },
+    {
+      "Id": 28661,
+      "Title": " Шумораи 330 - алби арғўи яке аз мамдуҳони ҳакимро майл кашиданд дар он боб гуфта аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh330"
+    },
+    {
+      "Id": 28662,
+      "Title": " Шумораи 331 - аз бузургии дархости коғаз сипед кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh331"
+    },
+    {
+      "Id": 28663,
+      "Title": " Шумораи 332 - дар нақдӣ ки яке аз умаро дар марсия сидобўтолб наамма бадв карда буд гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh332"
+    },
+    {
+      "Id": 28664,
+      "Title": " Шумораи 333 - қозии ҳмидолдин дар мадҳ ҳаким гуфтау бадви фиристода",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh333"
+    },
+    {
+      "Id": 28665,
+      "Title": " Шумораи 334 - анварӣ дар ҷавоби ин қитъа гуфта ва ӯро сутӯда аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh334"
+    },
+    {
+      "Id": 28666,
+      "Title": " Шумораи 335 - ба шахсе такаллуф фармоед",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh335"
+    },
+    {
+      "Id": 28667,
+      "Title": " Шумораи 336 - аз дӯстии сим гармоба хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh336"
+    },
+    {
+      "Id": 28668,
+      "Title": " Шумораи 337 - дар тақозо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh337"
+    },
+    {
+      "Id": 28669,
+      "Title": " Шумораи 338 - дар узри ғайбат аз маҷлиси махдум",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh338"
+    },
+    {
+      "Id": 28670,
+      "Title": " Шумораи 339 - фии алоштёқ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh339"
+    },
+    {
+      "Id": 28671,
+      "Title": " Шумораи 340",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh340"
+    },
+    {
+      "Id": 28672,
+      "Title": " Шумораи 341 - ба маҷлиси соҳиб бор хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh341"
+    },
+    {
+      "Id": 28673,
+      "Title": " Шумораи 342",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh342"
+    },
+    {
+      "Id": 28674,
+      "Title": " Шумораи 343 - дар иштиёқи дӯстӣу талаби мукотиботи азу",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh343"
+    },
+    {
+      "Id": 28675,
+      "Title": " Шумораи 344 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh344"
+    },
+    {
+      "Id": 28676,
+      "Title": " Шумораи 345 - дар ҳасби ҳолу ворастагии хеш",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh345"
+    },
+    {
+      "Id": 28677,
+      "Title": " Шумораи 346 - дар талаби соҳиб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh346"
+    },
+    {
+      "Id": 28678,
+      "Title": " Шумораи 347 - шиква аз рӯзгор",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh347"
+    },
+    {
+      "Id": 28679,
+      "Title": " Шумораи 348 - дар мадҳи тоҷи аддӣни Абулмаъолии Муҳамад алмстўФӣ гуяду арақ Настаран хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh348"
+    },
+    {
+      "Id": 28680,
+      "Title": " Шумораи 349 - дар баёни ҳунарҳои худу ҷаҳли абноءи аср",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh349"
+    },
+    {
+      "Id": 28681,
+      "Title": " Шумораи 350 - дар мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh350"
+    },
+    {
+      "Id": 28682,
+      "Title": " Шумораи 351 - кӣсае ба ҳаким ваъда кардаанд онро бо кордӣ талаб ме кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh351"
+    },
+    {
+      "Id": 28683,
+      "Title": " Шумораи 352 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh352"
+    },
+    {
+      "Id": 28684,
+      "Title": " Шумораи 353 - нуктаи мавзун",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh353"
+    },
+    {
+      "Id": 28685,
+      "Title": " Шумораи 354 - дар шукри ташриф",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh354"
+    },
+    {
+      "Id": 28686,
+      "Title": " Шумораи 355 - вела аизо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh355"
+    },
+    {
+      "Id": 28687,
+      "Title": " Шумораи 356",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh356"
+    },
+    {
+      "Id": 28688,
+      "Title": " Шумораи 357",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh357"
+    },
+    {
+      "Id": 28689,
+      "Title": " Шумораи 358",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh358"
+    },
+    {
+      "Id": 28690,
+      "Title": " Шумораи 359 - дар ифлосу ранҷурии худ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh359"
+    },
+    {
+      "Id": 28691,
+      "Title": " Шумораи 360 - дар узр",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh360"
+    },
+    {
+      "Id": 28692,
+      "Title": " Шумораи 361",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh361"
+    },
+    {
+      "Id": 28693,
+      "Title": " Шумораи 362 - илтимос кафш кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh362"
+    },
+    {
+      "Id": 28694,
+      "Title": " Шумораи 363 - дар ҳасби ҳол",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh363"
+    },
+    {
+      "Id": 28695,
+      "Title": " Шумораи 364 - дар насиҳат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh364"
+    },
+    {
+      "Id": 28696,
+      "Title": " Шумораи 365 - дар иштиёқ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh365"
+    },
+    {
+      "Id": 28697,
+      "Title": " Шумораи 366 - дар азлату қаноату ҷавоби соилӣ ки аз ҳакими қиссаи шеър гуфтанаш пурсед гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh366"
+    },
+    {
+      "Id": 28698,
+      "Title": " Шумораи 367",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh367"
+    },
+    {
+      "Id": 28699,
+      "Title": " Шумораи 368",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh368"
+    },
+    {
+      "Id": 28700,
+      "Title": " Шумораи 369 - дар риёзати хотир",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh369"
+    },
+    {
+      "Id": 28701,
+      "Title": " Шумораи 370 - мазаммати мамдуҳӣ ки ваъдаи сала бадв дода ва вафо накарда",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh370"
+    },
+    {
+      "Id": 28702,
+      "Title": " Шумораи 371 - дар мадҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh371"
+    },
+    {
+      "Id": 28703,
+      "Title": " Шумораи 372 - дар иштиёқ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh372"
+    },
+    {
+      "Id": 28704,
+      "Title": " Шумораи 373 - аз забони писарони мирдод ки яке тӯтӣ ба як мулаққаб ба Носириддину дигар ъздолдин аст гуфта ва онҳоро ситоиш карда аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh373"
+    },
+    {
+      "Id": 28705,
+      "Title": " Шумораи 374 - дар тамсил",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh374"
+    },
+    {
+      "Id": 28706,
+      "Title": " Шумораи 375 - муаммо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh375"
+    },
+    {
+      "Id": 28707,
+      "Title": " Шумораи 376 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh376"
+    },
+    {
+      "Id": 28708,
+      "Title": " Шумораи 377 - лғз ба исми султони санҷару баёни онкии адади номи санҷар бо пайғамбарон мурсал якеаст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh377"
+    },
+    {
+      "Id": 28709,
+      "Title": " Шумораи 378 - дар талаби афв",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh378"
+    },
+    {
+      "Id": 28710,
+      "Title": " Шумораи 379 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh379"
+    },
+    {
+      "Id": 28711,
+      "Title": " Шумораи 380 - дар изҳори неки нафасӣ худ гуфта аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh380"
+    },
+    {
+      "Id": 28712,
+      "Title": " Шумораи 381 - дар ғайбати пирўзшоаҳ аз Балху таҳнияти қудум ӯ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh381"
+    },
+    {
+      "Id": 28713,
+      "Title": " Шумораи 382 - дар шикояти аҳли замон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh382"
+    },
+    {
+      "Id": 28714,
+      "Title": " Шумораи 383 - насиҳат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh383"
+    },
+    {
+      "Id": 28715,
+      "Title": " Шумораи 384",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh384"
+    },
+    {
+      "Id": 28716,
+      "Title": " Шумораи 385 - дар марсия",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh385"
+    },
+    {
+      "Id": 28717,
+      "Title": " Шумораи 386 - дар қаноат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh386"
+    },
+    {
+      "Id": 28718,
+      "Title": " Шумораи 387 - дар талаби шароб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh387"
+    },
+    {
+      "Id": 28719,
+      "Title": " Шумораи 388 - талаби пунба ва равған кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh388"
+    },
+    {
+      "Id": 28720,
+      "Title": " Шумораи 389 - нуктаи мавзун",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh389"
+    },
+    {
+      "Id": 28721,
+      "Title": " Шумораи 390 - дар улувва ҳиммату камоли нафаси худ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh390"
+    },
+    {
+      "Id": 28722,
+      "Title": " Шумораи 391 - пероҳани каттони сунбулӣ аз Фридолдин котиб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh391"
+    },
+    {
+      "Id": 28723,
+      "Title": " Шумораи 392 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh392"
+    },
+    {
+      "Id": 28724,
+      "Title": " Шумораи 393 - аз бузургии масҳӣ ва ронин хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh393"
+    },
+    {
+      "Id": 28725,
+      "Title": " Шумораи 394 - дар мадҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh394"
+    },
+    {
+      "Id": 28726,
+      "Title": " Шумораи 395 - дар мазаммати душманони соҳиб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh395"
+    },
+    {
+      "Id": 28727,
+      "Title": " Шумораи 396 - фии ақтроҳи алзҳб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh396"
+    },
+    {
+      "Id": 28728,
+      "Title": " Шумораи 397 - зини аддӣни Абдуллоҳ аз астари афтодау ҳаким ба иёдат ӯ нарафта буд ин қитъа дар узри тақсир хеш гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh397"
+    },
+    {
+      "Id": 28729,
+      "Title": " Шумораи 398 - дар мазаммати афлок",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh398"
+    },
+    {
+      "Id": 28730,
+      "Title": " Шумораи 399 - дар мадҳи султони маликшоҳи сонӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh399"
+    },
+    {
+      "Id": 28731,
+      "Title": " Шумораи 400 - дар мдиҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh400"
+    },
+    {
+      "Id": 28732,
+      "Title": " Шумораи 401",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh401"
+    },
+    {
+      "Id": 28733,
+      "Title": " Шумораи 402",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh402"
+    },
+    {
+      "Id": 28734,
+      "Title": " Шумораи 403 - дар ҷавоби мактуби дӯстӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh403"
+    },
+    {
+      "Id": 28735,
+      "Title": " Шумораи 404 - дар қаноату хештани дорӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh404"
+    },
+    {
+      "Id": 28736,
+      "Title": " Шумораи 405 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh405"
+    },
+    {
+      "Id": 28737,
+      "Title": " Шумораи 406 - дар мазаммати шоирӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh406"
+    },
+    {
+      "Id": 28738,
+      "Title": " Шумораи 407 - султони санҷарро гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh407"
+    },
+    {
+      "Id": 28739,
+      "Title": " Шумораи 408 - дар зми футуҳии шоир",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh408"
+    },
+    {
+      "Id": 28740,
+      "Title": " Шумораи 409 - шароби хоста",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh409"
+    },
+    {
+      "Id": 28741,
+      "Title": " Шумораи 410",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh410"
+    },
+    {
+      "Id": 28742,
+      "Title": " Шумораи 411 - ҳузур дӯстӣ хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh411"
+    },
+    {
+      "Id": 28743,
+      "Title": " Шумораи 412 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh412"
+    },
+    {
+      "Id": 28744,
+      "Title": " Шумораи 413 - дар талаби шароб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh413"
+    },
+    {
+      "Id": 28745,
+      "Title": " Шумораи 414",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh414"
+    },
+    {
+      "Id": 28746,
+      "Title": " Шумораи 415 - дар марсияи мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh415"
+    },
+    {
+      "Id": 28747,
+      "Title": " Шумораи 416 - дар мадҳи подшоҳи замон",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh416"
+    },
+    {
+      "Id": 28748,
+      "Title": " Шумораи 417 - дар талаби ҳизум",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh417"
+    },
+    {
+      "Id": 28749,
+      "Title": " Шумораи 418",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh418"
+    },
+    {
+      "Id": 28750,
+      "Title": " Шумораи 419 - талаби қабо аз махдум кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh419"
+    },
+    {
+      "Id": 28751,
+      "Title": " Шумораи 420 - дар ҳасби ҳол хеш гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh420"
+    },
+    {
+      "Id": 28752,
+      "Title": " Шумораи 421 - дар талаби сиркау обкомаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh421"
+    },
+    {
+      "Id": 28753,
+      "Title": " Шумораи 422 - дар таҳнияти ташриф",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh422"
+    },
+    {
+      "Id": 28754,
+      "Title": " Шумораи 423 - муаммо дар мадҳи ршидолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh423"
+    },
+    {
+      "Id": 28755,
+      "Title": " Шумораи 424 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh424"
+    },
+    {
+      "Id": 28756,
+      "Title": " Шумораи 425 - латифа",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh425"
+    },
+    {
+      "Id": 28757,
+      "Title": " Шумораи 426 - аз Карими аддӣн шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh426"
+    },
+    {
+      "Id": 28758,
+      "Title": " Шумораи 427 - дар насиҳати нафаси худ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh427"
+    },
+    {
+      "Id": 28759,
+      "Title": " Шумораи 428 - аз лолобк тақозое кунад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh428"
+    },
+    {
+      "Id": 28760,
+      "Title": " Шумораи 429 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh429"
+    },
+    {
+      "Id": 28761,
+      "Title": " Шумораи 430 - дар талаби ҳузур дӯстӣ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh430"
+    },
+    {
+      "Id": 28762,
+      "Title": " Шумораи 431 - дар мадҳу таҳният",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh431"
+    },
+    {
+      "Id": 28763,
+      "Title": " Шумораи 432 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh432"
+    },
+    {
+      "Id": 28764,
+      "Title": " Шумораи 433 - дар талаби ҷӯ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh433"
+    },
+    {
+      "Id": 28765,
+      "Title": " Шумораи 434 - қитъаи зер аз ҳаким шуҷоъӣаст ки ба анварӣ навишта аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh434"
+    },
+    {
+      "Id": 28766,
+      "Title": " Шумораи 435 - анварӣ дар ҷавоби шуҷоъи аддӣни холид балхӣ гуфтау узри тақсир хоста аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh435"
+    },
+    {
+      "Id": 28767,
+      "Title": " Шумораи 436 - ситоиши сарои мҷдолдини Абулҳасани умронӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh436"
+    },
+    {
+      "Id": 28768,
+      "Title": " Шумораи 437 - бузургӣ ба хона анварӣ рафт дар таҳнияти қудум ӯ гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh437"
+    },
+    {
+      "Id": 28769,
+      "Title": " Шумораи 438",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh438"
+    },
+    {
+      "Id": 28770,
+      "Title": " Шумораи 439",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh439"
+    },
+    {
+      "Id": 28771,
+      "Title": " Шумораи 440",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh440"
+    },
+    {
+      "Id": 28772,
+      "Title": " Шумораи 441 - дар қаноат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh441"
+    },
+    {
+      "Id": 28773,
+      "Title": " Шумораи 442",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh442"
+    },
+    {
+      "Id": 28774,
+      "Title": " Шумораи 443 - ғараз аз ин лғз риўос аст",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh443"
+    },
+    {
+      "Id": 28775,
+      "Title": " Шумораи 444 - дар ҳаҷв касе гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh444"
+    },
+    {
+      "Id": 28776,
+      "Title": " Шумораи 445",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh445"
+    },
+    {
+      "Id": 28777,
+      "Title": " Шумораи 446 - дар ҳаҷви қозии носеҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh446"
+    },
+    {
+      "Id": 28778,
+      "Title": " Шумораи 447 - дар васфи бузургӣу карами соҳиби термад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh447"
+    },
+    {
+      "Id": 28779,
+      "Title": " Шумораи 448 - дар мадҳи ъсмҳолдин",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh448"
+    },
+    {
+      "Id": 28780,
+      "Title": " Шумораи 449 - дар мадҳи амири фахриддини абўолмФохри обӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh449"
+    },
+    {
+      "Id": 28781,
+      "Title": " Шумораи 450",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh450"
+    },
+    {
+      "Id": 28782,
+      "Title": " Шумораи 451 - дар насиҳату мавъиза",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh451"
+    },
+    {
+      "Id": 28783,
+      "Title": " Шумораи 452",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh452"
+    },
+    {
+      "Id": 28784,
+      "Title": " Шумораи 453 - рӯзӣ бдмстӣ карда буд дар узр он гуяд",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh453"
+    },
+    {
+      "Id": 28785,
+      "Title": " Шумораи 454 - фии алмўъзаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh454"
+    },
+    {
+      "Id": 28786,
+      "Title": " Шумораи 455 - дар мдиҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh455"
+    },
+    {
+      "Id": 28787,
+      "Title": " Шумораи 456 - дар шикояту тақозои алтофи соҳиб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh456"
+    },
+    {
+      "Id": 28788,
+      "Title": " Шумораи 457 - дар узри қӣ кардан дар маҷлис шароб гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh457"
+    },
+    {
+      "Id": 28789,
+      "Title": " Шумораи 458 - дар тақозо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh458"
+    },
+    {
+      "Id": 28790,
+      "Title": " Шумораи 459 - дар мазаммат касе гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh459"
+    },
+    {
+      "Id": 28791,
+      "Title": " Шумораи 460 - ҳасби ҳол",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh460"
+    },
+    {
+      "Id": 28792,
+      "Title": " Шумораи 461 - дар мадҳи Фирўзшоаҳ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh461"
+    },
+    {
+      "Id": 28793,
+      "Title": " Шумораи 462 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh462"
+    },
+    {
+      "Id": 28794,
+      "Title": " Шумораи 463",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh463"
+    },
+    {
+      "Id": 28795,
+      "Title": " Шумораи 464 - дар таҳният",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh464"
+    },
+    {
+      "Id": 28796,
+      "Title": " Шумораи 465",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh465"
+    },
+    {
+      "Id": 28797,
+      "Title": " Шумораи 466",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh466"
+    },
+    {
+      "Id": 28798,
+      "Title": " Шумораи 467 - шароб хоҳад",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh467"
+    },
+    {
+      "Id": 28799,
+      "Title": " Шумораи 468 - дар тақозо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh468"
+    },
+    {
+      "Id": 28800,
+      "Title": " Шумораи 469 - дар нохун гирифтани соҳиб",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh469"
+    },
+    {
+      "Id": 28801,
+      "Title": " Шумораи 470 - қисмат дар тавбау аноба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh470"
+    },
+    {
+      "Id": 28802,
+      "Title": " Шумораи 471 - шикоят аз замона",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh471"
+    },
+    {
+      "Id": 28803,
+      "Title": " Шумораи 472 - дар ҳаҷви сайфи аддӣн номӣ гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh472"
+    },
+    {
+      "Id": 28804,
+      "Title": " Шумораи 473 - насиҳат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh473"
+    },
+    {
+      "Id": 28805,
+      "Title": " Шумораи 474 - муаммо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh474"
+    },
+    {
+      "Id": 28806,
+      "Title": " Шумораи 475 - дар ҳасби ҳол",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh475"
+    },
+    {
+      "Id": 28807,
+      "Title": " Шумораи 476 - дар мавъиза",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh476"
+    },
+    {
+      "Id": 28808,
+      "Title": " Шумораи 477 - ин қитъа дар шикоят аз маликшоҳу низом алмалик гуфт ва мутағаййир шуданду футуҳии онро ҷавоб гуфт",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh477"
+    },
+    {
+      "Id": 28809,
+      "Title": " Шумораи 478 - футуҳӣ шоир бифармуда шоҳу вазири ҷавоби ҳакимро гуфт",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh478"
+    },
+    {
+      "Id": 28810,
+      "Title": " Шумораи 479 - дар мавъиза",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh479"
+    },
+    {
+      "Id": 28811,
+      "Title": " Шумораи 480",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh480"
+    },
+    {
+      "Id": 28812,
+      "Title": " Шумораи 481 - аизо дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh481"
+    },
+    {
+      "Id": 28813,
+      "Title": " Шумораи 482 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh482"
+    },
+    {
+      "Id": 28814,
+      "Title": " Шумораи 483 - мутояба",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh483"
+    },
+    {
+      "Id": 28815,
+      "Title": " Шумораи 484 - дар шикоят",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh484"
+    },
+    {
+      "Id": 28816,
+      "Title": " Шумораи 485 - соҳиб ба ҳакими асбӣ ваъда кард дар тақозои он ин қитъаро гуфта",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh485"
+    },
+    {
+      "Id": 28817,
+      "Title": " Шумораи 486 - мадҳи Садиди фақиҳӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh486"
+    },
+    {
+      "Id": 28818,
+      "Title": " Шумораи 487 - дар ситоиши сухани худ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh487"
+    },
+    {
+      "Id": 28819,
+      "Title": " Шумораи 488 - дар ҳикмату мавъиза",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh488"
+    },
+    {
+      "Id": 28820,
+      "Title": " Шумораи 489 - дар қаноату хештани дорӣ",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh489"
+    },
+    {
+      "Id": 28821,
+      "Title": " Шумораи 490 - дар ҳиҷо",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh490"
+    },
+    {
+      "Id": 28822,
+      "Title": " Шумораи 491 - насиҳат",
+      "FullUrl": "/anvari/divan-anvari/ghetea/sh491"
+    }
+  ]
+}

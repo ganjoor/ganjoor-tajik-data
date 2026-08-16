@@ -1,0 +1,55 @@
+{
+  "Id": 2097,
+  "PoetId": 73,
+  "ParentId": 2091,
+  "TajikTitle": " мъмёт",
+  "FullUrl": "/khojandi/mokk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76532,
+      "Title": " Шумораи 1 - билқис",
+      "FullUrl": "/khojandi/mokk/sh1"
+    },
+    {
+      "Id": 76533,
+      "Title": " Шумораи 2 - хуррам",
+      "FullUrl": "/khojandi/mokk/sh2"
+    },
+    {
+      "Id": 76534,
+      "Title": " Шумораи 3 - қосим",
+      "FullUrl": "/khojandi/mokk/sh3"
+    },
+    {
+      "Id": 76535,
+      "Title": " Шумораи 4 - Сайидӣ",
+      "FullUrl": "/khojandi/mokk/sh4"
+    },
+    {
+      "Id": 76536,
+      "Title": " Шумораи 5 - Меҳдӣ",
+      "FullUrl": "/khojandi/mokk/sh5"
+    },
+    {
+      "Id": 76537,
+      "Title": " Шумораи 6",
+      "FullUrl": "/khojandi/mokk/sh6"
+    },
+    {
+      "Id": 76538,
+      "Title": " Шумораи 7 - асал",
+      "FullUrl": "/khojandi/mokk/sh7"
+    },
+    {
+      "Id": 76539,
+      "Title": " Шумораи 8",
+      "FullUrl": "/khojandi/mokk/sh8"
+    },
+    {
+      "Id": 76540,
+      "Title": " Шумораи 9",
+      "FullUrl": "/khojandi/mokk/sh9"
+    }
+  ]
+}

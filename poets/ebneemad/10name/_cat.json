@@ -1,0 +1,320 @@
+{
+  "Id": 3184,
+  "PoetId": 196,
+  "ParentId": 3183,
+  "TajikTitle": " Равзаи алмҳбин",
+  "FullUrl": "/ebneemad/10name",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 141876,
+      "Title": " Бахши 1 - бисмии аллٰаҳи арраҳмони арраҳим",
+      "FullUrl": "/ebneemad/10name/sh1"
+    },
+    {
+      "Id": 141877,
+      "Title": " Бахши 2 - фии наът алнабӣ алайҳи алслўٰаҳу ассалом",
+      "FullUrl": "/ebneemad/10name/sh2"
+    },
+    {
+      "Id": 141878,
+      "Title": " Бахши 3 - муноҷот",
+      "FullUrl": "/ebneemad/10name/sh3"
+    },
+    {
+      "Id": 141879,
+      "Title": " Бахши 4 - сабаби назми китоб",
+      "FullUrl": "/ebneemad/10name/sh4"
+    },
+    {
+      "Id": 141880,
+      "Title": " Бахши 5 - дар баён ишқ гуяд",
+      "FullUrl": "/ebneemad/10name/sh5"
+    },
+    {
+      "Id": 141881,
+      "Title": " Бахши 6 - оғози достон",
+      "FullUrl": "/ebneemad/10name/sh6"
+    },
+    {
+      "Id": 141882,
+      "Title": " Бахши 7 - дар сӯрат ҳол гуяд",
+      "FullUrl": "/ebneemad/10name/sh7"
+    },
+    {
+      "Id": 141883,
+      "Title": " Бахши 8 - номаи аввал аз забони ошиқ",
+      "FullUrl": "/ebneemad/10name/sh8"
+    },
+    {
+      "Id": 141884,
+      "Title": " Бахши 9 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh9"
+    },
+    {
+      "Id": 141885,
+      "Title": " Бахши 10 - фард",
+      "FullUrl": "/ebneemad/10name/sh10"
+    },
+    {
+      "Id": 141886,
+      "Title": " Бахши 11 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh11"
+    },
+    {
+      "Id": 141887,
+      "Title": " Бахши 12 - рафтани боди сабоу пайғоми бурдан",
+      "FullUrl": "/ebneemad/10name/sh12"
+    },
+    {
+      "Id": 141888,
+      "Title": " Бахши 13 - номаи дувум аз забони маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh13"
+    },
+    {
+      "Id": 141889,
+      "Title": " Бахши 14 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh14"
+    },
+    {
+      "Id": 141890,
+      "Title": " Бахши 15 - фард",
+      "FullUrl": "/ebneemad/10name/sh15"
+    },
+    {
+      "Id": 141891,
+      "Title": " Бахши 16 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh16"
+    },
+    {
+      "Id": 141892,
+      "Title": " Бахши 17 - омадани сабо аз назд маъшӯқу хабар овардан ба ошиқ",
+      "FullUrl": "/ebneemad/10name/sh17"
+    },
+    {
+      "Id": 141893,
+      "Title": " Бахши 18 - номаи сеюм аз забони ошиқ",
+      "FullUrl": "/ebneemad/10name/sh18"
+    },
+    {
+      "Id": 141894,
+      "Title": " Бахши 19 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh19"
+    },
+    {
+      "Id": 141895,
+      "Title": " Бахши 20 - фард",
+      "FullUrl": "/ebneemad/10name/sh20"
+    },
+    {
+      "Id": 141896,
+      "Title": " Бахши 21 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh21"
+    },
+    {
+      "Id": 141897,
+      "Title": " Бахши 22 - пайғом овардани сабо аз забони ошиқ",
+      "FullUrl": "/ebneemad/10name/sh22"
+    },
+    {
+      "Id": 141898,
+      "Title": " Бахши 23 - номаи чаҳорум аз забони маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh23"
+    },
+    {
+      "Id": 141899,
+      "Title": " Бахши 24 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh24"
+    },
+    {
+      "Id": 141900,
+      "Title": " Бахши 25 - фард",
+      "FullUrl": "/ebneemad/10name/sh25"
+    },
+    {
+      "Id": 141901,
+      "Title": " Бахши 26 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh26"
+    },
+    {
+      "Id": 141902,
+      "Title": " Бахши 27 - бо омадани сабо аз назд маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh27"
+    },
+    {
+      "Id": 141903,
+      "Title": " Бахши 28 - номаи панҷум аз забони ошиқ",
+      "FullUrl": "/ebneemad/10name/sh28"
+    },
+    {
+      "Id": 141904,
+      "Title": " Бахши 29 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh29"
+    },
+    {
+      "Id": 141905,
+      "Title": " Бахши 30 - фард",
+      "FullUrl": "/ebneemad/10name/sh30"
+    },
+    {
+      "Id": 141906,
+      "Title": " Бахши 31 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh31"
+    },
+    {
+      "Id": 141907,
+      "Title": " Бахши 32 - пайғоми бурдани сабо назд маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh32"
+    },
+    {
+      "Id": 141908,
+      "Title": " Бахши 33 - номаи шашум аз забони маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh33"
+    },
+    {
+      "Id": 141909,
+      "Title": " Бахши 34 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh34"
+    },
+    {
+      "Id": 141910,
+      "Title": " Бахши 35 - фард",
+      "FullUrl": "/ebneemad/10name/sh35"
+    },
+    {
+      "Id": 141911,
+      "Title": " Бахши 36 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh36"
+    },
+    {
+      "Id": 141912,
+      "Title": " Бахши 37 - боз омадани сабо аз назд маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh37"
+    },
+    {
+      "Id": 141913,
+      "Title": " Бахши 38 - номаи ҳафтум аз забони ошиқ",
+      "FullUrl": "/ebneemad/10name/sh38"
+    },
+    {
+      "Id": 141914,
+      "Title": " Бахши 39 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh39"
+    },
+    {
+      "Id": 141915,
+      "Title": " Бахши 40 - фард",
+      "FullUrl": "/ebneemad/10name/sh40"
+    },
+    {
+      "Id": 141916,
+      "Title": " Бахши 41 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh41"
+    },
+    {
+      "Id": 141917,
+      "Title": " Бахши 42 - мисл",
+      "FullUrl": "/ebneemad/10name/sh42"
+    },
+    {
+      "Id": 141918,
+      "Title": " Бахши 43 - пайғоми бурдани сабо назд маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh43"
+    },
+    {
+      "Id": 141919,
+      "Title": " Бахши 44 - ҷавоб додани маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh44"
+    },
+    {
+      "Id": 141920,
+      "Title": " Бахши 45 - номаи ҳаштум аз забони маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh45"
+    },
+    {
+      "Id": 141921,
+      "Title": " Бахши 46 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh46"
+    },
+    {
+      "Id": 141922,
+      "Title": " Бахши 47 - фард",
+      "FullUrl": "/ebneemad/10name/sh47"
+    },
+    {
+      "Id": 141923,
+      "Title": " Бахши 48 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh48"
+    },
+    {
+      "Id": 141924,
+      "Title": " Бахши 49 - пайғом овардани сабо аз маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh49"
+    },
+    {
+      "Id": 141925,
+      "Title": " Бахши 50 - ҷавоби ошиқ бо бод",
+      "FullUrl": "/ebneemad/10name/sh50"
+    },
+    {
+      "Id": 141926,
+      "Title": " Бахши 51 - номаи нуҳум аз забони ошиқ",
+      "FullUrl": "/ebneemad/10name/sh51"
+    },
+    {
+      "Id": 141927,
+      "Title": " Бахши 52 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh52"
+    },
+    {
+      "Id": 141928,
+      "Title": " Бахши 53 - фард",
+      "FullUrl": "/ebneemad/10name/sh53"
+    },
+    {
+      "Id": 141929,
+      "Title": " Бахши 54 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh54"
+    },
+    {
+      "Id": 141930,
+      "Title": " Бахши 55 - пайғоми бурдани сабо аз ошиқ",
+      "FullUrl": "/ebneemad/10name/sh55"
+    },
+    {
+      "Id": 141931,
+      "Title": " Бахши 56 - номаи даҳум аз забони маъшӯқ",
+      "FullUrl": "/ebneemad/10name/sh56"
+    },
+    {
+      "Id": 141932,
+      "Title": " Бахши 57 - ғазал",
+      "FullUrl": "/ebneemad/10name/sh57"
+    },
+    {
+      "Id": 141933,
+      "Title": " Бахши 58 - фард",
+      "FullUrl": "/ebneemad/10name/sh58"
+    },
+    {
+      "Id": 141934,
+      "Title": " Бахши 59 - тамомии сухан",
+      "FullUrl": "/ebneemad/10name/sh59"
+    },
+    {
+      "Id": 141935,
+      "Title": " Бахши 60 - боз омадани сабо аз маъшӯқ ба ошиқ",
+      "FullUrl": "/ebneemad/10name/sh60"
+    },
+    {
+      "Id": 141936,
+      "Title": " Бахши 61 - дар хотамати китоб",
+      "FullUrl": "/ebneemad/10name/sh61"
+    },
+    {
+      "Id": 141937,
+      "Title": " Бахши 62 - дар насиҳат фармоед",
+      "FullUrl": "/ebneemad/10name/sh62"
+    }
+  ]
+}

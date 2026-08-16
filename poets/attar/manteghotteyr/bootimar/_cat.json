@@ -1,0 +1,20 @@
+{
+  "Id": 171,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҳикояти бутемор",
+  "FullUrl": "/attar/manteghotteyr/bootimar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11891,
+      "Title": " Ҳикояти бутемор",
+      "FullUrl": "/attar/manteghotteyr/bootimar/sh1"
+    },
+    {
+      "Id": 11892,
+      "Title": " Гуфтугӯии марди дидаи вар бо дарё",
+      "FullUrl": "/attar/manteghotteyr/bootimar/sh2"
+    }
+  ]
+}

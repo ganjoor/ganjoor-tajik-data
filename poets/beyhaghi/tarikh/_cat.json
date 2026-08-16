@@ -1,0 +1,40 @@
+{
+  "Id": 3164,
+  "PoetId": 194,
+  "ParentId": 3163,
+  "TajikTitle": " Таърихи Байҳақӣ",
+  "FullUrl": "/beyhaghi/tarikh",
+  "ChildCats": [
+    {
+      "Id": 3165,
+      "Title": " Боқӣмондаи муҷаллади панҷум",
+      "FullUrl": "/beyhaghi/tarikh/jeld5"
+    },
+    {
+      "Id": 3166,
+      "Title": " Муҷаллади шашум",
+      "FullUrl": "/beyhaghi/tarikh/jeld6"
+    },
+    {
+      "Id": 3167,
+      "Title": " Муҷаллади ҳафтум",
+      "FullUrl": "/beyhaghi/tarikh/jeld7"
+    },
+    {
+      "Id": 3168,
+      "Title": " Муҷаллади ҳаштум",
+      "FullUrl": "/beyhaghi/tarikh/jeld8"
+    },
+    {
+      "Id": 3169,
+      "Title": " Муҷаллади нуҳум",
+      "FullUrl": "/beyhaghi/tarikh/jeld9"
+    },
+    {
+      "Id": 3170,
+      "Title": " Муҷаллади даҳум",
+      "FullUrl": "/beyhaghi/tarikh/jeld10"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,70 @@
+{
+  "Id": 2788,
+  "PoetId": 153,
+  "ParentId": 2785,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/eshghi/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 121319,
+      "Title": " Шумораи 1 - орзӯии дил",
+      "FullUrl": "/eshghi/divan/masnavi/sh1"
+    },
+    {
+      "Id": 121320,
+      "Title": " Шумораи 2 - аблаҳтарин ҳайвонот",
+      "FullUrl": "/eshghi/divan/masnavi/sh2"
+    },
+    {
+      "Id": 121321,
+      "Title": " Шумораи 3 - таъсири сухан",
+      "FullUrl": "/eshghi/divan/masnavi/sh3"
+    },
+    {
+      "Id": 121322,
+      "Title": " Шумораи 4 - дар сафҳаи ғарб",
+      "FullUrl": "/eshghi/divan/masnavi/sh4"
+    },
+    {
+      "Id": 121323,
+      "Title": " Шумораи 5 - дар бузургдошти Фирдавсӣ",
+      "FullUrl": "/eshghi/divan/masnavi/sh5"
+    },
+    {
+      "Id": 121324,
+      "Title": " Шумораи 6 - дар зми Носири ндомонӣ",
+      "FullUrl": "/eshghi/divan/masnavi/sh6"
+    },
+    {
+      "Id": 121325,
+      "Title": " Шумораи 7 - гулҳои пажмурда",
+      "FullUrl": "/eshghi/divan/masnavi/sh7"
+    },
+    {
+      "Id": 121326,
+      "Title": " Шумораи 8 - нутқи лорди маърӯф !",
+      "FullUrl": "/eshghi/divan/masnavi/sh8"
+    },
+    {
+      "Id": 121327,
+      "Title": " Шумораи 9 - дар накӯҳиши навъи башар",
+      "FullUrl": "/eshghi/divan/masnavi/sh9"
+    },
+    {
+      "Id": 121328,
+      "Title": " Шумораи 10 - номаи манзум",
+      "FullUrl": "/eshghi/divan/masnavi/sh10"
+    },
+    {
+      "Id": 121329,
+      "Title": " Шумораи 11 - дар ҳаҷви зиёи алўоъзин",
+      "FullUrl": "/eshghi/divan/masnavi/sh11"
+    },
+    {
+      "Id": 121330,
+      "Title": " Шумораи 12 - миллати фуруш",
+      "FullUrl": "/eshghi/divan/masnavi/sh12"
+    }
+  ]
+}

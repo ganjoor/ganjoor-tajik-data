@@ -1,0 +1,14 @@
+{
+  "Id": 216,
+  "PoetId": 14,
+  "TajikTitle": " манӯчеҳрӣ",
+  "FullUrl": "/manoochehri",
+  "ChildCats": [
+    {
+      "Id": 217,
+      "Title": " Девони ашъор",
+      "FullUrl": "/manoochehri/divanm"
+    }
+  ],
+  "Poems": []
+}

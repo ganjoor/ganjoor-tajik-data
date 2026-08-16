@@ -1,0 +1,30 @@
+{
+  "Id": 2857,
+  "PoetId": 160,
+  "ParentId": 2850,
+  "TajikTitle": " Арқони мъомлти мусулмонӣ",
+  "FullUrl": "/ghazzali/kimia/arkan",
+  "ChildCats": [
+    {
+      "Id": 2858,
+      "Title": " Рукни аввал - дар ибодот",
+      "FullUrl": "/ghazzali/kimia/arkan/a1"
+    },
+    {
+      "Id": 2859,
+      "Title": " Рукни дувум - рукни муомилот",
+      "FullUrl": "/ghazzali/kimia/arkan/a2"
+    },
+    {
+      "Id": 2860,
+      "Title": " Рукни сеюм - рукни мӯҳликот",
+      "FullUrl": "/ghazzali/kimia/arkan/a3"
+    },
+    {
+      "Id": 2861,
+      "Title": " Рукни чаҳорум - рукни мунҷӣот",
+      "FullUrl": "/ghazzali/kimia/arkan/a4"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,1390 @@
+{
+  "Id": 1831,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/bahar/ghasidebk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51013,
+      "Title": " Шумораи 1 - шиква аз ҳасуд",
+      "FullUrl": "/bahar/ghasidebk/sh1"
+    },
+    {
+      "Id": 51014,
+      "Title": " Шумораи 2 - лобаи ҳаким",
+      "FullUrl": "/bahar/ghasidebk/sh2"
+    },
+    {
+      "Id": 51015,
+      "Title": " Шумораи 3 - фахрия",
+      "FullUrl": "/bahar/ghasidebk/sh3"
+    },
+    {
+      "Id": 51016,
+      "Title": " Шумораи 4 - гулистон",
+      "FullUrl": "/bahar/ghasidebk/sh4"
+    },
+    {
+      "Id": 51017,
+      "Title": " Шумораи 5 - тӯфон",
+      "FullUrl": "/bahar/ghasidebk/sh5"
+    },
+    {
+      "Id": 51018,
+      "Title": " Шумораи 6 - ғўкномаҳ",
+      "FullUrl": "/bahar/ghasidebk/sh6"
+    },
+    {
+      "Id": 51019,
+      "Title": " Шумораи 7 - посух ба шуъоъи алмалик",
+      "FullUrl": "/bahar/ghasidebk/sh7"
+    },
+    {
+      "Id": 51020,
+      "Title": " Шумораи 8 - нафаси инсон",
+      "FullUrl": "/bahar/ghasidebk/sh8"
+    },
+    {
+      "Id": 51021,
+      "Title": " Шумораи 9 - ҷавоби баҳор ба адиби алмамолики Фароҳонӣ",
+      "FullUrl": "/bahar/ghasidebk/sh9"
+    },
+    {
+      "Id": 51022,
+      "Title": " Шумораи 10 - манқибат",
+      "FullUrl": "/bahar/ghasidebk/sh10"
+    },
+    {
+      "Id": 51023,
+      "Title": " Шумораи 11 - намояндагии тршиз",
+      "FullUrl": "/bahar/ghasidebk/sh11"
+    },
+    {
+      "Id": 51024,
+      "Title": " Шумораи 12 - шиквау тафохур",
+      "FullUrl": "/bahar/ghasidebk/sh12"
+    },
+    {
+      "Id": 51025,
+      "Title": " Шумораи 13 - дили бузаи кор",
+      "FullUrl": "/bahar/ghasidebk/sh13"
+    },
+    {
+      "Id": 51026,
+      "Title": " Шумораи 14 - ба ёди ватан ( лзниаҳ )",
+      "FullUrl": "/bahar/ghasidebk/sh14"
+    },
+    {
+      "Id": 51027,
+      "Title": " Шумораи 15 - фатҳи Варшава",
+      "FullUrl": "/bahar/ghasidebk/sh15"
+    },
+    {
+      "Id": 51028,
+      "Title": " Шумораи 16 - дар таҳнияти иди қурбону мадҳи волии хуросон",
+      "FullUrl": "/bahar/ghasidebk/sh16"
+    },
+    {
+      "Id": 51029,
+      "Title": " Шумораи 17 - ғдириаҳ",
+      "FullUrl": "/bahar/ghasidebk/sh17"
+    },
+    {
+      "Id": 51030,
+      "Title": " Шумораи 18 - тоҷгузорӣ",
+      "FullUrl": "/bahar/ghasidebk/sh18"
+    },
+    {
+      "Id": 51031,
+      "Title": " Шумораи 19 - дар васфи тагарг",
+      "FullUrl": "/bahar/ghasidebk/sh19"
+    },
+    {
+      "Id": 51032,
+      "Title": " Шумораи 20 - сурӯди хоркн",
+      "FullUrl": "/bahar/ghasidebk/sh20"
+    },
+    {
+      "Id": 51033,
+      "Title": " Шумораи 21 - маросими субҳона ( як хониводаи зардуштии қадим )",
+      "FullUrl": "/bahar/ghasidebk/sh21"
+    },
+    {
+      "Id": 51034,
+      "Title": " Шумораи 22 - дар манқибати эмоми ҳаштум ( ъ )",
+      "FullUrl": "/bahar/ghasidebk/sh22"
+    },
+    {
+      "Id": 51035,
+      "Title": " Шумораи 23 - бози ҳам ба ҳамон муносибат ( мад шудани мӯии кӯтоҳ барои занон )",
+      "FullUrl": "/bahar/ghasidebk/sh23"
+    },
+    {
+      "Id": 51036,
+      "Title": " Шумораи 24 - гувоҳи суханварӣ",
+      "FullUrl": "/bahar/ghasidebk/sh24"
+    },
+    {
+      "Id": 51037,
+      "Title": " Шумораи 25 - варзиши рӯҳ",
+      "FullUrl": "/bahar/ghasidebk/sh25"
+    },
+    {
+      "Id": 51038,
+      "Title": " Шумораи 26 - ғазаби шоҳ",
+      "FullUrl": "/bahar/ghasidebk/sh26"
+    },
+    {
+      "Id": 51039,
+      "Title": " Шумораи 27 - дар мадҳи ҳазрати хатмии мартабат",
+      "FullUrl": "/bahar/ghasidebk/sh27"
+    },
+    {
+      "Id": 51040,
+      "Title": " Шумораи 28 - тобистон",
+      "FullUrl": "/bahar/ghasidebk/sh28"
+    },
+    {
+      "Id": 51041,
+      "Title": " Шумораи 29 - гила аз вазири фарҳанг",
+      "FullUrl": "/bahar/ghasidebk/sh29"
+    },
+    {
+      "Id": 51042,
+      "Title": " Шумораи 30 - сарнайза",
+      "FullUrl": "/bahar/ghasidebk/sh30"
+    },
+    {
+      "Id": 51043,
+      "Title": " Шумораи 31 - ғазал дар мухолифати Ҷумҳурии сохта шуда аз мусаммати мўшҳ дар мувофиқати Ҷумҳурӣ",
+      "FullUrl": "/bahar/ghasidebk/sh31"
+    },
+    {
+      "Id": 51044,
+      "Title": " Шумораи 32 - сарчашмаи Фӣн",
+      "FullUrl": "/bahar/ghasidebk/sh32"
+    },
+    {
+      "Id": 51045,
+      "Title": " Шумораи 33 - дар манқибати мавлои муттақеон",
+      "FullUrl": "/bahar/ghasidebk/sh33"
+    },
+    {
+      "Id": 51046,
+      "Title": " Шумораи 34 - дар васфи ояти аллоҳи садр",
+      "FullUrl": "/bahar/ghasidebk/sh34"
+    },
+    {
+      "Id": 51047,
+      "Title": " Шумораи 35 - овози худо",
+      "FullUrl": "/bahar/ghasidebk/sh35"
+    },
+    {
+      "Id": 51048,
+      "Title": " Шумораи 36 - Теҳрон офатӣ аст",
+      "FullUrl": "/bahar/ghasidebk/sh36"
+    },
+    {
+      "Id": 51049,
+      "Title": " Шумораи 37 - Фирдавсӣ",
+      "FullUrl": "/bahar/ghasidebk/sh37"
+    },
+    {
+      "Id": 51050,
+      "Title": " Шумораи 38 - раҳи рост",
+      "FullUrl": "/bahar/ghasidebk/sh38"
+    },
+    {
+      "Id": 51051,
+      "Title": " Шумораи 39 - дасти шикаста",
+      "FullUrl": "/bahar/ghasidebk/sh39"
+    },
+    {
+      "Id": 51052,
+      "Title": " Шумораи 40 - Покистон",
+      "FullUrl": "/bahar/ghasidebk/sh40"
+    },
+    {
+      "Id": 51053,
+      "Title": " Шумораи 41 - дирузу имрӯз",
+      "FullUrl": "/bahar/ghasidebk/sh41"
+    },
+    {
+      "Id": 51054,
+      "Title": " Шумораи 42 - ҳуби алўтн",
+      "FullUrl": "/bahar/ghasidebk/sh42"
+    },
+    {
+      "Id": 51055,
+      "Title": " Шумораи 43 - ғам",
+      "FullUrl": "/bahar/ghasidebk/sh43"
+    },
+    {
+      "Id": 51056,
+      "Title": " Шумораи 44 - мурғ хамӯш",
+      "FullUrl": "/bahar/ghasidebk/sh44"
+    },
+    {
+      "Id": 51057,
+      "Title": " Шумораи 45 - ки варзандагии моя зиндагӣ аст",
+      "FullUrl": "/bahar/ghasidebk/sh45"
+    },
+    {
+      "Id": 51058,
+      "Title": " Шумораи 46 - манқибати сидолшҳдоء ( ъ )",
+      "FullUrl": "/bahar/ghasidebk/sh46"
+    },
+    {
+      "Id": 51059,
+      "Title": " Шумораи 47 - яке ҳаст ва ду то нест",
+      "FullUrl": "/bahar/ghasidebk/sh47"
+    },
+    {
+      "Id": 51060,
+      "Title": " Шумораи 48 - пурди ҳи синамо",
+      "FullUrl": "/bahar/ghasidebk/sh48"
+    },
+    {
+      "Id": 51061,
+      "Title": " Шумораи 49 - ҷамоли табиат",
+      "FullUrl": "/bahar/ghasidebk/sh49"
+    },
+    {
+      "Id": 51062,
+      "Title": " Шумораи 50 - ё марг ё таҷаддуд",
+      "FullUrl": "/bahar/ghasidebk/sh50"
+    },
+    {
+      "Id": 51063,
+      "Title": " Шумораи 51 - ҳшдр ба аврупо",
+      "FullUrl": "/bahar/ghasidebk/sh51"
+    },
+    {
+      "Id": 51064,
+      "Title": " Шумораи 52 - зимрон",
+      "FullUrl": "/bahar/ghasidebk/sh52"
+    },
+    {
+      "Id": 51065,
+      "Title": " Шумораи 53 - ангуштарӣ",
+      "FullUrl": "/bahar/ghasidebk/sh53"
+    },
+    {
+      "Id": 51066,
+      "Title": " Шумораи 54 - нӯши ҷонат",
+      "FullUrl": "/bahar/ghasidebk/sh54"
+    },
+    {
+      "Id": 51067,
+      "Title": " Шумораи 55 - паёми шоир",
+      "FullUrl": "/bahar/ghasidebk/sh55"
+    },
+    {
+      "Id": 51068,
+      "Title": " Шумораи 56 - ҷаҳли авом",
+      "FullUrl": "/bahar/ghasidebk/sh56"
+    },
+    {
+      "Id": 51069,
+      "Title": " Шумораи 57 - нФсаҳи алмсдўр",
+      "FullUrl": "/bahar/ghasidebk/sh57"
+    },
+    {
+      "Id": 51070,
+      "Title": " Шумораи 58 - дар сифати шабу манқибати алӣ ( ъ )",
+      "FullUrl": "/bahar/ghasidebk/sh58"
+    },
+    {
+      "Id": 51071,
+      "Title": " Шумораи 59 - навиди пайк",
+      "FullUrl": "/bahar/ghasidebk/sh59"
+    },
+    {
+      "Id": 51072,
+      "Title": " Шумораи 60 - адл ва дод",
+      "FullUrl": "/bahar/ghasidebk/sh60"
+    },
+    {
+      "Id": 51073,
+      "Title": " Шумораи 61 - ба шукронаи тўшиҳи қонӯни асосӣ",
+      "FullUrl": "/bahar/ghasidebk/sh61"
+    },
+    {
+      "Id": 51074,
+      "Title": " Шумораи 62 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh62"
+    },
+    {
+      "Id": 51075,
+      "Title": " Шумораи 63 - муҷассамаи Фирдавсӣ",
+      "FullUrl": "/bahar/ghasidebk/sh63"
+    },
+    {
+      "Id": 51076,
+      "Title": " Шумораи 64 - абру бод",
+      "FullUrl": "/bahar/ghasidebk/sh64"
+    },
+    {
+      "Id": 51077,
+      "Title": " Шумораи 65 - маҳшари хар",
+      "FullUrl": "/bahar/ghasidebk/sh65"
+    },
+    {
+      "Id": 51078,
+      "Title": " Шумораи 66 - духтари гадо",
+      "FullUrl": "/bahar/ghasidebk/sh66"
+    },
+    {
+      "Id": 51079,
+      "Title": " Шумораи 67 - арзи лашкар",
+      "FullUrl": "/bahar/ghasidebk/sh67"
+    },
+    {
+      "Id": 51080,
+      "Title": " Шумораи 68 - оқил",
+      "FullUrl": "/bahar/ghasidebk/sh68"
+    },
+    {
+      "Id": 51081,
+      "Title": " Шумораи 69 - баҳор агар бигузорад !",
+      "FullUrl": "/bahar/ghasidebk/sh69"
+    },
+    {
+      "Id": 51082,
+      "Title": " Шумораи 70 - сафҳае аз таърих",
+      "FullUrl": "/bahar/ghasidebk/sh70"
+    },
+    {
+      "Id": 51083,
+      "Title": " Шумораи 71 - чаҳ бояд кард ?",
+      "FullUrl": "/bahar/ghasidebk/sh71"
+    },
+    {
+      "Id": 51084,
+      "Title": " Шумораи 72 - ҷавоби қасидаи адиби алмамолик ( дар ҳодиса шикастани дасти баҳор ) ҳам",
+      "FullUrl": "/bahar/ghasidebk/sh72"
+    },
+    {
+      "Id": 51085,
+      "Title": " Шумораи 73 -",
+      "FullUrl": "/bahar/ghasidebk/sh73"
+    },
+    {
+      "Id": 51086,
+      "Title": " Шумораи 74 - зан шеър худост",
+      "FullUrl": "/bahar/ghasidebk/sh74"
+    },
+    {
+      "Id": 51087,
+      "Title": " Шумораи 75 - як сафҳа аз таърих",
+      "FullUrl": "/bahar/ghasidebk/sh75"
+    },
+    {
+      "Id": 51088,
+      "Title": " Шумораи 76 - видоъ",
+      "FullUrl": "/bahar/ghasidebk/sh76"
+    },
+    {
+      "Id": 51089,
+      "Title": " Шумораи 77 - баҳор дар Исфанд",
+      "FullUrl": "/bahar/ghasidebk/sh77"
+    },
+    {
+      "Id": 51090,
+      "Title": " Шумораи 78 - эй ҳўори Муҳамад !",
+      "FullUrl": "/bahar/ghasidebk/sh78"
+    },
+    {
+      "Id": 51091,
+      "Title": " Шумораи 79 - дмоўндиаҳи дувум",
+      "FullUrl": "/bahar/ghasidebk/sh79"
+    },
+    {
+      "Id": 51092,
+      "Title": " Шумораи 80 - лғз",
+      "FullUrl": "/bahar/ghasidebk/sh80"
+    },
+    {
+      "Id": 51093,
+      "Title": " Шумораи 81 - накӯҳиши чарх ( ростгӯии шодзӣ )",
+      "FullUrl": "/bahar/ghasidebk/sh81"
+    },
+    {
+      "Id": 51094,
+      "Title": " Шумораи 82 - омоли шоир",
+      "FullUrl": "/bahar/ghasidebk/sh82"
+    },
+    {
+      "Id": 51095,
+      "Title": " Шумораи 83 - хаёли хом",
+      "FullUrl": "/bahar/ghasidebk/sh83"
+    },
+    {
+      "Id": 51096,
+      "Title": " Шумораи 84 - дар васфи наврӯз",
+      "FullUrl": "/bahar/ghasidebk/sh84"
+    },
+    {
+      "Id": 51097,
+      "Title": " Шумораи 85 - ҳинду Эрон",
+      "FullUrl": "/bahar/ghasidebk/sh85"
+    },
+    {
+      "Id": 51098,
+      "Title": " Шумораи 86 - шҳрбнди меҳру вафо",
+      "FullUrl": "/bahar/ghasidebk/sh86"
+    },
+    {
+      "Id": 51099,
+      "Title": " Шумораи 87 - масҷиди сулаймон",
+      "FullUrl": "/bahar/ghasidebk/sh87"
+    },
+    {
+      "Id": 51100,
+      "Title": " Шумораи 88 - як шаб шавам !",
+      "FullUrl": "/bahar/ghasidebk/sh88"
+    },
+    {
+      "Id": 51101,
+      "Title": " Шумораи 89 - сайқали ишқ",
+      "FullUrl": "/bahar/ghasidebk/sh89"
+    },
+    {
+      "Id": 51102,
+      "Title": " Шумораи 90 - кейки нома",
+      "FullUrl": "/bahar/ghasidebk/sh90"
+    },
+    {
+      "Id": 51103,
+      "Title": " Шумораи 91 - гуноҳи одаму ҳавво",
+      "FullUrl": "/bahar/ghasidebk/sh91"
+    },
+    {
+      "Id": 51104,
+      "Title": " Шумораи 92 - ғадири хам",
+      "FullUrl": "/bahar/ghasidebk/sh92"
+    },
+    {
+      "Id": 51105,
+      "Title": " Шумораи 93 - ҳафт шин",
+      "FullUrl": "/bahar/ghasidebk/sh93"
+    },
+    {
+      "Id": 51106,
+      "Title": " Шумораи 94 - дар муҳаррам",
+      "FullUrl": "/bahar/ghasidebk/sh94"
+    },
+    {
+      "Id": 51107,
+      "Title": " Шумораи 95 - баҳорӣа",
+      "FullUrl": "/bahar/ghasidebk/sh95"
+    },
+    {
+      "Id": 51108,
+      "Title": " Шумораи 96 - сипед равад",
+      "FullUrl": "/bahar/ghasidebk/sh96"
+    },
+    {
+      "Id": 51109,
+      "Title": " Шумораи 97 - марги падар",
+      "FullUrl": "/bahar/ghasidebk/sh97"
+    },
+    {
+      "Id": 51110,
+      "Title": " Шумораи 98 - ҳбсиаҳ",
+      "FullUrl": "/bahar/ghasidebk/sh98"
+    },
+    {
+      "Id": 51111,
+      "Title": " Шумораи 99 - саргузашти шоир",
+      "FullUrl": "/bahar/ghasidebk/sh99"
+    },
+    {
+      "Id": 51112,
+      "Title": " Шумораи 100 - насаби номаи баҳор",
+      "FullUrl": "/bahar/ghasidebk/sh100"
+    },
+    {
+      "Id": 51113,
+      "Title": " Шумораи 101 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh101"
+    },
+    {
+      "Id": 51114,
+      "Title": " Шумораи 102 - паёми Эрон",
+      "FullUrl": "/bahar/ghasidebk/sh102"
+    },
+    {
+      "Id": 51115,
+      "Title": " Шумораи 103 - дар рсоءи падар",
+      "FullUrl": "/bahar/ghasidebk/sh103"
+    },
+    {
+      "Id": 51116,
+      "Title": " Шумораи 104 - дар зм май",
+      "FullUrl": "/bahar/ghasidebk/sh104"
+    },
+    {
+      "Id": 51117,
+      "Title": " Шумораи 105 - панди падар",
+      "FullUrl": "/bahar/ghasidebk/sh105"
+    },
+    {
+      "Id": 51118,
+      "Title": " Шумораи 106 - шабу шароб",
+      "FullUrl": "/bahar/ghasidebk/sh106"
+    },
+    {
+      "Id": 51119,
+      "Title": " Шумораи 107 - роҳи амал",
+      "FullUrl": "/bahar/ghasidebk/sh107"
+    },
+    {
+      "Id": 51120,
+      "Title": " Шумораи 108 - пешгӯӣ",
+      "FullUrl": "/bahar/ghasidebk/sh108"
+    },
+    {
+      "Id": 51121,
+      "Title": " Шумораи 109 - ба чаҳ корид ?",
+      "FullUrl": "/bahar/ghasidebk/sh109"
+    },
+    {
+      "Id": 51122,
+      "Title": " Шумораи 110 - посухи фаррух",
+      "FullUrl": "/bahar/ghasidebk/sh110"
+    },
+    {
+      "Id": 51123,
+      "Title": " Шумораи 111 - адли Музаффар",
+      "FullUrl": "/bahar/ghasidebk/sh111"
+    },
+    {
+      "Id": 51124,
+      "Title": " Шумораи 112 - баҳорӣа",
+      "FullUrl": "/bahar/ghasidebk/sh112"
+    },
+    {
+      "Id": 51125,
+      "Title": " Шумораи 113 - рӯзаи гушой",
+      "FullUrl": "/bahar/ghasidebk/sh113"
+    },
+    {
+      "Id": 51126,
+      "Title": " Шумораи 114 - баҳорӣа",
+      "FullUrl": "/bahar/ghasidebk/sh114"
+    },
+    {
+      "Id": 51127,
+      "Title": " Шумораи 115 - бӯсаи ид",
+      "FullUrl": "/bahar/ghasidebk/sh115"
+    },
+    {
+      "Id": 51128,
+      "Title": " Шумораи 116 - фатҳи алфутуҳ",
+      "FullUrl": "/bahar/ghasidebk/sh116"
+    },
+    {
+      "Id": 51129,
+      "Title": " Шумораи 117 - дар воқеаи бомбаборони остонаи ҳазрати ризо ( ъ )",
+      "FullUrl": "/bahar/ghasidebk/sh117"
+    },
+    {
+      "Id": 51130,
+      "Title": " Шумораи 118 - сафари нома",
+      "FullUrl": "/bahar/ghasidebk/sh118"
+    },
+    {
+      "Id": 51131,
+      "Title": " Шумораи 119 - ҳиҷои Ни рӯҳ",
+      "FullUrl": "/bahar/ghasidebk/sh119"
+    },
+    {
+      "Id": 51132,
+      "Title": " Шумораи 120 - хонивода",
+      "FullUrl": "/bahar/ghasidebk/sh120"
+    },
+    {
+      "Id": 51133,
+      "Title": " Шумораи 121 - чистон",
+      "FullUrl": "/bahar/ghasidebk/sh121"
+    },
+    {
+      "Id": 51134,
+      "Title": " Шумораи 122 - ҳадяи Бокӯ",
+      "FullUrl": "/bahar/ghasidebk/sh122"
+    },
+    {
+      "Id": 51135,
+      "Title": " Шумораи 123 - канорагирӣ аз вазорату шикоят аз дӯст",
+      "FullUrl": "/bahar/ghasidebk/sh123"
+    },
+    {
+      "Id": 51136,
+      "Title": " Шумораи 124 - дар манқибати ҳазрати Фотимаи Заҳрои ълиҳослом",
+      "FullUrl": "/bahar/ghasidebk/sh124"
+    },
+    {
+      "Id": 51137,
+      "Title": " Шумораи 125 - лғз",
+      "FullUrl": "/bahar/ghasidebk/sh125"
+    },
+    {
+      "Id": 51138,
+      "Title": " Шумораи 126 - тағаззулу баҳорӣа",
+      "FullUrl": "/bahar/ghasidebk/sh126"
+    },
+    {
+      "Id": 51139,
+      "Title": " Шумораи 127 - марги тзар",
+      "FullUrl": "/bahar/ghasidebk/sh127"
+    },
+    {
+      "Id": 51140,
+      "Title": " Шумораи 128 - лолаи зор",
+      "FullUrl": "/bahar/ghasidebk/sh128"
+    },
+    {
+      "Id": 51141,
+      "Title": " Шумораи 129 - дар васфи отлиаҳи наққошии асъад",
+      "FullUrl": "/bahar/ghasidebk/sh129"
+    },
+    {
+      "Id": 51142,
+      "Title": " Шумораи 130 - бе хабар",
+      "FullUrl": "/bahar/ghasidebk/sh130"
+    },
+    {
+      "Id": 51143,
+      "Title": " Шумораи 131 - поизу зимистон",
+      "FullUrl": "/bahar/ghasidebk/sh131"
+    },
+    {
+      "Id": 51144,
+      "Title": " Шумораи 132 - таҷдиди матлаъ ( дар тавсифи Мозандарон )",
+      "FullUrl": "/bahar/ghasidebk/sh132"
+    },
+    {
+      "Id": 51145,
+      "Title": " Шумораи 133 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh133"
+    },
+    {
+      "Id": 51146,
+      "Title": " Шумораи 134 - дар васфи ангур",
+      "FullUrl": "/bahar/ghasidebk/sh134"
+    },
+    {
+      "Id": 51147,
+      "Title": " Шумораи 135 - маҷлиси чаҳордаҳум",
+      "FullUrl": "/bahar/ghasidebk/sh135"
+    },
+    {
+      "Id": 51148,
+      "Title": " Шумораи 136 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh136"
+    },
+    {
+      "Id": 51149,
+      "Title": " Шумораи 137 - тағаззулу тшбиб",
+      "FullUrl": "/bahar/ghasidebk/sh137"
+    },
+    {
+      "Id": 51150,
+      "Title": " Шумораи 138 - баҳорӣау тшбиб",
+      "FullUrl": "/bahar/ghasidebk/sh138"
+    },
+    {
+      "Id": 51151,
+      "Title": " Шумораи 139 - шкўоииаҳ",
+      "FullUrl": "/bahar/ghasidebk/sh139"
+    },
+    {
+      "Id": 51152,
+      "Title": " Шумораи 140 - хиёнат",
+      "FullUrl": "/bahar/ghasidebk/sh140"
+    },
+    {
+      "Id": 51153,
+      "Title": " Шумораи 141 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh141"
+    },
+    {
+      "Id": 51154,
+      "Title": " Шумораи 142 - ба яке аз дӯстон",
+      "FullUrl": "/bahar/ghasidebk/sh142"
+    },
+    {
+      "Id": 51155,
+      "Title": " Шумораи 143 - бедори шӯ !",
+      "FullUrl": "/bahar/ghasidebk/sh143"
+    },
+    {
+      "Id": 51156,
+      "Title": " Шумораи 144 - дар манқибати ҳазрати эмоми ҷаъфари содиқ ( ъ )",
+      "FullUrl": "/bahar/ghasidebk/sh144"
+    },
+    {
+      "Id": 51157,
+      "Title": " Шумораи 145 - эй малик",
+      "FullUrl": "/bahar/ghasidebk/sh145"
+    },
+    {
+      "Id": 51158,
+      "Title": " Шумораи 146 - разми нома",
+      "FullUrl": "/bahar/ghasidebk/sh146"
+    },
+    {
+      "Id": 51159,
+      "Title": " Шумораи 147 - сифати ҳилолу асб",
+      "FullUrl": "/bahar/ghasidebk/sh147"
+    },
+    {
+      "Id": 51160,
+      "Title": " Шумораи 148 - балои гул",
+      "FullUrl": "/bahar/ghasidebk/sh148"
+    },
+    {
+      "Id": 51161,
+      "Title": " Шумораи 149 - садорати атобаки аъзам",
+      "FullUrl": "/bahar/ghasidebk/sh149"
+    },
+    {
+      "Id": 51162,
+      "Title": " Шумораи 150 - тшбиб",
+      "FullUrl": "/bahar/ghasidebk/sh150"
+    },
+    {
+      "Id": 51163,
+      "Title": " Шумораи 151 - паём ба Англия",
+      "FullUrl": "/bahar/ghasidebk/sh151"
+    },
+    {
+      "Id": 51164,
+      "Title": " Шумораи 152 - пойтахти гул",
+      "FullUrl": "/bahar/ghasidebk/sh152"
+    },
+    {
+      "Id": 51165,
+      "Title": " Шумораи 153 - дори муҷозот",
+      "FullUrl": "/bahar/ghasidebk/sh153"
+    },
+    {
+      "Id": 51166,
+      "Title": " Шумораи 154 - ҳарҷу мараҷ",
+      "FullUrl": "/bahar/ghasidebk/sh154"
+    },
+    {
+      "Id": 51167,
+      "Title": " Шумораи 155 - вусуқу луқмон",
+      "FullUrl": "/bahar/ghasidebk/sh155"
+    },
+    {
+      "Id": 51168,
+      "Title": " Шумораи 156 - хзониаҳ",
+      "FullUrl": "/bahar/ghasidebk/sh156"
+    },
+    {
+      "Id": 51169,
+      "Title": " Шумораи 157 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh157"
+    },
+    {
+      "Id": 51170,
+      "Title": " Шумораи 158 - тшбибу баҳорӣа",
+      "FullUrl": "/bahar/ghasidebk/sh158"
+    },
+    {
+      "Id": 51171,
+      "Title": " Шумораи 159 - гуруҳи лӣом",
+      "FullUrl": "/bahar/ghasidebk/sh159"
+    },
+    {
+      "Id": 51172,
+      "Title": " Шумораи 160 - паём ба ошно",
+      "FullUrl": "/bahar/ghasidebk/sh160"
+    },
+    {
+      "Id": 51173,
+      "Title": " Шумораи 161 - рустами нома",
+      "FullUrl": "/bahar/ghasidebk/sh161"
+    },
+    {
+      "Id": 51174,
+      "Title": " Шумораи 162 - ман кистам",
+      "FullUrl": "/bahar/ghasidebk/sh162"
+    },
+    {
+      "Id": 51175,
+      "Title": " Шумораи 163 - таъассуфи бргзштаҳ",
+      "FullUrl": "/bahar/ghasidebk/sh163"
+    },
+    {
+      "Id": 51176,
+      "Title": " Шумораи 164 - гилаи дӯстона",
+      "FullUrl": "/bahar/ghasidebk/sh164"
+    },
+    {
+      "Id": 51177,
+      "Title": " Шумораи 165 - ормони шоир",
+      "FullUrl": "/bahar/ghasidebk/sh165"
+    },
+    {
+      "Id": 51178,
+      "Title": " Шумораи 166 - шиква аз бахт",
+      "FullUrl": "/bahar/ghasidebk/sh166"
+    },
+    {
+      "Id": 51179,
+      "Title": " Шумораи 167 - бси алшкўӣ",
+      "FullUrl": "/bahar/ghasidebk/sh167"
+    },
+    {
+      "Id": 51180,
+      "Title": " Шумораи 168 - гӯ накунам",
+      "FullUrl": "/bahar/ghasidebk/sh168"
+    },
+    {
+      "Id": 51181,
+      "Title": " Шумораи 169 - фитнаҳои ошкор",
+      "FullUrl": "/bahar/ghasidebk/sh169"
+    },
+    {
+      "Id": 51182,
+      "Title": " Шумораи 170 - шаби поиз",
+      "FullUrl": "/bahar/ghasidebk/sh170"
+    },
+    {
+      "Id": 51183,
+      "Title": " Шумораи 171 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh171"
+    },
+    {
+      "Id": 51184,
+      "Title": " Шумораи 172 - мўлўдиаҳу манқибат",
+      "FullUrl": "/bahar/ghasidebk/sh172"
+    },
+    {
+      "Id": 51185,
+      "Title": " Шумораи 173 - сурӯди шоир",
+      "FullUrl": "/bahar/ghasidebk/sh173"
+    },
+    {
+      "Id": 51186,
+      "Title": " Шумораи 174 - мутоябау интиқод",
+      "FullUrl": "/bahar/ghasidebk/sh174"
+    },
+    {
+      "Id": 51187,
+      "Title": " Шумораи 175 - эй ҳаким",
+      "FullUrl": "/bahar/ghasidebk/sh175"
+    },
+    {
+      "Id": 51188,
+      "Title": " Шумораи 176 - сурӯди мадриса",
+      "FullUrl": "/bahar/ghasidebk/sh176"
+    },
+    {
+      "Id": 51189,
+      "Title": " Шумораи 177 - ойини нав",
+      "FullUrl": "/bahar/ghasidebk/sh177"
+    },
+    {
+      "Id": 51190,
+      "Title": " Шумораи 178 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh178"
+    },
+    {
+      "Id": 51191,
+      "Title": " Шумораи 179 - тағаззулу манқибат",
+      "FullUrl": "/bahar/ghasidebk/sh179"
+    },
+    {
+      "Id": 51192,
+      "Title": " Шумораи 180 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh180"
+    },
+    {
+      "Id": 51193,
+      "Title": " Шумораи 181 - хуршед",
+      "FullUrl": "/bahar/ghasidebk/sh181"
+    },
+    {
+      "Id": 51194,
+      "Title": " Шумораи 182 - фавҷи оҳан",
+      "FullUrl": "/bahar/ghasidebk/sh182"
+    },
+    {
+      "Id": 51195,
+      "Title": " Шумораи 183 - бӯса",
+      "FullUrl": "/bahar/ghasidebk/sh183"
+    },
+    {
+      "Id": 51196,
+      "Title": " Шумораи 184 - аз зиндони шоҳ",
+      "FullUrl": "/bahar/ghasidebk/sh184"
+    },
+    {
+      "Id": 51197,
+      "Title": " Шумораи 185 - фатҳи деҳлӣ",
+      "FullUrl": "/bahar/ghasidebk/sh185"
+    },
+    {
+      "Id": 51198,
+      "Title": " Шумораи 186 - баҳори Исфаҳон",
+      "FullUrl": "/bahar/ghasidebk/sh186"
+    },
+    {
+      "Id": 51199,
+      "Title": " Шумораи 187 - посух ба козими пизишкӣ",
+      "FullUrl": "/bahar/ghasidebk/sh187"
+    },
+    {
+      "Id": 51200,
+      "Title": " Шумораи 188 - перӣ",
+      "FullUrl": "/bahar/ghasidebk/sh188"
+    },
+    {
+      "Id": 51201,
+      "Title": " Шумораи 189 - андарз ба ҳокими Қӯчон",
+      "FullUrl": "/bahar/ghasidebk/sh189"
+    },
+    {
+      "Id": 51202,
+      "Title": " Шумораи 190 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh190"
+    },
+    {
+      "Id": 51203,
+      "Title": " Шумораи 191 - лавҳи ибрат",
+      "FullUrl": "/bahar/ghasidebk/sh191"
+    },
+    {
+      "Id": 51204,
+      "Title": " Шумораи 192 - дайну давлат",
+      "FullUrl": "/bahar/ghasidebk/sh192"
+    },
+    {
+      "Id": 51205,
+      "Title": " Шумораи 193 - ҷзру мади саодат",
+      "FullUrl": "/bahar/ghasidebk/sh193"
+    },
+    {
+      "Id": 51206,
+      "Title": " Шумораи 194 - сардсери дарака",
+      "FullUrl": "/bahar/ghasidebk/sh194"
+    },
+    {
+      "Id": 51207,
+      "Title": " Шумораи 195 - дандони тамаъ",
+      "FullUrl": "/bahar/ghasidebk/sh195"
+    },
+    {
+      "Id": 51208,
+      "Title": " Шумораи 196 - зиён тозён",
+      "FullUrl": "/bahar/ghasidebk/sh196"
+    },
+    {
+      "Id": 51209,
+      "Title": " Шумораи 197 - нолаи баҳор дар зиндон",
+      "FullUrl": "/bahar/ghasidebk/sh197"
+    },
+    {
+      "Id": 51210,
+      "Title": " Шумораи 198 - паём ба ёрони Теҳрон",
+      "FullUrl": "/bahar/ghasidebk/sh198"
+    },
+    {
+      "Id": 51211,
+      "Title": " Шумораи 199 - ба яке аз муонидин",
+      "FullUrl": "/bahar/ghasidebk/sh199"
+    },
+    {
+      "Id": 51212,
+      "Title": " Шумораи 200 - ёдгори баҳор ба Покистон",
+      "FullUrl": "/bahar/ghasidebk/sh200"
+    },
+    {
+      "Id": 51213,
+      "Title": " Шумораи 201 - алии ҷон",
+      "FullUrl": "/bahar/ghasidebk/sh201"
+    },
+    {
+      "Id": 51214,
+      "Title": " Шумораи 202 - сафоҳон",
+      "FullUrl": "/bahar/ghasidebk/sh202"
+    },
+    {
+      "Id": 51215,
+      "Title": " Шумораи 203 - таҷреду манқибат",
+      "FullUrl": "/bahar/ghasidebk/sh203"
+    },
+    {
+      "Id": 51216,
+      "Title": " Шумораи 204 - шаҳи нодон",
+      "FullUrl": "/bahar/ghasidebk/sh204"
+    },
+    {
+      "Id": 51217,
+      "Title": " Шумораи 205 - тағаззули дрмнқбт вале асри ҳаҷаи бен алҳсн ( ъ )",
+      "FullUrl": "/bahar/ghasidebk/sh205"
+    },
+    {
+      "Id": 51218,
+      "Title": " Шумораи 206 - эй зан",
+      "FullUrl": "/bahar/ghasidebk/sh206"
+    },
+    {
+      "Id": 51219,
+      "Title": " Шумораи 207 - дареғи ман !",
+      "FullUrl": "/bahar/ghasidebk/sh207"
+    },
+    {
+      "Id": 51220,
+      "Title": " Шумораи 208 - фақру фано",
+      "FullUrl": "/bahar/ghasidebk/sh208"
+    },
+    {
+      "Id": 51221,
+      "Title": " Шумораи 209 - эй ватани ман",
+      "FullUrl": "/bahar/ghasidebk/sh209"
+    },
+    {
+      "Id": 51222,
+      "Title": " Шумораи 210 - осмони паймо",
+      "FullUrl": "/bahar/ghasidebk/sh210"
+    },
+    {
+      "Id": 51223,
+      "Title": " Шумораи 211 - равад Корӯн",
+      "FullUrl": "/bahar/ghasidebk/sh211"
+    },
+    {
+      "Id": 51224,
+      "Title": " Шумораи 212 - безорӣ аз ҳаёт",
+      "FullUrl": "/bahar/ghasidebk/sh212"
+    },
+    {
+      "Id": 51225,
+      "Title": " Шумораи 213 - моҷарои вогўн",
+      "FullUrl": "/bahar/ghasidebk/sh213"
+    },
+    {
+      "Id": 51226,
+      "Title": " Шумораи 214 - худъаи ҳасуд",
+      "FullUrl": "/bahar/ghasidebk/sh214"
+    },
+    {
+      "Id": 51227,
+      "Title": " Шумораи 215 - Широз",
+      "FullUrl": "/bahar/ghasidebk/sh215"
+    },
+    {
+      "Id": 51228,
+      "Title": " Шумораи 216 - офарини Фирдавсӣ",
+      "FullUrl": "/bahar/ghasidebk/sh216"
+    },
+    {
+      "Id": 51229,
+      "Title": " Шумораи 217 - дуруд ба Пушкин",
+      "FullUrl": "/bahar/ghasidebk/sh217"
+    },
+    {
+      "Id": 51230,
+      "Title": " Шумораи 218 - тшбиб",
+      "FullUrl": "/bahar/ghasidebk/sh218"
+    },
+    {
+      "Id": 51231,
+      "Title": " Шумораи 219 - ҷаҳаннам",
+      "FullUrl": "/bahar/ghasidebk/sh219"
+    },
+    {
+      "Id": 51232,
+      "Title": " Шумораи 220 - дар ҳоли таб",
+      "FullUrl": "/bahar/ghasidebk/sh220"
+    },
+    {
+      "Id": 51233,
+      "Title": " Шумораи 221 - фиғон аз ин ҷаҳон",
+      "FullUrl": "/bahar/ghasidebk/sh221"
+    },
+    {
+      "Id": 51234,
+      "Title": " Шумораи 222 - ҷғди ҷанг",
+      "FullUrl": "/bahar/ghasidebk/sh222"
+    },
+    {
+      "Id": 51235,
+      "Title": " Шумораи 223 - танозӯъи бақо",
+      "FullUrl": "/bahar/ghasidebk/sh223"
+    },
+    {
+      "Id": 51236,
+      "Title": " Шумораи 224 - дмоўндиаҳи аввал",
+      "FullUrl": "/bahar/ghasidebk/sh224"
+    },
+    {
+      "Id": 51237,
+      "Title": " Шумораи 225 - дар мадҳи Музаффариддӣни шоҳ",
+      "FullUrl": "/bahar/ghasidebk/sh225"
+    },
+    {
+      "Id": 51238,
+      "Title": " Шумораи 226 - моҷарои зимистон",
+      "FullUrl": "/bahar/ghasidebk/sh226"
+    },
+    {
+      "Id": 51239,
+      "Title": " Шумораи 227 - Бақоӣу шуъла",
+      "FullUrl": "/bahar/ghasidebk/sh227"
+    },
+    {
+      "Id": 51240,
+      "Title": " Шумораи 228 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh228"
+    },
+    {
+      "Id": 51241,
+      "Title": " Шумораи 229 - ахтари ҳақиқат",
+      "FullUrl": "/bahar/ghasidebk/sh229"
+    },
+    {
+      "Id": 51242,
+      "Title": " Шумораи 230 - хазинаи ҳаммом",
+      "FullUrl": "/bahar/ghasidebk/sh230"
+    },
+    {
+      "Id": 51243,
+      "Title": " Шумораи 231 - гурусна",
+      "FullUrl": "/bahar/ghasidebk/sh231"
+    },
+    {
+      "Id": 51244,
+      "Title": " Шумораи 232 - эй мшоролслтнаҳ",
+      "FullUrl": "/bahar/ghasidebk/sh232"
+    },
+    {
+      "Id": 51245,
+      "Title": " Шумораи 233 - ҳариқи омул",
+      "FullUrl": "/bahar/ghasidebk/sh233"
+    },
+    {
+      "Id": 51246,
+      "Title": " Шумораи 234 - Теҳрон қабл аз кудета",
+      "FullUrl": "/bahar/ghasidebk/sh234"
+    },
+    {
+      "Id": 51247,
+      "Title": " Шумораи 235 - биҳишту дӯзах",
+      "FullUrl": "/bahar/ghasidebk/sh235"
+    },
+    {
+      "Id": 51248,
+      "Title": " Шумораи 236 - зми рай",
+      "FullUrl": "/bahar/ghasidebk/sh236"
+    },
+    {
+      "Id": 51249,
+      "Title": " Шумораи 237 - ба яке аз вукалои маҷлис",
+      "FullUrl": "/bahar/ghasidebk/sh237"
+    },
+    {
+      "Id": 51250,
+      "Title": " Шумораи 238 - сукути шаб",
+      "FullUrl": "/bahar/ghasidebk/sh238"
+    },
+    {
+      "Id": 51251,
+      "Title": " Шумораи 239 - чигунае ? !",
+      "FullUrl": "/bahar/ghasidebk/sh239"
+    },
+    {
+      "Id": 51252,
+      "Title": " Шумораи 240 - шуҷоати адабӣ",
+      "FullUrl": "/bahar/ghasidebk/sh240"
+    },
+    {
+      "Id": 51253,
+      "Title": " Шумораи 241 - забони ҳоли мўсўлинии диктатори Италия , қабл аз фатҳи ҳабаша",
+      "FullUrl": "/bahar/ghasidebk/sh241"
+    },
+    {
+      "Id": 51254,
+      "Title": " Шумораи 242 - садри Исфаҳон",
+      "FullUrl": "/bahar/ghasidebk/sh242"
+    },
+    {
+      "Id": 51255,
+      "Title": " Шумораи 243 - қаҳру оштӣ",
+      "FullUrl": "/bahar/ghasidebk/sh243"
+    },
+    {
+      "Id": 51256,
+      "Title": " Шумораи 244 - паём ба вазири хориҷаи Англия",
+      "FullUrl": "/bahar/ghasidebk/sh244"
+    },
+    {
+      "Id": 51257,
+      "Title": " Шумораи 245 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh245"
+    },
+    {
+      "Id": 51258,
+      "Title": " Шумораи 246 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh246"
+    },
+    {
+      "Id": 51259,
+      "Title": " Шумораи 247 - хазон",
+      "FullUrl": "/bahar/ghasidebk/sh247"
+    },
+    {
+      "Id": 51260,
+      "Title": " Шумораи 248 - гиҳони аъзам",
+      "FullUrl": "/bahar/ghasidebk/sh248"
+    },
+    {
+      "Id": 51261,
+      "Title": " Шумораи 249 - шоирӣ дар зиндон",
+      "FullUrl": "/bahar/ghasidebk/sh249"
+    },
+    {
+      "Id": 51262,
+      "Title": " Шумораи 250 - шикоят",
+      "FullUrl": "/bahar/ghasidebk/sh250"
+    },
+    {
+      "Id": 51263,
+      "Title": " Шумораи 251 - кули алсидФии ҷўФи алФро",
+      "FullUrl": "/bahar/ghasidebk/sh251"
+    },
+    {
+      "Id": 51264,
+      "Title": " Шумораи 252 - тағаззул",
+      "FullUrl": "/bahar/ghasidebk/sh252"
+    },
+    {
+      "Id": 51265,
+      "Title": " Шумораи 253 - инқирози қоҷория",
+      "FullUrl": "/bahar/ghasidebk/sh253"
+    },
+    {
+      "Id": 51266,
+      "Title": " Шумораи 254 - нисор ба пешоҳангон",
+      "FullUrl": "/bahar/ghasidebk/sh254"
+    },
+    {
+      "Id": 51267,
+      "Title": " Шумораи 255 - хабари надорӣ",
+      "FullUrl": "/bahar/ghasidebk/sh255"
+    },
+    {
+      "Id": 51268,
+      "Title": " Шумораи 256 - чаҳ дорӣ ?",
+      "FullUrl": "/bahar/ghasidebk/sh256"
+    },
+    {
+      "Id": 51269,
+      "Title": " Шумораи 257 - ишқу фахр",
+      "FullUrl": "/bahar/ghasidebk/sh257"
+    },
+    {
+      "Id": 51270,
+      "Title": " Шумораи 258 - дар ҳаҷви Сайиди Аҳмади Касравӣ",
+      "FullUrl": "/bahar/ghasidebk/sh258"
+    },
+    {
+      "Id": 51271,
+      "Title": " Шумораи 259 - ба яке аз рӯзнома нависон ҳатток",
+      "FullUrl": "/bahar/ghasidebk/sh259"
+    },
+    {
+      "Id": 51272,
+      "Title": " Шумораи 260 - ҳамсояи мазоҳим",
+      "FullUrl": "/bahar/ghasidebk/sh260"
+    },
+    {
+      "Id": 51273,
+      "Title": " Шумораи 261 - ғоилаи Гелон",
+      "FullUrl": "/bahar/ghasidebk/sh261"
+    },
+    {
+      "Id": 51274,
+      "Title": " Шумораи 262 - ба ёди суҳбати ихвону утоқи офтоб рӯй Теҳрон",
+      "FullUrl": "/bahar/ghasidebk/sh262"
+    },
+    {
+      "Id": 51275,
+      "Title": " Шумораи 263 - хавотиру ороъ",
+      "FullUrl": "/bahar/ghasidebk/sh263"
+    },
+    {
+      "Id": 51276,
+      "Title": " Шумораи 264 - ҳаваси шоир",
+      "FullUrl": "/bahar/ghasidebk/sh264"
+    },
+    {
+      "Id": 51277,
+      "Title": " Шумораи 265 - доманаи Албурз",
+      "FullUrl": "/bahar/ghasidebk/sh265"
+    },
+    {
+      "Id": 51278,
+      "Title": " Шумораи 266 - дили шикаста",
+      "FullUrl": "/bahar/ghasidebk/sh266"
+    },
+    {
+      "Id": 51279,
+      "Title": " Шумораи 267 - хасми хирад",
+      "FullUrl": "/bahar/ghasidebk/sh267"
+    },
+    {
+      "Id": 51280,
+      "Title": " Шумораи 268 - шумори гетӣ",
+      "FullUrl": "/bahar/ghasidebk/sh268"
+    },
+    {
+      "Id": 51281,
+      "Title": " Шумораи 269 - гулчини ҷҳонбонӣ",
+      "FullUrl": "/bahar/ghasidebk/sh269"
+    },
+    {
+      "Id": 51282,
+      "Title": " Шумораи 270 - таърихчаи инқилоби машрӯта",
+      "FullUrl": "/bahar/ghasidebk/sh270"
+    },
+    {
+      "Id": 51283,
+      "Title": " Шумораи 271 - теҳронӣ",
+      "FullUrl": "/bahar/ghasidebk/sh271"
+    },
+    {
+      "Id": 51284,
+      "Title": " Шумораи 272 - озарм",
+      "FullUrl": "/bahar/ghasidebk/sh272"
+    },
+    {
+      "Id": 51285,
+      "Title": " Шумораи 273 - ба шукронаи бозуии қавӣ",
+      "FullUrl": "/bahar/ghasidebk/sh273"
+    },
+    {
+      "Id": 51286,
+      "Title": " Шумораи 274 - нафрин ба Англия",
+      "FullUrl": "/bahar/ghasidebk/sh274"
+    },
+    {
+      "Id": 51287,
+      "Title": " Шумораи 275 - ба муносибати пайванди Мисру Эрон",
+      "FullUrl": "/bahar/ghasidebk/sh275"
+    },
+    {
+      "Id": 51288,
+      "Title": " Шумораи 276 - рози табиат",
+      "FullUrl": "/bahar/ghasidebk/sh276"
+    }
+  ]
+}

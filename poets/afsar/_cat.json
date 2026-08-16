@@ -1,0 +1,14 @@
+{
+  "Id": 2300,
+  "PoetId": 92,
+  "TajikTitle": " АФсролмлўки омилӣ",
+  "FullUrl": "/afsar",
+  "ChildCats": [
+    {
+      "Id": 2301,
+      "Title": " Кӯруши нома",
+      "FullUrl": "/afsar/kooroshname"
+    }
+  ],
+  "Poems": []
+}

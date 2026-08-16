@@ -1,0 +1,415 @@
+{
+  "Id": 2859,
+  "PoetId": 160,
+  "ParentId": 2857,
+  "TajikTitle": " Рукни дувум - рукни муомилот",
+  "FullUrl": "/ghazzali/kimia/arkan/a2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125057,
+      "Title": " Бахши 1 - рукни дувум ( рукн муомилотаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh1"
+    },
+    {
+      "Id": 125058,
+      "Title": " Бахши 2 - асли аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh2"
+    },
+    {
+      "Id": 125059,
+      "Title": " Бахши 3 - одоби таом хӯрдан",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh3"
+    },
+    {
+      "Id": 125060,
+      "Title": " Бахши 4 - одоби вақт хӯрдан",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh4"
+    },
+    {
+      "Id": 125061,
+      "Title": " Бахши 5 - аммо одоби об хӯрдан",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh5"
+    },
+    {
+      "Id": 125062,
+      "Title": " Бахши 6 - аммо одоби пас аз таом",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh6"
+    },
+    {
+      "Id": 125063,
+      "Title": " Бахши 7 - фазилати таом хӯрдан бо дӯстону бародарони динӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh7"
+    },
+    {
+      "Id": 125064,
+      "Title": " Бахши 8 - одоби таом хӯрдани дӯстон ки ба зиёрати якдигар май раванд",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh8"
+    },
+    {
+      "Id": 125065,
+      "Title": " Бахши 9 - фазилати мизбонӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh9"
+    },
+    {
+      "Id": 125066,
+      "Title": " Бахши 10 - одоби даъвату иҷобат",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh10"
+    },
+    {
+      "Id": 125067,
+      "Title": " Бахши 11 - аммо одоби иҷобат",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh11"
+    },
+    {
+      "Id": 125068,
+      "Title": " Бахши 12 - аммо одоби ҳозир шудан",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh12"
+    },
+    {
+      "Id": 125069,
+      "Title": " Бахши 13 - аммо одоби таом ниҳодан",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh13"
+    },
+    {
+      "Id": 125070,
+      "Title": " Бахши 14 - аммо одоби берун омадан",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh14"
+    },
+    {
+      "Id": 125071,
+      "Title": " Бахши 15 - асли дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh15"
+    },
+    {
+      "Id": 125072,
+      "Title": " Бахши 16 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh16"
+    },
+    {
+      "Id": 125073,
+      "Title": " Бахши 17 - офоти никоҳ",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh17"
+    },
+    {
+      "Id": 125074,
+      "Title": " Бахши 18 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh18"
+    },
+    {
+      "Id": 125075,
+      "Title": " Бахши 19 - сифоти занон дар никоҳ",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh19"
+    },
+    {
+      "Id": 125076,
+      "Title": " Бахши 20 - боби сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh20"
+    },
+    {
+      "Id": 125077,
+      "Title": " Бахши 21 - фасл ( ҳақи шӯй бар зан )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh21"
+    },
+    {
+      "Id": 125078,
+      "Title": " Бахши 22 - асли сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh22"
+    },
+    {
+      "Id": 125079,
+      "Title": " Бахши 23 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh23"
+    },
+    {
+      "Id": 125080,
+      "Title": " Бахши 24 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh24"
+    },
+    {
+      "Id": 125081,
+      "Title": " Бахши 25 - ақди аввал ( байъаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh25"
+    },
+    {
+      "Id": 125082,
+      "Title": " Бахши 26 - рукни аввал ( оқидаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh26"
+    },
+    {
+      "Id": 125083,
+      "Title": " Бахши 27 - рукни дувум ( мол буд )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh27"
+    },
+    {
+      "Id": 125084,
+      "Title": " Бахши 28 - рукни сим ( ақдаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh28"
+    },
+    {
+      "Id": 125085,
+      "Title": " Бахши 29 - ақди дувум ( ақди рбўо буд )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh29"
+    },
+    {
+      "Id": 125086,
+      "Title": " Бахши 30 - ақди сим ( силамаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh30"
+    },
+    {
+      "Id": 125087,
+      "Title": " Бахши 31 - ақди чаҳорум ( аҷортаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh31"
+    },
+    {
+      "Id": 125088,
+      "Title": " Бахши 32 - ақди панҷум ( қрозаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh32"
+    },
+    {
+      "Id": 125089,
+      "Title": " Бахши 33 - ақди шашум ( ақд ширкатаст )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh33"
+    },
+    {
+      "Id": 125090,
+      "Title": " Бахши 34 - боби сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh34"
+    },
+    {
+      "Id": 125091,
+      "Title": " Бахши 35 - боби чаҳорум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh35"
+    },
+    {
+      "Id": 125092,
+      "Title": " Бахши 36 - боби панҷум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh36"
+    },
+    {
+      "Id": 125093,
+      "Title": " Бахши 37 - асли чаҳорум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh37"
+    },
+    {
+      "Id": 125094,
+      "Title": " Бахши 38 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh38"
+    },
+    {
+      "Id": 125095,
+      "Title": " Бахши 39 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh39"
+    },
+    {
+      "Id": 125096,
+      "Title": " Бахши 40 - боби сеюм",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh40"
+    },
+    {
+      "Id": 125097,
+      "Title": " Бахши 41 - боби чаҳорум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh41"
+    },
+    {
+      "Id": 125098,
+      "Title": " Бахши 42 - фасл ( дар ҳолҳои мардумон бо салотину уммоли салотин )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh42"
+    },
+    {
+      "Id": 125099,
+      "Title": " Бахши 43 - фасл ( маъсиятҳои наздик шудан ба золимон )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh43"
+    },
+    {
+      "Id": 125100,
+      "Title": " Бахши 44 - фасл ( дар шароити стдни мол аз султон )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh44"
+    },
+    {
+      "Id": 125101,
+      "Title": " Бахши 45 - асли панҷум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh45"
+    },
+    {
+      "Id": 125102,
+      "Title": " Бахши 46 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh46"
+    },
+    {
+      "Id": 125103,
+      "Title": " Бахши 47 - пайдо кардани ҳақиқати дӯстии худои таъолӣ ки кадом бошад",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh47"
+    },
+    {
+      "Id": 125104,
+      "Title": " Бахши 48 - пайдо кардани душманӣ барои худои таъолӣ ки кадом буд",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh48"
+    },
+    {
+      "Id": 125105,
+      "Title": " Бахши 49 - фасл ( дараҷоти хашм бо мухолифони худои таъолӣ )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh49"
+    },
+    {
+      "Id": 125106,
+      "Title": " Бахши 50 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh50"
+    },
+    {
+      "Id": 125107,
+      "Title": " Бахши 51 - пайдо кардани ҳуқуқи суҳбату дӯстӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh51"
+    },
+    {
+      "Id": 125108,
+      "Title": " Бахши 52 - боби сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh52"
+    },
+    {
+      "Id": 125109,
+      "Title": " Бахши 53 - ҳуқуқи ҳамсоягон",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh53"
+    },
+    {
+      "Id": 125110,
+      "Title": " Бахши 54 - ҳуқуқи хешовандон",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh54"
+    },
+    {
+      "Id": 125111,
+      "Title": " Бахши 55 - ҳуқуқи падару модар",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh55"
+    },
+    {
+      "Id": 125112,
+      "Title": " Бахши 56 - ҳуқуқи фарзандон",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh56"
+    },
+    {
+      "Id": 125113,
+      "Title": " Бахши 57 - ҳуқуқи бандагон",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh57"
+    },
+    {
+      "Id": 125114,
+      "Title": " Бахши 58 - асли шашум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh58"
+    },
+    {
+      "Id": 125115,
+      "Title": " Бахши 59 - фавойиди азлат",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh59"
+    },
+    {
+      "Id": 125116,
+      "Title": " Бахши 60 - офоти азлат",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh60"
+    },
+    {
+      "Id": 125117,
+      "Title": " Бахши 61 - одоби азлат",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh61"
+    },
+    {
+      "Id": 125118,
+      "Title": " Бахши 62 - асли ҳафтум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh62"
+    },
+    {
+      "Id": 125119,
+      "Title": " Бахши 63 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh63"
+    },
+    {
+      "Id": 125120,
+      "Title": " Бахши 64 - одоби мусофир",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh64"
+    },
+    {
+      "Id": 125121,
+      "Title": " Бахши 65 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh65"
+    },
+    {
+      "Id": 125122,
+      "Title": " Бахши 66 - асли ҳаштум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh66"
+    },
+    {
+      "Id": 125123,
+      "Title": " Бахши 67 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh67"
+    },
+    {
+      "Id": 125124,
+      "Title": " Бахши 68 - фасл ( самоъ дар куҷои ҳаром буд )",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh68"
+    },
+    {
+      "Id": 125125,
+      "Title": " Бахши 69 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh69"
+    },
+    {
+      "Id": 125126,
+      "Title": " Бахши 70 - одоби самоъ",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh70"
+    },
+    {
+      "Id": 125127,
+      "Title": " Бахши 71 - асли нуҳум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh71"
+    },
+    {
+      "Id": 125128,
+      "Title": " Бахши 72 - боби аввал",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh72"
+    },
+    {
+      "Id": 125129,
+      "Title": " Бахши 73 - боби дувум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh73"
+    },
+    {
+      "Id": 125130,
+      "Title": " Бахши 74 - одоби мӯҳтасиб",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh74"
+    },
+    {
+      "Id": 125131,
+      "Title": " Бахши 75 - боби сим",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh75"
+    },
+    {
+      "Id": 125132,
+      "Title": " Бахши 76 - мункироти масоҷид",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh76"
+    },
+    {
+      "Id": 125133,
+      "Title": " Бахши 77 - мункироти бозорҳо",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh77"
+    },
+    {
+      "Id": 125134,
+      "Title": " Бахши 78 - мункироти шоҳроҳҳо",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh78"
+    },
+    {
+      "Id": 125135,
+      "Title": " Бахши 79 - мункироти гармоба",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh79"
+    },
+    {
+      "Id": 125136,
+      "Title": " Бахши 80 - мункироти меҳмонӣ",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh80"
+    },
+    {
+      "Id": 125137,
+      "Title": " Бахши 81 - асли даҳум",
+      "FullUrl": "/ghazzali/kimia/arkan/a2/sh81"
+    }
+  ]
+}

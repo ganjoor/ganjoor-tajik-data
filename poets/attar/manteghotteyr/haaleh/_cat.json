@@ -1,0 +1,75 @@
+{
+  "Id": 187,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Фии васфи ҳола",
+  "FullUrl": "/attar/manteghotteyr/haaleh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12057,
+      "Title": " Фии васфи ҳола",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh1"
+    },
+    {
+      "Id": 12058,
+      "Title": " Гуфта донои дайни ҳангоми назъ",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh2"
+    },
+    {
+      "Id": 12059,
+      "Title": " Панди арстотолис бар Искандари ҳангоми мурдан ӯ",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh3"
+    },
+    {
+      "Id": 12060,
+      "Title": " Сӯфӣ ки аз мардони ҳақ сухан мегуфту хитоби перӣ ба ӯ",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh4"
+    },
+    {
+      "Id": 12061,
+      "Title": " Гуфтори мардии роҳи байни ҳангоми марг",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh5"
+    },
+    {
+      "Id": 12062,
+      "Title": " Гуфта поки динӣ ки сӣ соли умр бехуд ме гузорад",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh6"
+    },
+    {
+      "Id": 12063,
+      "Title": " Гуфтори шблӣ ки пас аз мурдан ба хоб ҷавонмардӣ омад",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh7"
+    },
+    {
+      "Id": 12064,
+      "Title": " Соли перии роҳбар аз рӯҳонӣоне ки нақд аз ҳам май рабуданд",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh8"
+    },
+    {
+      "Id": 12065,
+      "Title": " Ҳикояти Абӯсаиди мҳнаҳ бо мастӣ ки ба дар хонақоҳ ӯ омад",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh9"
+    },
+    {
+      "Id": 12066,
+      "Title": " Посухи азизӣ ба солоти парвардгор дар рӯзи ҳашар",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh10"
+    },
+    {
+      "Id": 12067,
+      "Title": " Гуфтори низоми алмалик дар ҳоли назъ",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh11"
+    },
+    {
+      "Id": 12068,
+      "Title": " Соли сулаймон аз мӯрии ланг",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh12"
+    },
+    {
+      "Id": 12069,
+      "Title": " Ҳикояти Абӯсаиди мҳнаҳ бо қоимӣ ки шӯх бар бозуӣ ӯ ме оварад",
+      "FullUrl": "/attar/manteghotteyr/haaleh/sh13"
+    }
+  ]
+}

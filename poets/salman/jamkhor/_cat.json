@@ -1,0 +1,555 @@
+{
+  "Id": 1141,
+  "PoetId": 40,
+  "ParentId": 1132,
+  "TajikTitle": " Ҷамшеду хуршед",
+  "FullUrl": "/salman/jamkhor",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 39206,
+      "Title": " Бахши 1 - муноҷот",
+      "FullUrl": "/salman/jamkhor/sh1"
+    },
+    {
+      "Id": 39207,
+      "Title": " Бахши 2 - дар ҳикмати офариниш",
+      "FullUrl": "/salman/jamkhor/sh2"
+    },
+    {
+      "Id": 39208,
+      "Title": " Бахши 3 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh3"
+    },
+    {
+      "Id": 39209,
+      "Title": " Бахши 4 - дар наъти паёмбар ( с )",
+      "FullUrl": "/salman/jamkhor/sh4"
+    },
+    {
+      "Id": 39210,
+      "Title": " Бахши 5 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh5"
+    },
+    {
+      "Id": 39211,
+      "Title": " Бахши 6 - дар миъроҷи паёмбар ( с )",
+      "FullUrl": "/salman/jamkhor/sh6"
+    },
+    {
+      "Id": 39212,
+      "Title": " Бахши 7 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh7"
+    },
+    {
+      "Id": 39213,
+      "Title": " Бахши 8 - дуои давлати амири шайхи Увайс",
+      "FullUrl": "/salman/jamkhor/sh8"
+    },
+    {
+      "Id": 39214,
+      "Title": " Бахши 9 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh9"
+    },
+    {
+      "Id": 39215,
+      "Title": " Бахши 10 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh10"
+    },
+    {
+      "Id": 39216,
+      "Title": " Бахши 11 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh11"
+    },
+    {
+      "Id": 39217,
+      "Title": " Бахши 12 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh12"
+    },
+    {
+      "Id": 39218,
+      "Title": " Бахши 13 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh13"
+    },
+    {
+      "Id": 39219,
+      "Title": " Бахши 14 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh14"
+    },
+    {
+      "Id": 39220,
+      "Title": " Бахши 15 - оғози достони ҷамшеду хуршед",
+      "FullUrl": "/salman/jamkhor/sh15"
+    },
+    {
+      "Id": 39221,
+      "Title": " Бахши 16 - дидани ҷамшед , хуршедро андари хоб",
+      "FullUrl": "/salman/jamkhor/sh16"
+    },
+    {
+      "Id": 39222,
+      "Title": " Бахши 17 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh17"
+    },
+    {
+      "Id": 39223,
+      "Title": " Бахши 18 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh18"
+    },
+    {
+      "Id": 39224,
+      "Title": " Бахши 19 - огоҳии фағфури шоҳ аз ҳоли ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh19"
+    },
+    {
+      "Id": 39225,
+      "Title": " Бахши 20 - рози гуфтани ҷамшед бо падару модар",
+      "FullUrl": "/salman/jamkhor/sh20"
+    },
+    {
+      "Id": 39226,
+      "Title": " Бахши 21 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh21"
+    },
+    {
+      "Id": 39227,
+      "Title": " Бахши 22 - аз хоби гуфтани ҷамшед бо меҳроб",
+      "FullUrl": "/salman/jamkhor/sh22"
+    },
+    {
+      "Id": 39228,
+      "Title": " Бахши 23 - иҷозаи сафар хостани ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh23"
+    },
+    {
+      "Id": 39229,
+      "Title": " Бахши 24 - сафари ҷамшед ба рӯм",
+      "FullUrl": "/salman/jamkhor/sh24"
+    },
+    {
+      "Id": 39230,
+      "Title": " Бахши 25 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh25"
+    },
+    {
+      "Id": 39231,
+      "Title": " Бахши 26 - равон шудани ҷамшед аз вилояти париёни басӯии рӯм",
+      "FullUrl": "/salman/jamkhor/sh26"
+    },
+    {
+      "Id": 39232,
+      "Title": " Бахши 27 - кушта шудани дев ба дасти ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh27"
+    },
+    {
+      "Id": 39233,
+      "Title": " Бахши 28 - дар дайри роҳиб",
+      "FullUrl": "/salman/jamkhor/sh28"
+    },
+    {
+      "Id": 39234,
+      "Title": " Бахши 29 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh29"
+    },
+    {
+      "Id": 39235,
+      "Title": " Бахши 30 - ҷамшеду сафари дарё",
+      "FullUrl": "/salman/jamkhor/sh30"
+    },
+    {
+      "Id": 39236,
+      "Title": " Бахши 31 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh31"
+    },
+    {
+      "Id": 39237,
+      "Title": " Бахши 32 - дар васфи субҳ",
+      "FullUrl": "/salman/jamkhor/sh32"
+    },
+    {
+      "Id": 39238,
+      "Title": " Бахши 33 - ҷавоб додани ҳўрзоди ҷамшед ро",
+      "FullUrl": "/salman/jamkhor/sh33"
+    },
+    {
+      "Id": 39239,
+      "Title": " Бахши 34 - рафтани ҷамшед ба иқоматгоҳи хуршед",
+      "FullUrl": "/salman/jamkhor/sh34"
+    },
+    {
+      "Id": 39240,
+      "Title": " Бахши 35 - ошиқ шудани хуршед бар ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh35"
+    },
+    {
+      "Id": 39241,
+      "Title": " Бахши 36 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh36"
+    },
+    {
+      "Id": 39242,
+      "Title": " Бахши 37 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh37"
+    },
+    {
+      "Id": 39243,
+      "Title": " Бахши 38 - гуфтугӯии ҷамшед бо шамъ",
+      "FullUrl": "/salman/jamkhor/sh38"
+    },
+    {
+      "Id": 39244,
+      "Title": " Бахши 39 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh39"
+    },
+    {
+      "Id": 39245,
+      "Title": " Бахши 40 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh40"
+    },
+    {
+      "Id": 39246,
+      "Title": " Бахши 41 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh41"
+    },
+    {
+      "Id": 39247,
+      "Title": " Бахши 42 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh42"
+    },
+    {
+      "Id": 39248,
+      "Title": " Бахши 43 - аз хумори боз омадани ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh43"
+    },
+    {
+      "Id": 39249,
+      "Title": " Бахши 44 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh44"
+    },
+    {
+      "Id": 39250,
+      "Title": " Бахши 45 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh45"
+    },
+    {
+      "Id": 39251,
+      "Title": " Бахши 46 - талаб кардани хуршеди ҷамшед ро",
+      "FullUrl": "/salman/jamkhor/sh46"
+    },
+    {
+      "Id": 39252,
+      "Title": " Бахши 47 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh47"
+    },
+    {
+      "Id": 39253,
+      "Title": " Бахши 48 - бози гуфтани хуршед аз аҳволи ҷамшед ба катоюн",
+      "FullUrl": "/salman/jamkhor/sh48"
+    },
+    {
+      "Id": 39254,
+      "Title": " Бахши 49 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh49"
+    },
+    {
+      "Id": 39255,
+      "Title": " Бахши 50 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh50"
+    },
+    {
+      "Id": 39256,
+      "Title": " Бахши 51 - насиҳати меҳроб ба ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh51"
+    },
+    {
+      "Id": 39257,
+      "Title": " Бахши 52 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh52"
+    },
+    {
+      "Id": 39258,
+      "Title": " Бахши 53 - дидани ҷамшед , хуршедро дар боғ",
+      "FullUrl": "/salman/jamkhor/sh53"
+    },
+    {
+      "Id": 39259,
+      "Title": " Бахши 54 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh54"
+    },
+    {
+      "Id": 39260,
+      "Title": " Бахши 55 - дарбанди афтодани хуршед ба дастури афсар , модараш",
+      "FullUrl": "/salman/jamkhor/sh55"
+    },
+    {
+      "Id": 39261,
+      "Title": " Бахши 56 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh56"
+    },
+    {
+      "Id": 39262,
+      "Title": " Бахши 57 - битобии ҷамшед дар фироқи хуршед",
+      "FullUrl": "/salman/jamkhor/sh57"
+    },
+    {
+      "Id": 39263,
+      "Title": " Бахши 58 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh58"
+    },
+    {
+      "Id": 39264,
+      "Title": " Бахши 59 - рафтани меҳроб дар паии ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh59"
+    },
+    {
+      "Id": 39265,
+      "Title": " Бахши 60 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh60"
+    },
+    {
+      "Id": 39266,
+      "Title": " Бахши 61 - ҷамшед дар даргоҳи қайсар",
+      "FullUrl": "/salman/jamkhor/sh61"
+    },
+    {
+      "Id": 39269,
+      "Title": " Бахши 64 - ду байти шеър",
+      "FullUrl": "/salman/jamkhor/sh64"
+    },
+    {
+      "Id": 39270,
+      "Title": " Бахши 65 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh65"
+    },
+    {
+      "Id": 39271,
+      "Title": " Бахши 66 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh66"
+    },
+    {
+      "Id": 39272,
+      "Title": " Бахши 67 - дилҷӯеи хуршед аз ҳоли ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh67"
+    },
+    {
+      "Id": 39273,
+      "Title": " Бахши 68 - номаи хуршед ба ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh68"
+    },
+    {
+      "Id": 39274,
+      "Title": " Бахши 69 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh69"
+    },
+    {
+      "Id": 39275,
+      "Title": " Бахши 70 - рафтани ҷамшед ба дижи хуршед ва дидан ӯ",
+      "FullUrl": "/salman/jamkhor/sh70"
+    },
+    {
+      "Id": 39276,
+      "Title": " Бахши 71 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh71"
+    },
+    {
+      "Id": 39277,
+      "Title": " Бахши 72 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh72"
+    },
+    {
+      "Id": 39278,
+      "Title": " Бахши 73 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh73"
+    },
+    {
+      "Id": 39280,
+      "Title": " Бахши 75 - посухи меҳроб ба афсар",
+      "FullUrl": "/salman/jamkhor/sh75"
+    },
+    {
+      "Id": 39281,
+      "Title": " Бахши 76 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh76"
+    },
+    {
+      "Id": 39282,
+      "Title": " Бахши 77 - фард",
+      "FullUrl": "/salman/jamkhor/sh77"
+    },
+    {
+      "Id": 39283,
+      "Title": " Бахши 78 - базми ороӣии ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh78"
+    },
+    {
+      "Id": 39284,
+      "Title": " Бахши 79 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh79"
+    },
+    {
+      "Id": 39285,
+      "Title": " Бахши 80 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh80"
+    },
+    {
+      "Id": 39286,
+      "Title": " Бахши 81 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh81"
+    },
+    {
+      "Id": 39287,
+      "Title": " Бахши 82 - озод шудани хуршед",
+      "FullUrl": "/salman/jamkhor/sh82"
+    },
+    {
+      "Id": 39288,
+      "Title": " Бахши 83 - омадани шодишоаҳ ба хостгории хуршед",
+      "FullUrl": "/salman/jamkhor/sh83"
+    },
+    {
+      "Id": 39289,
+      "Title": " Бахши 84 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh84"
+    },
+    {
+      "Id": 39290,
+      "Title": " Бахши 85 - ҳнрнмоӣии ҷамшеду шодишоаҳ дар ҳузури хуршеду афсар",
+      "FullUrl": "/salman/jamkhor/sh85"
+    },
+    {
+      "Id": 39291,
+      "Title": " Бахши 86 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh86"
+    },
+    {
+      "Id": 39292,
+      "Title": " Бахши 87 - наҷот додани ҷамшед , қайсарро аз марг",
+      "FullUrl": "/salman/jamkhor/sh87"
+    },
+    {
+      "Id": 39293,
+      "Title": " Бахши 88 - ситоиши қайсар аз диловарии ҷамшед",
+      "FullUrl": "/salman/jamkhor/sh88"
+    },
+    {
+      "Id": 39294,
+      "Title": " Бахши 89 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh89"
+    },
+    {
+      "Id": 39295,
+      "Title": " Бахши 90 - хостгории шодишоаҳ аз духтари қайсар",
+      "FullUrl": "/salman/jamkhor/sh90"
+    },
+    {
+      "Id": 39296,
+      "Title": " Бахши 91 - бозгаштани шодишоаҳ ба шом",
+      "FullUrl": "/salman/jamkhor/sh91"
+    },
+    {
+      "Id": 39297,
+      "Title": " Бахши 92 - лашкари кашии ҷамшед аз рӯм ба шом",
+      "FullUrl": "/salman/jamkhor/sh92"
+    },
+    {
+      "Id": 39298,
+      "Title": " Бахши 93 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh93"
+    },
+    {
+      "Id": 39299,
+      "Title": " Бахши 94 - дубайтӣ",
+      "FullUrl": "/salman/jamkhor/sh94"
+    },
+    {
+      "Id": 39300,
+      "Title": " Бахши 95 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh95"
+    },
+    {
+      "Id": 39301,
+      "Title": " Бахши 96 - дубайтӣ",
+      "FullUrl": "/salman/jamkhor/sh96"
+    },
+    {
+      "Id": 39302,
+      "Title": " Бахши 97 - қитъа",
+      "FullUrl": "/salman/jamkhor/sh97"
+    },
+    {
+      "Id": 39303,
+      "Title": " Бахши 98 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh98"
+    },
+    {
+      "Id": 39304,
+      "Title": " Бахши 99 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh99"
+    },
+    {
+      "Id": 39305,
+      "Title": " Бахши 100 - бозгашти ҷамшед ба рӯму домодӣ ӯ",
+      "FullUrl": "/salman/jamkhor/sh100"
+    },
+    {
+      "Id": 39306,
+      "Title": " Бахши 101 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh101"
+    },
+    {
+      "Id": 39307,
+      "Title": " Бахши 102 - рубоӣ",
+      "FullUrl": "/salman/jamkhor/sh102"
+    },
+    {
+      "Id": 39308,
+      "Title": " Бахши 103 - номаи ҷамшед ба падар",
+      "FullUrl": "/salman/jamkhor/sh103"
+    },
+    {
+      "Id": 39309,
+      "Title": " Бахши 104 -",
+      "FullUrl": "/salman/jamkhor/sh104"
+    },
+    {
+      "Id": 39310,
+      "Title": " Бахши 105 - ғазал",
+      "FullUrl": "/salman/jamkhor/sh105"
+    },
+    {
+      "Id": 39311,
+      "Title": " Бахши 106 - дубайтӣ",
+      "FullUrl": "/salman/jamkhor/sh106"
+    },
+    {
+      "Id": 39312,
+      "Title": " Бахши 107 - тадбири ҷамшеду хуршед барои азимат ба чин",
+      "FullUrl": "/salman/jamkhor/sh107"
+    },
+    {
+      "Id": 39313,
+      "Title": " Бахши 108 - андарз",
+      "FullUrl": "/salman/jamkhor/sh108"
+    },
+    {
+      "Id": 39314,
+      "Title": " Бахши 109 - ҳикоят",
+      "FullUrl": "/salman/jamkhor/sh109"
+    },
+    {
+      "Id": 39315,
+      "Title": " Бахши 110 - панд",
+      "FullUrl": "/salman/jamkhor/sh110"
+    },
+    {
+      "Id": 39316,
+      "Title": " Бахши 111 - шикоят аз перӣ",
+      "FullUrl": "/salman/jamkhor/sh111"
+    },
+    {
+      "Id": 39317,
+      "Title": " Бахши 112 - таърихи назми достон",
+      "FullUrl": "/salman/jamkhor/sh112"
+    }
+  ]
+}

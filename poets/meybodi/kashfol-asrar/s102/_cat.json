@@ -1,0 +1,25 @@
+{
+  "Id": 2007,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 102 - сӯраи алткоср - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s102",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67861,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s102/sh1"
+    },
+    {
+      "Id": 67862,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s102/sh2"
+    },
+    {
+      "Id": 67863,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s102/sh3"
+    }
+  ]
+}

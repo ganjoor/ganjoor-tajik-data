@@ -1,0 +1,34 @@
+{
+  "Id": 283,
+  "PoetId": 23,
+  "TajikTitle": " Шайхи Маҳмӯди шабистарӣ",
+  "FullUrl": "/shabestari",
+  "ChildCats": [
+    {
+      "Id": 284,
+      "Title": " Гулшани роз",
+      "FullUrl": "/shabestari/golshaneraz"
+    },
+    {
+      "Id": 1734,
+      "Title": " Канзи алҳқоиқ",
+      "FullUrl": "/shabestari/kanzolhaghayegh"
+    },
+    {
+      "Id": 2332,
+      "Title": " Саодати нома",
+      "FullUrl": "/shabestari/saadatname"
+    },
+    {
+      "Id": 2356,
+      "Title": " Ҳақи алиқини фии муъаррифаи раби Алъоламин",
+      "FullUrl": "/shabestari/hagholyaghin"
+    },
+    {
+      "Id": 2357,
+      "Title": " Мроти алмҳққин",
+      "FullUrl": "/shabestari/merat"
+    }
+  ],
+  "Poems": []
+}

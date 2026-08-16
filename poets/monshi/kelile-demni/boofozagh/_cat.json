@@ -1,0 +1,105 @@
+{
+  "Id": 1698,
+  "PoetId": 49,
+  "ParentId": 1690,
+  "TajikTitle": " Боби албўму алғроб",
+  "FullUrl": "/monshi/kelile-demni/boofozagh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45171,
+      "Title": " Бахши 1 - боби буфу зоғ",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh1"
+    },
+    {
+      "Id": 45172,
+      "Title": " Бахши 2 - зоғону бӯмон",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh2"
+    },
+    {
+      "Id": 45173,
+      "Title": " Бахши 3",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh3"
+    },
+    {
+      "Id": 45174,
+      "Title": " Бахши 4 - ҳикояти мурғон ки мехостанд бумро амир худ кунанд",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh4"
+    },
+    {
+      "Id": 45175,
+      "Title": " Бахши 5 - харгӯшӣ ки иддаои расӯлӣ моҳ карду пелон",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh5"
+    },
+    {
+      "Id": 45176,
+      "Title": " Бахши 6 - Кебеки анҷӣрӣ , харгӯшу гурбаи рӯзаи дор",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh6"
+    },
+    {
+      "Id": 45177,
+      "Title": " Бахши 7 - идомаи ҳикояти мурғон ки мехостанд бумро амир худ кунанд",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh7"
+    },
+    {
+      "Id": 45178,
+      "Title": " Бахши 8 - ҳикояти зоҳиду гӯсфанду тарророн",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh8"
+    },
+    {
+      "Id": 45179,
+      "Title": " Бахши 9",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh9"
+    },
+    {
+      "Id": 45180,
+      "Title": " Бахши 10 - ҳикояти бозаргону зану дузд",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh10"
+    },
+    {
+      "Id": 45181,
+      "Title": " Бахши 11",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh11"
+    },
+    {
+      "Id": 45182,
+      "Title": " Бахши 12 - ҳикояти зоҳиду дузду дев",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh12"
+    },
+    {
+      "Id": 45183,
+      "Title": " Бахши 13 - ҳикояти дурудгару зани хёнткорш",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh13"
+    },
+    {
+      "Id": 45184,
+      "Title": " Бахши 14",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh14"
+    },
+    {
+      "Id": 45185,
+      "Title": " Бахши 15 - ҳикояти мӯшӣ ки ба дуои зоҳиди мустаҷоби алдъўаҳ ба пайкар духтарӣ даромад",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh15"
+    },
+    {
+      "Id": 45186,
+      "Title": " Бахши 16 - саранҷоми бӯмон",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh16"
+    },
+    {
+      "Id": 45187,
+      "Title": " Бахши 17",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh17"
+    },
+    {
+      "Id": 45188,
+      "Title": " Бахши 18",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh18"
+    },
+    {
+      "Id": 45189,
+      "Title": " Бахши 19",
+      "FullUrl": "/monshi/kelile-demni/boofozagh/sh19"
+    }
+  ]
+}

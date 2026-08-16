@@ -1,0 +1,39 @@
+{
+  "Id": 212,
+  "PoetId": 13,
+  "TajikTitle": " Носирхусрав",
+  "FullUrl": "/naserkhosro",
+  "ChildCats": [
+    {
+      "Id": 213,
+      "Title": " Девони ашъор",
+      "FullUrl": "/naserkhosro/divann"
+    },
+    {
+      "Id": 1716,
+      "Title": " сафарнома",
+      "FullUrl": "/naserkhosro/safarname"
+    },
+    {
+      "Id": 2165,
+      "Title": " Ваҷҳи дайн",
+      "FullUrl": "/naserkhosro/vajh-e-din"
+    },
+    {
+      "Id": 2166,
+      "Title": " Ҷомеъи алҳакамаин",
+      "FullUrl": "/naserkhosro/jame-ol-hekmatayn"
+    },
+    {
+      "Id": 2167,
+      "Title": " Хон алохўон",
+      "FullUrl": "/naserkhosro/khan-ekhvan"
+    },
+    {
+      "Id": 2168,
+      "Title": " Зоди алмсоФрин",
+      "FullUrl": "/naserkhosro/zad"
+    }
+  ],
+  "Poems": []
+}

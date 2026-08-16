@@ -1,0 +1,29 @@
+{
+  "Id": 285,
+  "PoetId": 24,
+  "TajikTitle": " ҷомӣ",
+  "FullUrl": "/jami",
+  "ChildCats": [
+    {
+      "Id": 286,
+      "Title": " Ҳафт авранг",
+      "FullUrl": "/jami/7ourang"
+    },
+    {
+      "Id": 2124,
+      "Title": " Девони ашъор",
+      "FullUrl": "/jami/divanj"
+    },
+    {
+      "Id": 2184,
+      "Title": " баҳористон",
+      "FullUrl": "/jami/baharestan"
+    },
+    {
+      "Id": 2873,
+      "Title": " Рисолаи арбаъӣн",
+      "FullUrl": "/jami/arbaeen"
+    }
+  ],
+  "Poems": []
+}

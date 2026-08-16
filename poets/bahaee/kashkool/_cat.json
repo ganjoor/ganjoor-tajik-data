@@ -1,0 +1,55 @@
+{
+  "Id": 2146,
+  "PoetId": 30,
+  "ParentId": 326,
+  "TajikTitle": " кашкул",
+  "FullUrl": "/bahaee/kashkool",
+  "ChildCats": [
+    {
+      "Id": 2147,
+      "Title": " Дафтари аввал - қисмати аввал",
+      "FullUrl": "/bahaee/kashkool/d1b1"
+    },
+    {
+      "Id": 2148,
+      "Title": " Дафтари аввал - қисмати дувум",
+      "FullUrl": "/bahaee/kashkool/d1b2"
+    },
+    {
+      "Id": 2149,
+      "Title": " Дафтари аввал - қисмати сеюм",
+      "FullUrl": "/bahaee/kashkool/d1b3"
+    },
+    {
+      "Id": 2150,
+      "Title": " Дафтари дувум",
+      "FullUrl": "/bahaee/kashkool/d2k"
+    },
+    {
+      "Id": 2151,
+      "Title": " Дафтари сеюм",
+      "FullUrl": "/bahaee/kashkool/d3k"
+    },
+    {
+      "Id": 2152,
+      "Title": " Дафтари чаҳорум - қисмати аввал",
+      "FullUrl": "/bahaee/kashkool/d4b1"
+    },
+    {
+      "Id": 2153,
+      "Title": " Дафтари чаҳорум - қисмати дувум",
+      "FullUrl": "/bahaee/kashkool/d4b2"
+    },
+    {
+      "Id": 2154,
+      "Title": " Дафтари панҷум - қисмати аввал",
+      "FullUrl": "/bahaee/kashkool/d5b1"
+    },
+    {
+      "Id": 2155,
+      "Title": " Дафтари панҷум - қисмати дувум",
+      "FullUrl": "/bahaee/kashkool/d5b2"
+    }
+  ],
+  "Poems": []
+}

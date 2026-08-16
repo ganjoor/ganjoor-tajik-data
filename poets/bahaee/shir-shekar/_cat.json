@@ -1,0 +1,45 @@
+{
+  "Id": 332,
+  "PoetId": 30,
+  "ParentId": 326,
+  "TajikTitle": " Шеру шукр",
+  "FullUrl": "/bahaee/shir-shekar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 22773,
+      "Title": " Бахши 1 - бисмии аллоҳи арраҳмони арраҳим",
+      "FullUrl": "/bahaee/shir-shekar/sh1"
+    },
+    {
+      "Id": 22774,
+      "Title": " Бахши 2 - фии алмноҷоту алолтҷоءи илои қозии алҳоҷот",
+      "FullUrl": "/bahaee/shir-shekar/sh2"
+    },
+    {
+      "Id": 22775,
+      "Title": " Бахши 3 - фии нсиҳаҳи нафаси аломораҳ ва таҳзирҳо ман алднёи алғдораҳ",
+      "FullUrl": "/bahaee/shir-shekar/sh3"
+    },
+    {
+      "Id": 22776,
+      "Title": " Бахши 4 - фии зми ман сарфи хулосаи умраи фии олълум алрсмиаҳи алмҷозиаҳ",
+      "FullUrl": "/bahaee/shir-shekar/sh4"
+    },
+    {
+      "Id": 22777,
+      "Title": " Бахши 5 - фии алълми алноФъи фии алъмод",
+      "FullUrl": "/bahaee/shir-shekar/sh5"
+    },
+    {
+      "Id": 22778,
+      "Title": " Бахши 6 - фии алмноҷоаҳу алшўқи илои сҳбаҳи أсҳоби улҳолу арбоби алкмол",
+      "FullUrl": "/bahaee/shir-shekar/sh6"
+    },
+    {
+      "Id": 22779,
+      "Title": " Бахши 7 - фии алтўбаҳи ани алхтоёу алонобаҳи илои воҳби алътоё",
+      "FullUrl": "/bahaee/shir-shekar/sh7"
+    }
+  ]
+}

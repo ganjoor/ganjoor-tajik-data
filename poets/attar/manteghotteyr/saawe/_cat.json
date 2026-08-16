@@ -1,0 +1,20 @@
+{
+  "Id": 173,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Ҳикояти съўаҳ",
+  "FullUrl": "/attar/manteghotteyr/saawe",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 11895,
+      "Title": " Ҳикояти съўаҳ",
+      "FullUrl": "/attar/manteghotteyr/saawe/sh1"
+    },
+    {
+      "Id": 11896,
+      "Title": " Ҳикояти ёқӯбу фироқи Юсуф",
+      "FullUrl": "/attar/manteghotteyr/saawe/sh2"
+    }
+  ]
+}

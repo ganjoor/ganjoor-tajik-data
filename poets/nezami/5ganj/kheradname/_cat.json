@@ -1,0 +1,260 @@
+{
+  "Id": 116,
+  "PoetId": 6,
+  "ParentId": 111,
+  "TajikTitle": " Аскндрномаҳ - бахши дувум : хрдномаҳ",
+  "FullUrl": "/nezami/5ganj/kheradname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 9213,
+      "Title": " Бахши 1 - ба номи эзади бахшоянда",
+      "FullUrl": "/nezami/5ganj/kheradname/sh1"
+    },
+    {
+      "Id": 9214,
+      "Title": " Бахши 2 - ниёйиш ба даргоҳи боритъолӣ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh2"
+    },
+    {
+      "Id": 9215,
+      "Title": " Бахши 3 - дар наъти пайғамбари акрам",
+      "FullUrl": "/nezami/5ganj/kheradname/sh3"
+    },
+    {
+      "Id": 9216,
+      "Title": " Бахши 4 - тоза кардани достону ёди дӯстон",
+      "FullUrl": "/nezami/5ganj/kheradname/sh4"
+    },
+    {
+      "Id": 9217,
+      "Title": " Бахши 5 - дар андоза ҳар корӣ нигаҳдоштан",
+      "FullUrl": "/nezami/5ganj/kheradname/sh5"
+    },
+    {
+      "Id": 9218,
+      "Title": " Бахши 6 - дар ситоиши мамдуҳ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh6"
+    },
+    {
+      "Id": 9219,
+      "Title": " Бахши 7 - хитоби замини бӯс",
+      "FullUrl": "/nezami/5ganj/kheradname/sh7"
+    },
+    {
+      "Id": 9220,
+      "Title": " Бахши 8 - оғори достон",
+      "FullUrl": "/nezami/5ganj/kheradname/sh8"
+    },
+    {
+      "Id": 9221,
+      "Title": " Бахши 9 - дар инки чаро Искандарро зулқарнайн гӯйанд",
+      "FullUrl": "/nezami/5ganj/kheradname/sh9"
+    },
+    {
+      "Id": 9222,
+      "Title": " Бахши 10 - достони Искандар бо шубони доно",
+      "FullUrl": "/nezami/5ganj/kheradname/sh10"
+    },
+    {
+      "Id": 9223,
+      "Title": " Бахши 11 - афсонаи арашмйдус бо канизаки чинӣ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh11"
+    },
+    {
+      "Id": 9224,
+      "Title": " Бахши 12 - афсонаи Марӣаи қибтӣа",
+      "FullUrl": "/nezami/5ganj/kheradname/sh12"
+    },
+    {
+      "Id": 9225,
+      "Title": " Бахши 13 - афсонаи нонвои бенаво ва тавонгарӣ вай ба толеъи писар",
+      "FullUrl": "/nezami/5ganj/kheradname/sh13"
+    },
+    {
+      "Id": 9226,
+      "Title": " Бахши 14 - инкор кардан ҳафтод ҳакими сухани ҳирмисроу ҳалок шудан эшон",
+      "FullUrl": "/nezami/5ganj/kheradname/sh14"
+    },
+    {
+      "Id": 9227,
+      "Title": " Бахши 15 - ағонии сохтани афлотӯн бар молаши Арастӯ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh15"
+    },
+    {
+      "Id": 9228,
+      "Title": " Бахши 16 - ҳикояти ангуштарӣу шубон",
+      "FullUrl": "/nezami/5ganj/kheradname/sh16"
+    },
+    {
+      "Id": 9229,
+      "Title": " Бахши 17 - аҳволи суқрот бо Искандар",
+      "FullUrl": "/nezami/5ganj/kheradname/sh17"
+    },
+    {
+      "Id": 9230,
+      "Title": " Бахши 18 - гуфтори ҳакими ҳинд бо Искандар",
+      "FullUrl": "/nezami/5ganj/kheradname/sh18"
+    },
+    {
+      "Id": 9231,
+      "Title": " Бахши 19 - хилвати сохтани Искандар бо ҳафт ҳаким дар офариниши нахуст",
+      "FullUrl": "/nezami/5ganj/kheradname/sh19"
+    },
+    {
+      "Id": 9232,
+      "Title": " Бахши 20 - гуфтори Арастӯ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh20"
+    },
+    {
+      "Id": 9233,
+      "Title": " Бахши 21 - гуфтори волис",
+      "FullUrl": "/nezami/5ganj/kheradname/sh21"
+    },
+    {
+      "Id": 9234,
+      "Title": " Бахши 22 - гуфтори блинос",
+      "FullUrl": "/nezami/5ganj/kheradname/sh22"
+    },
+    {
+      "Id": 9235,
+      "Title": " Бахши 23 - гуфтори суқрот",
+      "FullUrl": "/nezami/5ganj/kheradname/sh23"
+    },
+    {
+      "Id": 9236,
+      "Title": " Бахши 24 - гуфтори ФрФўриўс",
+      "FullUrl": "/nezami/5ganj/kheradname/sh24"
+    },
+    {
+      "Id": 9237,
+      "Title": " Бахши 25 - гуфтори ҳирмис",
+      "FullUrl": "/nezami/5ganj/kheradname/sh25"
+    },
+    {
+      "Id": 9238,
+      "Title": " Бахши 26 - гуфтори афлотӯн",
+      "FullUrl": "/nezami/5ganj/kheradname/sh26"
+    },
+    {
+      "Id": 9239,
+      "Title": " Бахши 27 - гуфтори Искандар",
+      "FullUrl": "/nezami/5ganj/kheradname/sh27"
+    },
+    {
+      "Id": 9240,
+      "Title": " Бахши 28 - гуфтори ҳакими Низомӣ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh28"
+    },
+    {
+      "Id": 9241,
+      "Title": " Бахши 29 - расӣдани Искандар ба пайғамбарӣ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh29"
+    },
+    {
+      "Id": 9242,
+      "Title": " Бахши 30 - хрдномаҳи Арастӯ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh30"
+    },
+    {
+      "Id": 9243,
+      "Title": " Бахши 31 - хрдномаҳи афлотӯн",
+      "FullUrl": "/nezami/5ganj/kheradname/sh31"
+    },
+    {
+      "Id": 9244,
+      "Title": " Бахши 32 - хрдномаҳи суқрот",
+      "FullUrl": "/nezami/5ganj/kheradname/sh32"
+    },
+    {
+      "Id": 9245,
+      "Title": " Бахши 33 - ҷаҳонгардии Искандар бо даъвии пайғамбарӣ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh33"
+    },
+    {
+      "Id": 9246,
+      "Title": " Бахши 34 - расӣдани Искандар ба арзи ҷануб ва даҳ сарпарастон",
+      "FullUrl": "/nezami/5ganj/kheradname/sh34"
+    },
+    {
+      "Id": 9247,
+      "Title": " Бахши 35 - гузор кардани Искандари дигари бора ба Ҳиндӯстон",
+      "FullUrl": "/nezami/5ganj/kheradname/sh35"
+    },
+    {
+      "Id": 9248,
+      "Title": " Бахши 36 - расӣдани Искандар ба ҳади шимол ва бастани сади ёҷўҷ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh36"
+    },
+    {
+      "Id": 9249,
+      "Title": " Бахши 37 - бозгаштани Искандар аз ҳади шимол ба азми рӯм",
+      "FullUrl": "/nezami/5ganj/kheradname/sh37"
+    },
+    {
+      "Id": 9250,
+      "Title": " Бахши 38 - васияти номаи Искандар",
+      "FullUrl": "/nezami/5ganj/kheradname/sh38"
+    },
+    {
+      "Id": 9251,
+      "Title": " Бахши 39 - савганди номаи Искандар ба сӯии модар",
+      "FullUrl": "/nezami/5ganj/kheradname/sh39"
+    },
+    {
+      "Id": 9252,
+      "Title": " Бахши 40 - расӣдани номаи Искандар ба модараш",
+      "FullUrl": "/nezami/5ganj/kheradname/sh40"
+    },
+    {
+      "Id": 9253,
+      "Title": " Бахши 41 - нолидани аскндрўс дар марги падару раҳо кардани подшоҳӣ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh41"
+    },
+    {
+      "Id": 9254,
+      "Title": " Бахши 42 - анҷомаши рӯзгори Арастӯ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh42"
+    },
+    {
+      "Id": 9255,
+      "Title": " Бахши 43 - анҷомаши рӯзгори ҳирмис",
+      "FullUrl": "/nezami/5ganj/kheradname/sh43"
+    },
+    {
+      "Id": 9256,
+      "Title": " Бахши 44 - анҷомаши рӯзгори афлотӯн",
+      "FullUrl": "/nezami/5ganj/kheradname/sh44"
+    },
+    {
+      "Id": 9257,
+      "Title": " Бахши 45 - анҷомаши рӯзгори блинос",
+      "FullUrl": "/nezami/5ganj/kheradname/sh45"
+    },
+    {
+      "Id": 9258,
+      "Title": " Бахши 46 - анҷомаши рӯзгори ФрФўриўс",
+      "FullUrl": "/nezami/5ganj/kheradname/sh46"
+    },
+    {
+      "Id": 9259,
+      "Title": " Бахши 47 - анҷомаши рӯзгори суқрот",
+      "FullUrl": "/nezami/5ganj/kheradname/sh47"
+    },
+    {
+      "Id": 9260,
+      "Title": " Бахши 48 - анҷомаши рӯзгори Низомӣ",
+      "FullUrl": "/nezami/5ganj/kheradname/sh48"
+    },
+    {
+      "Id": 9261,
+      "Title": " Бахши 49 - ситоиши малики ъзи аддӣни масъӯди бен Арсалон",
+      "FullUrl": "/nezami/5ganj/kheradname/sh49"
+    },
+    {
+      "Id": 9262,
+      "Title": " Бахши 50 - анҷомаши иқболи нома",
+      "FullUrl": "/nezami/5ganj/kheradname/sh50"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Id": 138,
+  "PoetId": 7,
+  "ParentId": 135,
+  "TajikTitle": " мросӣ",
+  "FullUrl": "/saadi/mavaez/marasi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 10577,
+      "Title": " Зикри вафоти амирФхролдини абии бикри тоби сроаҳ",
+      "FullUrl": "/saadi/mavaez/marasi/sh1"
+    },
+    {
+      "Id": 10578,
+      "Title": " Дар марсияи ъзи аддӣни Аҳмади бен Юсуф",
+      "FullUrl": "/saadi/mavaez/marasi/sh2"
+    },
+    {
+      "Id": 10579,
+      "Title": " Дар марсияи атобаки Абубакри бен саъди зангӣ",
+      "FullUrl": "/saadi/mavaez/marasi/sh3"
+    },
+    {
+      "Id": 10580,
+      "Title": " Дар марсияи саъди бен Абубакр",
+      "FullUrl": "/saadi/mavaez/marasi/sh4"
+    },
+    {
+      "Id": 10581,
+      "Title": " Дар марсияи Абубакри саъди бен зангӣ",
+      "FullUrl": "/saadi/mavaez/marasi/sh5"
+    },
+    {
+      "Id": 10582,
+      "Title": " Дар заволи хилофат банӣ аббос",
+      "FullUrl": "/saadi/mavaez/marasi/sh6"
+    },
+    {
+      "Id": 10583,
+      "Title": " Тарҷеъи банд дар марсияи саъди бен Абубакр",
+      "FullUrl": "/saadi/mavaez/marasi/sh7"
+    }
+  ]
+}

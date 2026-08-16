@@ -1,0 +1,30 @@
+{
+  "Id": 2313,
+  "PoetId": 96,
+  "ParentId": 2312,
+  "TajikTitle": " Асрори алтўҳид",
+  "FullUrl": "/mmon/asrar-ot-touhid",
+  "ChildCats": [
+    {
+      "Id": 2314,
+      "Title": " Мадхали китоб",
+      "FullUrl": "/mmon/asrar-ot-touhid/madkhal"
+    },
+    {
+      "Id": 2315,
+      "Title": " Боби аввал - дар абтдоءи ҳолати шайх",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab1"
+    },
+    {
+      "Id": 2316,
+      "Title": " Боби дувум - дар васати ҳолати шайх",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab2"
+    },
+    {
+      "Id": 2324,
+      "Title": " Боби сеюм - дар антҳоءи ҳолати шайх",
+      "FullUrl": "/mmon/asrar-ot-touhid/bab3"
+    }
+  ],
+  "Poems": []
+}

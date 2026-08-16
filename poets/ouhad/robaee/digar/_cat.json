@@ -1,0 +1,60 @@
+{
+  "Id": 2515,
+  "PoetId": 117,
+  "ParentId": 2499,
+  "TajikTitle": " Ашъору қатаъоти парокандаи дигар",
+  "FullUrl": "/ouhad/robaee/digar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 99053,
+      "Title": " Шумораи 1 - нусхаи маъҷуни усқуф",
+      "FullUrl": "/ouhad/robaee/digar/sh1"
+    },
+    {
+      "Id": 99054,
+      "Title": " Шумораи 2 - дар рсои шрўоншоаҳи ахстон",
+      "FullUrl": "/ouhad/robaee/digar/sh2"
+    },
+    {
+      "Id": 99055,
+      "Title": " Шумораи 3",
+      "FullUrl": "/ouhad/robaee/digar/sh3"
+    },
+    {
+      "Id": 99056,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ouhad/robaee/digar/sh4"
+    },
+    {
+      "Id": 99057,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ouhad/robaee/digar/sh5"
+    },
+    {
+      "Id": 99058,
+      "Title": " Шумораи 6",
+      "FullUrl": "/ouhad/robaee/digar/sh6"
+    },
+    {
+      "Id": 99059,
+      "Title": " Шумораи 7",
+      "FullUrl": "/ouhad/robaee/digar/sh7"
+    },
+    {
+      "Id": 99060,
+      "Title": " Шумораи 8",
+      "FullUrl": "/ouhad/robaee/digar/sh8"
+    },
+    {
+      "Id": 99061,
+      "Title": " Шумораи 9",
+      "FullUrl": "/ouhad/robaee/digar/sh9"
+    },
+    {
+      "Id": 99062,
+      "Title": " Шумораи 10",
+      "FullUrl": "/ouhad/robaee/digar/sh10"
+    }
+  ]
+}

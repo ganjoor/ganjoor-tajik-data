@@ -1,0 +1,14 @@
+{
+  "Id": 110,
+  "PoetId": 6,
+  "TajikTitle": " Низомӣ",
+  "FullUrl": "/nezami",
+  "ChildCats": [
+    {
+      "Id": 111,
+      "Title": " хумса",
+      "FullUrl": "/nezami/5ganj"
+    }
+  ],
+  "Poems": []
+}

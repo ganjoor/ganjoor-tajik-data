@@ -1,0 +1,25 @@
+{
+  "Id": 2019,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 114 - сӯраи аннос - маданӣа",
+  "FullUrl": "/meybodi/kashfol-asrar/s114",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67897,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s114/sh1"
+    },
+    {
+      "Id": 67898,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s114/sh2"
+    },
+    {
+      "Id": 67899,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s114/sh3"
+    }
+  ]
+}

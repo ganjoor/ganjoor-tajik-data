@@ -1,0 +1,24 @@
+{
+  "Id": 2597,
+  "PoetId": 129,
+  "TajikTitle": " Қосими анвор",
+  "FullUrl": "/ghasem",
+  "ChildCats": [
+    {
+      "Id": 2598,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ghasem/divan"
+    },
+    {
+      "Id": 2607,
+      "Title": " Аниси алъорФин",
+      "FullUrl": "/ghasem/anis"
+    },
+    {
+      "Id": 2608,
+      "Title": " Мақомоти алъорФин",
+      "FullUrl": "/ghasem/maghamat"
+    }
+  ],
+  "Poems": []
+}

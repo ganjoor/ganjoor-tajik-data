@@ -1,0 +1,40 @@
+{
+  "Id": 1840,
+  "PoetId": 27,
+  "ParentId": 307,
+  "TajikTitle": " Чҳорпораҳ ҳо",
+  "FullUrl": "/bahar/4parebk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51716,
+      "Title": " Афкори парешон",
+      "FullUrl": "/bahar/4parebk/sh1"
+    },
+    {
+      "Id": 51717,
+      "Title": " Сурӯди кабӯтар",
+      "FullUrl": "/bahar/4parebk/sh2"
+    },
+    {
+      "Id": 51718,
+      "Title": " Хумсаи мстрқаҳ",
+      "FullUrl": "/bahar/4parebk/sh3"
+    },
+    {
+      "Id": 51719,
+      "Title": " Касрӣу деҳқон",
+      "FullUrl": "/bahar/4parebk/sh4"
+    },
+    {
+      "Id": 51720,
+      "Title": " Мурғи шбоҳнг",
+      "FullUrl": "/bahar/4parebk/sh5"
+    },
+    {
+      "Id": 51721,
+      "Title": " Баннои ёдгор",
+      "FullUrl": "/bahar/4parebk/sh6"
+    }
+  ]
+}

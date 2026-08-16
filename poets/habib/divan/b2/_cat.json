@@ -1,0 +1,25 @@
+{
+  "Id": 2982,
+  "PoetId": 170,
+  "ParentId": 2978,
+  "TajikTitle": " Бахши ду",
+  "FullUrl": "/habib/divan/b2",
+  "ChildCats": [
+    {
+      "Id": 2983,
+      "Title": " ғазалиёт",
+      "FullUrl": "/habib/divan/b2/ghazal"
+    },
+    {
+      "Id": 2984,
+      "Title": " мадоеҳ",
+      "FullUrl": "/habib/divan/b2/madihe"
+    },
+    {
+      "Id": 2985,
+      "Title": " рубоиёт",
+      "FullUrl": "/habib/divan/b2/robaee"
+    }
+  ],
+  "Poems": []
+}

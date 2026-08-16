@@ -1,0 +1,50 @@
+{
+  "Id": 2804,
+  "PoetId": 154,
+  "ParentId": 2803,
+  "TajikTitle": " мустазод",
+  "FullUrl": "/moshtagh/divan/robaee/mostazad",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 121797,
+      "Title": " Шумораи 1",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh1"
+    },
+    {
+      "Id": 121798,
+      "Title": " Шумораи 2",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh2"
+    },
+    {
+      "Id": 121799,
+      "Title": " Шумораи 3",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh3"
+    },
+    {
+      "Id": 121800,
+      "Title": " Шумораи 4",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh4"
+    },
+    {
+      "Id": 121801,
+      "Title": " Шумораи 5",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh5"
+    },
+    {
+      "Id": 121802,
+      "Title": " Шумораи 6",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh6"
+    },
+    {
+      "Id": 121803,
+      "Title": " Шумораи 7",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh7"
+    },
+    {
+      "Id": 121804,
+      "Title": " Шумораи 8 - модаи таърих",
+      "FullUrl": "/moshtagh/divan/robaee/mostazad/sh8"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "Id": 3069,
+  "PoetId": 181,
+  "ParentId": 3067,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/nasafi/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 134734,
+      "Title": " Шумораи 1",
+      "FullUrl": "/nasafi/divan/ghaside/sh1"
+    },
+    {
+      "Id": 134735,
+      "Title": " Шумораи 2 - дар сифати шоҳи Нақшбанди нури марқада",
+      "FullUrl": "/nasafi/divan/ghaside/sh2"
+    },
+    {
+      "Id": 134736,
+      "Title": " Шумораи 3 - дар сифати ҳазрати шоҳи Нақшбанди нури марқада",
+      "FullUrl": "/nasafi/divan/ghaside/sh3"
+    },
+    {
+      "Id": 134737,
+      "Title": " Шумораи 4 - дар сифати ҳазрати шоҳи Нақшбанди нури марқада",
+      "FullUrl": "/nasafi/divan/ghaside/sh4"
+    },
+    {
+      "Id": 134738,
+      "Title": " Шумораи 5",
+      "FullUrl": "/nasafi/divan/ghaside/sh5"
+    },
+    {
+      "Id": 134739,
+      "Title": " Шумораи 6 - қасидаи наврӯзӣ",
+      "FullUrl": "/nasafi/divan/ghaside/sh6"
+    },
+    {
+      "Id": 134740,
+      "Title": " Шумораи 7 - наът",
+      "FullUrl": "/nasafi/divan/ghaside/sh7"
+    },
+    {
+      "Id": 134741,
+      "Title": " Шумораи 8 - наът",
+      "FullUrl": "/nasafi/divan/ghaside/sh8"
+    },
+    {
+      "Id": 134742,
+      "Title": " Шумораи 9 - фии наъти ҳазрати хиролбшри слии аллоҳу силаму ?алау асҳоби аҷмъин",
+      "FullUrl": "/nasafi/divan/ghaside/sh9"
+    },
+    {
+      "Id": 134743,
+      "Title": " Шумораи 10 - наът",
+      "FullUrl": "/nasafi/divan/ghaside/sh10"
+    },
+    {
+      "Id": 134744,
+      "Title": " Шумораи 11 - баҳорӣот",
+      "FullUrl": "/nasafi/divan/ghaside/sh11"
+    }
+  ]
+}

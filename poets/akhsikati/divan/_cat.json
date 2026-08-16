@@ -1,0 +1,40 @@
+{
+  "Id": 2687,
+  "PoetId": 143,
+  "ParentId": 2686,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/akhsikati/divan",
+  "ChildCats": [
+    {
+      "Id": 2688,
+      "Title": " қасоид",
+      "FullUrl": "/akhsikati/divan/ghaside"
+    },
+    {
+      "Id": 2689,
+      "Title": " ғазалиёт",
+      "FullUrl": "/akhsikati/divan/ghazal"
+    },
+    {
+      "Id": 2690,
+      "Title": " қатаъот",
+      "FullUrl": "/akhsikati/divan/ghete"
+    },
+    {
+      "Id": 2691,
+      "Title": " таркибот",
+      "FullUrl": "/akhsikati/divan/tarkib"
+    },
+    {
+      "Id": 2692,
+      "Title": " рубоиёт",
+      "FullUrl": "/akhsikati/divan/robaee"
+    },
+    {
+      "Id": 2693,
+      "Title": " муфрадот",
+      "FullUrl": "/akhsikati/divan/mofradat"
+    }
+  ],
+  "Poems": []
+}

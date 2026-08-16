@@ -1,0 +1,14 @@
+{
+  "Id": 3011,
+  "PoetId": 175,
+  "TajikTitle": " Вафоеи Маҳободӣ",
+  "FullUrl": "/mahabadi",
+  "ChildCats": [
+    {
+      "Id": 3012,
+      "Title": " Девони форсӣ",
+      "FullUrl": "/mahabadi/divan"
+    }
+  ],
+  "Poems": []
+}

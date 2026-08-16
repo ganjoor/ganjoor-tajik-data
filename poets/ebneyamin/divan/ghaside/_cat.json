@@ -1,0 +1,820 @@
+{
+  "Id": 2426,
+  "PoetId": 106,
+  "ParentId": 2425,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/ebneyamin/divan/ghaside",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92366,
+      "Title": " Шумораи 1",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh1"
+    },
+    {
+      "Id": 92367,
+      "Title": " Шумораи 2 - вела",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh2"
+    },
+    {
+      "Id": 92368,
+      "Title": " Шумораи 3 - вела дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh3"
+    },
+    {
+      "Id": 92369,
+      "Title": " Шумораи 4 - вела аизо дар мадҳи ҳазрати мавлои алӣ ( ъ ) волслўаҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh4"
+    },
+    {
+      "Id": 92370,
+      "Title": " Шумораи 5 - вела аизо дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh5"
+    },
+    {
+      "Id": 92371,
+      "Title": " Шумораи 6 - вела аизо дар мадҳи амири шайхи ҳасан",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh6"
+    },
+    {
+      "Id": 92372,
+      "Title": " Шумораи 7 - қасида дар мадҳи тғои Темури хон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh7"
+    },
+    {
+      "Id": 92373,
+      "Title": " Шумораи 8 - вела",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh8"
+    },
+    {
+      "Id": 92374,
+      "Title": " Шумораи 9 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh9"
+    },
+    {
+      "Id": 92375,
+      "Title": " Шумораи 10 - аизои қасида дар мадҳу таҳнияти вуруди амири яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh10"
+    },
+    {
+      "Id": 92376,
+      "Title": " Шумораи 11 - вела аизо дар мадҳи амири стлмши бег",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh11"
+    },
+    {
+      "Id": 92377,
+      "Title": " Шумораи 12 - аизои қасида дар мадҳи амири тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh12"
+    },
+    {
+      "Id": 92378,
+      "Title": " Шумораи 13 - вела аизои фии алтўҳид",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh13"
+    },
+    {
+      "Id": 92379,
+      "Title": " Шумораи 1۴ - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh14"
+    },
+    {
+      "Id": 92380,
+      "Title": " Шумораи 1۵ - аизои фии алтўҳид",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh15"
+    },
+    {
+      "Id": 92381,
+      "Title": " Шумораи 1۶ - вела аизо дар таърифи банноу мадҳи ҳакими аддӣни бонии он",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh16"
+    },
+    {
+      "Id": 92382,
+      "Title": " Шумораи 17 - вела аизо дар мадҳи алоиддини Муҳамади вазир",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh17"
+    },
+    {
+      "Id": 92383,
+      "Title": " Шумораи 18 - қасидаи аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh18"
+    },
+    {
+      "Id": 92384,
+      "Title": " Шумораи 19 - аизои ?ла дар мадҳи тоҷи аддӣни алӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh19"
+    },
+    {
+      "Id": 92385,
+      "Title": " Шумораи 20 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh20"
+    },
+    {
+      "Id": 92386,
+      "Title": " Шумораи 21 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh21"
+    },
+    {
+      "Id": 92387,
+      "Title": " Шумораи 22 - аизои ?лаи қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh22"
+    },
+    {
+      "Id": 92388,
+      "Title": " Шумораи 23 - қасида дар таърифи баннои масҷиди ҷомеъи сабзивору мадҳи тоҷи аддӣни бонии он",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh23"
+    },
+    {
+      "Id": 92389,
+      "Title": " Шумораи 2۴ - қасидаи фии алмнқбаҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh24"
+    },
+    {
+      "Id": 92390,
+      "Title": " Шумораи 2۵ - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh25"
+    },
+    {
+      "Id": 92391,
+      "Title": " Шумораи 2۶ - вела аизои қасида дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh26"
+    },
+    {
+      "Id": 92392,
+      "Title": " Шумораи 27 - вела аизои муламмаъ дар мадҳи вҷиаҳи аддӣни масъӯди шоҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh27"
+    },
+    {
+      "Id": 92393,
+      "Title": " Шумораи 28 - вела дар таҳнияти иди рӯза",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh28"
+    },
+    {
+      "Id": 92394,
+      "Title": " Шумораи 29 - қасида дар мадҳи хоҷаи яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh29"
+    },
+    {
+      "Id": 92395,
+      "Title": " Шумораи 30 - қасида дар мадҳи ҳазрати алии бен Мӯсои алрзои алайҳи олоФи алтҳиаҳу алсноءу таърифи буқъаи Мунаввара ӯ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh30"
+    },
+    {
+      "Id": 92396,
+      "Title": " Шумораи 31 - қасида дар мадҳи хотами алонбёءълии Муртазоу бақияи имомони ҳудо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh31"
+    },
+    {
+      "Id": 92397,
+      "Title": " Шумораи 32 - қасида дар мадҳи ҳазрати вилоят",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh32"
+    },
+    {
+      "Id": 92398,
+      "Title": " Шумораи 33 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh33"
+    },
+    {
+      "Id": 92399,
+      "Title": " Шумораи 3۴ - аизои қасида дар мадҳи шоҳи Абунаср",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh34"
+    },
+    {
+      "Id": 92400,
+      "Title": " Шумораи 3۵ - дар таърифи шодёх",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh35"
+    },
+    {
+      "Id": 92401,
+      "Title": " Шумораи 3۶ - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh36"
+    },
+    {
+      "Id": 92402,
+      "Title": " Шумораи 37 - аизои қасида дар манқибати ҳазрати алии Муртазо ( ъ ) волслўаҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh37"
+    },
+    {
+      "Id": 92403,
+      "Title": " Шумораи 38 - қасидаи фии алнсиҳаҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh38"
+    },
+    {
+      "Id": 92404,
+      "Title": " Шумораи 39 - вела қасида дар мадҳи амирмъзи аддӣни ҳусайни Крет",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh39"
+    },
+    {
+      "Id": 92405,
+      "Title": " Шумораи ۴0 - аизои қасидаи ?ла дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh40"
+    },
+    {
+      "Id": 92406,
+      "Title": " Шумораи ۴1 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh41"
+    },
+    {
+      "Id": 92407,
+      "Title": " Шумораи ۴2 - вела фии алмдҳи аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh42"
+    },
+    {
+      "Id": 92408,
+      "Title": " Шумораи ۴3 - қасидаи аизои ?ла дар мадҳи тғои итмўри хону таҳнияти вуруд ӯ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh43"
+    },
+    {
+      "Id": 92409,
+      "Title": " Шумораи 44 - қасида дар мадҳи Муҳамади бики арғўншоаҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh44"
+    },
+    {
+      "Id": 92410,
+      "Title": " Шумораи 45 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh45"
+    },
+    {
+      "Id": 92411,
+      "Title": " Шумораи 46 - вела",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh46"
+    },
+    {
+      "Id": 92412,
+      "Title": " Шумораи ۴7 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh47"
+    },
+    {
+      "Id": 92413,
+      "Title": " Шумораи ۴8 - вела аизои қасида дар мадҳи амири Муҳамади бик",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh48"
+    },
+    {
+      "Id": 92414,
+      "Title": " Шумораи ۴9 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh49"
+    },
+    {
+      "Id": 92415,
+      "Title": " Шумораи ۵0 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh50"
+    },
+    {
+      "Id": 92416,
+      "Title": " Шумораи ۵1 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh51"
+    },
+    {
+      "Id": 92417,
+      "Title": " Шумораи ۵2 - қасида дар мадҳи хоҷаи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh52"
+    },
+    {
+      "Id": 92418,
+      "Title": " Шумораи ۵3 - вела қасида дар мадҳи тғои итмўри хон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh53"
+    },
+    {
+      "Id": 92419,
+      "Title": " Шумораи 54 - қасида дар мадҳи низоми аддӣни яҳёи кроиӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh54"
+    },
+    {
+      "Id": 92420,
+      "Title": " Шумораи 55 - қасида дар мадҳи тғои итмўри хон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh55"
+    },
+    {
+      "Id": 92421,
+      "Title": " Шумораи 56 - қасида дар мадҳи амири толиш",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh56"
+    },
+    {
+      "Id": 92422,
+      "Title": " Шумораи ۵7 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh57"
+    },
+    {
+      "Id": 92423,
+      "Title": " Шумораи ۵8 - вела дар мадҳи тғои итмўри хон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh58"
+    },
+    {
+      "Id": 92424,
+      "Title": " Шумораи ۵9 - қасида дар мадҳи алоиддини Муҳамади ҳиндӯи вазир",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh59"
+    },
+    {
+      "Id": 92425,
+      "Title": " Шумораи ۶0 - аизои ?лаи қасида дар мадҳи тғотимўри хон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh60"
+    },
+    {
+      "Id": 92426,
+      "Title": " Шумораи ۶1 - аизои қасида дар мадҳи тоҷи аддӣни алӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh61"
+    },
+    {
+      "Id": 92427,
+      "Title": " Шумораи ۶2 - қасида дар мадҳи мъзолдини ҳусайни Крету таҳнияти ид",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh62"
+    },
+    {
+      "Id": 92428,
+      "Title": " Шумораи ۶3 - аизои ?лаи мадҳи тғоитмўрхон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh63"
+    },
+    {
+      "Id": 92429,
+      "Title": " Шумораи 64 - вела қасида дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh64"
+    },
+    {
+      "Id": 92430,
+      "Title": " Шумораи 65 - аизо дар мадҳи низоми аддӣни яҳёи кробӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh65"
+    },
+    {
+      "Id": 92431,
+      "Title": " Шумораи 66 - қасида дар мадҳи тғоитмўрхон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh66"
+    },
+    {
+      "Id": 92432,
+      "Title": " Шумораи ۶7 - аизои ?ла дар таҳнияти қудуми арғўншоаҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh67"
+    },
+    {
+      "Id": 92433,
+      "Title": " Шумораи ۶8 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh68"
+    },
+    {
+      "Id": 92434,
+      "Title": " Шумораи ۶9 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh69"
+    },
+    {
+      "Id": 92435,
+      "Title": " Шумораи 70 - вела аизо дар мадҳи амири яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh70"
+    },
+    {
+      "Id": 92436,
+      "Title": " Шумораи 71 - қасидаи фии мадҳи подшоҳи олии миқдори тоҷи аддӣни алӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh71"
+    },
+    {
+      "Id": 92437,
+      "Title": " Шумораи 72 - қасида дар мадҳи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh72"
+    },
+    {
+      "Id": 92438,
+      "Title": " Шумораи 73 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh73"
+    },
+    {
+      "Id": 92439,
+      "Title": " Шумораи 7۴ - вела",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh74"
+    },
+    {
+      "Id": 92440,
+      "Title": " Шумораи 7۵ - қасида дар таърифу таърихи баннои қасрӣ ки низоми аддӣни яҳёи сохта",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh75"
+    },
+    {
+      "Id": 92441,
+      "Title": " Шумораи 7۶ - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh76"
+    },
+    {
+      "Id": 92442,
+      "Title": " Шумораи 77 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh77"
+    },
+    {
+      "Id": 92443,
+      "Title": " Шумораи 78 - вела аизо дар мадҳу таҳнияти қудуми подшоҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh78"
+    },
+    {
+      "Id": 92444,
+      "Title": " Шумораи 79 - вела аизои қасида дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh79"
+    },
+    {
+      "Id": 92445,
+      "Title": " Шумораи 80 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh80"
+    },
+    {
+      "Id": 92446,
+      "Title": " Шумораи 81 - қасида дар мадҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh81"
+    },
+    {
+      "Id": 92447,
+      "Title": " Шумораи 82 - қасидаи гавҳар",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh82"
+    },
+    {
+      "Id": 92448,
+      "Title": " Шумораи 83 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh83"
+    },
+    {
+      "Id": 92449,
+      "Title": " Шумораи 8۴ - қасида дар мадҳи мъзолдини ҳусайни Крет",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh84"
+    },
+    {
+      "Id": 92450,
+      "Title": " Шумораи 8۵ - қасида дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh85"
+    },
+    {
+      "Id": 92451,
+      "Title": " Шумораи 8۶ - қасида дар мадҳи амири толиш",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh86"
+    },
+    {
+      "Id": 92452,
+      "Title": " Шумораи 87 - аизо дар таҳнияти иду мадҳи вҷиаҳи аддӣни масъӯд",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh87"
+    },
+    {
+      "Id": 92453,
+      "Title": " Шумораи 88 - қасидаи фии алтўҳиду алзҳду наът алрасул слии аллоҳи алайҳу силам",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh88"
+    },
+    {
+      "Id": 92454,
+      "Title": " Шумораи 89 - аизои қасида дар мадҳи мъзи аддӣни ҳусайни Крет",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh89"
+    },
+    {
+      "Id": 92455,
+      "Title": " Шумораи 90 - вела аизои қасида дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh90"
+    },
+    {
+      "Id": 92456,
+      "Title": " Шумораи 91 - вела",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh91"
+    },
+    {
+      "Id": 92457,
+      "Title": " Шумораи 92 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh92"
+    },
+    {
+      "Id": 92458,
+      "Title": " Шумораи 93 - қасида дар мадҳи тғоитмўрхон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh93"
+    },
+    {
+      "Id": 92459,
+      "Title": " Шумораи 9۴ - матлаъи сонӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh94"
+    },
+    {
+      "Id": 92460,
+      "Title": " Шумораи 9۵ - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh95"
+    },
+    {
+      "Id": 92461,
+      "Title": " Шумораи 9۶ - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh96"
+    },
+    {
+      "Id": 92462,
+      "Title": " Шумораи 97 - қасида дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh97"
+    },
+    {
+      "Id": 92463,
+      "Title": " Шумораи 98 - вела аизои қасида дар мадҳи малики мъзолдини Крет",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh98"
+    },
+    {
+      "Id": 92464,
+      "Title": " Шумораи 99 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh99"
+    },
+    {
+      "Id": 92465,
+      "Title": " Шумораи 100 - қасида дар таййибату мадҳи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh100"
+    },
+    {
+      "Id": 92466,
+      "Title": " Шумораи 101 - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh101"
+    },
+    {
+      "Id": 92467,
+      "Title": " Шумораи 102 - қасидаи Айнӣа",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh102"
+    },
+    {
+      "Id": 92468,
+      "Title": " Шумораи 103 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh103"
+    },
+    {
+      "Id": 92469,
+      "Title": " Шумораи 10۴ - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh104"
+    },
+    {
+      "Id": 92470,
+      "Title": " Шумораи 10۵ - аизо дар мадҳи разии аддӣни ъбдолҳқ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh105"
+    },
+    {
+      "Id": 92471,
+      "Title": " Шумораи 10۶ - вела аизо дар мадҳи тғоитмўрхон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh106"
+    },
+    {
+      "Id": 92472,
+      "Title": " Шумораи 107 - аизо дар мадҳи амири мавлои бег",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh107"
+    },
+    {
+      "Id": 92473,
+      "Title": " Шумораи 108 - вела аизои фии алмдҳи хоҷаи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh108"
+    },
+    {
+      "Id": 92474,
+      "Title": " Шумораи 109 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh109"
+    },
+    {
+      "Id": 92475,
+      "Title": " Шумораи 110 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh110"
+    },
+    {
+      "Id": 92476,
+      "Title": " Шумораи 111 - вела аизо дар мадҳи мавлонои ғиоси аддӣни бҳрободӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh111"
+    },
+    {
+      "Id": 92477,
+      "Title": " Шумораи 112 - қасида дар мадҳи фозили аўҳди ҳакими аддӣн",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh112"
+    },
+    {
+      "Id": 92478,
+      "Title": " Шумораи 113 - аизои арзи ихлосу мадҳи амири Абунасри бен алӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh113"
+    },
+    {
+      "Id": 92479,
+      "Title": " Шумораи 11۴ - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh114"
+    },
+    {
+      "Id": 92480,
+      "Title": " Шумораи 11۵ - вела дар мадҳи алоиддини ҳусайн",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh115"
+    },
+    {
+      "Id": 92481,
+      "Title": " Шумораи 11۶ - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh116"
+    },
+    {
+      "Id": 92482,
+      "Title": " Шумораи 117 - қасидаи фии мадҳи алслтони низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh117"
+    },
+    {
+      "Id": 92483,
+      "Title": " Шумораи 118 - вела аизо дар мадҳи хоҷаи алоиддини ҳиндӯ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh118"
+    },
+    {
+      "Id": 92484,
+      "Title": " Шумораи 119 - вела аизо дар мадҳи ълоءи аддӣни вазири хуросон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh119"
+    },
+    {
+      "Id": 92485,
+      "Title": " Шумораи 120 - қасида дар мадҳи тғоитмўрхон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh120"
+    },
+    {
+      "Id": 92486,
+      "Title": " Шумораи 121 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh121"
+    },
+    {
+      "Id": 92487,
+      "Title": " Шумораи 122 - вела аизои қасида дар мадҳи зангии бики Муҳамади брколи қтлғ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh122"
+    },
+    {
+      "Id": 92488,
+      "Title": " Шумораи 123 - қасида дар мадҳи низоми аддӣни яҳёи кробӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh123"
+    },
+    {
+      "Id": 92489,
+      "Title": " Шумораи 12۴ - вела аизои қасида дар мадҳи тғоитмўрхон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh124"
+    },
+    {
+      "Id": 92490,
+      "Title": " Шумораи 12۵ - вела аизо дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh125"
+    },
+    {
+      "Id": 92491,
+      "Title": " Шумораи 12۶ - аизои ?ла дар мадҳи наҷми аддӣни абдулалӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh126"
+    },
+    {
+      "Id": 92492,
+      "Title": " Шумораи 127 - аизои ?ла дар мадҳи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh127"
+    },
+    {
+      "Id": 92493,
+      "Title": " Шумораи 128 - қасида дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh128"
+    },
+    {
+      "Id": 92494,
+      "Title": " Шумораи 129 - вела аизо дар мадҳи тғоитмўрхон",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh129"
+    },
+    {
+      "Id": 92495,
+      "Title": " Шумораи 130 - аизои ?ла дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh130"
+    },
+    {
+      "Id": 92496,
+      "Title": " Шумораи 131 - аизои қасида дар мадҳи вҷиаҳи аддӣни масъӯд",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh131"
+    },
+    {
+      "Id": 92497,
+      "Title": " Шумораи 132 - аизои ?ла дар мадҳи малики шамси аддӣни Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh132"
+    },
+    {
+      "Id": 92498,
+      "Title": " Шумораи 133 - вела аизо дар мадҳи алоиддини вазир",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh133"
+    },
+    {
+      "Id": 92499,
+      "Title": " Шумораи 13۴ - вела аизо дар мадҳи алоиддини ҳусайн",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh134"
+    },
+    {
+      "Id": 92500,
+      "Title": " Шумораи 13۵ - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh135"
+    },
+    {
+      "Id": 92501,
+      "Title": " Шумораи 13۶ - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh136"
+    },
+    {
+      "Id": 92502,
+      "Title": " Шумораи 137 - қасидаи аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh137"
+    },
+    {
+      "Id": 92503,
+      "Title": " Шумораи 138 - аизои ?ла дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh138"
+    },
+    {
+      "Id": 92504,
+      "Title": " Шумораи 139 - вела дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh139"
+    },
+    {
+      "Id": 92505,
+      "Title": " Шумораи 1۴0 - вела дар мадҳи кроишоаҳ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh140"
+    },
+    {
+      "Id": 92506,
+      "Title": " Шумораи 1۴1 - аизои ?ла дар мадҳи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh141"
+    },
+    {
+      "Id": 92507,
+      "Title": " Шумораи 1۴2 - вела аизо дар мадҳи паҳлавони ҳасани домғонии амири србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh142"
+    },
+    {
+      "Id": 92508,
+      "Title": " Шумораи 1۴3 - вела аизо дар таҳнияти вуруди малики мъзи аддӣни ҳусайни Крет",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh143"
+    },
+    {
+      "Id": 92509,
+      "Title": " Шумораи 1۴۴ - вела аизо дар мадҳи тоҷи аддӣни шайхи алии муаййид",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh144"
+    },
+    {
+      "Id": 92510,
+      "Title": " Шумораи 1۴۵ - аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh145"
+    },
+    {
+      "Id": 92511,
+      "Title": " Шумораи 1۴۶ - қасида",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh146"
+    },
+    {
+      "Id": 92512,
+      "Title": " Шумораи 1۴7 - вела аизо дар мадҳи тоҷи аддӣни алии србдорӣу баёни рафъи ниқору кудуратӣ ки байн сардорон бӯда",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh147"
+    },
+    {
+      "Id": 92513,
+      "Title": " Шумораи 1۴8 - аизо дар мадҳи мавлои Муҳамади беги Абдуллоҳи қаҳистонӣу амири стлмши бег",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh148"
+    },
+    {
+      "Id": 92514,
+      "Title": " Шумораи 1۴9 - вела аизо дар мадҳи алоиддини Муҳамад",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh149"
+    },
+    {
+      "Id": 92515,
+      "Title": " Шумораи 1۵0 - вела аизо дар мадҳи шаҳоби аддӣни зангӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh150"
+    },
+    {
+      "Id": 92516,
+      "Title": " Шумораи 1۵1 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh151"
+    },
+    {
+      "Id": 92517,
+      "Title": " Шумораи 1۵2 - вела",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh152"
+    },
+    {
+      "Id": 92518,
+      "Title": " Шумораи 1۵3 - аизои ?ла",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh153"
+    },
+    {
+      "Id": 92519,
+      "Title": " Шумораи 1۵۴ - вела дар мадҳи тоҷи аддӣни алии србдорӣ",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh154"
+    },
+    {
+      "Id": 92520,
+      "Title": " Шумораи 1۵۵ - вела аизо дар мадҳи амири мавлои бег",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh155"
+    },
+    {
+      "Id": 92521,
+      "Title": " Шумораи 1۵۶ - вела аизо дар мадҳи алоиддини Муҳамади вазиру таърифи сроӣӣ ки навбунёди ниҳода",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh156"
+    },
+    {
+      "Id": 92522,
+      "Title": " Шумораи 1۵7 - вела аизо дар мадҳи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh157"
+    },
+    {
+      "Id": 92523,
+      "Title": " Шумораи 1۵8 - аизои ?ла дар мадҳи хоҷаи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh158"
+    },
+    {
+      "Id": 92524,
+      "Title": " Шумораи 1۵9 - вела аизо дар мадҳи низоми аддӣни яҳё",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh159"
+    },
+    {
+      "Id": 92525,
+      "Title": " Шумораи 1۶0 - вела аизо",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh160"
+    },
+    {
+      "Id": 92526,
+      "Title": " Шумораи 1۶1 - қасидаи идӣа",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh161"
+    },
+    {
+      "Id": 92527,
+      "Title": " Шумораи 1۶2 - вела",
+      "FullUrl": "/ebneyamin/divan/ghaside/sh162"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "Id": 2160,
+  "PoetId": 17,
+  "ParentId": 237,
+  "TajikTitle": " тавсифот",
+  "FullUrl": "/masood/towsifat",
+  "ChildCats": [
+    {
+      "Id": 2161,
+      "Title": " шаҳрошӯб",
+      "FullUrl": "/masood/towsifat/shahrashoob"
+    },
+    {
+      "Id": 2162,
+      "Title": " Моҳҳои форсӣ",
+      "FullUrl": "/masood/towsifat/maah-farsi"
+    },
+    {
+      "Id": 2163,
+      "Title": " Номи рӯзҳои фарс",
+      "FullUrl": "/masood/towsifat/naam-e-roozha"
+    },
+    {
+      "Id": 2164,
+      "Title": " Рӯзҳои ҳафта",
+      "FullUrl": "/masood/towsifat/rooz-e-hafte"
+    }
+  ],
+  "Poems": []
+}

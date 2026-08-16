@@ -1,0 +1,30 @@
+{
+  "Id": 2872,
+  "PoetId": 162,
+  "ParentId": 2870,
+  "TajikTitle": " Сафарномаи манзум",
+  "FullUrl": "/hamid/safarname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125442,
+      "Title": " Оғози китоб",
+      "FullUrl": "/hamid/safarname/sh1"
+    },
+    {
+      "Id": 125443,
+      "Title": " Ҳикояти нахуст",
+      "FullUrl": "/hamid/safarname/sh2"
+    },
+    {
+      "Id": 125444,
+      "Title": " Ҳикояти дувум",
+      "FullUrl": "/hamid/safarname/sh3"
+    },
+    {
+      "Id": 125445,
+      "Title": " Поёни китоб",
+      "FullUrl": "/hamid/safarname/sh4"
+    }
+  ]
+}

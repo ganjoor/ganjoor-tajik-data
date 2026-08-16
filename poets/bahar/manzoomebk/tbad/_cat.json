@@ -1,0 +1,60 @@
+{
+  "Id": 1848,
+  "PoetId": 27,
+  "ParentId": 1842,
+  "TajikTitle": " Ҷанги Таҳмурис бо девҳо",
+  "FullUrl": "/bahar/manzoomebk/tbad",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51908,
+      "Title": " Хитоб ба зан",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh1"
+    },
+    {
+      "Id": 51909,
+      "Title": " замин",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh2"
+    },
+    {
+      "Id": 51910,
+      "Title": " раҳнамӯн",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh3"
+    },
+    {
+      "Id": 51911,
+      "Title": " Ҷанги деву одамии зод",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh4"
+    },
+    {
+      "Id": 51912,
+      "Title": " Тадбири парии бонӯ",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh5"
+    },
+    {
+      "Id": 51913,
+      "Title": " Паёми бонӯ ба Таҳмурис",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh6"
+    },
+    {
+      "Id": 51914,
+      "Title": " Гуфтани ҳадиси ишқи призод",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh7"
+    },
+    {
+      "Id": 51915,
+      "Title": " Посухи шоҳ ба паёми парии бонӯ",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh8"
+    },
+    {
+      "Id": 51916,
+      "Title": " Шигифтии Таҳмурис аз дидани канизон",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh9"
+    },
+    {
+      "Id": 51917,
+      "Title": " Дар васфи кохи парии бонӯ",
+      "FullUrl": "/bahar/manzoomebk/tbad/sh10"
+    }
+  ]
+}

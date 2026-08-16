@@ -1,0 +1,30 @@
+{
+  "Id": 2998,
+  "PoetId": 173,
+  "ParentId": 2993,
+  "TajikTitle": " маснавӣот",
+  "FullUrl": "/bolandeghbal/divan/masnavi",
+  "ChildCats": [
+    {
+      "Id": 2999,
+      "Title": " Бахши аввал - гузидае аз каромоту фазойили ҳазрати амӣралмуъминӣни алии ибни абитолб ( ъ )",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b1"
+    },
+    {
+      "Id": 3000,
+      "Title": " Бахши дувум - достони гулу булбул",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b2"
+    },
+    {
+      "Id": 3001,
+      "Title": " Бахши сеюм",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b3"
+    },
+    {
+      "Id": 3002,
+      "Title": " Бахши чаҳорум",
+      "FullUrl": "/bolandeghbal/divan/masnavi/b4"
+    }
+  ],
+  "Poems": []
+}

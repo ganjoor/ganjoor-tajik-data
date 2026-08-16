@@ -1,0 +1,40 @@
+{
+  "Id": 753,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши чаҳорум",
+  "FullUrl": "/attar/elahiname/ebkhsh4",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33262,
+      "Title": " Алмқолаҳи алробъаҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh4/sh1"
+    },
+    {
+      "Id": 33263,
+      "Title": " ( 1 ) ҳикояти српотки ҳиндӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh4/sh2"
+    },
+    {
+      "Id": 33264,
+      "Title": " ( 2 ) ҳикояти вазир ки писари соҳиб ҷамол дошт",
+      "FullUrl": "/attar/elahiname/ebkhsh4/sh3"
+    },
+    {
+      "Id": 33265,
+      "Title": " ( 3 ) ҳикояти подшоҳ ки аз сипоҳ бигурехт",
+      "FullUrl": "/attar/elahiname/ebkhsh4/sh4"
+    },
+    {
+      "Id": 33266,
+      "Title": " ( 4 ) ҳикояти шаҳи зода ки марди сарҳанг бар вай ошиқ шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh4/sh5"
+    },
+    {
+      "Id": 33267,
+      "Title": " ( 5 ) ҳикояти пермарди ҳизуми фурушу султони Маҳмӯд",
+      "FullUrl": "/attar/elahiname/ebkhsh4/sh6"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Id": 2819,
+  "PoetId": 156,
+  "ParentId": 2817,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/saber/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 122598,
+      "Title": " Шумораи 1",
+      "FullUrl": "/saber/divan/tarkib/sh1"
+    },
+    {
+      "Id": 122599,
+      "Title": " Шумораи 2",
+      "FullUrl": "/saber/divan/tarkib/sh2"
+    },
+    {
+      "Id": 122600,
+      "Title": " Шумораи 3",
+      "FullUrl": "/saber/divan/tarkib/sh3"
+    },
+    {
+      "Id": 122601,
+      "Title": " Шумораи 4",
+      "FullUrl": "/saber/divan/tarkib/sh4"
+    },
+    {
+      "Id": 122602,
+      "Title": " Шумораи 5",
+      "FullUrl": "/saber/divan/tarkib/sh5"
+    },
+    {
+      "Id": 122603,
+      "Title": " Шумораи 6",
+      "FullUrl": "/saber/divan/tarkib/sh6"
+    },
+    {
+      "Id": 122604,
+      "Title": " Шумораи 7",
+      "FullUrl": "/saber/divan/tarkib/sh7"
+    }
+  ]
+}

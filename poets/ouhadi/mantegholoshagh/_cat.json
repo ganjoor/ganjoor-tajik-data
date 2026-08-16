@@ -1,0 +1,395 @@
+{
+  "Id": 255,
+  "PoetId": 19,
+  "ParentId": 248,
+  "TajikTitle": " Мантиқи алъшоқ",
+  "FullUrl": "/ouhadi/mantegholoshagh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 18071,
+      "Title": " Бахши 1 - сари оғоз",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh1"
+    },
+    {
+      "Id": 18072,
+      "Title": " Бахши 2 - дар аҳволи хешу сифати мамдуҳ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh2"
+    },
+    {
+      "Id": 18073,
+      "Title": " Бахши 3 - дар дуои мамдуҳи худованди зода",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh3"
+    },
+    {
+      "Id": 18074,
+      "Title": " Бахши 4 - дар мазаммати рӯзгор",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh4"
+    },
+    {
+      "Id": 18075,
+      "Title": " Бахши 5 - дар муноҷот",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh5"
+    },
+    {
+      "Id": 18076,
+      "Title": " Бахши 6 - оғози даҳ нома",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh6"
+    },
+    {
+      "Id": 18077,
+      "Title": " Бахши 7 - номаи аввал аз забони ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh7"
+    },
+    {
+      "Id": 18078,
+      "Title": " Бахши 8 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh8"
+    },
+    {
+      "Id": 18079,
+      "Title": " Бахши 9 - маснавӣ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh9"
+    },
+    {
+      "Id": 18080,
+      "Title": " Бахши 10 - огоҳ шудани маъшӯқ аз ҳоли ошиқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh10"
+    },
+    {
+      "Id": 18081,
+      "Title": " Бахши 11 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh11"
+    },
+    {
+      "Id": 18082,
+      "Title": " Бахши 12 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh12"
+    },
+    {
+      "Id": 18083,
+      "Title": " Бахши 13 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh13"
+    },
+    {
+      "Id": 18084,
+      "Title": " Бахши 14 - номаи дувум аз забони ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh14"
+    },
+    {
+      "Id": 18085,
+      "Title": " Бахши 15 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh15"
+    },
+    {
+      "Id": 18086,
+      "Title": " Бахши 16 - фард",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh16"
+    },
+    {
+      "Id": 18087,
+      "Title": " Бахши 17 - расӣдани номаи маъшӯқ ба ошиқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh17"
+    },
+    {
+      "Id": 18088,
+      "Title": " Бахши 18 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh18"
+    },
+    {
+      "Id": 18089,
+      "Title": " Бахши 19 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh19"
+    },
+    {
+      "Id": 18090,
+      "Title": " Бахши 20 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh20"
+    },
+    {
+      "Id": 18091,
+      "Title": " Бахши 21 - номаи сеюм аз забони ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh21"
+    },
+    {
+      "Id": 18092,
+      "Title": " Бахши 22 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh22"
+    },
+    {
+      "Id": 18093,
+      "Title": " Бахши 23 - фард",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh23"
+    },
+    {
+      "Id": 18094,
+      "Title": " Бахши 24 - расӣдани номаи ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh24"
+    },
+    {
+      "Id": 18095,
+      "Title": " Бахши 25 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh25"
+    },
+    {
+      "Id": 18096,
+      "Title": " Бахши 26 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh26"
+    },
+    {
+      "Id": 18097,
+      "Title": " Бахши 27 - тмои сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh27"
+    },
+    {
+      "Id": 18098,
+      "Title": " Бахши 28 - номаи чаҳорум аз забони маъшӯқ ба ошиқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh28"
+    },
+    {
+      "Id": 18099,
+      "Title": " Бахши 29 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh29"
+    },
+    {
+      "Id": 18100,
+      "Title": " Бахши 30 - фард",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh30"
+    },
+    {
+      "Id": 18101,
+      "Title": " Бахши 31 - шунидани ошиқи сухани маъшӯқ ро",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh31"
+    },
+    {
+      "Id": 18102,
+      "Title": " Бахши 32 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh32"
+    },
+    {
+      "Id": 18103,
+      "Title": " Бахши 33 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh33"
+    },
+    {
+      "Id": 18104,
+      "Title": " Бахши 34 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh34"
+    },
+    {
+      "Id": 18105,
+      "Title": " Бахши 35 - номаи панҷум аз забони ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh35"
+    },
+    {
+      "Id": 18106,
+      "Title": " Бахши 36 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh36"
+    },
+    {
+      "Id": 18107,
+      "Title": " Бахши 37 - маснавӣ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh37"
+    },
+    {
+      "Id": 18108,
+      "Title": " Бахши 38 - шунидани маъшӯқи сухани ошиқ ро",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh38"
+    },
+    {
+      "Id": 18109,
+      "Title": " Бахши 39 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh39"
+    },
+    {
+      "Id": 18110,
+      "Title": " Бахши 40 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh40"
+    },
+    {
+      "Id": 18111,
+      "Title": " Бахши 41 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh41"
+    },
+    {
+      "Id": 18112,
+      "Title": " Бахши 42 - номаи шашум аз забони маъшӯқ ба ошиқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh42"
+    },
+    {
+      "Id": 18113,
+      "Title": " Бахши 43 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh43"
+    },
+    {
+      "Id": 18114,
+      "Title": " Бахши 44 - маснавӣ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh44"
+    },
+    {
+      "Id": 18115,
+      "Title": " Бахши 45 - шунидани ошиқи сухани маъшӯқ ро",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh45"
+    },
+    {
+      "Id": 18116,
+      "Title": " Бахши 46 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh46"
+    },
+    {
+      "Id": 18117,
+      "Title": " Бахши 47 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh47"
+    },
+    {
+      "Id": 18118,
+      "Title": " Бахши 48 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh48"
+    },
+    {
+      "Id": 18119,
+      "Title": " Бахши 49 - номаи ҳафтум аз забони ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh49"
+    },
+    {
+      "Id": 18120,
+      "Title": " Бахши 50 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh50"
+    },
+    {
+      "Id": 18121,
+      "Title": " Бахши 51 - маснавӣ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh51"
+    },
+    {
+      "Id": 18122,
+      "Title": " Бахши 52 - шунидани маъшӯқи сухани ошиқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh52"
+    },
+    {
+      "Id": 18123,
+      "Title": " Бахши 53 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh53"
+    },
+    {
+      "Id": 18124,
+      "Title": " Бахши 54 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh54"
+    },
+    {
+      "Id": 18125,
+      "Title": " Бахши 55 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh55"
+    },
+    {
+      "Id": 18126,
+      "Title": " Бахши 56 - номаи ҳаштум аз забони маъшӯқ ба ошиқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh56"
+    },
+    {
+      "Id": 18127,
+      "Title": " Бахши 57 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh57"
+    },
+    {
+      "Id": 18128,
+      "Title": " Бахши 58 - фард",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh58"
+    },
+    {
+      "Id": 18129,
+      "Title": " Бахши 59 - расӣдани номаи ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh59"
+    },
+    {
+      "Id": 18130,
+      "Title": " Бахши 60 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh60"
+    },
+    {
+      "Id": 18131,
+      "Title": " Бахши 61 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh61"
+    },
+    {
+      "Id": 18132,
+      "Title": " Бахши 62 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh62"
+    },
+    {
+      "Id": 18133,
+      "Title": " Бахши 63 - номаи нуҳум аз забони ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh63"
+    },
+    {
+      "Id": 18134,
+      "Title": " Бахши 64 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh64"
+    },
+    {
+      "Id": 18135,
+      "Title": " Бахши 65 - фард",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh65"
+    },
+    {
+      "Id": 18136,
+      "Title": " Бахши 66 - расӣдани номаи ошиқ ба маъшӯқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh66"
+    },
+    {
+      "Id": 18137,
+      "Title": " Бахши 67 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh67"
+    },
+    {
+      "Id": 18138,
+      "Title": " Бахши 68 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh68"
+    },
+    {
+      "Id": 18139,
+      "Title": " Бахши 69 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh69"
+    },
+    {
+      "Id": 18140,
+      "Title": " Бахши 70 - номаи даҳум аз забони маъшӯқ ба ошиқ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh70"
+    },
+    {
+      "Id": 18141,
+      "Title": " Бахши 71 - ғазал",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh71"
+    },
+    {
+      "Id": 18142,
+      "Title": " Бахши 72 - маснавӣ",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh72"
+    },
+    {
+      "Id": 18143,
+      "Title": " Бахши 73 - шунидани ошиқи сухани маъшӯқ ро",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh73"
+    },
+    {
+      "Id": 18144,
+      "Title": " Бахши 74 - хулосаи сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh74"
+    },
+    {
+      "Id": 18145,
+      "Title": " Бахши 75 - ҳикоят",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh75"
+    },
+    {
+      "Id": 18146,
+      "Title": " Бахши 76 - тамомии сухан",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh76"
+    },
+    {
+      "Id": 18147,
+      "Title": " Бахши 77 - дар хотамати китоб",
+      "FullUrl": "/ouhadi/mantegholoshagh/sh77"
+    }
+  ]
+}

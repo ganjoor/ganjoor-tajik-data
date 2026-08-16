@@ -1,0 +1,90 @@
+{
+  "Id": 1334,
+  "PoetId": 41,
+  "ParentId": 1325,
+  "TajikTitle": " Абёти пароканда",
+  "FullUrl": "/rahi/abyat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 39596,
+      "Title": " Бояд харидорами шӯй",
+      "FullUrl": "/rahi/abyat/sh1"
+    },
+    {
+      "Id": 39597,
+      "Title": " Нешу нӯш",
+      "FullUrl": "/rahi/abyat/sh2"
+    },
+    {
+      "Id": 39598,
+      "Title": " талхкомӣ",
+      "FullUrl": "/rahi/abyat/sh3"
+    },
+    {
+      "Id": 39599,
+      "Title": " Дарёии тиҳӣ",
+      "FullUrl": "/rahi/abyat/sh4"
+    },
+    {
+      "Id": 39600,
+      "Title": " Ранҷи зиндагӣ",
+      "FullUrl": "/rahi/abyat/sh5"
+    },
+    {
+      "Id": 39601,
+      "Title": " овора",
+      "FullUrl": "/rahi/abyat/sh6"
+    },
+    {
+      "Id": 39602,
+      "Title": " Ба ақтФои хоҷа",
+      "FullUrl": "/rahi/abyat/sh7"
+    },
+    {
+      "Id": 39603,
+      "Title": " Сояи ҳумо",
+      "FullUrl": "/rahi/abyat/sh8"
+    },
+    {
+      "Id": 39604,
+      "Title": " Найранги насим",
+      "FullUrl": "/rahi/abyat/sh9"
+    },
+    {
+      "Id": 39605,
+      "Title": " Бе насиб",
+      "FullUrl": "/rahi/abyat/sh10"
+    },
+    {
+      "Id": 39606,
+      "Title": " фиреб",
+      "FullUrl": "/rahi/abyat/sh11"
+    },
+    {
+      "Id": 39607,
+      "Title": " Андом ӯ",
+      "FullUrl": "/rahi/abyat/sh12"
+    },
+    {
+      "Id": 39608,
+      "Title": " Оташи гул",
+      "FullUrl": "/rahi/abyat/sh13"
+    },
+    {
+      "Id": 39609,
+      "Title": " Чашми нилӣ",
+      "FullUrl": "/rahi/abyat/sh14"
+    },
+    {
+      "Id": 39610,
+      "Title": " Мастӣу мастурӣ",
+      "FullUrl": "/rahi/abyat/sh15"
+    },
+    {
+      "Id": 39611,
+      "Title": " Субҳи перӣ",
+      "FullUrl": "/rahi/abyat/sh16"
+    }
+  ]
+}

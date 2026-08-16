@@ -1,0 +1,25 @@
+{
+  "Id": 1981,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 76 - сӯраи алонсон ( алдҳр ) - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s076",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67784,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s076/sh1"
+    },
+    {
+      "Id": 67785,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s076/sh2"
+    },
+    {
+      "Id": 67786,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s076/sh3"
+    }
+  ]
+}

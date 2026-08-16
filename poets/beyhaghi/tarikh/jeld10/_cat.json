@@ -1,0 +1,50 @@
+{
+  "Id": 3170,
+  "PoetId": 194,
+  "ParentId": 3164,
+  "TajikTitle": " Муҷаллади даҳум",
+  "FullUrl": "/beyhaghi/tarikh/jeld10",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 140937,
+      "Title": " Бахши 1 - зикри хоразм",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh1"
+    },
+    {
+      "Id": 140938,
+      "Title": " Бахши 2 - ҳикояти Хоразмшоҳи абўолъбос",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh2"
+    },
+    {
+      "Id": 140939,
+      "Title": " Бахши 3 - сабаби инқитоъи малик",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh3"
+    },
+    {
+      "Id": 140940,
+      "Title": " Бахши 4 - тасаллути ашрор",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh4"
+    },
+    {
+      "Id": 140941,
+      "Title": " Бахши 5 - осӣ шудани ҳорӯн",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh5"
+    },
+    {
+      "Id": 140942,
+      "Title": " Бахши 6 - ёрӣ кардани салҷӯқиёни ҳорӯн ро",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh6"
+    },
+    {
+      "Id": 140943,
+      "Title": " Бахши 7 - кушта шудани ҳорӯн",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh7"
+    },
+    {
+      "Id": 140944,
+      "Title": " Бахши 8 - поёни китоб",
+      "FullUrl": "/beyhaghi/tarikh/jeld10/sh8"
+    }
+  ]
+}

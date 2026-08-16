@@ -1,0 +1,80 @@
+{
+  "Id": 761,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши давоздаҳум",
+  "FullUrl": "/attar/elahiname/ebkhsh12",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33373,
+      "Title": " Алмқолаҳи ассонии ъушр",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh1"
+    },
+    {
+      "Id": 33374,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh2"
+    },
+    {
+      "Id": 33375,
+      "Title": " ( 1 ) ҳикояти Кайхусраву ҷоми ҷам",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh3"
+    },
+    {
+      "Id": 33376,
+      "Title": " ( 2 ) ҳикояти сангу кулӯх",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh4"
+    },
+    {
+      "Id": 33377,
+      "Title": " ( 3 ) ҳикояти шблӣ бо он ҷавон дар бодия",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh5"
+    },
+    {
+      "Id": 33378,
+      "Title": " ( 4 ) ҳикояти шӯридаи дил бар сари гӯр",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh6"
+    },
+    {
+      "Id": 33379,
+      "Title": " ( 5 ) ҳикояти девона ки розӣ бо ҳақ гуфт",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh7"
+    },
+    {
+      "Id": 33380,
+      "Title": " ( 6 ) ҳикояти султони маликшоҳ бо посбон",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh8"
+    },
+    {
+      "Id": 33381,
+      "Title": " ( 7 ) ҳикояти шайхи Абӯсаид бо маъшӯқи хеш",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh9"
+    },
+    {
+      "Id": 33382,
+      "Title": " ( 8 ) ҳикояти Аёз бо султон",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh10"
+    },
+    {
+      "Id": 33383,
+      "Title": " ( 9 ) ҳикояти моҳу шавқ ӯ бо офтоб",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh11"
+    },
+    {
+      "Id": 33384,
+      "Title": " ( 10 ) ҳикояти боязид бо он марди соил ки ӯро дар хоб дид",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh12"
+    },
+    {
+      "Id": 33385,
+      "Title": " ( 11 ) саволи он дарвеш аз шблӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh13"
+    },
+    {
+      "Id": 33386,
+      "Title": " ( 12 ) ҳикояти иброҳӣми адҳам",
+      "FullUrl": "/attar/elahiname/ebkhsh12/sh14"
+    }
+  ]
+}

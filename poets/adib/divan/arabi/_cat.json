@@ -1,0 +1,40 @@
+{
+  "Id": 2721,
+  "PoetId": 147,
+  "ParentId": 2719,
+  "TajikTitle": " Қасоиди арабӣ",
+  "FullUrl": "/adib/divan/arabi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 117874,
+      "Title": " рқъаҳ",
+      "FullUrl": "/adib/divan/arabi/sh1"
+    },
+    {
+      "Id": 117875,
+      "Title": " Аизои ин қасидаро фиристодам",
+      "FullUrl": "/adib/divan/arabi/sh2"
+    },
+    {
+      "Id": 117876,
+      "Title": " Шумораи 3",
+      "FullUrl": "/adib/divan/arabi/sh3"
+    },
+    {
+      "Id": 117877,
+      "Title": " Шумораи 4",
+      "FullUrl": "/adib/divan/arabi/sh4"
+    },
+    {
+      "Id": 117878,
+      "Title": " Шумораи 5",
+      "FullUrl": "/adib/divan/arabi/sh5"
+    },
+    {
+      "Id": 117879,
+      "Title": " Шумораи 6",
+      "FullUrl": "/adib/divan/arabi/sh6"
+    }
+  ]
+}

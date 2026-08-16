@@ -1,0 +1,70 @@
+{
+  "Id": 2567,
+  "PoetId": 122,
+  "ParentId": 2561,
+  "TajikTitle": " Синфи шашум ки зари сурх ва кам бар аст",
+  "FullUrl": "/ahli/ganjefe/senf6",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105790,
+      "Title": " Синфи шашум ки зари сурх ва кам бар аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh1"
+    },
+    {
+      "Id": 105791,
+      "Title": " Барги дувуми вазири зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh2"
+    },
+    {
+      "Id": 105792,
+      "Title": " Барги сеюм даҳ зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh3"
+    },
+    {
+      "Id": 105793,
+      "Title": " Барги чаҳорум на зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh4"
+    },
+    {
+      "Id": 105794,
+      "Title": " Барги панҷуми ҳашт зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh5"
+    },
+    {
+      "Id": 105795,
+      "Title": " Барги шашуми ҳафт зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh6"
+    },
+    {
+      "Id": 105796,
+      "Title": " Барги ҳафтуми шаш зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh7"
+    },
+    {
+      "Id": 105797,
+      "Title": " Барги ҳаштуми зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh8"
+    },
+    {
+      "Id": 105798,
+      "Title": " Барги нуҳуми чаҳор зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh9"
+    },
+    {
+      "Id": 105799,
+      "Title": " Барги даҳуми се зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh10"
+    },
+    {
+      "Id": 105800,
+      "Title": " Барги ёздаҳуми ду зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh11"
+    },
+    {
+      "Id": 105801,
+      "Title": " Барги давоздаҳуми як зар сурх аст",
+      "FullUrl": "/ahli/ganjefe/senf6/sh12"
+    }
+  ]
+}

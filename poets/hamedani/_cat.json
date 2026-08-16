@@ -1,0 +1,14 @@
+{
+  "Id": 3006,
+  "PoetId": 174,
+  "TajikTitle": " Собири ҳамадонӣ",
+  "FullUrl": "/hamedani",
+  "ChildCats": [
+    {
+      "Id": 3007,
+      "Title": " Гузидаи ашъор",
+      "FullUrl": "/hamedani/gozide"
+    }
+  ],
+  "Poems": []
+}

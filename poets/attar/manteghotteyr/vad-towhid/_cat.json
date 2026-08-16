@@ -1,0 +1,40 @@
+{
+  "Id": 183,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Баёни водии тавҳид",
+  "FullUrl": "/attar/manteghotteyr/vad-towhid",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12032,
+      "Title": " Баёни водии тавҳид",
+      "FullUrl": "/attar/manteghotteyr/vad-towhid/sh1"
+    },
+    {
+      "Id": 12033,
+      "Title": " Ақидаи девонае дарбора олам",
+      "FullUrl": "/attar/manteghotteyr/vad-towhid/sh2"
+    },
+    {
+      "Id": 12034,
+      "Title": " Ҳикояти перзанӣ ки коғази зарӣ ба буъалӣ дод",
+      "FullUrl": "/attar/manteghotteyr/vad-towhid/sh3"
+    },
+    {
+      "Id": 12035,
+      "Title": " Розу ниёзи луқмони сарахсӣ бо парвардгор",
+      "FullUrl": "/attar/manteghotteyr/vad-towhid/sh4"
+    },
+    {
+      "Id": 12036,
+      "Title": " Ҳикояти ошиқӣ ки дар паии маъшӯқи худро дар оби афканд",
+      "FullUrl": "/attar/manteghotteyr/vad-towhid/sh5"
+    },
+    {
+      "Id": 12037,
+      "Title": " Ҳикояти Маҳмӯду Аёзу ҳасан дар рӯзи арзи сипоҳ",
+      "FullUrl": "/attar/manteghotteyr/vad-towhid/sh6"
+    }
+  ]
+}

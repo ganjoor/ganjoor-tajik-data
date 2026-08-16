@@ -1,0 +1,320 @@
+{
+  "Id": 306,
+  "PoetId": 26,
+  "ParentId": 304,
+  "TajikTitle": " Абёти парокандаи нақл шуда аз Абӯсаид аз дигари шоирон",
+  "FullUrl": "/abusaeed/abyat-aa",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 21233,
+      "Title": " Тиккаи 1 - абёти пароканда аз рубоиёт",
+      "FullUrl": "/abusaeed/abyat-aa/sh1"
+    },
+    {
+      "Id": 21234,
+      "Title": " Тиккаи 2",
+      "FullUrl": "/abusaeed/abyat-aa/sh2"
+    },
+    {
+      "Id": 31483,
+      "Title": " Тиккаи 3",
+      "FullUrl": "/abusaeed/abyat-aa/sh3"
+    },
+    {
+      "Id": 31484,
+      "Title": " Тиккаи 4",
+      "FullUrl": "/abusaeed/abyat-aa/sh4"
+    },
+    {
+      "Id": 31485,
+      "Title": " Тиккаи 5",
+      "FullUrl": "/abusaeed/abyat-aa/sh5"
+    },
+    {
+      "Id": 31486,
+      "Title": " Тиккаи 6",
+      "FullUrl": "/abusaeed/abyat-aa/sh6"
+    },
+    {
+      "Id": 31487,
+      "Title": " Тиккаи 7",
+      "FullUrl": "/abusaeed/abyat-aa/sh7"
+    },
+    {
+      "Id": 31490,
+      "Title": " Тиккаи 8",
+      "FullUrl": "/abusaeed/abyat-aa/sh8"
+    },
+    {
+      "Id": 31491,
+      "Title": " Тиккаи 9",
+      "FullUrl": "/abusaeed/abyat-aa/sh9"
+    },
+    {
+      "Id": 31492,
+      "Title": " Тиккаи 10",
+      "FullUrl": "/abusaeed/abyat-aa/sh10"
+    },
+    {
+      "Id": 31493,
+      "Title": " Тиккаи 11",
+      "FullUrl": "/abusaeed/abyat-aa/sh11"
+    },
+    {
+      "Id": 31494,
+      "Title": " Тиккаи 12",
+      "FullUrl": "/abusaeed/abyat-aa/sh12"
+    },
+    {
+      "Id": 31495,
+      "Title": " Тиккаи 13",
+      "FullUrl": "/abusaeed/abyat-aa/sh13"
+    },
+    {
+      "Id": 31496,
+      "Title": " Тиккаи 14",
+      "FullUrl": "/abusaeed/abyat-aa/sh14"
+    },
+    {
+      "Id": 31497,
+      "Title": " Тиккаи 15",
+      "FullUrl": "/abusaeed/abyat-aa/sh15"
+    },
+    {
+      "Id": 31498,
+      "Title": " Тиккаи 16",
+      "FullUrl": "/abusaeed/abyat-aa/sh16"
+    },
+    {
+      "Id": 31499,
+      "Title": " Тиккаи 17",
+      "FullUrl": "/abusaeed/abyat-aa/sh17"
+    },
+    {
+      "Id": 31500,
+      "Title": " Тиккаи 18",
+      "FullUrl": "/abusaeed/abyat-aa/sh18"
+    },
+    {
+      "Id": 31501,
+      "Title": " Тиккаи 19",
+      "FullUrl": "/abusaeed/abyat-aa/sh19"
+    },
+    {
+      "Id": 31502,
+      "Title": " Тиккаи 20",
+      "FullUrl": "/abusaeed/abyat-aa/sh20"
+    },
+    {
+      "Id": 31503,
+      "Title": " Тиккаи 21",
+      "FullUrl": "/abusaeed/abyat-aa/sh21"
+    },
+    {
+      "Id": 31504,
+      "Title": " Тиккаи 22",
+      "FullUrl": "/abusaeed/abyat-aa/sh22"
+    },
+    {
+      "Id": 31505,
+      "Title": " Тиккаи 23",
+      "FullUrl": "/abusaeed/abyat-aa/sh23"
+    },
+    {
+      "Id": 31506,
+      "Title": " Тиккаи 24",
+      "FullUrl": "/abusaeed/abyat-aa/sh24"
+    },
+    {
+      "Id": 31507,
+      "Title": " Тиккаи 25",
+      "FullUrl": "/abusaeed/abyat-aa/sh25"
+    },
+    {
+      "Id": 31508,
+      "Title": " Тиккаи 26",
+      "FullUrl": "/abusaeed/abyat-aa/sh26"
+    },
+    {
+      "Id": 31509,
+      "Title": " Тиккаи 27",
+      "FullUrl": "/abusaeed/abyat-aa/sh27"
+    },
+    {
+      "Id": 31510,
+      "Title": " Тиккаи 28",
+      "FullUrl": "/abusaeed/abyat-aa/sh28"
+    },
+    {
+      "Id": 31511,
+      "Title": " Тиккаи 29",
+      "FullUrl": "/abusaeed/abyat-aa/sh29"
+    },
+    {
+      "Id": 31512,
+      "Title": " Тиккаи 30",
+      "FullUrl": "/abusaeed/abyat-aa/sh30"
+    },
+    {
+      "Id": 31513,
+      "Title": " Тиккаи 31",
+      "FullUrl": "/abusaeed/abyat-aa/sh31"
+    },
+    {
+      "Id": 31514,
+      "Title": " Тиккаи 32",
+      "FullUrl": "/abusaeed/abyat-aa/sh32"
+    },
+    {
+      "Id": 31515,
+      "Title": " Тиккаи 33",
+      "FullUrl": "/abusaeed/abyat-aa/sh33"
+    },
+    {
+      "Id": 31516,
+      "Title": " Тиккаи 34",
+      "FullUrl": "/abusaeed/abyat-aa/sh34"
+    },
+    {
+      "Id": 31517,
+      "Title": " Тиккаи 35",
+      "FullUrl": "/abusaeed/abyat-aa/sh35"
+    },
+    {
+      "Id": 31518,
+      "Title": " Тиккаи 36",
+      "FullUrl": "/abusaeed/abyat-aa/sh36"
+    },
+    {
+      "Id": 31519,
+      "Title": " Тиккаи 37",
+      "FullUrl": "/abusaeed/abyat-aa/sh37"
+    },
+    {
+      "Id": 31520,
+      "Title": " Тиккаи 38",
+      "FullUrl": "/abusaeed/abyat-aa/sh38"
+    },
+    {
+      "Id": 31521,
+      "Title": " Тиккаи 39",
+      "FullUrl": "/abusaeed/abyat-aa/sh39"
+    },
+    {
+      "Id": 31522,
+      "Title": " Тиккаи 40",
+      "FullUrl": "/abusaeed/abyat-aa/sh40"
+    },
+    {
+      "Id": 31523,
+      "Title": " Тиккаи 41",
+      "FullUrl": "/abusaeed/abyat-aa/sh41"
+    },
+    {
+      "Id": 31524,
+      "Title": " Тиккаи 42",
+      "FullUrl": "/abusaeed/abyat-aa/sh42"
+    },
+    {
+      "Id": 31525,
+      "Title": " Тиккаи 43",
+      "FullUrl": "/abusaeed/abyat-aa/sh43"
+    },
+    {
+      "Id": 31526,
+      "Title": " Тиккаи 44",
+      "FullUrl": "/abusaeed/abyat-aa/sh44"
+    },
+    {
+      "Id": 31527,
+      "Title": " Тиккаи 45",
+      "FullUrl": "/abusaeed/abyat-aa/sh45"
+    },
+    {
+      "Id": 31528,
+      "Title": " Тиккаи 46",
+      "FullUrl": "/abusaeed/abyat-aa/sh46"
+    },
+    {
+      "Id": 31529,
+      "Title": " Тиккаи 47",
+      "FullUrl": "/abusaeed/abyat-aa/sh47"
+    },
+    {
+      "Id": 31530,
+      "Title": " Тиккаи 48",
+      "FullUrl": "/abusaeed/abyat-aa/sh48"
+    },
+    {
+      "Id": 31531,
+      "Title": " Тиккаи 49",
+      "FullUrl": "/abusaeed/abyat-aa/sh49"
+    },
+    {
+      "Id": 31532,
+      "Title": " Тиккаи 50",
+      "FullUrl": "/abusaeed/abyat-aa/sh50"
+    },
+    {
+      "Id": 31533,
+      "Title": " Тиккаи 51",
+      "FullUrl": "/abusaeed/abyat-aa/sh51"
+    },
+    {
+      "Id": 31534,
+      "Title": " Тиккаи 52",
+      "FullUrl": "/abusaeed/abyat-aa/sh52"
+    },
+    {
+      "Id": 31535,
+      "Title": " Тиккаи 53",
+      "FullUrl": "/abusaeed/abyat-aa/sh53"
+    },
+    {
+      "Id": 31536,
+      "Title": " Тиккаи 54",
+      "FullUrl": "/abusaeed/abyat-aa/sh54"
+    },
+    {
+      "Id": 31537,
+      "Title": " Тиккаи 55",
+      "FullUrl": "/abusaeed/abyat-aa/sh55"
+    },
+    {
+      "Id": 31538,
+      "Title": " Тиккаи 56",
+      "FullUrl": "/abusaeed/abyat-aa/sh56"
+    },
+    {
+      "Id": 31539,
+      "Title": " Тиккаи 57",
+      "FullUrl": "/abusaeed/abyat-aa/sh57"
+    },
+    {
+      "Id": 31540,
+      "Title": " Тиккаи 58",
+      "FullUrl": "/abusaeed/abyat-aa/sh58"
+    },
+    {
+      "Id": 31541,
+      "Title": " Тиккаи 59",
+      "FullUrl": "/abusaeed/abyat-aa/sh59"
+    },
+    {
+      "Id": 31542,
+      "Title": " Тиккаи 60",
+      "FullUrl": "/abusaeed/abyat-aa/sh60"
+    },
+    {
+      "Id": 31543,
+      "Title": " Тиккаи 61",
+      "FullUrl": "/abusaeed/abyat-aa/sh61"
+    },
+    {
+      "Id": 31544,
+      "Title": " Тиккаи 62",
+      "FullUrl": "/abusaeed/abyat-aa/sh62"
+    }
+  ]
+}

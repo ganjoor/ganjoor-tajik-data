@@ -1,0 +1,530 @@
+{
+  "Id": 2660,
+  "PoetId": 139,
+  "ParentId": 2659,
+  "TajikTitle": " Номаи бостон",
+  "FullUrl": "/aghakhan/bastan",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 114507,
+      "Title": " Бахши 1 - номаи бостон дар ягонагии худованди пок",
+      "FullUrl": "/aghakhan/bastan/sh1"
+    },
+    {
+      "Id": 114508,
+      "Title": " Бахши 2 - дар ситоиши вхшўрони тобнок",
+      "FullUrl": "/aghakhan/bastan/sh2"
+    },
+    {
+      "Id": 114509,
+      "Title": " Бахши 3 - дар аҳволи асри торикӣу асотир",
+      "FullUrl": "/aghakhan/bastan/sh3"
+    },
+    {
+      "Id": 114510,
+      "Title": " Бахши 4 - чигунагӣ аз миён рафтани таърихи Эрон",
+      "FullUrl": "/aghakhan/bastan/sh4"
+    },
+    {
+      "Id": 114511,
+      "Title": " Бахши 5 - ишорат ба иштибоҳоти муаррихони Эрон",
+      "FullUrl": "/aghakhan/bastan/sh5"
+    },
+    {
+      "Id": 114512,
+      "Title": " Бахши 6 - сабаби назми китоб",
+      "FullUrl": "/aghakhan/bastan/sh6"
+    },
+    {
+      "Id": 114513,
+      "Title": " Бахши 7 - дар баёни миллати Ориёно",
+      "FullUrl": "/aghakhan/bastan/sh7"
+    },
+    {
+      "Id": 114514,
+      "Title": " Бахши 8 - сулолаи ободён",
+      "FullUrl": "/aghakhan/bastan/sh8"
+    },
+    {
+      "Id": 114515,
+      "Title": " Бахши 9 - сулолаи оҷомён",
+      "FullUrl": "/aghakhan/bastan/sh9"
+    },
+    {
+      "Id": 114516,
+      "Title": " Бахши 10 - сулола ӣ Фаридун",
+      "FullUrl": "/aghakhan/bastan/sh10"
+    },
+    {
+      "Id": 114517,
+      "Title": " Бахши 11 - аҳволи силаму тӯру асри паҳливонӣ",
+      "FullUrl": "/aghakhan/bastan/sh11"
+    },
+    {
+      "Id": 114518,
+      "Title": " Бахши 12 - сулола ӣ мадӣу подшоҳии киқбод",
+      "FullUrl": "/aghakhan/bastan/sh12"
+    },
+    {
+      "Id": 114519,
+      "Title": " Бахши 13 - замони фатрати мадӣ",
+      "FullUrl": "/aghakhan/bastan/sh13"
+    },
+    {
+      "Id": 114520,
+      "Title": " Бахши 14 - подшоҳии Тӯс",
+      "FullUrl": "/aghakhan/bastan/sh14"
+    },
+    {
+      "Id": 114521,
+      "Title": " Бахши 15 - подшоҳии фиребурз",
+      "FullUrl": "/aghakhan/bastan/sh15"
+    },
+    {
+      "Id": 114522,
+      "Title": " Бахши 16 - подшоҳӣ кӣ Ораш",
+      "FullUrl": "/aghakhan/bastan/sh16"
+    },
+    {
+      "Id": 114523,
+      "Title": " Бахши 17 - ҷанг бо олӣоти дрлидё",
+      "FullUrl": "/aghakhan/bastan/sh17"
+    },
+    {
+      "Id": 114524,
+      "Title": " Бахши 18 - подшоҳии аждаҳо",
+      "FullUrl": "/aghakhan/bastan/sh18"
+    },
+    {
+      "Id": 114525,
+      "Title": " Бахши 19 - дар пайдоиши Кайхусрав",
+      "FullUrl": "/aghakhan/bastan/sh19"
+    },
+    {
+      "Id": 114526,
+      "Title": " Бахши 20 - шоҳаншоҳии Сӣрӯси аъзам",
+      "FullUrl": "/aghakhan/bastan/sh20"
+    },
+    {
+      "Id": 114527,
+      "Title": " Бахши 21 - футуҳоти Сӣрӯс дар лейдӣау Юнону Бобулу машриқи замин",
+      "FullUrl": "/aghakhan/bastan/sh21"
+    },
+    {
+      "Id": 114528,
+      "Title": " Бахши 22 - бардоштан Сӣрӯси дил аз ҷаҳону гӯша гузидан",
+      "FullUrl": "/aghakhan/bastan/sh22"
+    },
+    {
+      "Id": 114529,
+      "Title": " Бахши 23 - куштани дмўри Сӣрӯс ро",
+      "FullUrl": "/aghakhan/bastan/sh23"
+    },
+    {
+      "Id": 114530,
+      "Title": " Бахши 24 - шоҳаншоҳии кикоўс",
+      "FullUrl": "/aghakhan/bastan/sh24"
+    },
+    {
+      "Id": 114531,
+      "Title": " Бахши 25 - хурӯҷи гмотоу мурдани коўс",
+      "FullUrl": "/aghakhan/bastan/sh25"
+    },
+    {
+      "Id": 114532,
+      "Title": " Бахши 26 - подшоҳии Исфандиёр",
+      "FullUrl": "/aghakhan/bastan/sh26"
+    },
+    {
+      "Id": 114533,
+      "Title": " Бахши 27 - ҷангҳои Дориюшу футуҳот ӯ",
+      "FullUrl": "/aghakhan/bastan/sh27"
+    },
+    {
+      "Id": 114534,
+      "Title": " Бахши 28 - шоҳаншоҳии зрири бузург ва рафтан ӯ ба Юнон",
+      "FullUrl": "/aghakhan/bastan/sh28"
+    },
+    {
+      "Id": 114535,
+      "Title": " Бахши 29 - шамае аз бузургии зриру қисса ӣ астрўи мрдхо",
+      "FullUrl": "/aghakhan/bastan/sh29"
+    },
+    {
+      "Id": 114536,
+      "Title": " Бахши 30 - шоҳаншоҳии Ардашери дарози дасти мулаққаб ба баҳман",
+      "FullUrl": "/aghakhan/bastan/sh30"
+    },
+    {
+      "Id": 114537,
+      "Title": " Бахши 31 - саркашӣ кардани мкобиз бо Ардашер",
+      "FullUrl": "/aghakhan/bastan/sh31"
+    },
+    {
+      "Id": 114538,
+      "Title": " Бахши 32 - ҷангҳои Ардашер дар мағриб",
+      "FullUrl": "/aghakhan/bastan/sh32"
+    },
+    {
+      "Id": 114539,
+      "Title": " Бахши 33 - шоҳаншоҳии зрири сонӣу шғоди бародараш",
+      "FullUrl": "/aghakhan/bastan/sh33"
+    },
+    {
+      "Id": 114540,
+      "Title": " Бахши 34 - шоҳаншоҳии дороби бен баҳман",
+      "FullUrl": "/aghakhan/bastan/sh34"
+    },
+    {
+      "Id": 114541,
+      "Title": " Бахши 35 - саргузашти сосони пӯри баҳман",
+      "FullUrl": "/aghakhan/bastan/sh35"
+    },
+    {
+      "Id": 114542,
+      "Title": " Бахши 36 - саркашии Мисрёну ҷанги дороб бо Юнонён",
+      "FullUrl": "/aghakhan/bastan/sh36"
+    },
+    {
+      "Id": 114543,
+      "Title": " Бахши 37 - шоҳаншоҳии Ардашери сонии маърӯф ба мнсўмўн",
+      "FullUrl": "/aghakhan/bastan/sh37"
+    },
+    {
+      "Id": 114544,
+      "Title": " Бахши 38 - ҷангҳои Ардашер дар хоки Юнон",
+      "FullUrl": "/aghakhan/bastan/sh38"
+    },
+    {
+      "Id": 114545,
+      "Title": " Бахши 39 - ҷангҳои Ардашер дар шипру кодўзин",
+      "FullUrl": "/aghakhan/bastan/sh39"
+    },
+    {
+      "Id": 114546,
+      "Title": " Бахши 40 - ҷанги Ардашер бо Мисрён",
+      "FullUrl": "/aghakhan/bastan/sh40"
+    },
+    {
+      "Id": 114547,
+      "Title": " Бахши 41 - шоҳаншоҳии акўс ( ахўост )",
+      "FullUrl": "/aghakhan/bastan/sh41"
+    },
+    {
+      "Id": 114548,
+      "Title": " Бахши 42 - футуҳоти ахўост дар Фаластину Миср",
+      "FullUrl": "/aghakhan/bastan/sh42"
+    },
+    {
+      "Id": 114549,
+      "Title": " Бахши 43 - шамае аз ҳоли Филпўс",
+      "FullUrl": "/aghakhan/bastan/sh43"
+    },
+    {
+      "Id": 114550,
+      "Title": " Бахши 44 - кушта шудани ахўост",
+      "FullUrl": "/aghakhan/bastan/sh44"
+    },
+    {
+      "Id": 114551,
+      "Title": " Бахши 45 - шоҳаншоҳии арзос",
+      "FullUrl": "/aghakhan/bastan/sh45"
+    },
+    {
+      "Id": 114552,
+      "Title": " Бахши 46 - шоҳаншоҳии дорои сеюм маърӯф ба кўдмонс",
+      "FullUrl": "/aghakhan/bastan/sh46"
+    },
+    {
+      "Id": 114553,
+      "Title": " Бахши 47 - омадани Искандар ба Эрон",
+      "FullUrl": "/aghakhan/bastan/sh47"
+    },
+    {
+      "Id": 114554,
+      "Title": " Бахши 48 - ҷанги нахустин доро бо Искандар",
+      "FullUrl": "/aghakhan/bastan/sh48"
+    },
+    {
+      "Id": 114555,
+      "Title": " Бахши 49 - дигари бораи лашкар оростани доро",
+      "FullUrl": "/aghakhan/bastan/sh49"
+    },
+    {
+      "Id": 114556,
+      "Title": " Бахши 50 - номаи доро ба Искандару посухи он",
+      "FullUrl": "/aghakhan/bastan/sh50"
+    },
+    {
+      "Id": 114557,
+      "Title": " Бахши 51 - ҷанги дувуми доро бо Искандар ва гурехтани доро",
+      "FullUrl": "/aghakhan/bastan/sh51"
+    },
+    {
+      "Id": 114558,
+      "Title": " Бахши 52 - кушта шудани доро ба дасти стропони худ",
+      "FullUrl": "/aghakhan/bastan/sh52"
+    },
+    {
+      "Id": 114559,
+      "Title": " Бахши 53 - сулолаи сулӯкён",
+      "FullUrl": "/aghakhan/bastan/sh53"
+    },
+    {
+      "Id": 114560,
+      "Title": " Бахши 54 - сулолаи ашкониён",
+      "FullUrl": "/aghakhan/bastan/sh54"
+    },
+    {
+      "Id": 114561,
+      "Title": " Бахши 55 - сулолаи сосониён",
+      "FullUrl": "/aghakhan/bastan/sh55"
+    },
+    {
+      "Id": 114562,
+      "Title": " Бахши 56 - подшоҳии Ардашери Бобакон",
+      "FullUrl": "/aghakhan/bastan/sh56"
+    },
+    {
+      "Id": 114563,
+      "Title": " Бахши 57 - подшоҳии шопӯри писари Ардашер",
+      "FullUrl": "/aghakhan/bastan/sh57"
+    },
+    {
+      "Id": 114564,
+      "Title": " Бахши 58 - подшоҳии аўрҳрмзи пӯри шопӯр",
+      "FullUrl": "/aghakhan/bastan/sh58"
+    },
+    {
+      "Id": 114565,
+      "Title": " Бахши 59 - подшоҳии баҳроми дувум",
+      "FullUrl": "/aghakhan/bastan/sh59"
+    },
+    {
+      "Id": 114566,
+      "Title": " Бахши 60 - подшоҳии баҳроми сеюм",
+      "FullUrl": "/aghakhan/bastan/sh60"
+    },
+    {
+      "Id": 114567,
+      "Title": " Бахши 61 - подшоҳӣ нарисӣ",
+      "FullUrl": "/aghakhan/bastan/sh61"
+    },
+    {
+      "Id": 114568,
+      "Title": " Бахши 62 - подшоҳии аўрмзди бузург",
+      "FullUrl": "/aghakhan/bastan/sh62"
+    },
+    {
+      "Id": 114569,
+      "Title": " Бахши 63 - подшоҳии шопӯри зўолоктоФ",
+      "FullUrl": "/aghakhan/bastan/sh63"
+    },
+    {
+      "Id": 114570,
+      "Title": " Бахши 64 - ҷанги шопӯр бо рӯмён",
+      "FullUrl": "/aghakhan/bastan/sh64"
+    },
+    {
+      "Id": 114571,
+      "Title": " Бахши 65 - футуҳоти шопӯр дар машриқ",
+      "FullUrl": "/aghakhan/bastan/sh65"
+    },
+    {
+      "Id": 114572,
+      "Title": " Бахши 66 - подшоҳии Ардашеру шопӯру баҳром",
+      "FullUrl": "/aghakhan/bastan/sh66"
+    },
+    {
+      "Id": 114573,
+      "Title": " Бахши 67 - подшоҳии яздгирд",
+      "FullUrl": "/aghakhan/bastan/sh67"
+    },
+    {
+      "Id": 114574,
+      "Title": " Бахши 68 - подшоҳии касрии писари Ардашер",
+      "FullUrl": "/aghakhan/bastan/sh68"
+    },
+    {
+      "Id": 114575,
+      "Title": " Бахши 69 - подшоҳии баҳроми гӯр",
+      "FullUrl": "/aghakhan/bastan/sh69"
+    },
+    {
+      "Id": 114576,
+      "Title": " Бахши 70 - тохтани баҳром бар лашкари хоқон",
+      "FullUrl": "/aghakhan/bastan/sh70"
+    },
+    {
+      "Id": 114577,
+      "Title": " Бахши 71 - подшоҳии яздгирди сипаҳи дӯст",
+      "FullUrl": "/aghakhan/bastan/sh71"
+    },
+    {
+      "Id": 114578,
+      "Title": " Бахши 72 - подшоҳии ҳурмузад",
+      "FullUrl": "/aghakhan/bastan/sh72"
+    },
+    {
+      "Id": 114579,
+      "Title": " Бахши 73 - подшоҳии пирӯз",
+      "FullUrl": "/aghakhan/bastan/sh73"
+    },
+    {
+      "Id": 114580,
+      "Title": " Бахши 74 - ҷанги пирӯз бо аФтолитҳоу кушта шуданаш",
+      "FullUrl": "/aghakhan/bastan/sh74"
+    },
+    {
+      "Id": 114581,
+      "Title": " Бахши 75 - подшоҳии палоаши бародари пирӯз",
+      "FullUrl": "/aghakhan/bastan/sh75"
+    },
+    {
+      "Id": 114582,
+      "Title": " Бахши 76 - подшоҳии Қубод ( бори нахустин )",
+      "FullUrl": "/aghakhan/bastan/sh76"
+    },
+    {
+      "Id": 114583,
+      "Title": " Бахши 77 - подшоҳии зомосп",
+      "FullUrl": "/aghakhan/bastan/sh77"
+    },
+    {
+      "Id": 114584,
+      "Title": " Бахши 78 - подшоҳии Қубоди бори дувум",
+      "FullUrl": "/aghakhan/bastan/sh78"
+    },
+    {
+      "Id": 114585,
+      "Title": " Бахши 79 - шоҳаншоҳии касрии мулаққаб ба Нӯшервон",
+      "FullUrl": "/aghakhan/bastan/sh79"
+    },
+    {
+      "Id": 114586,
+      "Title": " Бахши 80 - подшоҳии ҳурмуз",
+      "FullUrl": "/aghakhan/bastan/sh80"
+    },
+    {
+      "Id": 114587,
+      "Title": " Бахши 81 - подшоҳии хусрави парвиз",
+      "FullUrl": "/aghakhan/bastan/sh81"
+    },
+    {
+      "Id": 114588,
+      "Title": " Бахши 82 - подшоҳии баҳроми чубина",
+      "FullUrl": "/aghakhan/bastan/sh82"
+    },
+    {
+      "Id": 114589,
+      "Title": " Бахши 83 - подшоҳии хусрави парвизи дувуми бор",
+      "FullUrl": "/aghakhan/bastan/sh83"
+    },
+    {
+      "Id": 114590,
+      "Title": " Бахши 84 - подшоҳии ғбоди маърӯф ба шируия",
+      "FullUrl": "/aghakhan/bastan/sh84"
+    },
+    {
+      "Id": 114591,
+      "Title": " Бахши 85 - подшоҳии Ардашер",
+      "FullUrl": "/aghakhan/bastan/sh85"
+    },
+    {
+      "Id": 114592,
+      "Title": " Бахши 86 - подшоҳии сарбори маърӯф ба гуроз",
+      "FullUrl": "/aghakhan/bastan/sh86"
+    },
+    {
+      "Id": 114593,
+      "Title": " Бахши 87 - подшоҳии пӯрони духт",
+      "FullUrl": "/aghakhan/bastan/sh87"
+    },
+    {
+      "Id": 114594,
+      "Title": " Бахши 88 - подшоҳии ҳурмузад",
+      "FullUrl": "/aghakhan/bastan/sh88"
+    },
+    {
+      "Id": 114595,
+      "Title": " Бахши 89 - подшоҳии санандаҷ",
+      "FullUrl": "/aghakhan/bastan/sh89"
+    },
+    {
+      "Id": 114596,
+      "Title": " Бахши 90 - подшоҳии озрмидхт",
+      "FullUrl": "/aghakhan/bastan/sh90"
+    },
+    {
+      "Id": 114597,
+      "Title": " Бахши 91 - подшоҳии фаррухи зод",
+      "FullUrl": "/aghakhan/bastan/sh91"
+    },
+    {
+      "Id": 114598,
+      "Title": " Бахши 92 - подшоҳии яздгирди шаҳриёр",
+      "FullUrl": "/aghakhan/bastan/sh92"
+    },
+    {
+      "Id": 114599,
+      "Title": " Бахши 93 - муҷмалӣ аз вазъи ҷуғрофӣу ҳасани мавқеи табиии Эрон",
+      "FullUrl": "/aghakhan/bastan/sh93"
+    },
+    {
+      "Id": 114600,
+      "Title": " Бахши 94 - таъассуф бар авзоъи ҳолеаи Эрон",
+      "FullUrl": "/aghakhan/bastan/sh94"
+    },
+    {
+      "Id": 114601,
+      "Title": " Бахши 95 - ёди айёми неки бахтӣу саодати рӯзгори пешин",
+      "FullUrl": "/aghakhan/bastan/sh95"
+    },
+    {
+      "Id": 114602,
+      "Title": " Бахши 96 - таъзияту сӯгвории айёми гузашта",
+      "FullUrl": "/aghakhan/bastan/sh96"
+    },
+    {
+      "Id": 114603,
+      "Title": " Бахши 97 - хитоб ба авранги каён",
+      "FullUrl": "/aghakhan/bastan/sh97"
+    },
+    {
+      "Id": 114604,
+      "Title": " Бахши 98 - хитоб ба абнои ватани гиромӣ",
+      "FullUrl": "/aghakhan/bastan/sh98"
+    },
+    {
+      "Id": 114605,
+      "Title": " Бахши 99 - хитоб ба шоҳаншоҳи Эрон",
+      "FullUrl": "/aghakhan/bastan/sh99"
+    },
+    {
+      "Id": 114606,
+      "Title": " Бахши 100 - дар мақоми шарҳ ҳол гуяд",
+      "FullUrl": "/aghakhan/bastan/sh100"
+    },
+    {
+      "Id": 114607,
+      "Title": " Бахши 101 - ифтихорӣа дар мақоми тҳдис неъмат гуяд",
+      "FullUrl": "/aghakhan/bastan/sh101"
+    },
+    {
+      "Id": 114608,
+      "Title": " Бахши 102 - дар ситоиши подшоҳону фавойиди табиии эшон",
+      "FullUrl": "/aghakhan/bastan/sh102"
+    },
+    {
+      "Id": 114609,
+      "Title": " Бахши 103 - дар мақоми андарзу насиҳати мулӯк",
+      "FullUrl": "/aghakhan/bastan/sh103"
+    },
+    {
+      "Id": 114610,
+      "Title": " Бахши 104 - хотимау таърихи итмоми китоб",
+      "FullUrl": "/aghakhan/bastan/sh104"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Id": 2553,
+  "PoetId": 122,
+  "ParentId": 2544,
+  "TajikTitle": " Маснавӣоти мутафарриқа",
+  "FullUrl": "/ahli/divan/masnavi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 105514,
+      "Title": " Дар васфи сутун хайма гуяд",
+      "FullUrl": "/ahli/divan/masnavi/sh1"
+    },
+    {
+      "Id": 105515,
+      "Title": " Аизо дар сутуни хайма",
+      "FullUrl": "/ahli/divan/masnavi/sh2"
+    }
+  ]
+}

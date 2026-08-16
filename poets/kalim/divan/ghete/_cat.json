@@ -1,0 +1,265 @@
+{
+  "Id": 2378,
+  "PoetId": 100,
+  "ParentId": 2375,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/kalim/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 90660,
+      "Title": " Шумораи 1 - шиква аз нотавонии асб",
+      "FullUrl": "/kalim/divan/ghete/sh1"
+    },
+    {
+      "Id": 90661,
+      "Title": " Шумораи 2 - таърифи ангуштарӣ",
+      "FullUrl": "/kalim/divan/ghete/sh2"
+    },
+    {
+      "Id": 90662,
+      "Title": " Шумораи 3 - шиква аз мФорқти дӯстӣ",
+      "FullUrl": "/kalim/divan/ghete/sh3"
+    },
+    {
+      "Id": 90663,
+      "Title": " Шумораи 4 - дар маъзират аз нарафтани бахонаи саййидалии авдии бтриқи мутояба",
+      "FullUrl": "/kalim/divan/ghete/sh4"
+    },
+    {
+      "Id": 90664,
+      "Title": " Шумораи 5 - шикоят аз табу ларз",
+      "FullUrl": "/kalim/divan/ghete/sh5"
+    },
+    {
+      "Id": 90665,
+      "Title": " Шумораи 6 - дар талаби Киев",
+      "FullUrl": "/kalim/divan/ghete/sh6"
+    },
+    {
+      "Id": 90666,
+      "Title": " Шумораи 7 - дар мадҳи яке аз акобри замон дар тақозои камон",
+      "FullUrl": "/kalim/divan/ghete/sh7"
+    },
+    {
+      "Id": 90667,
+      "Title": " Шумораи 8 - аз бузургии талаби адои қрўзи худро карда аст",
+      "FullUrl": "/kalim/divan/ghete/sh8"
+    },
+    {
+      "Id": 90668,
+      "Title": " Шумораи 9 - ҳангомӣ ки дар биҷобўри мавриди сўӣзни қарори гирифта ва ба ҳабс афтода аст",
+      "FullUrl": "/kalim/divan/ghete/sh9"
+    },
+    {
+      "Id": 90669,
+      "Title": " Шумораи 10 - дар мадҳи шҳнўози хони мавқеӣ ки зоҳиран таҳти назари қарор гирифта бӯда аст",
+      "FullUrl": "/kalim/divan/ghete/sh10"
+    },
+    {
+      "Id": 90670,
+      "Title": " Шумораи 11 - дар мадҳи шоҳи ҷаҳони соҳибқирони сонӣ",
+      "FullUrl": "/kalim/divan/ghete/sh11"
+    },
+    {
+      "Id": 90671,
+      "Title": " Шумораи 12 - дар мадҳи шоҳи ҷаҳону тавсифи мураққаъи шоҳӣ",
+      "FullUrl": "/kalim/divan/ghete/sh12"
+    },
+    {
+      "Id": 90672,
+      "Title": " Шумораи 13 - шикоят аз табу ларз",
+      "FullUrl": "/kalim/divan/ghete/sh13"
+    },
+    {
+      "Id": 90673,
+      "Title": " Шумораи 14 - дар тавсиф аз мураққаъи шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghete/sh14"
+    },
+    {
+      "Id": 90674,
+      "Title": " Шумораи 15 - таърихи кдхдоӣӣу зан гирифтани шоҳи шуҷоъ",
+      "FullUrl": "/kalim/divan/ghete/sh15"
+    },
+    {
+      "Id": 90675,
+      "Title": " Шумораи 16 - дар васфи авранги подшоҳӣ",
+      "FullUrl": "/kalim/divan/ghete/sh16"
+    },
+    {
+      "Id": 90676,
+      "Title": " Шумораи 17 - вела",
+      "FullUrl": "/kalim/divan/ghete/sh17"
+    },
+    {
+      "Id": 90677,
+      "Title": " Шумораи 18 - таъриф аз туфанги шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghete/sh18"
+    },
+    {
+      "Id": 90678,
+      "Title": " Шумораи 19 - аизо",
+      "FullUrl": "/kalim/divan/ghete/sh19"
+    },
+    {
+      "Id": 90679,
+      "Title": " Шумораи 20 - аизо",
+      "FullUrl": "/kalim/divan/ghete/sh20"
+    },
+    {
+      "Id": 90680,
+      "Title": " Шумораи 21 - ва низ",
+      "FullUrl": "/kalim/divan/ghete/sh21"
+    },
+    {
+      "Id": 90681,
+      "Title": " Шумораи 22 - ва низ",
+      "FullUrl": "/kalim/divan/ghete/sh22"
+    },
+    {
+      "Id": 90682,
+      "Title": " Шумораи 23 - ва низ",
+      "FullUrl": "/kalim/divan/ghete/sh23"
+    },
+    {
+      "Id": 90683,
+      "Title": " Шумораи 24 - дар таъриф аз қабзаи ханҷари шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghete/sh24"
+    },
+    {
+      "Id": 90684,
+      "Title": " Шумораи 25 - аизо",
+      "FullUrl": "/kalim/divan/ghete/sh25"
+    },
+    {
+      "Id": 90685,
+      "Title": " Шумораи 26 - дар мадҳи шоҳи ҷаҳону таърихи тасхири маҳаллии баноми фатҳ",
+      "FullUrl": "/kalim/divan/ghete/sh26"
+    },
+    {
+      "Id": 90686,
+      "Title": " Шумораи 27 - умедвори сохтани шоҳи ҷаҳони бФтҳи дкн",
+      "FullUrl": "/kalim/divan/ghete/sh27"
+    },
+    {
+      "Id": 90687,
+      "Title": " Шумораи 28 - таърихи тазвиҷ",
+      "FullUrl": "/kalim/divan/ghete/sh28"
+    },
+    {
+      "Id": 90688,
+      "Title": " Шумораи 29 - таърихи фӯти яке аз наводагони шоҳ",
+      "FullUrl": "/kalim/divan/ghete/sh29"
+    },
+    {
+      "Id": 90689,
+      "Title": " Шумораи 30 - модаи таърихи мусофирати осФҷоаҳ ба ограҳу Лоҳур",
+      "FullUrl": "/kalim/divan/ghete/sh30"
+    },
+    {
+      "Id": 90690,
+      "Title": " Шумораи 31 - таърихи фӯти мавлонои малики қумӣ",
+      "FullUrl": "/kalim/divan/ghete/sh31"
+    },
+    {
+      "Id": 90691,
+      "Title": " Шумораи 32 - таърих мусофират кулем аз ҳинд ба Ироқ",
+      "FullUrl": "/kalim/divan/ghete/sh32"
+    },
+    {
+      "Id": 90692,
+      "Title": " Шумораи 33 - таърихи мусофирати шоҳи ҷаҳон ба Лоҳур",
+      "FullUrl": "/kalim/divan/ghete/sh33"
+    },
+    {
+      "Id": 90693,
+      "Title": " Шумораи 34 - таърихи фӯти содиқи хон",
+      "FullUrl": "/kalim/divan/ghete/sh34"
+    },
+    {
+      "Id": 90694,
+      "Title": " Шумораи 35 - таърихи вафот",
+      "FullUrl": "/kalim/divan/ghete/sh35"
+    },
+    {
+      "Id": 90695,
+      "Title": " Шумораи 36 - таърихи таваллуди фарзанди шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghete/sh36"
+    },
+    {
+      "Id": 90696,
+      "Title": " Шумораи 37 - таърихи итмоми баннои сайдгоҳ",
+      "FullUrl": "/kalim/divan/ghete/sh37"
+    },
+    {
+      "Id": 90697,
+      "Title": " Шумораи 38 - таърихи таваллуд",
+      "FullUrl": "/kalim/divan/ghete/sh38"
+    },
+    {
+      "Id": 90698,
+      "Title": " Шумораи 39 - дар васфи ктобикаҳ аз вақойиъи айёми шоҳи ҷаҳони навишта шуда",
+      "FullUrl": "/kalim/divan/ghete/sh39"
+    },
+    {
+      "Id": 90699,
+      "Title": " Шумораи 40 - дар васфи авранги пурҷалоли шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghete/sh40"
+    },
+    {
+      "Id": 90700,
+      "Title": " Шумораи 41 - таърихи шаҳодати салобати хон",
+      "FullUrl": "/kalim/divan/ghete/sh41"
+    },
+    {
+      "Id": 90701,
+      "Title": " Шумораи 42 - таърихи вилодати шоҳи шуҷоъ",
+      "FullUrl": "/kalim/divan/ghete/sh42"
+    },
+    {
+      "Id": 90702,
+      "Title": " Шумораи 43 - таърихи таваллуди авранги зеб",
+      "FullUrl": "/kalim/divan/ghete/sh43"
+    },
+    {
+      "Id": 90703,
+      "Title": " Шумораи 44 - таърих итмом ёфтан боргоҳи шоҳи ҷаҳон",
+      "FullUrl": "/kalim/divan/ghete/sh44"
+    },
+    {
+      "Id": 90704,
+      "Title": " Шумораи 45 - таърихи таваллуди шоҳзодаи Саид",
+      "FullUrl": "/kalim/divan/ghete/sh45"
+    },
+    {
+      "Id": 90705,
+      "Title": " Шумораи 46 - таърихи фатҳи Балху Бадахшон",
+      "FullUrl": "/kalim/divan/ghete/sh46"
+    },
+    {
+      "Id": 90706,
+      "Title": " Шумораи 47 - модаи таърихи тазвиҷи авранги зеб",
+      "FullUrl": "/kalim/divan/ghete/sh47"
+    },
+    {
+      "Id": 90707,
+      "Title": " Шумораи 48 - таърихи таваллуд",
+      "FullUrl": "/kalim/divan/ghete/sh48"
+    },
+    {
+      "Id": 90708,
+      "Title": " Шумораи 49 - таърихи фӯти осифи хон",
+      "FullUrl": "/kalim/divan/ghete/sh49"
+    },
+    {
+      "Id": 90709,
+      "Title": " Шумораи 50 - дар блнднзрӣу ҳиммати худ дар сухан сроӣӣ гуфта",
+      "FullUrl": "/kalim/divan/ghete/sh50"
+    },
+    {
+      "Id": 90710,
+      "Title": " Шумораи 51 - таърихи итмоми бноӣӣ дар Кашмӣр",
+      "FullUrl": "/kalim/divan/ghete/sh51"
+    }
+  ]
+}

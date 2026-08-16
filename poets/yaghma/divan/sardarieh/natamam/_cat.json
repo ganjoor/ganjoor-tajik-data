@@ -1,0 +1,40 @@
+{
+  "Id": 2889,
+  "PoetId": 163,
+  "ParentId": 2887,
+  "TajikTitle": " Ғазалиёти нотамом",
+  "FullUrl": "/yaghma/divan/sardarieh/natamam",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 125989,
+      "Title": " Шумораи 1 - ғазалиёти нотамоми срдориаҳ",
+      "FullUrl": "/yaghma/divan/sardarieh/natamam/sh1"
+    },
+    {
+      "Id": 125990,
+      "Title": " Шумораи 2",
+      "FullUrl": "/yaghma/divan/sardarieh/natamam/sh2"
+    },
+    {
+      "Id": 125991,
+      "Title": " Шумораи 3",
+      "FullUrl": "/yaghma/divan/sardarieh/natamam/sh3"
+    },
+    {
+      "Id": 125992,
+      "Title": " Шумораи 4",
+      "FullUrl": "/yaghma/divan/sardarieh/natamam/sh4"
+    },
+    {
+      "Id": 125993,
+      "Title": " Шумораи 5",
+      "FullUrl": "/yaghma/divan/sardarieh/natamam/sh5"
+    },
+    {
+      "Id": 125994,
+      "Title": " Шумораи 6",
+      "FullUrl": "/yaghma/divan/sardarieh/natamam/sh6"
+    }
+  ]
+}

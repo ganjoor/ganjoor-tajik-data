@@ -1,0 +1,25 @@
+{
+  "Id": 1798,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби одобҳми фии алтзўиҷу алтҷрид",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab30",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49985,
+      "Title": " Бахши 1 - боби одобҳми фии алтзўиҷу алтҷрид",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab30/sh1"
+    },
+    {
+      "Id": 49986,
+      "Title": " Бахши 2 - кашфи алҳҷоби алъошри фии баёни минтақааму ҳудӯди أлФозҳму ҳқоӣқи мъониҳм",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab30/sh2"
+    },
+    {
+      "Id": 49987,
+      "Title": " Бахши 3 - кашфи алҳҷоби илҳодии ъушри фии алсмоъу баёни анвоъа",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab30/sh3"
+    }
+  ]
+}

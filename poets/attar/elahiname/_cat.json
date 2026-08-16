@@ -1,0 +1,135 @@
+{
+  "Id": 708,
+  "PoetId": 9,
+  "ParentId": 151,
+  "TajikTitle": " Илоҳии нома",
+  "FullUrl": "/attar/elahiname",
+  "ChildCats": [
+    {
+      "Id": 749,
+      "Title": " Оғози китоб",
+      "FullUrl": "/attar/elahiname/ebkhsh0"
+    },
+    {
+      "Id": 750,
+      "Title": " Бахши аввал",
+      "FullUrl": "/attar/elahiname/ebkhsh1"
+    },
+    {
+      "Id": 751,
+      "Title": " Бахши дувум",
+      "FullUrl": "/attar/elahiname/ebkhsh2"
+    },
+    {
+      "Id": 752,
+      "Title": " Бахши сеюм",
+      "FullUrl": "/attar/elahiname/ebkhsh3"
+    },
+    {
+      "Id": 753,
+      "Title": " Бахши чаҳорум",
+      "FullUrl": "/attar/elahiname/ebkhsh4"
+    },
+    {
+      "Id": 754,
+      "Title": " Бахши панҷум",
+      "FullUrl": "/attar/elahiname/ebkhsh5"
+    },
+    {
+      "Id": 755,
+      "Title": " Бахши шашум",
+      "FullUrl": "/attar/elahiname/ebkhsh6"
+    },
+    {
+      "Id": 756,
+      "Title": " Бахши ҳафтум",
+      "FullUrl": "/attar/elahiname/ebkhsh7"
+    },
+    {
+      "Id": 757,
+      "Title": " Бахши ҳаштум",
+      "FullUrl": "/attar/elahiname/ebkhsh8"
+    },
+    {
+      "Id": 758,
+      "Title": " Бахши нуҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh9"
+    },
+    {
+      "Id": 759,
+      "Title": " Бахши даҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh10"
+    },
+    {
+      "Id": 760,
+      "Title": " Бахши ёздаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh11"
+    },
+    {
+      "Id": 761,
+      "Title": " Бахши давоздаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh12"
+    },
+    {
+      "Id": 762,
+      "Title": " Бахши сездаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh13"
+    },
+    {
+      "Id": 763,
+      "Title": " Бахши чаҳордаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh14"
+    },
+    {
+      "Id": 764,
+      "Title": " Бахши понздаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh15"
+    },
+    {
+      "Id": 765,
+      "Title": " Бахши шонздаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh16"
+    },
+    {
+      "Id": 766,
+      "Title": " Бахши ҳафдаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh17"
+    },
+    {
+      "Id": 767,
+      "Title": " Бахши ҳаждаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh18"
+    },
+    {
+      "Id": 768,
+      "Title": " Бахши нӯздаҳум",
+      "FullUrl": "/attar/elahiname/ebkhsh19"
+    },
+    {
+      "Id": 769,
+      "Title": " Бахши бистум",
+      "FullUrl": "/attar/elahiname/ebkhsh20"
+    },
+    {
+      "Id": 770,
+      "Title": " Бахши бист ва якум",
+      "FullUrl": "/attar/elahiname/ebkhsh21"
+    },
+    {
+      "Id": 771,
+      "Title": " Бахши бисту дувум",
+      "FullUrl": "/attar/elahiname/ebkhsh22"
+    },
+    {
+      "Id": 772,
+      "Title": " Бахши поёнӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh23"
+    },
+    {
+      "Id": 773,
+      "Title": " Ривояти дигари дебочаи алҳи‏номаҳ",
+      "FullUrl": "/attar/elahiname/ebkhsh24"
+    }
+  ],
+  "Poems": []
+}

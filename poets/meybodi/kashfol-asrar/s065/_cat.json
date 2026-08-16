@@ -1,0 +1,25 @@
+{
+  "Id": 1970,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 65 - сӯраи алтлоқ - маданӣа",
+  "FullUrl": "/meybodi/kashfol-asrar/s065",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67751,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s065/sh1"
+    },
+    {
+      "Id": 67752,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s065/sh2"
+    },
+    {
+      "Id": 67753,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s065/sh3"
+    }
+  ]
+}

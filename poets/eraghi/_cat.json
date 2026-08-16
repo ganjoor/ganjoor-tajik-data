@@ -1,0 +1,29 @@
+{
+  "Id": 259,
+  "PoetId": 21,
+  "TajikTitle": " ироқӣ",
+  "FullUrl": "/eraghi",
+  "ChildCats": [
+    {
+      "Id": 260,
+      "Title": " Девони ашъор",
+      "FullUrl": "/eraghi/divane"
+    },
+    {
+      "Id": 267,
+      "Title": " Ушшоқи нома",
+      "FullUrl": "/eraghi/oshaghname"
+    },
+    {
+      "Id": 2330,
+      "Title": " лмъот",
+      "FullUrl": "/eraghi/lamaat"
+    },
+    {
+      "Id": 2331,
+      "Title": " Рисолаи истилоҳот",
+      "FullUrl": "/eraghi/estelahat"
+    }
+  ],
+  "Poems": []
+}

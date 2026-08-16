@@ -1,0 +1,320 @@
+{
+  "Id": 1680,
+  "PoetId": 46,
+  "ParentId": 1678,
+  "TajikTitle": " Қасида ҳо",
+  "FullUrl": "/orfi/ghasideha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 42808,
+      "Title": " Шумораи 1 - эй матоъи дард дар бозор ҷон андохта",
+      "FullUrl": "/orfi/ghasideha/sh1"
+    },
+    {
+      "Id": 81059,
+      "Title": " Шумораи 2 - баноми худо",
+      "FullUrl": "/orfi/ghasideha/sh2"
+    },
+    {
+      "Id": 81060,
+      "Title": " Шумораи 3 - дар ситоиши ҳазрати расӯл « с »",
+      "FullUrl": "/orfi/ghasideha/sh3"
+    },
+    {
+      "Id": 81061,
+      "Title": " Шумораи 4 - дар наъти пайғамбари ислом « с »",
+      "FullUrl": "/orfi/ghasideha/sh4"
+    },
+    {
+      "Id": 81062,
+      "Title": " Шумораи 5 - дар мадҳи ҳакими абўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh5"
+    },
+    {
+      "Id": 81063,
+      "Title": " Шумораи 6 - дар мадҳи ҷалоли аддӣни акбршоаҳ",
+      "FullUrl": "/orfi/ghasideha/sh6"
+    },
+    {
+      "Id": 81064,
+      "Title": " Шумораи 7 - дар мадҳи мейри абўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh7"
+    },
+    {
+      "Id": 81065,
+      "Title": " Шумораи 8 - дар мадҳи ҳакими абўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh8"
+    },
+    {
+      "Id": 81066,
+      "Title": " Шумораи 9 - дар таъзияти абўолФтҳу таҳнияти хонхонон",
+      "FullUrl": "/orfi/ghasideha/sh9"
+    },
+    {
+      "Id": 81067,
+      "Title": " Шумораи 10 - дар мадҳи ҳакими абўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh10"
+    },
+    {
+      "Id": 81068,
+      "Title": " Шумораи 11 - дар васфи Кашмӣр",
+      "FullUrl": "/orfi/ghasideha/sh11"
+    },
+    {
+      "Id": 81069,
+      "Title": " Шумораи 12 - дршкоит аз вазъи замон",
+      "FullUrl": "/orfi/ghasideha/sh12"
+    },
+    {
+      "Id": 81070,
+      "Title": " Шумораи 13 - дар мадҳи ҳакими абўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh13"
+    },
+    {
+      "Id": 81071,
+      "Title": " Шумораи 14 - тарҷумаи алшўқ дар ситоиши мавлои муттақеони алии алайҳи ассалом",
+      "FullUrl": "/orfi/ghasideha/sh14"
+    },
+    {
+      "Id": 81072,
+      "Title": " Шумораи 15 - дрмдҳи ҳазрати расӯл « с »",
+      "FullUrl": "/orfi/ghasideha/sh15"
+    },
+    {
+      "Id": 81073,
+      "Title": " Шумораи 16 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh16"
+    },
+    {
+      "Id": 81074,
+      "Title": " Шумораи 17 - дар мадҳи хони хонон",
+      "FullUrl": "/orfi/ghasideha/sh17"
+    },
+    {
+      "Id": 81075,
+      "Title": " Шумораи 18 - дрснои вистояш",
+      "FullUrl": "/orfi/ghasideha/sh18"
+    },
+    {
+      "Id": 81076,
+      "Title": " Шумораи 19 - дар мадҳи ҷалоли аддӣни акбршоаҳ",
+      "FullUrl": "/orfi/ghasideha/sh19"
+    },
+    {
+      "Id": 81077,
+      "Title": " Шумораи 20 - дрстоиши ҳазрати амири алайҳи ассалом",
+      "FullUrl": "/orfi/ghasideha/sh20"
+    },
+    {
+      "Id": 81078,
+      "Title": " Шумораи 21 - Аммони алҷўоҳр - дар наъти ҳазрати расӯл « с »",
+      "FullUrl": "/orfi/ghasideha/sh21"
+    },
+    {
+      "Id": 81079,
+      "Title": " Шумораи 22 - дар ситоиши расӯли акрам « с »",
+      "FullUrl": "/orfi/ghasideha/sh22"
+    },
+    {
+      "Id": 81080,
+      "Title": " Шумораи 23 - дрстоиши ҳакими абўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh23"
+    },
+    {
+      "Id": 81081,
+      "Title": " Шумораи 24 - дар манқибати алии алайҳи ассалом",
+      "FullUrl": "/orfi/ghasideha/sh24"
+    },
+    {
+      "Id": 81082,
+      "Title": " Шумораи 25 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh25"
+    },
+    {
+      "Id": 81083,
+      "Title": " Шумораи 26 - дар мадҳи ҳакими абўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh26"
+    },
+    {
+      "Id": 81084,
+      "Title": " Шумораи 27 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh27"
+    },
+    {
+      "Id": 81085,
+      "Title": " Шумораи 28 - дар мадҳи шоҳзодаи салим",
+      "FullUrl": "/orfi/ghasideha/sh28"
+    },
+    {
+      "Id": 81086,
+      "Title": " Шумораи 29 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh29"
+    },
+    {
+      "Id": 81087,
+      "Title": " Шумораи 30 - ҳасби ҳоле аз хештан",
+      "FullUrl": "/orfi/ghasideha/sh30"
+    },
+    {
+      "Id": 81088,
+      "Title": " Шумораи 31 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh31"
+    },
+    {
+      "Id": 81089,
+      "Title": " Шумораи 32 - дар мадҳи миробўолФтҳ",
+      "FullUrl": "/orfi/ghasideha/sh32"
+    },
+    {
+      "Id": 81090,
+      "Title": " Шумораи 33 - дар мадҳи шоҳзодаи салим",
+      "FullUrl": "/orfi/ghasideha/sh33"
+    },
+    {
+      "Id": 81091,
+      "Title": " Шумораи 34 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh34"
+    },
+    {
+      "Id": 81092,
+      "Title": " Шумораи 35 - дар мадҳи ҷалоли аддӣни Акбари шоҳ",
+      "FullUrl": "/orfi/ghasideha/sh35"
+    },
+    {
+      "Id": 81093,
+      "Title": " Шумораи 36 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh36"
+    },
+    {
+      "Id": 81094,
+      "Title": " Шумораи 37 - дрмдҳи амӣралмуъминӣни алӣ ( ъ )",
+      "FullUrl": "/orfi/ghasideha/sh37"
+    },
+    {
+      "Id": 81095,
+      "Title": " Шумораи 38 - дар манқибати алӣ ( ъ )",
+      "FullUrl": "/orfi/ghasideha/sh38"
+    },
+    {
+      "Id": 81096,
+      "Title": " Шумораи 39 - дар мдиҳи ҳазрати амӣралмуъминӣни алии алайҳи ассалом",
+      "FullUrl": "/orfi/ghasideha/sh39"
+    },
+    {
+      "Id": 81097,
+      "Title": " Шумораи 40 - баёни мафохир",
+      "FullUrl": "/orfi/ghasideha/sh40"
+    },
+    {
+      "Id": 81098,
+      "Title": " Шумораи 41 - дар зикри ифтихороти худ",
+      "FullUrl": "/orfi/ghasideha/sh41"
+    },
+    {
+      "Id": 81099,
+      "Title": " Шумораи 42 - тафохури шоирона",
+      "FullUrl": "/orfi/ghasideha/sh42"
+    },
+    {
+      "Id": 81100,
+      "Title": " Шумораи 43 - чистон дар васфи шамъ",
+      "FullUrl": "/orfi/ghasideha/sh43"
+    },
+    {
+      "Id": 81101,
+      "Title": " Шумораи 44 - дар манқибати ҳазрати амӣралмуъминӣни алӣ ( ъ )",
+      "FullUrl": "/orfi/ghasideha/sh44"
+    },
+    {
+      "Id": 81102,
+      "Title": " Шумораи 45 - дар наъти ҳазрати расӯл ( с )",
+      "FullUrl": "/orfi/ghasideha/sh45"
+    },
+    {
+      "Id": 81103,
+      "Title": " Шумораи 46 - ҳикмату мавъизат",
+      "FullUrl": "/orfi/ghasideha/sh46"
+    },
+    {
+      "Id": 81104,
+      "Title": " Шумораи 47 - дар манқибати алии алайҳи ассалом",
+      "FullUrl": "/orfi/ghasideha/sh47"
+    },
+    {
+      "Id": 81105,
+      "Title": " Шумораи 48 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh48"
+    },
+    {
+      "Id": 81106,
+      "Title": " Шумораи 49 - дар мазаммат май",
+      "FullUrl": "/orfi/ghasideha/sh49"
+    },
+    {
+      "Id": 81107,
+      "Title": " Шумораи 50 - дар манқибати ҳазрати хатмии мартабат ( с )",
+      "FullUrl": "/orfi/ghasideha/sh50"
+    },
+    {
+      "Id": 81108,
+      "Title": " Шумораи 51 - иззати нафас",
+      "FullUrl": "/orfi/ghasideha/sh51"
+    },
+    {
+      "Id": 81109,
+      "Title": " Шумораи 52 - зикри мафохири хони хонон",
+      "FullUrl": "/orfi/ghasideha/sh52"
+    },
+    {
+      "Id": 81110,
+      "Title": " Шумораи 53 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh53"
+    },
+    {
+      "Id": 81111,
+      "Title": " Шумораи 54 - дар манқибати ҳазрати хатмии мартабат ( с )",
+      "FullUrl": "/orfi/ghasideha/sh54"
+    },
+    {
+      "Id": 81112,
+      "Title": " Шумораи 55 - ҳукму насоеҳ",
+      "FullUrl": "/orfi/ghasideha/sh55"
+    },
+    {
+      "Id": 81113,
+      "Title": " Шумораи 56 - таҷдиди матлаъ",
+      "FullUrl": "/orfi/ghasideha/sh56"
+    },
+    {
+      "Id": 81114,
+      "Title": " Шумораи 57 - дар таҳнияти таваллуди фарзанди хонхон",
+      "FullUrl": "/orfi/ghasideha/sh57"
+    },
+    {
+      "Id": 81115,
+      "Title": " Шумораи 58 - дар манқибати мавлои муттақеон",
+      "FullUrl": "/orfi/ghasideha/sh58"
+    },
+    {
+      "Id": 81116,
+      "Title": " Шумораи 59 - ҳикмату мавъизат",
+      "FullUrl": "/orfi/ghasideha/sh59"
+    },
+    {
+      "Id": 81117,
+      "Title": " Шумораи 60 - панду андарз",
+      "FullUrl": "/orfi/ghasideha/sh60"
+    },
+    {
+      "Id": 81118,
+      "Title": " Шумораи 61 - дар ситоиши шоҳзодаи салим",
+      "FullUrl": "/orfi/ghasideha/sh61"
+    },
+    {
+      "Id": 81119,
+      "Title": " Шумораи 62 - дар ҳасби ҳол худ гуяд",
+      "FullUrl": "/orfi/ghasideha/sh62"
+    }
+  ]
+}

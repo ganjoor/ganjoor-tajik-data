@@ -1,0 +1,20 @@
+{
+  "Id": 2683,
+  "PoetId": 142,
+  "ParentId": 2679,
+  "TajikTitle": " мусамматот",
+  "FullUrl": "/ghatran/divan/mosammat",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 115435,
+      "Title": " Шумораи 1 - мусаммат дар мадҳи шоҳи АбуАлхалӣли ҷаъфар",
+      "FullUrl": "/ghatran/divan/mosammat/sh1"
+    },
+    {
+      "Id": 115436,
+      "Title": " Шумораи 2 - мусаммат дар мадҳи амири шамси аддӣн",
+      "FullUrl": "/ghatran/divan/mosammat/sh2"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 2345,
+  "PoetId": 23,
+  "ParentId": 2338,
+  "TajikTitle": " Фасли ҳафтум",
+  "FullUrl": "/shabestari/saadatname/bab2/fasl7",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89619,
+      "Title": " Бахши 1 - алФсли алсобъи фии ҳқиқаҳи сифотаи таъолии илми алиқин",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl7/sh1"
+    },
+    {
+      "Id": 89620,
+      "Title": " Бахши 2 - айни алиқин",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl7/sh2"
+    },
+    {
+      "Id": 89621,
+      "Title": " Бахши 3 - ҳақи алиқин",
+      "FullUrl": "/shabestari/saadatname/bab2/fasl7/sh3"
+    }
+  ]
+}

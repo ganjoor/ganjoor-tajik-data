@@ -1,0 +1,45 @@
+{
+  "Id": 690,
+  "PoetId": 37,
+  "ParentId": 689,
+  "TajikTitle": " қасоид",
+  "FullUrl": "/jabali/gozidej/ghasidej",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33217,
+      "Title": " шикоят",
+      "FullUrl": "/jabali/gozidej/ghasidej/sh1"
+    },
+    {
+      "Id": 33218,
+      "Title": " Мадҳи асиролдини амини алмалики зини аддавлаи АбуМансури насри бен алӣ",
+      "FullUrl": "/jabali/gozidej/ghasidej/sh2"
+    },
+    {
+      "Id": 33219,
+      "Title": " Мадҳ - чунон ки боди ҳамеи тахт ҷам кашид",
+      "FullUrl": "/jabali/gozidej/ghasidej/sh3"
+    },
+    {
+      "Id": 33221,
+      "Title": " Таҳнияти фатҳи Ироқу мадҳи султони санҷар",
+      "FullUrl": "/jabali/gozidej/ghasidej/sh4"
+    },
+    {
+      "Id": 33225,
+      "Title": " Қасида дар мадҳи мъзолдину алднёи абўолҳорси санҷари бен маликшоҳу мирмирони қутби аддӣн",
+      "FullUrl": "/jabali/gozidej/ghasidej/sh5"
+    },
+    {
+      "Id": 33226,
+      "Title": " Мадҳи мъзолдини султони абўолҳорси санҷари салҷӯқӣ",
+      "FullUrl": "/jabali/gozidej/ghasidej/sh6"
+    },
+    {
+      "Id": 37359,
+      "Title": " мадеҳа",
+      "FullUrl": "/jabali/gozidej/ghasidej/sh7"
+    }
+  ]
+}

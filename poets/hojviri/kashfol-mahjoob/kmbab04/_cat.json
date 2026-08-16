@@ -1,0 +1,25 @@
+{
+  "Id": 1755,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби алтсўФ",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab04",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49801,
+      "Title": " Бахши 1 - боби алтсўФ",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab04/sh1"
+    },
+    {
+      "Id": 49802,
+      "Title": " Бахши 2 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab04/sh2"
+    },
+    {
+      "Id": 49803,
+      "Title": " Бахши 3 - фасл",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab04/sh3"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "Id": 371,
+  "PoetId": 12,
+  "ParentId": 368,
+  "TajikTitle": " Абёт ба ҷои монда аз дигари маснавӣҳо",
+  "FullUrl": "/roodaki/masnaviha/digar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 27048,
+      "Title": " Пораи 1",
+      "FullUrl": "/roodaki/masnaviha/digar/sh1"
+    },
+    {
+      "Id": 27049,
+      "Title": " Пораи 2",
+      "FullUrl": "/roodaki/masnaviha/digar/sh2"
+    },
+    {
+      "Id": 27050,
+      "Title": " Пораи 3",
+      "FullUrl": "/roodaki/masnaviha/digar/sh3"
+    },
+    {
+      "Id": 27051,
+      "Title": " Пораи 4",
+      "FullUrl": "/roodaki/masnaviha/digar/sh4"
+    },
+    {
+      "Id": 27052,
+      "Title": " Пораи 5",
+      "FullUrl": "/roodaki/masnaviha/digar/sh5"
+    },
+    {
+      "Id": 27053,
+      "Title": " Пораи 6",
+      "FullUrl": "/roodaki/masnaviha/digar/sh6"
+    },
+    {
+      "Id": 27054,
+      "Title": " Пораи 7",
+      "FullUrl": "/roodaki/masnaviha/digar/sh7"
+    },
+    {
+      "Id": 27055,
+      "Title": " Пораи 8",
+      "FullUrl": "/roodaki/masnaviha/digar/sh8"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "Id": 307,
+  "PoetId": 27,
+  "TajikTitle": " Малики ушшуарои баҳор",
+  "FullUrl": "/bahar",
+  "ChildCats": [
+    {
+      "Id": 1831,
+      "Title": " қасоид",
+      "FullUrl": "/bahar/ghasidebk"
+    },
+    {
+      "Id": 1832,
+      "Title": " ғазалиёт",
+      "FullUrl": "/bahar/ghazalbk"
+    },
+    {
+      "Id": 1833,
+      "Title": " қатаъот",
+      "FullUrl": "/bahar/ghetebk"
+    },
+    {
+      "Id": 1834,
+      "Title": " маснавӣот",
+      "FullUrl": "/bahar/masnavibk"
+    },
+    {
+      "Id": 1835,
+      "Title": " мусамматот",
+      "FullUrl": "/bahar/mosammatbk"
+    },
+    {
+      "Id": 1837,
+      "Title": " таркибот",
+      "FullUrl": "/bahar/tarkibbk"
+    },
+    {
+      "Id": 1838,
+      "Title": " тарҷеъот",
+      "FullUrl": "/bahar/tarjeebk"
+    },
+    {
+      "Id": 1839,
+      "Title": " мустазодҳо",
+      "FullUrl": "/bahar/mostazadbk"
+    },
+    {
+      "Id": 1840,
+      "Title": " Чҳорпораҳ ҳо",
+      "FullUrl": "/bahar/4parebk"
+    },
+    {
+      "Id": 1841,
+      "Title": " рубоиёт",
+      "FullUrl": "/bahar/robaeebk"
+    },
+    {
+      "Id": 1842,
+      "Title": " Манзӯма ҳо",
+      "FullUrl": "/bahar/manzoomebk"
+    },
+    {
+      "Id": 1850,
+      "Title": " Ашъори маҳаллӣ",
+      "FullUrl": "/bahar/mahalibk"
+    },
+    {
+      "Id": 1851,
+      "Title": " таснифҳо",
+      "FullUrl": "/bahar/tasnifbk"
+    }
+  ],
+  "Poems": []
+}

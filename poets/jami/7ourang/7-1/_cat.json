@@ -1,0 +1,30 @@
+{
+  "Id": 287,
+  "PoetId": 24,
+  "ParentId": 286,
+  "TajikTitle": " слслҳолзҳб",
+  "FullUrl": "/jami/7ourang/7-1",
+  "ChildCats": [
+    {
+      "Id": 1889,
+      "Title": " Дафтари аввал",
+      "FullUrl": "/jami/7ourang/7-1/sd1"
+    },
+    {
+      "Id": 1890,
+      "Title": " аътқодномаҳ",
+      "FullUrl": "/jami/7ourang/7-1/sd12"
+    },
+    {
+      "Id": 1891,
+      "Title": " Дафтари дувум",
+      "FullUrl": "/jami/7ourang/7-1/sd2"
+    },
+    {
+      "Id": 1892,
+      "Title": " Дафтари сеюм",
+      "FullUrl": "/jami/7ourang/7-1/sd3"
+    }
+  ],
+  "Poems": []
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 1998,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 93 - сӯраи алзҳӣ - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s093",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67835,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s093/sh1"
+    },
+    {
+      "Id": 67836,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s093/sh2"
+    },
+    {
+      "Id": 67837,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s093/sh3"
+    }
+  ]
+}

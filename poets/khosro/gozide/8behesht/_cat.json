@@ -1,0 +1,20 @@
+{
+  "Id": 363,
+  "PoetId": 34,
+  "ParentId": 355,
+  "TajikTitle": " Ҳашт биҳишт",
+  "FullUrl": "/khosro/gozide/8behesht",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 24288,
+      "Title": " Бахши 1 - оғози китобу мунтахаби яке аз достонҳои ҳашт биҳишт",
+      "FullUrl": "/khosro/gozide/8behesht/sh1"
+    },
+    {
+      "Id": 24289,
+      "Title": " Бахши 2 - поён сурудани маснавиҳои хумса",
+      "FullUrl": "/khosro/gozide/8behesht/sh2"
+    }
+  ]
+}

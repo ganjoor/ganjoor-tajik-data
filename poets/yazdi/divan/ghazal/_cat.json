@@ -1,0 +1,955 @@
+{
+  "Id": 2630,
+  "PoetId": 134,
+  "ParentId": 2629,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/yazdi/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 111358,
+      "Title": " Шумораи 1",
+      "FullUrl": "/yazdi/divan/ghazal/sh1"
+    },
+    {
+      "Id": 111359,
+      "Title": " Шумораи 2",
+      "FullUrl": "/yazdi/divan/ghazal/sh2"
+    },
+    {
+      "Id": 111360,
+      "Title": " Шумораи 3",
+      "FullUrl": "/yazdi/divan/ghazal/sh3"
+    },
+    {
+      "Id": 111361,
+      "Title": " Шумораи 4",
+      "FullUrl": "/yazdi/divan/ghazal/sh4"
+    },
+    {
+      "Id": 111362,
+      "Title": " Шумораи 5",
+      "FullUrl": "/yazdi/divan/ghazal/sh5"
+    },
+    {
+      "Id": 111363,
+      "Title": " Шумораи 6",
+      "FullUrl": "/yazdi/divan/ghazal/sh6"
+    },
+    {
+      "Id": 111364,
+      "Title": " Шумораи 7",
+      "FullUrl": "/yazdi/divan/ghazal/sh7"
+    },
+    {
+      "Id": 111365,
+      "Title": " Шумораи 8",
+      "FullUrl": "/yazdi/divan/ghazal/sh8"
+    },
+    {
+      "Id": 111366,
+      "Title": " Шумораи 9",
+      "FullUrl": "/yazdi/divan/ghazal/sh9"
+    },
+    {
+      "Id": 111367,
+      "Title": " Шумораи 10",
+      "FullUrl": "/yazdi/divan/ghazal/sh10"
+    },
+    {
+      "Id": 111368,
+      "Title": " Шумораи 11",
+      "FullUrl": "/yazdi/divan/ghazal/sh11"
+    },
+    {
+      "Id": 111369,
+      "Title": " Шумораи 12",
+      "FullUrl": "/yazdi/divan/ghazal/sh12"
+    },
+    {
+      "Id": 111370,
+      "Title": " Шумораи 13",
+      "FullUrl": "/yazdi/divan/ghazal/sh13"
+    },
+    {
+      "Id": 111371,
+      "Title": " Шумораи 14",
+      "FullUrl": "/yazdi/divan/ghazal/sh14"
+    },
+    {
+      "Id": 111372,
+      "Title": " Шумораи 15",
+      "FullUrl": "/yazdi/divan/ghazal/sh15"
+    },
+    {
+      "Id": 111373,
+      "Title": " Шумораи 16",
+      "FullUrl": "/yazdi/divan/ghazal/sh16"
+    },
+    {
+      "Id": 111374,
+      "Title": " Шумораи 17",
+      "FullUrl": "/yazdi/divan/ghazal/sh17"
+    },
+    {
+      "Id": 111375,
+      "Title": " Шумораи 18",
+      "FullUrl": "/yazdi/divan/ghazal/sh18"
+    },
+    {
+      "Id": 111376,
+      "Title": " Шумораи 19",
+      "FullUrl": "/yazdi/divan/ghazal/sh19"
+    },
+    {
+      "Id": 111377,
+      "Title": " Шумораи 20",
+      "FullUrl": "/yazdi/divan/ghazal/sh20"
+    },
+    {
+      "Id": 111378,
+      "Title": " Шумораи 21",
+      "FullUrl": "/yazdi/divan/ghazal/sh21"
+    },
+    {
+      "Id": 111379,
+      "Title": " Шумораи 22",
+      "FullUrl": "/yazdi/divan/ghazal/sh22"
+    },
+    {
+      "Id": 111380,
+      "Title": " Шумораи 23",
+      "FullUrl": "/yazdi/divan/ghazal/sh23"
+    },
+    {
+      "Id": 111381,
+      "Title": " Шумораи 24",
+      "FullUrl": "/yazdi/divan/ghazal/sh24"
+    },
+    {
+      "Id": 111382,
+      "Title": " Шумораи 25",
+      "FullUrl": "/yazdi/divan/ghazal/sh25"
+    },
+    {
+      "Id": 111383,
+      "Title": " Шумораи 26",
+      "FullUrl": "/yazdi/divan/ghazal/sh26"
+    },
+    {
+      "Id": 111384,
+      "Title": " Шумораи 27",
+      "FullUrl": "/yazdi/divan/ghazal/sh27"
+    },
+    {
+      "Id": 111385,
+      "Title": " Шумораи 28",
+      "FullUrl": "/yazdi/divan/ghazal/sh28"
+    },
+    {
+      "Id": 111386,
+      "Title": " Шумораи 29",
+      "FullUrl": "/yazdi/divan/ghazal/sh29"
+    },
+    {
+      "Id": 111387,
+      "Title": " Шумораи 30",
+      "FullUrl": "/yazdi/divan/ghazal/sh30"
+    },
+    {
+      "Id": 111388,
+      "Title": " Шумораи 31",
+      "FullUrl": "/yazdi/divan/ghazal/sh31"
+    },
+    {
+      "Id": 111389,
+      "Title": " Шумораи 32",
+      "FullUrl": "/yazdi/divan/ghazal/sh32"
+    },
+    {
+      "Id": 111390,
+      "Title": " Шумораи 33",
+      "FullUrl": "/yazdi/divan/ghazal/sh33"
+    },
+    {
+      "Id": 111391,
+      "Title": " Шумораи 34",
+      "FullUrl": "/yazdi/divan/ghazal/sh34"
+    },
+    {
+      "Id": 111392,
+      "Title": " Шумораи 35",
+      "FullUrl": "/yazdi/divan/ghazal/sh35"
+    },
+    {
+      "Id": 111393,
+      "Title": " Шумораи 36",
+      "FullUrl": "/yazdi/divan/ghazal/sh36"
+    },
+    {
+      "Id": 111394,
+      "Title": " Шумораи 37",
+      "FullUrl": "/yazdi/divan/ghazal/sh37"
+    },
+    {
+      "Id": 111395,
+      "Title": " Шумораи 38",
+      "FullUrl": "/yazdi/divan/ghazal/sh38"
+    },
+    {
+      "Id": 111396,
+      "Title": " Шумораи 39",
+      "FullUrl": "/yazdi/divan/ghazal/sh39"
+    },
+    {
+      "Id": 111397,
+      "Title": " Шумораи 40",
+      "FullUrl": "/yazdi/divan/ghazal/sh40"
+    },
+    {
+      "Id": 111398,
+      "Title": " Шумораи 41",
+      "FullUrl": "/yazdi/divan/ghazal/sh41"
+    },
+    {
+      "Id": 111399,
+      "Title": " Шумораи 42",
+      "FullUrl": "/yazdi/divan/ghazal/sh42"
+    },
+    {
+      "Id": 111400,
+      "Title": " Шумораи 43 - дарбора интихоботи маҷлис",
+      "FullUrl": "/yazdi/divan/ghazal/sh43"
+    },
+    {
+      "Id": 111401,
+      "Title": " Шумораи 44",
+      "FullUrl": "/yazdi/divan/ghazal/sh44"
+    },
+    {
+      "Id": 111402,
+      "Title": " Шумораи 45",
+      "FullUrl": "/yazdi/divan/ghazal/sh45"
+    },
+    {
+      "Id": 111403,
+      "Title": " Шумораи 46 - дар зиндони қаср",
+      "FullUrl": "/yazdi/divan/ghazal/sh46"
+    },
+    {
+      "Id": 111404,
+      "Title": " Шумораи 47",
+      "FullUrl": "/yazdi/divan/ghazal/sh47"
+    },
+    {
+      "Id": 111405,
+      "Title": " Шумораи 48",
+      "FullUrl": "/yazdi/divan/ghazal/sh48"
+    },
+    {
+      "Id": 111406,
+      "Title": " Шумораи 49",
+      "FullUrl": "/yazdi/divan/ghazal/sh49"
+    },
+    {
+      "Id": 111407,
+      "Title": " Шумораи 50",
+      "FullUrl": "/yazdi/divan/ghazal/sh50"
+    },
+    {
+      "Id": 111408,
+      "Title": " Шумораи 51",
+      "FullUrl": "/yazdi/divan/ghazal/sh51"
+    },
+    {
+      "Id": 111409,
+      "Title": " Шумораи 52",
+      "FullUrl": "/yazdi/divan/ghazal/sh52"
+    },
+    {
+      "Id": 111410,
+      "Title": " Шумораи 53",
+      "FullUrl": "/yazdi/divan/ghazal/sh53"
+    },
+    {
+      "Id": 111411,
+      "Title": " Шумораи 54",
+      "FullUrl": "/yazdi/divan/ghazal/sh54"
+    },
+    {
+      "Id": 111412,
+      "Title": " Шумораи 55",
+      "FullUrl": "/yazdi/divan/ghazal/sh55"
+    },
+    {
+      "Id": 111413,
+      "Title": " Шумораи 56",
+      "FullUrl": "/yazdi/divan/ghazal/sh56"
+    },
+    {
+      "Id": 111414,
+      "Title": " Шумораи 57",
+      "FullUrl": "/yazdi/divan/ghazal/sh57"
+    },
+    {
+      "Id": 111415,
+      "Title": " Шумораи 58",
+      "FullUrl": "/yazdi/divan/ghazal/sh58"
+    },
+    {
+      "Id": 111416,
+      "Title": " Шумораи 59",
+      "FullUrl": "/yazdi/divan/ghazal/sh59"
+    },
+    {
+      "Id": 111417,
+      "Title": " Шумораи 60",
+      "FullUrl": "/yazdi/divan/ghazal/sh60"
+    },
+    {
+      "Id": 111418,
+      "Title": " Шумораи 61",
+      "FullUrl": "/yazdi/divan/ghazal/sh61"
+    },
+    {
+      "Id": 111419,
+      "Title": " Шумораи 62",
+      "FullUrl": "/yazdi/divan/ghazal/sh62"
+    },
+    {
+      "Id": 111420,
+      "Title": " Шумораи 63",
+      "FullUrl": "/yazdi/divan/ghazal/sh63"
+    },
+    {
+      "Id": 111421,
+      "Title": " Шумораи 64",
+      "FullUrl": "/yazdi/divan/ghazal/sh64"
+    },
+    {
+      "Id": 111422,
+      "Title": " Шумораи 65",
+      "FullUrl": "/yazdi/divan/ghazal/sh65"
+    },
+    {
+      "Id": 111423,
+      "Title": " Шумораи 66 - дар интиқод аз давлати вусуқи аддавла",
+      "FullUrl": "/yazdi/divan/ghazal/sh66"
+    },
+    {
+      "Id": 111424,
+      "Title": " Шумораи 67",
+      "FullUrl": "/yazdi/divan/ghazal/sh67"
+    },
+    {
+      "Id": 111425,
+      "Title": " Шумораи 68 - дар зиндони қаср ( гуё ин ғазали мӯҷиби қатл фаррухӣ гардӣда )",
+      "FullUrl": "/yazdi/divan/ghazal/sh68"
+    },
+    {
+      "Id": 111426,
+      "Title": " Шумораи 69",
+      "FullUrl": "/yazdi/divan/ghazal/sh69"
+    },
+    {
+      "Id": 111427,
+      "Title": " Шумораи 70 - дар зиндони қаср",
+      "FullUrl": "/yazdi/divan/ghazal/sh70"
+    },
+    {
+      "Id": 111428,
+      "Title": " Шумораи 71",
+      "FullUrl": "/yazdi/divan/ghazal/sh71"
+    },
+    {
+      "Id": 111429,
+      "Title": " Шумораи 72",
+      "FullUrl": "/yazdi/divan/ghazal/sh72"
+    },
+    {
+      "Id": 111430,
+      "Title": " Шумораи 73",
+      "FullUrl": "/yazdi/divan/ghazal/sh73"
+    },
+    {
+      "Id": 111431,
+      "Title": " Шумораи 74",
+      "FullUrl": "/yazdi/divan/ghazal/sh74"
+    },
+    {
+      "Id": 111432,
+      "Title": " Шумораи 75",
+      "FullUrl": "/yazdi/divan/ghazal/sh75"
+    },
+    {
+      "Id": 111433,
+      "Title": " Шумораи 76",
+      "FullUrl": "/yazdi/divan/ghazal/sh76"
+    },
+    {
+      "Id": 111434,
+      "Title": " Шумораи 77",
+      "FullUrl": "/yazdi/divan/ghazal/sh77"
+    },
+    {
+      "Id": 111435,
+      "Title": " Шумораи 78",
+      "FullUrl": "/yazdi/divan/ghazal/sh78"
+    },
+    {
+      "Id": 111436,
+      "Title": " Шумораи 79",
+      "FullUrl": "/yazdi/divan/ghazal/sh79"
+    },
+    {
+      "Id": 111437,
+      "Title": " Шумораи 80",
+      "FullUrl": "/yazdi/divan/ghazal/sh80"
+    },
+    {
+      "Id": 111438,
+      "Title": " Шумораи 81",
+      "FullUrl": "/yazdi/divan/ghazal/sh81"
+    },
+    {
+      "Id": 111439,
+      "Title": " Шумораи 82",
+      "FullUrl": "/yazdi/divan/ghazal/sh82"
+    },
+    {
+      "Id": 111440,
+      "Title": " Шумораи 83",
+      "FullUrl": "/yazdi/divan/ghazal/sh83"
+    },
+    {
+      "Id": 111441,
+      "Title": " Шумораи 84",
+      "FullUrl": "/yazdi/divan/ghazal/sh84"
+    },
+    {
+      "Id": 111442,
+      "Title": " Шумораи 85",
+      "FullUrl": "/yazdi/divan/ghazal/sh85"
+    },
+    {
+      "Id": 111443,
+      "Title": " Шумораи 86",
+      "FullUrl": "/yazdi/divan/ghazal/sh86"
+    },
+    {
+      "Id": 111444,
+      "Title": " Шумораи 87",
+      "FullUrl": "/yazdi/divan/ghazal/sh87"
+    },
+    {
+      "Id": 111445,
+      "Title": " Шумораи 88",
+      "FullUrl": "/yazdi/divan/ghazal/sh88"
+    },
+    {
+      "Id": 111446,
+      "Title": " Шумораи 89",
+      "FullUrl": "/yazdi/divan/ghazal/sh89"
+    },
+    {
+      "Id": 111447,
+      "Title": " Шумораи 90",
+      "FullUrl": "/yazdi/divan/ghazal/sh90"
+    },
+    {
+      "Id": 111448,
+      "Title": " Шумораи 91",
+      "FullUrl": "/yazdi/divan/ghazal/sh91"
+    },
+    {
+      "Id": 111449,
+      "Title": " Шумораи 92",
+      "FullUrl": "/yazdi/divan/ghazal/sh92"
+    },
+    {
+      "Id": 111450,
+      "Title": " Шумораи 93",
+      "FullUrl": "/yazdi/divan/ghazal/sh93"
+    },
+    {
+      "Id": 111451,
+      "Title": " Шумораи 94",
+      "FullUrl": "/yazdi/divan/ghazal/sh94"
+    },
+    {
+      "Id": 111452,
+      "Title": " Шумораи 95",
+      "FullUrl": "/yazdi/divan/ghazal/sh95"
+    },
+    {
+      "Id": 111453,
+      "Title": " Шумораи 96",
+      "FullUrl": "/yazdi/divan/ghazal/sh96"
+    },
+    {
+      "Id": 111454,
+      "Title": " Шумораи 97",
+      "FullUrl": "/yazdi/divan/ghazal/sh97"
+    },
+    {
+      "Id": 111455,
+      "Title": " Шумораи 98 - аввалин кабинаи сардори сипаҳ",
+      "FullUrl": "/yazdi/divan/ghazal/sh98"
+    },
+    {
+      "Id": 111456,
+      "Title": " Шумораи 99",
+      "FullUrl": "/yazdi/divan/ghazal/sh99"
+    },
+    {
+      "Id": 111457,
+      "Title": " Шумораи 100 - ишора ба набши қабри клнли пасён",
+      "FullUrl": "/yazdi/divan/ghazal/sh100"
+    },
+    {
+      "Id": 111458,
+      "Title": " Шумораи 101",
+      "FullUrl": "/yazdi/divan/ghazal/sh101"
+    },
+    {
+      "Id": 111459,
+      "Title": " Шумораи 102",
+      "FullUrl": "/yazdi/divan/ghazal/sh102"
+    },
+    {
+      "Id": 111460,
+      "Title": " Шумораи 103",
+      "FullUrl": "/yazdi/divan/ghazal/sh103"
+    },
+    {
+      "Id": 111461,
+      "Title": " Шумораи 104",
+      "FullUrl": "/yazdi/divan/ghazal/sh104"
+    },
+    {
+      "Id": 111462,
+      "Title": " Шумораи 105",
+      "FullUrl": "/yazdi/divan/ghazal/sh105"
+    },
+    {
+      "Id": 111463,
+      "Title": " Шумораи 106",
+      "FullUrl": "/yazdi/divan/ghazal/sh106"
+    },
+    {
+      "Id": 111464,
+      "Title": " Шумораи 107",
+      "FullUrl": "/yazdi/divan/ghazal/sh107"
+    },
+    {
+      "Id": 111465,
+      "Title": " Шумораи 108",
+      "FullUrl": "/yazdi/divan/ghazal/sh108"
+    },
+    {
+      "Id": 111466,
+      "Title": " Шумораи 109",
+      "FullUrl": "/yazdi/divan/ghazal/sh109"
+    },
+    {
+      "Id": 111467,
+      "Title": " Шумораи 110",
+      "FullUrl": "/yazdi/divan/ghazal/sh110"
+    },
+    {
+      "Id": 111468,
+      "Title": " Шумораи 111",
+      "FullUrl": "/yazdi/divan/ghazal/sh111"
+    },
+    {
+      "Id": 111469,
+      "Title": " Шумораи 112",
+      "FullUrl": "/yazdi/divan/ghazal/sh112"
+    },
+    {
+      "Id": 111470,
+      "Title": " Шумораи 113",
+      "FullUrl": "/yazdi/divan/ghazal/sh113"
+    },
+    {
+      "Id": 111471,
+      "Title": " Шумораи 114",
+      "FullUrl": "/yazdi/divan/ghazal/sh114"
+    },
+    {
+      "Id": 111472,
+      "Title": " Шумораи 115",
+      "FullUrl": "/yazdi/divan/ghazal/sh115"
+    },
+    {
+      "Id": 111473,
+      "Title": " Шумораи 116",
+      "FullUrl": "/yazdi/divan/ghazal/sh116"
+    },
+    {
+      "Id": 111474,
+      "Title": " Шумораи 117",
+      "FullUrl": "/yazdi/divan/ghazal/sh117"
+    },
+    {
+      "Id": 111475,
+      "Title": " Шумораи 118",
+      "FullUrl": "/yazdi/divan/ghazal/sh118"
+    },
+    {
+      "Id": 111476,
+      "Title": " Шумораи 119",
+      "FullUrl": "/yazdi/divan/ghazal/sh119"
+    },
+    {
+      "Id": 111477,
+      "Title": " Шумораи 120",
+      "FullUrl": "/yazdi/divan/ghazal/sh120"
+    },
+    {
+      "Id": 111478,
+      "Title": " Шумораи 121",
+      "FullUrl": "/yazdi/divan/ghazal/sh121"
+    },
+    {
+      "Id": 111479,
+      "Title": " Шумораи 122",
+      "FullUrl": "/yazdi/divan/ghazal/sh122"
+    },
+    {
+      "Id": 111480,
+      "Title": " Шумораи 123",
+      "FullUrl": "/yazdi/divan/ghazal/sh123"
+    },
+    {
+      "Id": 111481,
+      "Title": " Шумораи 124",
+      "FullUrl": "/yazdi/divan/ghazal/sh124"
+    },
+    {
+      "Id": 111482,
+      "Title": " Шумораи 125",
+      "FullUrl": "/yazdi/divan/ghazal/sh125"
+    },
+    {
+      "Id": 111483,
+      "Title": " Шумораи 126",
+      "FullUrl": "/yazdi/divan/ghazal/sh126"
+    },
+    {
+      "Id": 111484,
+      "Title": " Шумораи 127",
+      "FullUrl": "/yazdi/divan/ghazal/sh127"
+    },
+    {
+      "Id": 111485,
+      "Title": " Шумораи 128",
+      "FullUrl": "/yazdi/divan/ghazal/sh128"
+    },
+    {
+      "Id": 111486,
+      "Title": " Шумораи 129",
+      "FullUrl": "/yazdi/divan/ghazal/sh129"
+    },
+    {
+      "Id": 111487,
+      "Title": " Шумораи 130",
+      "FullUrl": "/yazdi/divan/ghazal/sh130"
+    },
+    {
+      "Id": 111488,
+      "Title": " Шумораи 131",
+      "FullUrl": "/yazdi/divan/ghazal/sh131"
+    },
+    {
+      "Id": 111489,
+      "Title": " Шумораи 132",
+      "FullUrl": "/yazdi/divan/ghazal/sh132"
+    },
+    {
+      "Id": 111490,
+      "Title": " Шумораи 133 - дарбора кумак ба қаҳтӣ задагон Рӯсияи баъд аз инқилоб",
+      "FullUrl": "/yazdi/divan/ghazal/sh133"
+    },
+    {
+      "Id": 111491,
+      "Title": " Шумораи 134",
+      "FullUrl": "/yazdi/divan/ghazal/sh134"
+    },
+    {
+      "Id": 111492,
+      "Title": " Шумораи 135",
+      "FullUrl": "/yazdi/divan/ghazal/sh135"
+    },
+    {
+      "Id": 111493,
+      "Title": " Шумораи 136",
+      "FullUrl": "/yazdi/divan/ghazal/sh136"
+    },
+    {
+      "Id": 111494,
+      "Title": " Шумораи 137",
+      "FullUrl": "/yazdi/divan/ghazal/sh137"
+    },
+    {
+      "Id": 111495,
+      "Title": " Шумораи 138",
+      "FullUrl": "/yazdi/divan/ghazal/sh138"
+    },
+    {
+      "Id": 111496,
+      "Title": " Шумораи 139",
+      "FullUrl": "/yazdi/divan/ghazal/sh139"
+    },
+    {
+      "Id": 111497,
+      "Title": " Шумораи 140",
+      "FullUrl": "/yazdi/divan/ghazal/sh140"
+    },
+    {
+      "Id": 111498,
+      "Title": " Шумораи 141",
+      "FullUrl": "/yazdi/divan/ghazal/sh141"
+    },
+    {
+      "Id": 111499,
+      "Title": " Шумораи 142",
+      "FullUrl": "/yazdi/divan/ghazal/sh142"
+    },
+    {
+      "Id": 111500,
+      "Title": " Шумораи 143",
+      "FullUrl": "/yazdi/divan/ghazal/sh143"
+    },
+    {
+      "Id": 111501,
+      "Title": " Шумораи 144",
+      "FullUrl": "/yazdi/divan/ghazal/sh144"
+    },
+    {
+      "Id": 111502,
+      "Title": " Шумораи 145",
+      "FullUrl": "/yazdi/divan/ghazal/sh145"
+    },
+    {
+      "Id": 111503,
+      "Title": " Шумораи 146",
+      "FullUrl": "/yazdi/divan/ghazal/sh146"
+    },
+    {
+      "Id": 111504,
+      "Title": " Шумораи 147",
+      "FullUrl": "/yazdi/divan/ghazal/sh147"
+    },
+    {
+      "Id": 111505,
+      "Title": " Шумораи 148",
+      "FullUrl": "/yazdi/divan/ghazal/sh148"
+    },
+    {
+      "Id": 111506,
+      "Title": " Шумораи 149",
+      "FullUrl": "/yazdi/divan/ghazal/sh149"
+    },
+    {
+      "Id": 111507,
+      "Title": " Шумораи 150",
+      "FullUrl": "/yazdi/divan/ghazal/sh150"
+    },
+    {
+      "Id": 111508,
+      "Title": " Шумораи 151",
+      "FullUrl": "/yazdi/divan/ghazal/sh151"
+    },
+    {
+      "Id": 111509,
+      "Title": " Шумораи 152",
+      "FullUrl": "/yazdi/divan/ghazal/sh152"
+    },
+    {
+      "Id": 111510,
+      "Title": " Шумораи 153",
+      "FullUrl": "/yazdi/divan/ghazal/sh153"
+    },
+    {
+      "Id": 111511,
+      "Title": " Шумораи 154",
+      "FullUrl": "/yazdi/divan/ghazal/sh154"
+    },
+    {
+      "Id": 111512,
+      "Title": " Шумораи 155",
+      "FullUrl": "/yazdi/divan/ghazal/sh155"
+    },
+    {
+      "Id": 111513,
+      "Title": " Шумораи 156",
+      "FullUrl": "/yazdi/divan/ghazal/sh156"
+    },
+    {
+      "Id": 111514,
+      "Title": " Шумораи 157",
+      "FullUrl": "/yazdi/divan/ghazal/sh157"
+    },
+    {
+      "Id": 111515,
+      "Title": " Шумораи 158",
+      "FullUrl": "/yazdi/divan/ghazal/sh158"
+    },
+    {
+      "Id": 111516,
+      "Title": " Шумораи 159",
+      "FullUrl": "/yazdi/divan/ghazal/sh159"
+    },
+    {
+      "Id": 111517,
+      "Title": " Шумораи 160",
+      "FullUrl": "/yazdi/divan/ghazal/sh160"
+    },
+    {
+      "Id": 111518,
+      "Title": " Шумораи 161",
+      "FullUrl": "/yazdi/divan/ghazal/sh161"
+    },
+    {
+      "Id": 111519,
+      "Title": " Шумораи 162",
+      "FullUrl": "/yazdi/divan/ghazal/sh162"
+    },
+    {
+      "Id": 111520,
+      "Title": " Шумораи 163 - таҳти назар бӯдан пас аз муроҷиат аз аврупо",
+      "FullUrl": "/yazdi/divan/ghazal/sh163"
+    },
+    {
+      "Id": 111521,
+      "Title": " Шумораи 164 - дар зиндони қаср",
+      "FullUrl": "/yazdi/divan/ghazal/sh164"
+    },
+    {
+      "Id": 111522,
+      "Title": " Шумораи 165",
+      "FullUrl": "/yazdi/divan/ghazal/sh165"
+    },
+    {
+      "Id": 111523,
+      "Title": " Шумораи 166",
+      "FullUrl": "/yazdi/divan/ghazal/sh166"
+    },
+    {
+      "Id": 111524,
+      "Title": " Шумораи 167",
+      "FullUrl": "/yazdi/divan/ghazal/sh167"
+    },
+    {
+      "Id": 111525,
+      "Title": " Шумораи 168",
+      "FullUrl": "/yazdi/divan/ghazal/sh168"
+    },
+    {
+      "Id": 111526,
+      "Title": " Шумораи 169",
+      "FullUrl": "/yazdi/divan/ghazal/sh169"
+    },
+    {
+      "Id": 111527,
+      "Title": " Шумораи 170",
+      "FullUrl": "/yazdi/divan/ghazal/sh170"
+    },
+    {
+      "Id": 111528,
+      "Title": " Шумораи 171",
+      "FullUrl": "/yazdi/divan/ghazal/sh171"
+    },
+    {
+      "Id": 111529,
+      "Title": " Шумораи 172",
+      "FullUrl": "/yazdi/divan/ghazal/sh172"
+    },
+    {
+      "Id": 111530,
+      "Title": " Шумораи 173",
+      "FullUrl": "/yazdi/divan/ghazal/sh173"
+    },
+    {
+      "Id": 111531,
+      "Title": " Шумораи 174",
+      "FullUrl": "/yazdi/divan/ghazal/sh174"
+    },
+    {
+      "Id": 111532,
+      "Title": " Шумораи 175",
+      "FullUrl": "/yazdi/divan/ghazal/sh175"
+    },
+    {
+      "Id": 111533,
+      "Title": " Шумораи 176",
+      "FullUrl": "/yazdi/divan/ghazal/sh176"
+    },
+    {
+      "Id": 111534,
+      "Title": " Шумораи 177",
+      "FullUrl": "/yazdi/divan/ghazal/sh177"
+    },
+    {
+      "Id": 111535,
+      "Title": " Шумораи 178",
+      "FullUrl": "/yazdi/divan/ghazal/sh178"
+    },
+    {
+      "Id": 111536,
+      "Title": " Шумораи 179",
+      "FullUrl": "/yazdi/divan/ghazal/sh179"
+    },
+    {
+      "Id": 111537,
+      "Title": " Шумораи 180 - дар зиндони қаср",
+      "FullUrl": "/yazdi/divan/ghazal/sh180"
+    },
+    {
+      "Id": 111538,
+      "Title": " Шумораи 181",
+      "FullUrl": "/yazdi/divan/ghazal/sh181"
+    },
+    {
+      "Id": 111539,
+      "Title": " Шумораи 182",
+      "FullUrl": "/yazdi/divan/ghazal/sh182"
+    },
+    {
+      "Id": 111540,
+      "Title": " Шумораи 183",
+      "FullUrl": "/yazdi/divan/ghazal/sh183"
+    },
+    {
+      "Id": 111541,
+      "Title": " Шумораи 184",
+      "FullUrl": "/yazdi/divan/ghazal/sh184"
+    },
+    {
+      "Id": 111542,
+      "Title": " Шумораи 185",
+      "FullUrl": "/yazdi/divan/ghazal/sh185"
+    },
+    {
+      "Id": 111543,
+      "Title": " Шумораи 186",
+      "FullUrl": "/yazdi/divan/ghazal/sh186"
+    },
+    {
+      "Id": 111544,
+      "Title": " Шумораи 187",
+      "FullUrl": "/yazdi/divan/ghazal/sh187"
+    },
+    {
+      "Id": 111545,
+      "Title": " Шумораи 188",
+      "FullUrl": "/yazdi/divan/ghazal/sh188"
+    },
+    {
+      "Id": 111546,
+      "Title": " Шумораи 189",
+      "FullUrl": "/yazdi/divan/ghazal/sh189"
+    }
+  ]
+}

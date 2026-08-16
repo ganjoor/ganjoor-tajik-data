@@ -1,0 +1,14 @@
+{
+  "Id": 3048,
+  "PoetId": 178,
+  "TajikTitle": " Ҷайҳуни яздӣ",
+  "FullUrl": "/jeyhoon",
+  "ChildCats": [
+    {
+      "Id": 3049,
+      "Title": " Девони ашъор",
+      "FullUrl": "/jeyhoon/divan"
+    }
+  ],
+  "Poems": []
+}

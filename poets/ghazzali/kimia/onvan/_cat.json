@@ -1,0 +1,30 @@
+{
+  "Id": 2852,
+  "PoetId": 160,
+  "ParentId": 2850,
+  "TajikTitle": " Унвони мусулмонӣ",
+  "FullUrl": "/ghazzali/kimia/onvan",
+  "ChildCats": [
+    {
+      "Id": 2853,
+      "Title": " Унвони аввал - дар шинохтани нафаси хеш",
+      "FullUrl": "/ghazzali/kimia/onvan/o1"
+    },
+    {
+      "Id": 2854,
+      "Title": " Унвони дувум - дар шинохтани ҳақи таъолӣ",
+      "FullUrl": "/ghazzali/kimia/onvan/o2"
+    },
+    {
+      "Id": 2855,
+      "Title": " Унвони сеюм - дар маърифати дунё",
+      "FullUrl": "/ghazzali/kimia/onvan/o3"
+    },
+    {
+      "Id": 2856,
+      "Title": " Унвони чаҳорум - дар маърифати охират",
+      "FullUrl": "/ghazzali/kimia/onvan/o4"
+    }
+  ],
+  "Poems": []
+}

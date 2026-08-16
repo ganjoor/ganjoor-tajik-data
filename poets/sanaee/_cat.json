@@ -1,0 +1,24 @@
+{
+  "Id": 188,
+  "PoetId": 10,
+  "TajikTitle": " сенае",
+  "FullUrl": "/sanaee",
+  "ChildCats": [
+    {
+      "Id": 189,
+      "Title": " Девони ашъор",
+      "FullUrl": "/sanaee/divans"
+    },
+    {
+      "Id": 1239,
+      "Title": " Тариқи алтҳқиқ",
+      "FullUrl": "/sanaee/tariq"
+    },
+    {
+      "Id": 1738,
+      "Title": " Ҳдиқаҳи алҳқиқаҳу шриъаҳи алтриқаҳ",
+      "FullUrl": "/sanaee/hadighe"
+    }
+  ],
+  "Poems": []
+}

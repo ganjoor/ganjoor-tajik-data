@@ -1,0 +1,25 @@
+{
+  "Id": 2014,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 109 - сӯраи алкоФрўн - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s109",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67882,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s109/sh1"
+    },
+    {
+      "Id": 67883,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s109/sh2"
+    },
+    {
+      "Id": 67884,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s109/sh3"
+    }
+  ]
+}

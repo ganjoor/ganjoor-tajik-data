@@ -1,0 +1,109 @@
+{
+  "Id": 151,
+  "PoetId": 9,
+  "TajikTitle": " аттор",
+  "FullUrl": "/attar",
+  "ChildCats": [
+    {
+      "Id": 152,
+      "Title": " Девони ашъор",
+      "FullUrl": "/attar/divana"
+    },
+    {
+      "Id": 156,
+      "Title": " Мантиқи алтир",
+      "FullUrl": "/attar/manteghotteyr"
+    },
+    {
+      "Id": 708,
+      "Title": " Илоҳии нома",
+      "FullUrl": "/attar/elahiname"
+    },
+    {
+      "Id": 726,
+      "Title": " Булбули нома",
+      "FullUrl": "/attar/bolbolname"
+    },
+    {
+      "Id": 727,
+      "Title": " асрорномаҳ",
+      "FullUrl": "/attar/asrarname"
+    },
+    {
+      "Id": 746,
+      "Title": " хсрўномаҳ",
+      "FullUrl": "/attar/khosroname"
+    },
+    {
+      "Id": 748,
+      "Title": " мхторномаҳ",
+      "FullUrl": "/attar/mokhtarname"
+    },
+    {
+      "Id": 856,
+      "Title": " Сӣ фасл",
+      "FullUrl": "/attar/30fasl"
+    },
+    {
+      "Id": 859,
+      "Title": " Баёни алоршод",
+      "FullUrl": "/attar/bayanolershad"
+    },
+    {
+      "Id": 860,
+      "Title": " би‏срномаҳ",
+      "FullUrl": "/attar/bisarname"
+    },
+    {
+      "Id": 861,
+      "Title": " Ҳилоҷи нома",
+      "FullUrl": "/attar/hylajname"
+    },
+    {
+      "Id": 862,
+      "Title": " мазҳар",
+      "FullUrl": "/attar/mazhar"
+    },
+    {
+      "Id": 863,
+      "Title": " ҷўҳролзот",
+      "FullUrl": "/attar/jz"
+    },
+    {
+      "Id": 870,
+      "Title": " мзҳролъҷоиб",
+      "FullUrl": "/attar/ma"
+    },
+    {
+      "Id": 873,
+      "Title": " Мусӣбати нома",
+      "FullUrl": "/attar/mosibatname"
+    },
+    {
+      "Id": 874,
+      "Title": " Васлати нома",
+      "FullUrl": "/attar/vaslatname"
+    },
+    {
+      "Id": 875,
+      "Title": " Нузҳати алоҳбоб",
+      "FullUrl": "/attar/na"
+    },
+    {
+      "Id": 876,
+      "Title": " панднома",
+      "FullUrl": "/attar/pandname"
+    },
+    {
+      "Id": 878,
+      "Title": " аштрномаҳ",
+      "FullUrl": "/attar/oshtorname"
+    },
+    {
+      "Id": 1820,
+      "Title": " Тазкираи алأўлёء",
+      "FullUrl": "/attar/tazkerat-ol-ouliya"
+    }
+  ],
+  "Poems": []
+}

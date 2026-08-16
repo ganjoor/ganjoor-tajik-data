@@ -1,0 +1,34 @@
+{
+  "Id": 2543,
+  "PoetId": 122,
+  "TajikTitle": " Аҳлии широзӣ",
+  "FullUrl": "/ahli",
+  "ChildCats": [
+    {
+      "Id": 2544,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ahli/divan"
+    },
+    {
+      "Id": 2558,
+      "Title": " Шамъу парвона",
+      "FullUrl": "/ahli/shamopar"
+    },
+    {
+      "Id": 2559,
+      "Title": " Саҳари ҳалол",
+      "FullUrl": "/ahli/sehrehalal"
+    },
+    {
+      "Id": 2560,
+      "Title": " Соқиномаҳи рубоӣ",
+      "FullUrl": "/ahli/saghiname"
+    },
+    {
+      "Id": 2561,
+      "Title": " Рубоиёти гнҷФаҳ",
+      "FullUrl": "/ahli/ganjefe"
+    }
+  ],
+  "Poems": []
+}

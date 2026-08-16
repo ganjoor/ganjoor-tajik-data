@@ -1,0 +1,230 @@
+{
+  "Id": 3036,
+  "PoetId": 177,
+  "ParentId": 3033,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/soozani/divan/hazl/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 132367,
+      "Title": " Шумораи 1 - бози бод андар фитод",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh1"
+    },
+    {
+      "Id": 132368,
+      "Title": " Шумораи 2 - айём чу ту дилбари таннози наёбад",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh2"
+    },
+    {
+      "Id": 132369,
+      "Title": " Шумораи 3 - нури рухи ту қамар надорад",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh3"
+    },
+    {
+      "Id": 132370,
+      "Title": " Шумораи 4 - ошиқони пеши тугар тӯҳфаи ҳамаи ҷони оранд",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh4"
+    },
+    {
+      "Id": 132371,
+      "Title": " Шумораи 5 - олами саъд , Аҳмади масъӯд",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh5"
+    },
+    {
+      "Id": 132372,
+      "Title": " Шумораи 6 - эй кӯдакон",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh6"
+    },
+    {
+      "Id": 132373,
+      "Title": " Шумораи 7 - чаҳ бояд кард",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh7"
+    },
+    {
+      "Id": 132374,
+      "Title": " Шумораи 8 - писари абд",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh8"
+    },
+    {
+      "Id": 132375,
+      "Title": " Шумораи 9 - он шаб ки маро буд май васл ба каф бар",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh9"
+    },
+    {
+      "Id": 132376,
+      "Title": " Шумораи 10 - сӯзанем",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh10"
+    },
+    {
+      "Id": 132377,
+      "Title": " Шумораи 11 - сӯзанем",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh11"
+    },
+    {
+      "Id": 132378,
+      "Title": " Шумораи 12",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh12"
+    },
+    {
+      "Id": 132379,
+      "Title": " Шумораи 13 - рой бар онаст ки беруни занам",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh13"
+    },
+    {
+      "Id": 132380,
+      "Title": " Шумораи 14",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh14"
+    },
+    {
+      "Id": 132381,
+      "Title": " Шумораи 15 - ҷавоби шеъри шараф",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh15"
+    },
+    {
+      "Id": 132382,
+      "Title": " Шумораи 16 - абўолъбоси тршрўӣ",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh16"
+    },
+    {
+      "Id": 132383,
+      "Title": " Шумораи 17 - риши дилбар",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh17"
+    },
+    {
+      "Id": 132384,
+      "Title": " Шумораи 18 - тохтан оварад бар батон хутани риш",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh18"
+    },
+    {
+      "Id": 132385,
+      "Title": " Шумораи 19 - эй шодии рӯзӣ ки барории псрои риш",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh19"
+    },
+    {
+      "Id": 132386,
+      "Title": " Шумораи 20 - шунидаст аз касе каз санг сим ояд ҳамеи берун",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh20"
+    },
+    {
+      "Id": 132387,
+      "Title": " Шумораи 21 - эй булбули хайли ту трбнок",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh21"
+    },
+    {
+      "Id": 132388,
+      "Title": " Шумораи 22 - ин ғами ишқ ба перонаи зёрии ҷустам",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh22"
+    },
+    {
+      "Id": 132389,
+      "Title": " Шумораи 23 - манам ки рӯҳи улӯми замонаро баданам",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh23"
+    },
+    {
+      "Id": 132390,
+      "Title": " Шумораи 24 - ҳарчанд ки аз ишқи ту дар кӯии мломим",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh24"
+    },
+    {
+      "Id": 132391,
+      "Title": " Шумораи 25 - снмо то ба кафи ишваи ишқ ту дарем",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh25"
+    },
+    {
+      "Id": 132392,
+      "Title": " Шумораи 26 - ҷалол аддӣн кист ?",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh26"
+    },
+    {
+      "Id": 132393,
+      "Title": " Шумораи 27",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh27"
+    },
+    {
+      "Id": 132394,
+      "Title": " Шумораи 28 - эй сноӣии биё",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh28"
+    },
+    {
+      "Id": 132395,
+      "Title": " Шумораи 29 - охир чаҳ ҳаст ин ?",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh29"
+    },
+    {
+      "Id": 132396,
+      "Title": " Шумораи 30 - эй сноӣии дам дар ин олами қлндрўори зан",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh30"
+    },
+    {
+      "Id": 132397,
+      "Title": " Шумораи 31 - марои ишқат бномизд бидон сон парваред эй ҷон",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh31"
+    },
+    {
+      "Id": 132398,
+      "Title": " Шумораи 32 - кӯдакони танги қабо",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh32"
+    },
+    {
+      "Id": 132399,
+      "Title": " Шумораи 33",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh33"
+    },
+    {
+      "Id": 132400,
+      "Title": " Шумораи 34 - то сари ман ҳаме буд бар дӯш",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh34"
+    },
+    {
+      "Id": 132401,
+      "Title": " Шумораи 35 - Эй гашта зи тобишу сафои ту",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh35"
+    },
+    {
+      "Id": 132402,
+      "Title": " Шумораи 36 - рӯз аз мо бигурехт",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh36"
+    },
+    {
+      "Id": 132403,
+      "Title": " Шумораи 37 - гиреҳ зада сари зулфин длгшоӣ ки чаҳ",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh37"
+    },
+    {
+      "Id": 132404,
+      "Title": " Шумораи 38 - дӯш дар хоб туро дидам",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh38"
+    },
+    {
+      "Id": 132405,
+      "Title": " Шумораи 39 - ақлу ҷонами баради шухии офатии бтёраҳ Эй",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh39"
+    },
+    {
+      "Id": 132406,
+      "Title": " Шумораи 40 - эй роҳи турои далели мардӣ",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh40"
+    },
+    {
+      "Id": 132407,
+      "Title": " Шумораи 41 - пурсанад аз ӯ ки чанд ҳиҷо гуфтӣ",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh41"
+    },
+    {
+      "Id": 132408,
+      "Title": " Шумораи 42 - чаро з рӯй латофати бад-ӣн ғариб насозӣ",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh42"
+    },
+    {
+      "Id": 132409,
+      "Title": " Шумораи 43",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh43"
+    },
+    {
+      "Id": 132410,
+      "Title": " Шумораи 44 - гоҳ он омад бета кандар харобии дами занӣ",
+      "FullUrl": "/soozani/divan/hazl/ghazal/sh44"
+    }
+  ]
+}

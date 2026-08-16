@@ -1,0 +1,620 @@
+{
+  "Id": 2223,
+  "PoetId": 83,
+  "ParentId": 2222,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/shahedi/divan-farsi/ghazal-dd",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 85026,
+      "Title": " Ғазали оғозин - шумораи 1",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh1"
+    },
+    {
+      "Id": 85027,
+      "Title": " Шумораи 2",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh2"
+    },
+    {
+      "Id": 85028,
+      "Title": " Шумораи 3",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh3"
+    },
+    {
+      "Id": 85029,
+      "Title": " Шумораи 4",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh4"
+    },
+    {
+      "Id": 85030,
+      "Title": " Шумораи 5",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh5"
+    },
+    {
+      "Id": 85031,
+      "Title": " Шумораи 6",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh6"
+    },
+    {
+      "Id": 85032,
+      "Title": " Шумораи 7",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh7"
+    },
+    {
+      "Id": 85033,
+      "Title": " Шумораи 8",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh8"
+    },
+    {
+      "Id": 85034,
+      "Title": " Шумораи 9",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh9"
+    },
+    {
+      "Id": 85035,
+      "Title": " Шумораи 10",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh10"
+    },
+    {
+      "Id": 85036,
+      "Title": " Шумораи 11",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh11"
+    },
+    {
+      "Id": 85037,
+      "Title": " Шумораи 12",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh12"
+    },
+    {
+      "Id": 85038,
+      "Title": " Шумораи 13",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh13"
+    },
+    {
+      "Id": 85039,
+      "Title": " Шумораи 14",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh14"
+    },
+    {
+      "Id": 85040,
+      "Title": " Шумораи 15",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh15"
+    },
+    {
+      "Id": 85041,
+      "Title": " Шумораи 16",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh16"
+    },
+    {
+      "Id": 85042,
+      "Title": " Шумораи 17",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh17"
+    },
+    {
+      "Id": 85043,
+      "Title": " Шумораи 18",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh18"
+    },
+    {
+      "Id": 85044,
+      "Title": " Шумораи 19",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh19"
+    },
+    {
+      "Id": 85045,
+      "Title": " Шумораи 20",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh20"
+    },
+    {
+      "Id": 85046,
+      "Title": " Шумораи 21",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh21"
+    },
+    {
+      "Id": 85047,
+      "Title": " Шумораи 22",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh22"
+    },
+    {
+      "Id": 85048,
+      "Title": " Шумораи 23",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh23"
+    },
+    {
+      "Id": 85049,
+      "Title": " Шумораи 24",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh24"
+    },
+    {
+      "Id": 85050,
+      "Title": " Шумораи 25",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh25"
+    },
+    {
+      "Id": 85051,
+      "Title": " Шумораи 26",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh26"
+    },
+    {
+      "Id": 85052,
+      "Title": " Шумораи 27",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh27"
+    },
+    {
+      "Id": 85053,
+      "Title": " Шумораи 28",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh28"
+    },
+    {
+      "Id": 85054,
+      "Title": " Шумораи 29",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh29"
+    },
+    {
+      "Id": 85055,
+      "Title": " Шумораи 30",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh30"
+    },
+    {
+      "Id": 85056,
+      "Title": " Шумораи 31",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh31"
+    },
+    {
+      "Id": 85057,
+      "Title": " Шумораи 32",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh32"
+    },
+    {
+      "Id": 85058,
+      "Title": " Шумораи 33",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh33"
+    },
+    {
+      "Id": 85059,
+      "Title": " Шумораи 34",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh34"
+    },
+    {
+      "Id": 85060,
+      "Title": " Шумораи 35",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh35"
+    },
+    {
+      "Id": 85061,
+      "Title": " Шумораи 36",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh36"
+    },
+    {
+      "Id": 85062,
+      "Title": " Шумораи 37",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh37"
+    },
+    {
+      "Id": 85063,
+      "Title": " Шумораи 38",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh38"
+    },
+    {
+      "Id": 85064,
+      "Title": " Шумораи 39",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh39"
+    },
+    {
+      "Id": 85065,
+      "Title": " Шумораи 40",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh40"
+    },
+    {
+      "Id": 85066,
+      "Title": " Шумораи 41",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh41"
+    },
+    {
+      "Id": 85067,
+      "Title": " Шумораи 42",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh42"
+    },
+    {
+      "Id": 85068,
+      "Title": " Шумораи 43",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh43"
+    },
+    {
+      "Id": 85069,
+      "Title": " Шумораи 44",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh44"
+    },
+    {
+      "Id": 85070,
+      "Title": " Шумораи 45",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh45"
+    },
+    {
+      "Id": 85071,
+      "Title": " Шумораи 46",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh46"
+    },
+    {
+      "Id": 85072,
+      "Title": " Шумораи 47",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh47"
+    },
+    {
+      "Id": 85073,
+      "Title": " Шумораи 48",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh48"
+    },
+    {
+      "Id": 85074,
+      "Title": " Шумораи 49",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh49"
+    },
+    {
+      "Id": 85075,
+      "Title": " Шумораи 50",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh50"
+    },
+    {
+      "Id": 85076,
+      "Title": " Шумораи 51",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh51"
+    },
+    {
+      "Id": 85077,
+      "Title": " Шумораи 52",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh52"
+    },
+    {
+      "Id": 85078,
+      "Title": " Шумораи 53",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh53"
+    },
+    {
+      "Id": 85079,
+      "Title": " Шумораи 54",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh54"
+    },
+    {
+      "Id": 85080,
+      "Title": " Шумораи 55",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh55"
+    },
+    {
+      "Id": 85081,
+      "Title": " Шумораи 56",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh56"
+    },
+    {
+      "Id": 85082,
+      "Title": " Шумораи 57",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh57"
+    },
+    {
+      "Id": 85083,
+      "Title": " Шумораи 58",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh58"
+    },
+    {
+      "Id": 85084,
+      "Title": " Шумораи 59",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh59"
+    },
+    {
+      "Id": 85085,
+      "Title": " Шумораи 60",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh60"
+    },
+    {
+      "Id": 85086,
+      "Title": " Шумораи 61",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh61"
+    },
+    {
+      "Id": 85087,
+      "Title": " Шумораи 62",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh62"
+    },
+    {
+      "Id": 85088,
+      "Title": " Шумораи 63",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh63"
+    },
+    {
+      "Id": 85089,
+      "Title": " Шумораи 64",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh64"
+    },
+    {
+      "Id": 85090,
+      "Title": " Шумораи 65",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh65"
+    },
+    {
+      "Id": 85091,
+      "Title": " Шумораи 66",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh66"
+    },
+    {
+      "Id": 85092,
+      "Title": " Шумораи 67",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh67"
+    },
+    {
+      "Id": 85093,
+      "Title": " Шумораи 68",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh68"
+    },
+    {
+      "Id": 85094,
+      "Title": " Шумораи 69",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh69"
+    },
+    {
+      "Id": 85095,
+      "Title": " Шумораи 70",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh70"
+    },
+    {
+      "Id": 85096,
+      "Title": " Шумораи 71",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh71"
+    },
+    {
+      "Id": 85097,
+      "Title": " Шумораи 72",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh72"
+    },
+    {
+      "Id": 85098,
+      "Title": " Шумораи 73",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh73"
+    },
+    {
+      "Id": 85099,
+      "Title": " Шумораи 74",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh74"
+    },
+    {
+      "Id": 85100,
+      "Title": " Шумораи 75",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh75"
+    },
+    {
+      "Id": 85101,
+      "Title": " Шумораи 76",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh76"
+    },
+    {
+      "Id": 85102,
+      "Title": " Шумораи 77",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh77"
+    },
+    {
+      "Id": 85103,
+      "Title": " Шумораи 78",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh78"
+    },
+    {
+      "Id": 85104,
+      "Title": " Шумораи 79",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh79"
+    },
+    {
+      "Id": 85105,
+      "Title": " Шумораи 80",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh80"
+    },
+    {
+      "Id": 85106,
+      "Title": " Шумораи 81",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh81"
+    },
+    {
+      "Id": 85107,
+      "Title": " Шумораи 82 - дар ҳошияи ин ғазали ин ду байтро ки аз мавлонои дониста , овардааст : ҳар киро синаи пар сафо набӯд - хирқаи пӯшиданаш раво набӯд , ҳар ки дар хирқаи нотамом буд - хирқа бар қад ӯ ҳаром буд",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh82"
+    },
+    {
+      "Id": 85108,
+      "Title": " Шумораи 83",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh83"
+    },
+    {
+      "Id": 85109,
+      "Title": " Шумораи 84",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh84"
+    },
+    {
+      "Id": 85110,
+      "Title": " Шумораи 85",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh85"
+    },
+    {
+      "Id": 85111,
+      "Title": " Шумораи 86",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh86"
+    },
+    {
+      "Id": 85112,
+      "Title": " Шумораи 87",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh87"
+    },
+    {
+      "Id": 85113,
+      "Title": " Шумораи 88",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh88"
+    },
+    {
+      "Id": 85114,
+      "Title": " Шумораи 89",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh89"
+    },
+    {
+      "Id": 85115,
+      "Title": " Шумораи 90",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh90"
+    },
+    {
+      "Id": 85116,
+      "Title": " Шумораи 91",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh91"
+    },
+    {
+      "Id": 85117,
+      "Title": " Шумораи 92",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh92"
+    },
+    {
+      "Id": 85118,
+      "Title": " Шумораи 93",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh93"
+    },
+    {
+      "Id": 85119,
+      "Title": " Шумораи 94",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh94"
+    },
+    {
+      "Id": 85120,
+      "Title": " Шумораи 95",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh95"
+    },
+    {
+      "Id": 85121,
+      "Title": " Шумораи 96",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh96"
+    },
+    {
+      "Id": 85122,
+      "Title": " Шумораи 97",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh97"
+    },
+    {
+      "Id": 85123,
+      "Title": " Шумораи 98",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh98"
+    },
+    {
+      "Id": 85124,
+      "Title": " Шумораи 99",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh99"
+    },
+    {
+      "Id": 85125,
+      "Title": " Шумораи 100",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh100"
+    },
+    {
+      "Id": 85126,
+      "Title": " Шумораи 101",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh101"
+    },
+    {
+      "Id": 85127,
+      "Title": " Шумораи 102",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh102"
+    },
+    {
+      "Id": 85128,
+      "Title": " Шумораи 103",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh103"
+    },
+    {
+      "Id": 85129,
+      "Title": " Шумораи 104",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh104"
+    },
+    {
+      "Id": 85130,
+      "Title": " Шумораи 105",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh105"
+    },
+    {
+      "Id": 85131,
+      "Title": " Шумораи 106",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh106"
+    },
+    {
+      "Id": 85132,
+      "Title": " Шумораи 107",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh107"
+    },
+    {
+      "Id": 85133,
+      "Title": " Шумораи 108",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh108"
+    },
+    {
+      "Id": 85134,
+      "Title": " Шумораи 109",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh109"
+    },
+    {
+      "Id": 85135,
+      "Title": " Шумораи 110",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh110"
+    },
+    {
+      "Id": 85136,
+      "Title": " Шумораи 111",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh111"
+    },
+    {
+      "Id": 85137,
+      "Title": " Шумораи 112",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh112"
+    },
+    {
+      "Id": 85138,
+      "Title": " Шумораи 113",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh113"
+    },
+    {
+      "Id": 85139,
+      "Title": " Шумораи 114",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh114"
+    },
+    {
+      "Id": 85140,
+      "Title": " Шумораи 115",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh115"
+    },
+    {
+      "Id": 85141,
+      "Title": " Шумораи 116",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh116"
+    },
+    {
+      "Id": 85142,
+      "Title": " Шумораи 117",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh117"
+    },
+    {
+      "Id": 85143,
+      "Title": " Шумораи 118",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh118"
+    },
+    {
+      "Id": 85144,
+      "Title": " Шумораи 119",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh119"
+    },
+    {
+      "Id": 85152,
+      "Title": " Шумораи 120",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh120"
+    },
+    {
+      "Id": 85153,
+      "Title": " Шумораи 121",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh121"
+    },
+    {
+      "Id": 85154,
+      "Title": " Шумораи 122",
+      "FullUrl": "/shahedi/divan-farsi/ghazal-dd/sh122"
+    }
+  ]
+}

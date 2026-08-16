@@ -1,0 +1,45 @@
+{
+  "Id": 2278,
+  "PoetId": 88,
+  "ParentId": 2271,
+  "TajikTitle": " Рубоӣ ҳо",
+  "FullUrl": "/iraj/robaee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86564,
+      "Title": " Шумораи 1 то 3",
+      "FullUrl": "/iraj/robaee/sh1"
+    },
+    {
+      "Id": 86565,
+      "Title": " Шумораи 4",
+      "FullUrl": "/iraj/robaee/sh2"
+    },
+    {
+      "Id": 86566,
+      "Title": " Шумораи 5",
+      "FullUrl": "/iraj/robaee/sh3"
+    },
+    {
+      "Id": 86567,
+      "Title": " Шумораи 6",
+      "FullUrl": "/iraj/robaee/sh4"
+    },
+    {
+      "Id": 86568,
+      "Title": " Шумораи 7",
+      "FullUrl": "/iraj/robaee/sh5"
+    },
+    {
+      "Id": 86569,
+      "Title": " Шумораи 8",
+      "FullUrl": "/iraj/robaee/sh6"
+    },
+    {
+      "Id": 86570,
+      "Title": " Шумораи 9",
+      "FullUrl": "/iraj/robaee/sh7"
+    }
+  ]
+}

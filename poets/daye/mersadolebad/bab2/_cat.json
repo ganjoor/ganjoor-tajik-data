@@ -1,0 +1,35 @@
+{
+  "Id": 2400,
+  "PoetId": 102,
+  "ParentId": 2397,
+  "TajikTitle": " Боби дувум",
+  "FullUrl": "/daye/mersadolebad/bab2",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91869,
+      "Title": " Боби дувум дар баёни мабдаи мавҷӯдот",
+      "FullUrl": "/daye/mersadolebad/bab2/sh1"
+    },
+    {
+      "Id": 91870,
+      "Title": " Фасли дувум",
+      "FullUrl": "/daye/mersadolebad/bab2/sh2"
+    },
+    {
+      "Id": 91871,
+      "Title": " Фасли сим",
+      "FullUrl": "/daye/mersadolebad/bab2/sh3"
+    },
+    {
+      "Id": 91872,
+      "Title": " Фасли чаҳорум",
+      "FullUrl": "/daye/mersadolebad/bab2/sh4"
+    },
+    {
+      "Id": 91873,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/daye/mersadolebad/bab2/sh5"
+    }
+  ]
+}

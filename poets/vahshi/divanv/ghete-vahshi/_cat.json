@@ -1,0 +1,225 @@
+{
+  "Id": 201,
+  "PoetId": 11,
+  "ParentId": 198,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/vahshi/divanv/ghete-vahshi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 13610,
+      "Title": " Шумораи 1 - дар ситоиши яке аз ҳокимони шаръ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh1"
+    },
+    {
+      "Id": 13611,
+      "Title": " Шумораи 2 - бар тахти нишастани шоҳи Исмоил",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh2"
+    },
+    {
+      "Id": 13612,
+      "Title": " Шумораи 3 - ҳуруфи шароб",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh3"
+    },
+    {
+      "Id": 13613,
+      "Title": " Шумораи 4 - паноҳи ҷаҳон",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh4"
+    },
+    {
+      "Id": 13614,
+      "Title": " Шумораи 5 - лутф кардед",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh5"
+    },
+    {
+      "Id": 13615,
+      "Title": " Шумораи 6 - ваҳшӣ бе хонимон",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh6"
+    },
+    {
+      "Id": 13616,
+      "Title": " Шумораи 7 - чистон",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh7"
+    },
+    {
+      "Id": 13617,
+      "Title": " Шумораи 8 - даҳ бофқ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh8"
+    },
+    {
+      "Id": 13618,
+      "Title": " Шумораи 9 - сутури фақир",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh9"
+    },
+    {
+      "Id": 13619,
+      "Title": " Шумораи 10 - ҳаҷви ҳам хуб метавонам гуфт",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh10"
+    },
+    {
+      "Id": 13620,
+      "Title": " Шумораи 11 - дар хаёли ту",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh11"
+    },
+    {
+      "Id": 13621,
+      "Title": " Шумораи 12 - хари гадо",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh12"
+    },
+    {
+      "Id": 13622,
+      "Title": " Шумораи 13 - таби шоҳзода",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh13"
+    },
+    {
+      "Id": 13623,
+      "Title": " Шумораи 14 - сипеҳри мартаба , бктоши бег",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh14"
+    },
+    {
+      "Id": 13624,
+      "Title": " Шумораи 15 - мавзеи покон",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh15"
+    },
+    {
+      "Id": 13625,
+      "Title": " Шумораи 16 - ваҷҳи барот",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh16"
+    },
+    {
+      "Id": 13626,
+      "Title": " Шумораи 17 - астари гурусна",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh17"
+    },
+    {
+      "Id": 13627,
+      "Title": " Шумораи 18 - сртос",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh18"
+    },
+    {
+      "Id": 13628,
+      "Title": " Шумораи 19 - матбахи хоҷа",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh19"
+    },
+    {
+      "Id": 13629,
+      "Title": " Шумораи 20 - нишони бхрдӣ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh20"
+    },
+    {
+      "Id": 13630,
+      "Title": " Шумораи 21 - астар бе алаф",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh21"
+    },
+    {
+      "Id": 13631,
+      "Title": " Шумораи 22 - дар хаймаи сўдогрдон",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh22"
+    },
+    {
+      "Id": 13632,
+      "Title": " Шумораи 23 - аббоси беги гардуни қадар",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh23"
+    },
+    {
+      "Id": 13633,
+      "Title": " Шумораи 24 - ба муфт низ наярзад",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh24"
+    },
+    {
+      "Id": 13634,
+      "Title": " Шумораи 25 - моҳи нои тамом",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh25"
+    },
+    {
+      "Id": 13635,
+      "Title": " Шумораи 26 - яъне кашк",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh26"
+    },
+    {
+      "Id": 13636,
+      "Title": " Шумораи 27 - бар тахти нишастани шоҳи Исмоил",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh27"
+    },
+    {
+      "Id": 13637,
+      "Title": " Шумораи 28 - доруии корӣ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh28"
+    },
+    {
+      "Id": 13638,
+      "Title": " Шумораи 29 - ваҷҳи барот",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh29"
+    },
+    {
+      "Id": 13639,
+      "Title": " Шумораи 30 - ҳаҷв шумо ме кунам",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh30"
+    },
+    {
+      "Id": 13640,
+      "Title": " Шумораи 31 - фиғон аз абрӯии парчин",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh31"
+    },
+    {
+      "Id": 13641,
+      "Title": " Шумораи 32 - сари кул",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh32"
+    },
+    {
+      "Id": 13642,
+      "Title": " Шумораи 33 - базми торик",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh33"
+    },
+    {
+      "Id": 13643,
+      "Title": " Шумораи 34 - ғазанфари гилаи ҷорӣ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh34"
+    },
+    {
+      "Id": 13644,
+      "Title": " Шумораи 35 - мубораки бод",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh35"
+    },
+    {
+      "Id": 13645,
+      "Title": " Шумораи 36 - ҳаҷви шароб",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh36"
+    },
+    {
+      "Id": 13646,
+      "Title": " Шумораи 37 - мондаи бобо",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh37"
+    },
+    {
+      "Id": 13647,
+      "Title": " Шумораи 38 - дареғ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh38"
+    },
+    {
+      "Id": 13648,
+      "Title": " Шумораи 39 - дареғ аз ҷони қулӣ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh39"
+    },
+    {
+      "Id": 13649,
+      "Title": " Шумораи 40 - вафои дорӣ",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh40"
+    },
+    {
+      "Id": 13650,
+      "Title": " Шумораи 41 - баннои бахти бунёд",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh41"
+    },
+    {
+      "Id": 13651,
+      "Title": " Шумораи 42 - ҳаҷви хоҷа",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh42"
+    },
+    {
+      "Id": 13652,
+      "Title": " Шумораи 43 - таърихи илм",
+      "FullUrl": "/vahshi/divanv/ghete-vahshi/sh43"
+    }
+  ]
+}

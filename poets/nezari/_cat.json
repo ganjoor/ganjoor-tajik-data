@@ -1,0 +1,44 @@
+{
+  "Id": 2045,
+  "PoetId": 65,
+  "TajikTitle": " Ҳакими нзорӣ",
+  "FullUrl": "/nezari",
+  "ChildCats": [
+    {
+      "Id": 2046,
+      "Title": " ғазалиёт",
+      "FullUrl": "/nezari/ghazalnz"
+    },
+    {
+      "Id": 2078,
+      "Title": " дастурнома",
+      "FullUrl": "/nezari/dasturname"
+    },
+    {
+      "Id": 2081,
+      "Title": " тарҷеъот",
+      "FullUrl": "/nezari/tarjiatnz"
+    },
+    {
+      "Id": 2090,
+      "Title": " рубоиёт",
+      "FullUrl": "/nezari/robnez"
+    },
+    {
+      "Id": 2201,
+      "Title": " сафарнома",
+      "FullUrl": "/nezari/safarnamen"
+    },
+    {
+      "Id": 2202,
+      "Title": " Маснавии рӯзу шаб",
+      "FullUrl": "/nezari/rooz-o-shab"
+    },
+    {
+      "Id": 2897,
+      "Title": " Адаби нома",
+      "FullUrl": "/nezari/adabname"
+    }
+  ],
+  "Poems": []
+}

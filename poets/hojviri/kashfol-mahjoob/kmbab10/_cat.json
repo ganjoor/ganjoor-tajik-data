@@ -1,0 +1,40 @@
+{
+  "Id": 1761,
+  "PoetId": 53,
+  "ParentId": 1751,
+  "TajikTitle": " Боби фии зикри أӣмтҳми ман аҳли албит",
+  "FullUrl": "/hojviri/kashfol-mahjoob/kmbab10",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 49816,
+      "Title": " Бахши 1 - боби фии зикри أӣмтҳми ман аҳли албит",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab10/sh1"
+    },
+    {
+      "Id": 49817,
+      "Title": " Бахши 2 - 1 АбуМуҳамади алҳсни бен алӣ , карами аллоҳи виҷҳа",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab10/sh2"
+    },
+    {
+      "Id": 49818,
+      "Title": " Бахши 3 - 2 Абуабдуллои алҳусайн бен алии бен абии толиб , разии аллоҳи ънҳмо",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab10/sh3"
+    },
+    {
+      "Id": 49819,
+      "Title": " Бахши 4 - 3 Абулҳасани алии бен алҳусайн бен алии бен абии толиб , разии аллоҳи анҳуам",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab10/sh4"
+    },
+    {
+      "Id": 49820,
+      "Title": " Бахши 5 - 4 Абуҷаъфари мҳмдбни алии бен алҳусайн бен алии бен абии толиб , карами аллоҳи виҷҳау разии анҳуам",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab10/sh5"
+    },
+    {
+      "Id": 49821,
+      "Title": " Бахши 6 - 5 абўмҳмдҷъФрбни мҳмдбни алии бен алҳусайн бен алӣ , алсодқ , ризвони аллоҳи алайҳими аҷмъин",
+      "FullUrl": "/hojviri/kashfol-mahjoob/kmbab10/sh6"
+    }
+  ]
+}

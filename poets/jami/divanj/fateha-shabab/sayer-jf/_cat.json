@@ -1,0 +1,45 @@
+{
+  "Id": 2133,
+  "PoetId": 24,
+  "ParentId": 2125,
+  "TajikTitle": " Соири ашъор",
+  "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 79774,
+      "Title": " Шумораи 1 - фии тавҳиди албории ъзи исма",
+      "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf/sh1"
+    },
+    {
+      "Id": 79775,
+      "Title": " Шумораи 2 - фии наът алнабӣ алайҳи алслўаҳу ассалом",
+      "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf/sh2"
+    },
+    {
+      "Id": 79776,
+      "Title": " Шумораи 3 - фии манқибати амӣралмуъминӣни алии бен абии толиби карами аллоҳи таъолии виҷҳа",
+      "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf/sh3"
+    },
+    {
+      "Id": 79777,
+      "Title": " Шумораи 4 - фии манқибати сидолшҳдоءи саломи аллоҳи алайҳ",
+      "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf/sh4"
+    },
+    {
+      "Id": 79778,
+      "Title": " Шумораи 5 - фии манқибати аломоми алии бен Мӯсои алрзои разии аллоҳи ънҳмо",
+      "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf/sh5"
+    },
+    {
+      "Id": 79779,
+      "Title": " Шумораи 6 - муаммоҳо",
+      "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf/sh6"
+    },
+    {
+      "Id": 79780,
+      "Title": " Шумораи 7 - фии алмрбъ",
+      "FullUrl": "/jami/divanj/fateha-shabab/sayer-jf/sh7"
+    }
+  ]
+}

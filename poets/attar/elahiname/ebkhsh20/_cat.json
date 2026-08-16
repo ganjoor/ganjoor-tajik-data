@@ -1,0 +1,80 @@
+{
+  "Id": 769,
+  "PoetId": 9,
+  "ParentId": 708,
+  "TajikTitle": " Бахши бистум",
+  "FullUrl": "/attar/elahiname/ebkhsh20",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 33497,
+      "Title": " Алмқолаҳи алъшрўн",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh1"
+    },
+    {
+      "Id": 33498,
+      "Title": " Ҷавоби падар",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh2"
+    },
+    {
+      "Id": 33499,
+      "Title": " ( 1 ) ҳикояти шайх бо тарсо",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh3"
+    },
+    {
+      "Id": 33500,
+      "Title": " ( 2 ) гуфтори бузургӣ дар шинохтани ҳақ",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh4"
+    },
+    {
+      "Id": 33501,
+      "Title": " ( 3 ) ҳикояти марди сӯфӣ ки бар збидаҳ ошиқ шуд",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh5"
+    },
+    {
+      "Id": 33502,
+      "Title": " ( 4 ) ҳикояти Ардашеру мӯбаду писари шопӯр",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh6"
+    },
+    {
+      "Id": 33503,
+      "Title": " ( 5 ) ҳикояти Аёзу дарди чашм ӯ",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh7"
+    },
+    {
+      "Id": 33504,
+      "Title": " ( 6 ) ҳикояти Љорҷиси алайҳи ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh8"
+    },
+    {
+      "Id": 33505,
+      "Title": " ( 7 ) ҳикояти Юсуф бо Зулайхои алайҳи ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh9"
+    },
+    {
+      "Id": 33506,
+      "Title": " ( 8 ) ҳикояти абрҳими адҳам дар бодия",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh10"
+    },
+    {
+      "Id": 33507,
+      "Title": " ( 9 ) ҳикояти Шуайби алайҳи ассалом",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh11"
+    },
+    {
+      "Id": 33508,
+      "Title": " ( 10 ) ҳикоят дар аҳли дӯзах",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh12"
+    },
+    {
+      "Id": 33509,
+      "Title": " ( 11 ) ҳикояти султони Маҳмӯду Аёз",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh13"
+    },
+    {
+      "Id": 33510,
+      "Title": " ( 12 ) ҳикояти маҷнӯну Лайлӣ",
+      "FullUrl": "/attar/elahiname/ebkhsh20/sh14"
+    }
+  ]
+}

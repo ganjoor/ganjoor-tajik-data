@@ -1,0 +1,55 @@
+{
+  "Id": 2036,
+  "PoetId": 63,
+  "ParentId": 2034,
+  "TajikTitle": " мақтаот",
+  "FullUrl": "/azraghi/amogh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 69353,
+      "Title": " Шумораи 1",
+      "FullUrl": "/azraghi/amogh/sh1"
+    },
+    {
+      "Id": 69354,
+      "Title": " Шумораи 2",
+      "FullUrl": "/azraghi/amogh/sh2"
+    },
+    {
+      "Id": 69355,
+      "Title": " Шумораи 3",
+      "FullUrl": "/azraghi/amogh/sh3"
+    },
+    {
+      "Id": 69356,
+      "Title": " Шумораи 4",
+      "FullUrl": "/azraghi/amogh/sh4"
+    },
+    {
+      "Id": 69357,
+      "Title": " Шумораи 5",
+      "FullUrl": "/azraghi/amogh/sh5"
+    },
+    {
+      "Id": 69358,
+      "Title": " Шумораи 6",
+      "FullUrl": "/azraghi/amogh/sh6"
+    },
+    {
+      "Id": 69359,
+      "Title": " Шумораи 7",
+      "FullUrl": "/azraghi/amogh/sh7"
+    },
+    {
+      "Id": 69360,
+      "Title": " Шумораи 8",
+      "FullUrl": "/azraghi/amogh/sh8"
+    },
+    {
+      "Id": 69361,
+      "Title": " Шумораи 9",
+      "FullUrl": "/azraghi/amogh/sh9"
+    }
+  ]
+}

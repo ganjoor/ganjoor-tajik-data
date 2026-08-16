@@ -1,0 +1,760 @@
+{
+  "Id": 1720,
+  "PoetId": 44,
+  "ParentId": 1508,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/ghaani/ghetegh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 45641,
+      "Title": " Шумораи 1 - дар мусӣбати сидолсқлину Фхролкўнини ҳазрати абоабдиллоҳи аи лҳсини алайҳ ассалом гуяд",
+      "FullUrl": "/ghaani/ghetegh/sh1"
+    },
+    {
+      "Id": 45642,
+      "Title": " Шумораи 2 - дар ситоиши шоҳзодаи ризвону содаи Фаридуни мирзои тоб сроаҳ ме фармоед",
+      "FullUrl": "/ghaani/ghetegh/sh2"
+    },
+    {
+      "Id": 45643,
+      "Title": " Шумораи 3 - дар ситоиши амироломроءи алъзоми мирзои набии хони раҳма ллаҳ фармоед",
+      "FullUrl": "/ghaani/ghetegh/sh3"
+    },
+    {
+      "Id": 45644,
+      "Title": " Шумораи 4",
+      "FullUrl": "/ghaani/ghetegh/sh4"
+    },
+    {
+      "Id": 45645,
+      "Title": " Шумораи 5",
+      "FullUrl": "/ghaani/ghetegh/sh5"
+    },
+    {
+      "Id": 45646,
+      "Title": " Шумораи 6",
+      "FullUrl": "/ghaani/ghetegh/sh6"
+    },
+    {
+      "Id": 45647,
+      "Title": " Шумораи 7",
+      "FullUrl": "/ghaani/ghetegh/sh7"
+    },
+    {
+      "Id": 45648,
+      "Title": " Шумораи 8",
+      "FullUrl": "/ghaani/ghetegh/sh8"
+    },
+    {
+      "Id": 45649,
+      "Title": " Шумораи 9",
+      "FullUrl": "/ghaani/ghetegh/sh9"
+    },
+    {
+      "Id": 45650,
+      "Title": " Шумораи 10",
+      "FullUrl": "/ghaani/ghetegh/sh10"
+    },
+    {
+      "Id": 45651,
+      "Title": " Шумораи 11",
+      "FullUrl": "/ghaani/ghetegh/sh11"
+    },
+    {
+      "Id": 45652,
+      "Title": " Шумораи 12",
+      "FullUrl": "/ghaani/ghetegh/sh12"
+    },
+    {
+      "Id": 45653,
+      "Title": " Шумораи 13",
+      "FullUrl": "/ghaani/ghetegh/sh13"
+    },
+    {
+      "Id": 45654,
+      "Title": " Шумораи 14",
+      "FullUrl": "/ghaani/ghetegh/sh14"
+    },
+    {
+      "Id": 45655,
+      "Title": " Шумораи 15",
+      "FullUrl": "/ghaani/ghetegh/sh15"
+    },
+    {
+      "Id": 45656,
+      "Title": " Шумораи 16",
+      "FullUrl": "/ghaani/ghetegh/sh16"
+    },
+    {
+      "Id": 45657,
+      "Title": " Шумораи 17",
+      "FullUrl": "/ghaani/ghetegh/sh17"
+    },
+    {
+      "Id": 45658,
+      "Title": " Шумораи 18",
+      "FullUrl": "/ghaani/ghetegh/sh18"
+    },
+    {
+      "Id": 45659,
+      "Title": " Шумораи 19",
+      "FullUrl": "/ghaani/ghetegh/sh19"
+    },
+    {
+      "Id": 45660,
+      "Title": " Шумораи 20",
+      "FullUrl": "/ghaani/ghetegh/sh20"
+    },
+    {
+      "Id": 45661,
+      "Title": " Шумораи 21",
+      "FullUrl": "/ghaani/ghetegh/sh21"
+    },
+    {
+      "Id": 45662,
+      "Title": " Шумораи 22",
+      "FullUrl": "/ghaani/ghetegh/sh22"
+    },
+    {
+      "Id": 45663,
+      "Title": " Шумораи 23",
+      "FullUrl": "/ghaani/ghetegh/sh23"
+    },
+    {
+      "Id": 45664,
+      "Title": " Шумораи 24",
+      "FullUrl": "/ghaani/ghetegh/sh24"
+    },
+    {
+      "Id": 45665,
+      "Title": " Шумораи 25",
+      "FullUrl": "/ghaani/ghetegh/sh25"
+    },
+    {
+      "Id": 45666,
+      "Title": " Шумораи 26",
+      "FullUrl": "/ghaani/ghetegh/sh26"
+    },
+    {
+      "Id": 45667,
+      "Title": " Шумораи 27",
+      "FullUrl": "/ghaani/ghetegh/sh27"
+    },
+    {
+      "Id": 45668,
+      "Title": " Шумораи 28",
+      "FullUrl": "/ghaani/ghetegh/sh28"
+    },
+    {
+      "Id": 45669,
+      "Title": " Шумораи 29",
+      "FullUrl": "/ghaani/ghetegh/sh29"
+    },
+    {
+      "Id": 45670,
+      "Title": " Шумораи 30",
+      "FullUrl": "/ghaani/ghetegh/sh30"
+    },
+    {
+      "Id": 45671,
+      "Title": " Шумораи 31",
+      "FullUrl": "/ghaani/ghetegh/sh31"
+    },
+    {
+      "Id": 45672,
+      "Title": " Шумораи 32",
+      "FullUrl": "/ghaani/ghetegh/sh32"
+    },
+    {
+      "Id": 45673,
+      "Title": " Шумораи 33",
+      "FullUrl": "/ghaani/ghetegh/sh33"
+    },
+    {
+      "Id": 45674,
+      "Title": " Шумораи 34",
+      "FullUrl": "/ghaani/ghetegh/sh34"
+    },
+    {
+      "Id": 45675,
+      "Title": " Шумораи 35",
+      "FullUrl": "/ghaani/ghetegh/sh35"
+    },
+    {
+      "Id": 45676,
+      "Title": " Шумораи 36",
+      "FullUrl": "/ghaani/ghetegh/sh36"
+    },
+    {
+      "Id": 45677,
+      "Title": " Шумораи 37",
+      "FullUrl": "/ghaani/ghetegh/sh37"
+    },
+    {
+      "Id": 45678,
+      "Title": " Шумораи 38",
+      "FullUrl": "/ghaani/ghetegh/sh38"
+    },
+    {
+      "Id": 45679,
+      "Title": " Шумораи 39",
+      "FullUrl": "/ghaani/ghetegh/sh39"
+    },
+    {
+      "Id": 45680,
+      "Title": " Шумораи 40",
+      "FullUrl": "/ghaani/ghetegh/sh40"
+    },
+    {
+      "Id": 45681,
+      "Title": " Шумораи 41",
+      "FullUrl": "/ghaani/ghetegh/sh41"
+    },
+    {
+      "Id": 45682,
+      "Title": " Шумораи 42",
+      "FullUrl": "/ghaani/ghetegh/sh42"
+    },
+    {
+      "Id": 45683,
+      "Title": " Шумораи 43",
+      "FullUrl": "/ghaani/ghetegh/sh43"
+    },
+    {
+      "Id": 45684,
+      "Title": " Шумораи 44",
+      "FullUrl": "/ghaani/ghetegh/sh44"
+    },
+    {
+      "Id": 45685,
+      "Title": " Шумораи 45",
+      "FullUrl": "/ghaani/ghetegh/sh45"
+    },
+    {
+      "Id": 45686,
+      "Title": " Шумораи 46",
+      "FullUrl": "/ghaani/ghetegh/sh46"
+    },
+    {
+      "Id": 45687,
+      "Title": " Шумораи 47",
+      "FullUrl": "/ghaani/ghetegh/sh47"
+    },
+    {
+      "Id": 45688,
+      "Title": " Шумораи 48",
+      "FullUrl": "/ghaani/ghetegh/sh48"
+    },
+    {
+      "Id": 45689,
+      "Title": " Шумораи 49",
+      "FullUrl": "/ghaani/ghetegh/sh49"
+    },
+    {
+      "Id": 45690,
+      "Title": " Шумораи 50",
+      "FullUrl": "/ghaani/ghetegh/sh50"
+    },
+    {
+      "Id": 45691,
+      "Title": " Шумораи 51",
+      "FullUrl": "/ghaani/ghetegh/sh51"
+    },
+    {
+      "Id": 45692,
+      "Title": " Шумораи 52",
+      "FullUrl": "/ghaani/ghetegh/sh52"
+    },
+    {
+      "Id": 45693,
+      "Title": " Шумораи 53",
+      "FullUrl": "/ghaani/ghetegh/sh53"
+    },
+    {
+      "Id": 45694,
+      "Title": " Шумораи 54",
+      "FullUrl": "/ghaani/ghetegh/sh54"
+    },
+    {
+      "Id": 45695,
+      "Title": " Шумораи 55",
+      "FullUrl": "/ghaani/ghetegh/sh55"
+    },
+    {
+      "Id": 45696,
+      "Title": " Шумораи 56",
+      "FullUrl": "/ghaani/ghetegh/sh56"
+    },
+    {
+      "Id": 45697,
+      "Title": " Шумораи 57 - дар ситоиши амироломроءи алъзоми ҳусайни хони низоми аддавлаи ҳукмрон Форс гуяд",
+      "FullUrl": "/ghaani/ghetegh/sh57"
+    },
+    {
+      "Id": 45720,
+      "Title": " Шумораи 58",
+      "FullUrl": "/ghaani/ghetegh/sh58"
+    },
+    {
+      "Id": 45721,
+      "Title": " Шумораи 59",
+      "FullUrl": "/ghaani/ghetegh/sh59"
+    },
+    {
+      "Id": 45722,
+      "Title": " Шумораи 60",
+      "FullUrl": "/ghaani/ghetegh/sh60"
+    },
+    {
+      "Id": 45723,
+      "Title": " Шумораи 61",
+      "FullUrl": "/ghaani/ghetegh/sh61"
+    },
+    {
+      "Id": 45724,
+      "Title": " Шумораи 62",
+      "FullUrl": "/ghaani/ghetegh/sh62"
+    },
+    {
+      "Id": 45725,
+      "Title": " Шумораи 63",
+      "FullUrl": "/ghaani/ghetegh/sh63"
+    },
+    {
+      "Id": 45726,
+      "Title": " Шумораи 64",
+      "FullUrl": "/ghaani/ghetegh/sh64"
+    },
+    {
+      "Id": 45727,
+      "Title": " Шумораи 65",
+      "FullUrl": "/ghaani/ghetegh/sh65"
+    },
+    {
+      "Id": 45728,
+      "Title": " Шумораи 66",
+      "FullUrl": "/ghaani/ghetegh/sh66"
+    },
+    {
+      "Id": 45729,
+      "Title": " Шумораи 67",
+      "FullUrl": "/ghaani/ghetegh/sh67"
+    },
+    {
+      "Id": 45730,
+      "Title": " Шумораи 68",
+      "FullUrl": "/ghaani/ghetegh/sh68"
+    },
+    {
+      "Id": 45731,
+      "Title": " Шумораи 69",
+      "FullUrl": "/ghaani/ghetegh/sh69"
+    },
+    {
+      "Id": 45732,
+      "Title": " Шумораи 70",
+      "FullUrl": "/ghaani/ghetegh/sh70"
+    },
+    {
+      "Id": 45733,
+      "Title": " Шумораи 71",
+      "FullUrl": "/ghaani/ghetegh/sh71"
+    },
+    {
+      "Id": 45734,
+      "Title": " Шумораи 72",
+      "FullUrl": "/ghaani/ghetegh/sh72"
+    },
+    {
+      "Id": 45735,
+      "Title": " Шумораи 73",
+      "FullUrl": "/ghaani/ghetegh/sh73"
+    },
+    {
+      "Id": 45736,
+      "Title": " Шумораи 74",
+      "FullUrl": "/ghaani/ghetegh/sh74"
+    },
+    {
+      "Id": 45737,
+      "Title": " Шумораи 75",
+      "FullUrl": "/ghaani/ghetegh/sh75"
+    },
+    {
+      "Id": 45738,
+      "Title": " Шумораи 76",
+      "FullUrl": "/ghaani/ghetegh/sh76"
+    },
+    {
+      "Id": 45739,
+      "Title": " Шумораи 77",
+      "FullUrl": "/ghaani/ghetegh/sh77"
+    },
+    {
+      "Id": 45740,
+      "Title": " Шумораи 78",
+      "FullUrl": "/ghaani/ghetegh/sh78"
+    },
+    {
+      "Id": 45741,
+      "Title": " Шумораи 79",
+      "FullUrl": "/ghaani/ghetegh/sh79"
+    },
+    {
+      "Id": 45742,
+      "Title": " Шумораи 80",
+      "FullUrl": "/ghaani/ghetegh/sh80"
+    },
+    {
+      "Id": 45743,
+      "Title": " Шумораи 81",
+      "FullUrl": "/ghaani/ghetegh/sh81"
+    },
+    {
+      "Id": 45744,
+      "Title": " Шумораи 82",
+      "FullUrl": "/ghaani/ghetegh/sh82"
+    },
+    {
+      "Id": 45745,
+      "Title": " Шумораи 83",
+      "FullUrl": "/ghaani/ghetegh/sh83"
+    },
+    {
+      "Id": 45746,
+      "Title": " Шумораи 84",
+      "FullUrl": "/ghaani/ghetegh/sh84"
+    },
+    {
+      "Id": 45747,
+      "Title": " Шумораи 85",
+      "FullUrl": "/ghaani/ghetegh/sh85"
+    },
+    {
+      "Id": 45748,
+      "Title": " Шумораи 86",
+      "FullUrl": "/ghaani/ghetegh/sh86"
+    },
+    {
+      "Id": 45749,
+      "Title": " Шумораи 87",
+      "FullUrl": "/ghaani/ghetegh/sh87"
+    },
+    {
+      "Id": 45750,
+      "Title": " Шумораи 88",
+      "FullUrl": "/ghaani/ghetegh/sh88"
+    },
+    {
+      "Id": 45751,
+      "Title": " Шумораи 89",
+      "FullUrl": "/ghaani/ghetegh/sh89"
+    },
+    {
+      "Id": 45752,
+      "Title": " Шумораи 90",
+      "FullUrl": "/ghaani/ghetegh/sh90"
+    },
+    {
+      "Id": 45753,
+      "Title": " Шумораи 91",
+      "FullUrl": "/ghaani/ghetegh/sh91"
+    },
+    {
+      "Id": 45754,
+      "Title": " Шумораи 92",
+      "FullUrl": "/ghaani/ghetegh/sh92"
+    },
+    {
+      "Id": 45755,
+      "Title": " Шумораи 93",
+      "FullUrl": "/ghaani/ghetegh/sh93"
+    },
+    {
+      "Id": 45756,
+      "Title": " Шумораи 94",
+      "FullUrl": "/ghaani/ghetegh/sh94"
+    },
+    {
+      "Id": 45757,
+      "Title": " Шумораи 95",
+      "FullUrl": "/ghaani/ghetegh/sh95"
+    },
+    {
+      "Id": 45758,
+      "Title": " Шумораи 96",
+      "FullUrl": "/ghaani/ghetegh/sh96"
+    },
+    {
+      "Id": 45759,
+      "Title": " Шумораи 97",
+      "FullUrl": "/ghaani/ghetegh/sh97"
+    },
+    {
+      "Id": 45760,
+      "Title": " Шумораи 98",
+      "FullUrl": "/ghaani/ghetegh/sh98"
+    },
+    {
+      "Id": 45761,
+      "Title": " Шумораи 99",
+      "FullUrl": "/ghaani/ghetegh/sh99"
+    },
+    {
+      "Id": 45762,
+      "Title": " Шумораи 100",
+      "FullUrl": "/ghaani/ghetegh/sh100"
+    },
+    {
+      "Id": 45763,
+      "Title": " Шумораи 101",
+      "FullUrl": "/ghaani/ghetegh/sh101"
+    },
+    {
+      "Id": 45764,
+      "Title": " Шумораи 102",
+      "FullUrl": "/ghaani/ghetegh/sh102"
+    },
+    {
+      "Id": 45765,
+      "Title": " Шумораи 103",
+      "FullUrl": "/ghaani/ghetegh/sh103"
+    },
+    {
+      "Id": 45766,
+      "Title": " Шумораи 104",
+      "FullUrl": "/ghaani/ghetegh/sh104"
+    },
+    {
+      "Id": 45767,
+      "Title": " Шумораи 105",
+      "FullUrl": "/ghaani/ghetegh/sh105"
+    },
+    {
+      "Id": 45768,
+      "Title": " Шумораи 106",
+      "FullUrl": "/ghaani/ghetegh/sh106"
+    },
+    {
+      "Id": 45769,
+      "Title": " Шумораи 107",
+      "FullUrl": "/ghaani/ghetegh/sh107"
+    },
+    {
+      "Id": 45770,
+      "Title": " Шумораи 108",
+      "FullUrl": "/ghaani/ghetegh/sh108"
+    },
+    {
+      "Id": 45771,
+      "Title": " Шумораи 109",
+      "FullUrl": "/ghaani/ghetegh/sh109"
+    },
+    {
+      "Id": 45772,
+      "Title": " Шумораи 110",
+      "FullUrl": "/ghaani/ghetegh/sh110"
+    },
+    {
+      "Id": 45773,
+      "Title": " Шумораи 111",
+      "FullUrl": "/ghaani/ghetegh/sh111"
+    },
+    {
+      "Id": 45774,
+      "Title": " Шумораи 112",
+      "FullUrl": "/ghaani/ghetegh/sh112"
+    },
+    {
+      "Id": 45775,
+      "Title": " Шумораи 113",
+      "FullUrl": "/ghaani/ghetegh/sh113"
+    },
+    {
+      "Id": 45776,
+      "Title": " Шумораи 114",
+      "FullUrl": "/ghaani/ghetegh/sh114"
+    },
+    {
+      "Id": 45777,
+      "Title": " Шумораи 115",
+      "FullUrl": "/ghaani/ghetegh/sh115"
+    },
+    {
+      "Id": 45778,
+      "Title": " Шумораи 116",
+      "FullUrl": "/ghaani/ghetegh/sh116"
+    },
+    {
+      "Id": 45779,
+      "Title": " Шумораи 117",
+      "FullUrl": "/ghaani/ghetegh/sh117"
+    },
+    {
+      "Id": 45780,
+      "Title": " Шумораи 118",
+      "FullUrl": "/ghaani/ghetegh/sh118"
+    },
+    {
+      "Id": 45781,
+      "Title": " Шумораи 119",
+      "FullUrl": "/ghaani/ghetegh/sh119"
+    },
+    {
+      "Id": 45782,
+      "Title": " Шумораи 120",
+      "FullUrl": "/ghaani/ghetegh/sh120"
+    },
+    {
+      "Id": 45783,
+      "Title": " Шумораи 121",
+      "FullUrl": "/ghaani/ghetegh/sh121"
+    },
+    {
+      "Id": 45784,
+      "Title": " Шумораи 122",
+      "FullUrl": "/ghaani/ghetegh/sh122"
+    },
+    {
+      "Id": 45785,
+      "Title": " Шумораи 123",
+      "FullUrl": "/ghaani/ghetegh/sh123"
+    },
+    {
+      "Id": 45786,
+      "Title": " Шумораи 124",
+      "FullUrl": "/ghaani/ghetegh/sh124"
+    },
+    {
+      "Id": 45787,
+      "Title": " Шумораи 125",
+      "FullUrl": "/ghaani/ghetegh/sh125"
+    },
+    {
+      "Id": 45788,
+      "Title": " Шумораи 126",
+      "FullUrl": "/ghaani/ghetegh/sh126"
+    },
+    {
+      "Id": 45789,
+      "Title": " Шумораи 127",
+      "FullUrl": "/ghaani/ghetegh/sh127"
+    },
+    {
+      "Id": 45790,
+      "Title": " Шумораи 128",
+      "FullUrl": "/ghaani/ghetegh/sh128"
+    },
+    {
+      "Id": 45791,
+      "Title": " Шумораи 129",
+      "FullUrl": "/ghaani/ghetegh/sh129"
+    },
+    {
+      "Id": 45792,
+      "Title": " Шумораи 130",
+      "FullUrl": "/ghaani/ghetegh/sh130"
+    },
+    {
+      "Id": 45793,
+      "Title": " Шумораи 131",
+      "FullUrl": "/ghaani/ghetegh/sh131"
+    },
+    {
+      "Id": 45794,
+      "Title": " Шумораи 132",
+      "FullUrl": "/ghaani/ghetegh/sh132"
+    },
+    {
+      "Id": 45795,
+      "Title": " Шумораи 133",
+      "FullUrl": "/ghaani/ghetegh/sh133"
+    },
+    {
+      "Id": 45796,
+      "Title": " Шумораи 134",
+      "FullUrl": "/ghaani/ghetegh/sh134"
+    },
+    {
+      "Id": 45797,
+      "Title": " Шумораи 135",
+      "FullUrl": "/ghaani/ghetegh/sh135"
+    },
+    {
+      "Id": 45798,
+      "Title": " Шумораи 136",
+      "FullUrl": "/ghaani/ghetegh/sh136"
+    },
+    {
+      "Id": 45799,
+      "Title": " Шумораи 137",
+      "FullUrl": "/ghaani/ghetegh/sh137"
+    },
+    {
+      "Id": 45800,
+      "Title": " Шумораи 138",
+      "FullUrl": "/ghaani/ghetegh/sh138"
+    },
+    {
+      "Id": 45801,
+      "Title": " Шумораи 139",
+      "FullUrl": "/ghaani/ghetegh/sh139"
+    },
+    {
+      "Id": 45802,
+      "Title": " Шумораи 140",
+      "FullUrl": "/ghaani/ghetegh/sh140"
+    },
+    {
+      "Id": 45803,
+      "Title": " Шумораи 141 - дар таърихи вафоти шоҳзодаи мбрўри Комрони мирзои тоби аллоҳи сроаҳ",
+      "FullUrl": "/ghaani/ghetegh/sh141"
+    },
+    {
+      "Id": 45804,
+      "Title": " Шумораи 142",
+      "FullUrl": "/ghaani/ghetegh/sh142"
+    },
+    {
+      "Id": 45805,
+      "Title": " Шумораи 143",
+      "FullUrl": "/ghaani/ghetegh/sh143"
+    },
+    {
+      "Id": 45806,
+      "Title": " Шумораи 144",
+      "FullUrl": "/ghaani/ghetegh/sh144"
+    },
+    {
+      "Id": 45807,
+      "Title": " Шумораи 145",
+      "FullUrl": "/ghaani/ghetegh/sh145"
+    },
+    {
+      "Id": 45808,
+      "Title": " Шумораи 146",
+      "FullUrl": "/ghaani/ghetegh/sh146"
+    },
+    {
+      "Id": 45809,
+      "Title": " Шумораи 147",
+      "FullUrl": "/ghaani/ghetegh/sh147"
+    },
+    {
+      "Id": 45810,
+      "Title": " Шумораи 148",
+      "FullUrl": "/ghaani/ghetegh/sh148"
+    },
+    {
+      "Id": 45811,
+      "Title": " Шумораи 149",
+      "FullUrl": "/ghaani/ghetegh/sh149"
+    },
+    {
+      "Id": 45812,
+      "Title": " Шумораи 150",
+      "FullUrl": "/ghaani/ghetegh/sh150"
+    }
+  ]
+}

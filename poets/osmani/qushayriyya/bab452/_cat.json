@@ -1,0 +1,255 @@
+{
+  "Id": 2394,
+  "PoetId": 101,
+  "ParentId": 2389,
+  "TajikTitle": " Боби 4 то 52",
+  "FullUrl": "/osmani/qushayriyya/bab452",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91783,
+      "Title": " Боби чаҳорум - дар тавба",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh1"
+    },
+    {
+      "Id": 91784,
+      "Title": " Боби панҷум - дар муҷоҳида",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh2"
+    },
+    {
+      "Id": 91785,
+      "Title": " Боби шашум - дар хилвату азлат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh3"
+    },
+    {
+      "Id": 91786,
+      "Title": " Боби ҳафтум - дар тақво",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh4"
+    },
+    {
+      "Id": 91787,
+      "Title": " Боби ҳаштум - дар вараъ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh5"
+    },
+    {
+      "Id": 91788,
+      "Title": " Боби нуҳум - дар зуҳд",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh6"
+    },
+    {
+      "Id": 91789,
+      "Title": " Боби даҳум - дар хомӯшӣ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh7"
+    },
+    {
+      "Id": 91790,
+      "Title": " Боби ёздаҳум - дар хавф",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh8"
+    },
+    {
+      "Id": 91791,
+      "Title": " Боби давоздаҳум - дар рҷоء",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh9"
+    },
+    {
+      "Id": 91792,
+      "Title": " Боби сездаҳум - дар ҳузн",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh10"
+    },
+    {
+      "Id": 91793,
+      "Title": " Боби чаҳордаҳум - дар гуруснагӣу бгзоштни шаҳват",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh11"
+    },
+    {
+      "Id": 91794,
+      "Title": " Боби понҷдҳм - дар хушўъу тавозуъ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh12"
+    },
+    {
+      "Id": 91795,
+      "Title": " Боби шонздаҳум - дар мухолифати нафасу зикри ъибҳоء ӯ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh13"
+    },
+    {
+      "Id": 91796,
+      "Title": " Боби ҳафдаҳум - дар ҳасад",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh14"
+    },
+    {
+      "Id": 91797,
+      "Title": " Боби ҳиҷдҳм - дар ғайбат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh15"
+    },
+    {
+      "Id": 91798,
+      "Title": " Боби нӯздаҳум - андари қаноат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh16"
+    },
+    {
+      "Id": 91799,
+      "Title": " Боби бистум - андари таваккул",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh17"
+    },
+    {
+      "Id": 91800,
+      "Title": " Боби бист ваякам - дар шукр",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh18"
+    },
+    {
+      "Id": 91801,
+      "Title": " Боби бисту дувум - дар яқин",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh19"
+    },
+    {
+      "Id": 91802,
+      "Title": " Боби бисту сим - дар сабр",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh20"
+    },
+    {
+      "Id": 91803,
+      "Title": " Боби бисту чаҳорум - андари муроқибат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh21"
+    },
+    {
+      "Id": 91804,
+      "Title": " Боби бисту панҷум - дар ризо",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh22"
+    },
+    {
+      "Id": 91805,
+      "Title": " Боби бисту шашум - дар убудийят",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh23"
+    },
+    {
+      "Id": 91806,
+      "Title": " Боби бисту ҳафтум - дар иродат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh24"
+    },
+    {
+      "Id": 91807,
+      "Title": " Боби бисту ҳаштум - дар истиқомат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh25"
+    },
+    {
+      "Id": 91808,
+      "Title": " Боби бисту нуҳум - дар ихлос",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh26"
+    },
+    {
+      "Id": 91809,
+      "Title": " Боби сияҳам - дар сидқ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh27"
+    },
+    {
+      "Id": 91810,
+      "Title": " Боби сӣ ва якум - дар ҳаё",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh28"
+    },
+    {
+      "Id": 91811,
+      "Title": " Боби сӣу дувум - дар ҳуррият",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh29"
+    },
+    {
+      "Id": 91812,
+      "Title": " Боби сӣу сим - дар зикр",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh30"
+    },
+    {
+      "Id": 91813,
+      "Title": " Боби сӣ вчҳорм - дар футувват",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh31"
+    },
+    {
+      "Id": 91814,
+      "Title": " Боби сӣу панҷум - дар фаросат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh32"
+    },
+    {
+      "Id": 91815,
+      "Title": " Боби сӣу шашум - дар халқ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh33"
+    },
+    {
+      "Id": 91816,
+      "Title": " Боби сӣу ҳафтум - дар ҷӯаду сахо",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh34"
+    },
+    {
+      "Id": 91817,
+      "Title": " Боби сӣу ҳаштум - дар ғайрат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh35"
+    },
+    {
+      "Id": 91818,
+      "Title": " Боби сӣу нуҳум - дар вилоят",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh36"
+    },
+    {
+      "Id": 91819,
+      "Title": " Боби чиҳилум - дар дуо",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh37"
+    },
+    {
+      "Id": 91820,
+      "Title": " Боби чиҳил ва якум - дар фақр",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh38"
+    },
+    {
+      "Id": 91821,
+      "Title": " Боби чиҳилу дувум - дар тасаввуф",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh39"
+    },
+    {
+      "Id": 91822,
+      "Title": " Боби чиҳилу сим - дар адаб",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh40"
+    },
+    {
+      "Id": 91823,
+      "Title": " Боби чиҳилу чаҳорум - дар аҳкоми сафар",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh41"
+    },
+    {
+      "Id": 91824,
+      "Title": " Боби чиҳилу панҷум - дар суҳбат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh42"
+    },
+    {
+      "Id": 91825,
+      "Title": " Боби чиҳилу шашум - дар тавҳид",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh43"
+    },
+    {
+      "Id": 91826,
+      "Title": " Боби чиҳилу ҳафтум - дар аҳволи ин тайифаи вақти берун шудан аз дунё",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh44"
+    },
+    {
+      "Id": 91827,
+      "Title": " Боби чиҳилу ҳаштум - дар маърифат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh45"
+    },
+    {
+      "Id": 91828,
+      "Title": " Боби чиҳилу нуҳум - дар муҳаббат",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh46"
+    },
+    {
+      "Id": 91829,
+      "Title": " Боби панҷоҳум - дар шавқ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh47"
+    },
+    {
+      "Id": 91830,
+      "Title": " Боби панҷоҳ ва якум - дар нигоҳ дошт дили машойиху бгзоштни хилофи эшон",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh48"
+    },
+    {
+      "Id": 91831,
+      "Title": " Боби панҷоҳу дувум - дар самоъ",
+      "FullUrl": "/osmani/qushayriyya/bab452/sh49"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "Id": 689,
+  "PoetId": 37,
+  "ParentId": 688,
+  "TajikTitle": " Гузидаи ашъор",
+  "FullUrl": "/jabali/gozidej",
+  "ChildCats": [
+    {
+      "Id": 690,
+      "Title": " қасоид",
+      "FullUrl": "/jabali/gozidej/ghasidej"
+    }
+  ],
+  "Poems": []
+}

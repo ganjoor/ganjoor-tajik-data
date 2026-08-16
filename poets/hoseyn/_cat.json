@@ -1,0 +1,14 @@
+{
+  "Id": 2283,
+  "PoetId": 89,
+  "TajikTitle": " Ҳусайни хоразмӣ",
+  "FullUrl": "/hoseyn",
+  "ChildCats": [
+    {
+      "Id": 2284,
+      "Title": " Девони ашъор",
+      "FullUrl": "/hoseyn/divan"
+    }
+  ],
+  "Poems": []
+}

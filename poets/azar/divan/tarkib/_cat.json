@@ -1,0 +1,20 @@
+{
+  "Id": 2743,
+  "PoetId": 148,
+  "ParentId": 2739,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/azar/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118919,
+      "Title": " Шумораи 1 - дар зилзила Кошон фармоед",
+      "FullUrl": "/azar/divan/tarkib/sh1"
+    },
+    {
+      "Id": 118920,
+      "Title": " Шумораи 2 - дар марсияи бародар худ мегуяд",
+      "FullUrl": "/azar/divan/tarkib/sh2"
+    }
+  ]
+}

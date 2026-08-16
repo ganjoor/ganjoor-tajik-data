@@ -1,0 +1,20 @@
+{
+  "Id": 2003,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 98 - сӯраи албина ( лами икн ) - ?маккейа",
+  "FullUrl": "/meybodi/kashfol-asrar/s098",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67850,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s098/sh1"
+    },
+    {
+      "Id": 67851,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s098/sh2"
+    }
+  ]
+}

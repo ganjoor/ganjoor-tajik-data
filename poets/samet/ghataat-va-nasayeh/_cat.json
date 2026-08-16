@@ -1,0 +1,75 @@
+{
+  "Id": 2107,
+  "PoetId": 74,
+  "ParentId": 2098,
+  "TajikTitle": " Китоби алқтъоту алнсоиҳ",
+  "FullUrl": "/samet/ghataat-va-nasayeh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 76897,
+      "Title": " Шумораи 1 - китоби алқтъоту алнсоиҳ",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh1"
+    },
+    {
+      "Id": 76898,
+      "Title": " Шумораи 2 - ҳимоят дар фиреби дунё",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh2"
+    },
+    {
+      "Id": 76899,
+      "Title": " Шумораи 3 - насиҳати суқроти султон ро",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh3"
+    },
+    {
+      "Id": 76900,
+      "Title": " Шумораи 4 - дар бе вафоеи зану фарзанд",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh4"
+    },
+    {
+      "Id": 76901,
+      "Title": " Шумораи 5 - дар нафрат маҷоласт ғанӣ бо фақир",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh5"
+    },
+    {
+      "Id": 76902,
+      "Title": " Шумораи 6 - дар зуҳди ҳазрати исо",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh6"
+    },
+    {
+      "Id": 76903,
+      "Title": " Шумораи 7 - сухани гуфтани хона бо соҳибхона",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh7"
+    },
+    {
+      "Id": 76904,
+      "Title": " Шумораи 8 - ахбори хиролбшр ( с ) аз рӯзи маҳшар",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh8"
+    },
+    {
+      "Id": 76905,
+      "Title": " Шумораи 9 - суҳбати ғанӣ дар вақти фӯт бо малики аламут",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh9"
+    },
+    {
+      "Id": 76906,
+      "Title": " Шумораи 10 - ҳикояти иброҳӣми адҳам бо дарвеш",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh10"
+    },
+    {
+      "Id": 76907,
+      "Title": " Шумораи 11 - ҳикояти шахси мусофир",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh11"
+    },
+    {
+      "Id": 76908,
+      "Title": " Шумораи 12 - ҳикояти обид бо кӯр",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh12"
+    },
+    {
+      "Id": 76909,
+      "Title": " Шумораи 13 - вафоти Искандар",
+      "FullUrl": "/samet/ghataat-va-nasayeh/sh13"
+    }
+  ]
+}

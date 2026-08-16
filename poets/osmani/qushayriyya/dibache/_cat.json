@@ -1,0 +1,25 @@
+{
+  "Id": 2390,
+  "PoetId": 101,
+  "ParentId": 2389,
+  "TajikTitle": " дебоча",
+  "FullUrl": "/osmani/qushayriyya/dibache",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91664,
+      "Title": " Бахши 1",
+      "FullUrl": "/osmani/qushayriyya/dibache/sh1"
+    },
+    {
+      "Id": 91665,
+      "Title": " Бахши 2",
+      "FullUrl": "/osmani/qushayriyya/dibache/sh2"
+    },
+    {
+      "Id": 91666,
+      "Title": " Бахши 3 - аммо баъд",
+      "FullUrl": "/osmani/qushayriyya/dibache/sh3"
+    }
+  ]
+}

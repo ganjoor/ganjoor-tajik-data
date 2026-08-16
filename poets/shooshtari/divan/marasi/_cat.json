@@ -1,0 +1,240 @@
+{
+  "Id": 3019,
+  "PoetId": 176,
+  "ParentId": 3018,
+  "TajikTitle": " Мадоеҳу мросӣ",
+  "FullUrl": "/shooshtari/divan/marasi",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131873,
+      "Title": " Шумораи 1 - дар мадҳи хоҷаи коиноти мҳмдбни Абдуллоҳи салавоти аллоҳу саломаи алайҳ",
+      "FullUrl": "/shooshtari/divan/marasi/sh1"
+    },
+    {
+      "Id": 131874,
+      "Title": " Шумораи 2 - дар наъти паёмбари акрам ( с )",
+      "FullUrl": "/shooshtari/divan/marasi/sh2"
+    },
+    {
+      "Id": 131875,
+      "Title": " Шумораи 3 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh3"
+    },
+    {
+      "Id": 131876,
+      "Title": " Шумораи 4 - дар таҳнияти иди ғадиру мадҳи ҳазрати амир ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh4"
+    },
+    {
+      "Id": 131877,
+      "Title": " Шумораи 5 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh5"
+    },
+    {
+      "Id": 131878,
+      "Title": " Шумораи 6 - дар мадҳи иъсўби дайни амӣралмуъминӣн ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh6"
+    },
+    {
+      "Id": 131879,
+      "Title": " Шумораи 7 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh7"
+    },
+    {
+      "Id": 131880,
+      "Title": " Шумораи 8 - дар мадҳи мавлои муттақеони амирмؤмнон ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh8"
+    },
+    {
+      "Id": 131881,
+      "Title": " Шумораи 9 - дар манқибати шоҳи вилояти алии алайҳи ассалом",
+      "FullUrl": "/shooshtari/divan/marasi/sh9"
+    },
+    {
+      "Id": 131882,
+      "Title": " Шумораи 10 - дар мадҳи соқии кавсари амӣралмуъминӣни алайҳи ассалом",
+      "FullUrl": "/shooshtari/divan/marasi/sh10"
+    },
+    {
+      "Id": 131883,
+      "Title": " Шумораи 11 - дар мадҳи шоҳи хайбаргири ҳазрати амир ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh11"
+    },
+    {
+      "Id": 131884,
+      "Title": " Шумораи 12 - дар мадҳи шери кирдигори ҳайдари каррори алӣ ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh12"
+    },
+    {
+      "Id": 131885,
+      "Title": " Шумораи 13 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh13"
+    },
+    {
+      "Id": 131886,
+      "Title": " Шумораи 14 - дар мадҳи амирмؤмнони алии алайҳи ассалом",
+      "FullUrl": "/shooshtari/divan/marasi/sh14"
+    },
+    {
+      "Id": 131887,
+      "Title": " Шумораи 15 - дар мадҳу манқибати амирмؤмнони алии алайҳи ассалом",
+      "FullUrl": "/shooshtari/divan/marasi/sh15"
+    },
+    {
+      "Id": 131888,
+      "Title": " Шумораи 16 - дар мадҳи мавлои алмуваҳидини амӣралмуъминӣни алии алайҳи ассалом",
+      "FullUrl": "/shooshtari/divan/marasi/sh16"
+    },
+    {
+      "Id": 131889,
+      "Title": " Шумораи 17 - дар мадҳи ҳазрати Заҳрои ълиҳоолслом",
+      "FullUrl": "/shooshtari/divan/marasi/sh17"
+    },
+    {
+      "Id": 131890,
+      "Title": " Шумораи 18 - дар мадҳи сибти Акбари ҳазрати эмоми ҳасани Муҷтабо ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh18"
+    },
+    {
+      "Id": 131891,
+      "Title": " Шумораи 19 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh19"
+    },
+    {
+      "Id": 131892,
+      "Title": " Шумораи 20 - дар мадҳи солори шаҳидони ҳазрати эмоми ҳусайн ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh20"
+    },
+    {
+      "Id": 131893,
+      "Title": " Шумораи 21 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh21"
+    },
+    {
+      "Id": 131894,
+      "Title": " Шумораи 22 - дар мадҳи ҳазрати саҷҷод ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh22"
+    },
+    {
+      "Id": 131895,
+      "Title": " Шумораи 23 - дар мадҳи ҳазрати Мӯсои бен ҷаъфар ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh23"
+    },
+    {
+      "Id": 131896,
+      "Title": " Шумораи 24 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh24"
+    },
+    {
+      "Id": 131897,
+      "Title": " Шумораи 25 - дар мадҳи сомини алоъма ҳазрати ризо ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh25"
+    },
+    {
+      "Id": 131898,
+      "Title": " Шумораи 26 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh26"
+    },
+    {
+      "Id": 131899,
+      "Title": " Шумораи 27 - дар манқибати ҳазрати ризо ( ъ )у изҳори иштиёқи зиёрати он бузургвор",
+      "FullUrl": "/shooshtari/divan/marasi/sh27"
+    },
+    {
+      "Id": 131900,
+      "Title": " Шумораи 28 - дар мадҳи ҳазрати ризо ( ъ )у тақозои сала",
+      "FullUrl": "/shooshtari/divan/marasi/sh28"
+    },
+    {
+      "Id": 131901,
+      "Title": " Шумораи 29 - дар мадҳи ҳазрати ризо ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh29"
+    },
+    {
+      "Id": 131902,
+      "Title": " Шумораи 30 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh30"
+    },
+    {
+      "Id": 131903,
+      "Title": " Шумораи 31 - қасида дар мадҳу манқибати ҳазрати соҳиб алзмон ( аҷ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh31"
+    },
+    {
+      "Id": 131904,
+      "Title": " Шумораи 32 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh32"
+    },
+    {
+      "Id": 131905,
+      "Title": " Шумораи 33 - дар мадҳи ҳазрати зайнаби саломи аллоҳи алайҳо",
+      "FullUrl": "/shooshtari/divan/marasi/sh33"
+    },
+    {
+      "Id": 131906,
+      "Title": " Шумораи 34 - дар мадҳи ҳазрати Абулфазл ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh34"
+    },
+    {
+      "Id": 131907,
+      "Title": " Шумораи 35 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh35"
+    },
+    {
+      "Id": 131908,
+      "Title": " Шумораи 36 - таҷдиди матлаъи дувум",
+      "FullUrl": "/shooshtari/divan/marasi/sh36"
+    },
+    {
+      "Id": 131909,
+      "Title": " Шумораи 37 - дар шаҳодати ҳазрати Абулфазл ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh37"
+    },
+    {
+      "Id": 131910,
+      "Title": " Шумораи 38 - таҷдиди матлаъи дувум",
+      "FullUrl": "/shooshtari/divan/marasi/sh38"
+    },
+    {
+      "Id": 131911,
+      "Title": " Шумораи 39 - дар мадҳу манқибату зикри шаҳодати ҳазрати алии Акбар ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh39"
+    },
+    {
+      "Id": 131912,
+      "Title": " Шумораи 40 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh40"
+    },
+    {
+      "Id": 131913,
+      "Title": " Шумораи 41 - дар шаҳодати ҳазрати алии Акбар ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh41"
+    },
+    {
+      "Id": 131914,
+      "Title": " Шумораи 42 - дар ришодату шаҳодати ҳазрати мусаллам ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh42"
+    },
+    {
+      "Id": 131915,
+      "Title": " Шумораи 43 - таҷдиди матлаъ",
+      "FullUrl": "/shooshtari/divan/marasi/sh43"
+    },
+    {
+      "Id": 131916,
+      "Title": " Шумораи 44 - дар шаҳодати ҳазрати қосим ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh44"
+    },
+    {
+      "Id": 131917,
+      "Title": " Шумораи 45 - дар мадҳу марсияи бузургони дайни алайҳими саломи аллоҳ",
+      "FullUrl": "/shooshtari/divan/marasi/sh45"
+    },
+    {
+      "Id": 131918,
+      "Title": " Шумораи 46 - дар мусӣбати солори шаҳидон ( ъ )",
+      "FullUrl": "/shooshtari/divan/marasi/sh46"
+    }
+  ]
+}

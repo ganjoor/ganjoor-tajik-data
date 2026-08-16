@@ -1,0 +1,14 @@
+{
+  "Id": 2678,
+  "PoetId": 142,
+  "TajikTitle": " Қатарони табризӣ",
+  "FullUrl": "/ghatran",
+  "ChildCats": [
+    {
+      "Id": 2679,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ghatran/divan"
+    }
+  ],
+  "Poems": []
+}

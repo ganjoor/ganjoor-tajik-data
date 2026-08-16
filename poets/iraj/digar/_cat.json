@@ -1,0 +1,35 @@
+{
+  "Id": 2282,
+  "PoetId": 88,
+  "ParentId": 2271,
+  "TajikTitle": " Ашъори дигар",
+  "FullUrl": "/iraj/digar",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 86596,
+      "Title": " Шумораи 1 - ман гирифтам ту нагир",
+      "FullUrl": "/iraj/digar/sh1"
+    },
+    {
+      "Id": 86597,
+      "Title": " Шумораи 2 - чаҳ аҷаб ?",
+      "FullUrl": "/iraj/digar/sh2"
+    },
+    {
+      "Id": 86598,
+      "Title": " Шумораи 3 - кору бор",
+      "FullUrl": "/iraj/digar/sh3"
+    },
+    {
+      "Id": 86599,
+      "Title": " Шумораи 4 - оқибати заъифӣ",
+      "FullUrl": "/iraj/digar/sh4"
+    },
+    {
+      "Id": 86600,
+      "Title": " Шумораи 5 - ханда",
+      "FullUrl": "/iraj/digar/sh5"
+    }
+  ]
+}

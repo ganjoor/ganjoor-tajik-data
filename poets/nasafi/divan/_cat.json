@@ -1,0 +1,41 @@
+{
+  "Id": 3067,
+  "PoetId": 181,
+  "ParentId": 3066,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/nasafi/divan",
+  "ChildCats": [
+    {
+      "Id": 3068,
+      "Title": " ғазалиёт",
+      "FullUrl": "/nasafi/divan/ghazal"
+    },
+    {
+      "Id": 3069,
+      "Title": " қасоид",
+      "FullUrl": "/nasafi/divan/ghaside"
+    },
+    {
+      "Id": 3070,
+      "Title": " маснавӣот",
+      "FullUrl": "/nasafi/divan/masnavi"
+    },
+    {
+      "Id": 3071,
+      "Title": " мусамматот",
+      "FullUrl": "/nasafi/divan/mosammat"
+    },
+    {
+      "Id": 3072,
+      "Title": " рубоиёт",
+      "FullUrl": "/nasafi/divan/robaee"
+    }
+  ],
+  "Poems": [
+    {
+      "Id": 134881,
+      "Title": " Таркиби банд - дар марсияи ғозӣ додхоҳ гуфта",
+      "FullUrl": "/nasafi/divan/tarkib"
+    }
+  ]
+}

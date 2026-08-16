@@ -1,0 +1,24 @@
+{
+  "Id": 2361,
+  "PoetId": 98,
+  "TajikTitle": " Қоими мақоми Фароҳонӣ",
+  "FullUrl": "/ghaemmagham",
+  "ChildCats": [
+    {
+      "Id": 2362,
+      "Title": " Девони ашъор",
+      "FullUrl": "/ghaemmagham/divan"
+    },
+    {
+      "Id": 2366,
+      "Title": " ҷлоирномаҳ",
+      "FullUrl": "/ghaemmagham/jalayername"
+    },
+    {
+      "Id": 2367,
+      "Title": " мншот",
+      "FullUrl": "/ghaemmagham/monshaat"
+    }
+  ],
+  "Poems": []
+}

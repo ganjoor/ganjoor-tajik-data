@@ -1,0 +1,35 @@
+{
+  "Id": 2348,
+  "PoetId": 23,
+  "ParentId": 2347,
+  "TajikTitle": " Фасли аввал",
+  "FullUrl": "/shabestari/saadatname/bab4/fasl1",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 89629,
+      "Title": " Бахши 1 - албоби алробъи фии афъолаи таъолӣу тақаддуси алФсли алаввали фии ҳқиқаҳи алҷбру алқдри илми алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl1/sh1"
+    },
+    {
+      "Id": 89630,
+      "Title": " Бахши 2 - айни алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl1/sh2"
+    },
+    {
+      "Id": 89631,
+      "Title": " Бахши 3 - ҳақи алиқин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl1/sh3"
+    },
+    {
+      "Id": 89632,
+      "Title": " Бахши 4 - ҳикоят",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl1/sh4"
+    },
+    {
+      "Id": 89633,
+      "Title": " Бахши 5 - алзлоли улмубин",
+      "FullUrl": "/shabestari/saadatname/bab4/fasl1/sh5"
+    }
+  ]
+}

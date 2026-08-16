@@ -1,0 +1,25 @@
+{
+  "Id": 2996,
+  "PoetId": 173,
+  "ParentId": 2993,
+  "TajikTitle": " тарҷеъот",
+  "FullUrl": "/bolandeghbal/divan/tarjee",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 131475,
+      "Title": " Шумораи 1",
+      "FullUrl": "/bolandeghbal/divan/tarjee/sh1"
+    },
+    {
+      "Id": 131476,
+      "Title": " Шумораи 2 - дар шарҳи аҳволи худ ҳазрати волои мирзои ҷаъфари хони ҳақоиқнигор ромхотб карда гуяд",
+      "FullUrl": "/bolandeghbal/divan/tarjee/sh2"
+    },
+    {
+      "Id": 131477,
+      "Title": " Шумораи 3",
+      "FullUrl": "/bolandeghbal/divan/tarjee/sh3"
+    }
+  ]
+}

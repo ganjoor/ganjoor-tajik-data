@@ -1,0 +1,385 @@
+{
+  "Id": 1822,
+  "PoetId": 55,
+  "ParentId": 1821,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/shater/ghazalsha",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 50683,
+      "Title": " Шумораи 1 - гирифторон",
+      "FullUrl": "/shater/ghazalsha/sh1"
+    },
+    {
+      "Id": 50684,
+      "Title": " Шумораи 2 - хотира",
+      "FullUrl": "/shater/ghazalsha/sh2"
+    },
+    {
+      "Id": 50685,
+      "Title": " Шумораи 3 - ғами озодӣ",
+      "FullUrl": "/shater/ghazalsha/sh3"
+    },
+    {
+      "Id": 50686,
+      "Title": " Шумораи 4 - орзӯ",
+      "FullUrl": "/shater/ghazalsha/sh4"
+    },
+    {
+      "Id": 50687,
+      "Title": " Шумораи 5 - мсўзон",
+      "FullUrl": "/shater/ghazalsha/sh5"
+    },
+    {
+      "Id": 50688,
+      "Title": " Шумораи 6 - табарӣ",
+      "FullUrl": "/shater/ghazalsha/sh6"
+    },
+    {
+      "Id": 50689,
+      "Title": " Шумораи 7 - ҷустуҷӯ",
+      "FullUrl": "/shater/ghazalsha/sh7"
+    },
+    {
+      "Id": 50690,
+      "Title": " Шумораи 8 - бедории мо",
+      "FullUrl": "/shater/ghazalsha/sh8"
+    },
+    {
+      "Id": 50691,
+      "Title": " Шумораи 9 - шавқи ҷамол",
+      "FullUrl": "/shater/ghazalsha/sh9"
+    },
+    {
+      "Id": 50692,
+      "Title": " Шумораи 10 - нақши худ",
+      "FullUrl": "/shater/ghazalsha/sh10"
+    },
+    {
+      "Id": 50693,
+      "Title": " Шумораи 11 - гули бодом",
+      "FullUrl": "/shater/ghazalsha/sh11"
+    },
+    {
+      "Id": 50694,
+      "Title": " Шумораи 12 - дили гумшуда",
+      "FullUrl": "/shater/ghazalsha/sh12"
+    },
+    {
+      "Id": 50695,
+      "Title": " Шумораи 13 - нуқтаи холи ту",
+      "FullUrl": "/shater/ghazalsha/sh13"
+    },
+    {
+      "Id": 50696,
+      "Title": " Шумораи 14 - призод",
+      "FullUrl": "/shater/ghazalsha/sh14"
+    },
+    {
+      "Id": 50697,
+      "Title": " Шумораи 15 - ниёз",
+      "FullUrl": "/shater/ghazalsha/sh15"
+    },
+    {
+      "Id": 50698,
+      "Title": " Шумораи 16 - рухи зебо",
+      "FullUrl": "/shater/ghazalsha/sh16"
+    },
+    {
+      "Id": 50699,
+      "Title": " Шумораи 17 - савдои дӯст",
+      "FullUrl": "/shater/ghazalsha/sh17"
+    },
+    {
+      "Id": 50700,
+      "Title": " Шумораи 18 - ашки биқрорӣ",
+      "FullUrl": "/shater/ghazalsha/sh18"
+    },
+    {
+      "Id": 50701,
+      "Title": " Шумораи 19 - тишнагӣ",
+      "FullUrl": "/shater/ghazalsha/sh19"
+    },
+    {
+      "Id": 50702,
+      "Title": " Шумораи 20 - чашми наргис",
+      "FullUrl": "/shater/ghazalsha/sh20"
+    },
+    {
+      "Id": 50703,
+      "Title": " Шумораи 21 - оташӣ дар хирман",
+      "FullUrl": "/shater/ghazalsha/sh21"
+    },
+    {
+      "Id": 50704,
+      "Title": " Шумораи 22 - таъбири хоб",
+      "FullUrl": "/shater/ghazalsha/sh22"
+    },
+    {
+      "Id": 50705,
+      "Title": " Шумораи 23 - дому дона",
+      "FullUrl": "/shater/ghazalsha/sh23"
+    },
+    {
+      "Id": 50706,
+      "Title": " Шумораи 24 - назора",
+      "FullUrl": "/shater/ghazalsha/sh24"
+    },
+    {
+      "Id": 50707,
+      "Title": " Шумораи 25 - шаби ҳиҷрон",
+      "FullUrl": "/shater/ghazalsha/sh25"
+    },
+    {
+      "Id": 50708,
+      "Title": " Шумораи 26 - сафар бо ӯ",
+      "FullUrl": "/shater/ghazalsha/sh26"
+    },
+    {
+      "Id": 50709,
+      "Title": " Шумораи 27 - баҳона",
+      "FullUrl": "/shater/ghazalsha/sh27"
+    },
+    {
+      "Id": 50710,
+      "Title": " Шумораи 28 - захму марҳам",
+      "FullUrl": "/shater/ghazalsha/sh28"
+    },
+    {
+      "Id": 50711,
+      "Title": " Шумораи 29 - дили гумшуда",
+      "FullUrl": "/shater/ghazalsha/sh29"
+    },
+    {
+      "Id": 50712,
+      "Title": " Шумораи 30 - ғавғои маҳшар",
+      "FullUrl": "/shater/ghazalsha/sh30"
+    },
+    {
+      "Id": 50713,
+      "Title": " Шумораи 31 - чашма , дарё , қатра",
+      "FullUrl": "/shater/ghazalsha/sh31"
+    },
+    {
+      "Id": 50714,
+      "Title": " Шумораи 32 - хмхонаҳи ҳақ",
+      "FullUrl": "/shater/ghazalsha/sh32"
+    },
+    {
+      "Id": 50715,
+      "Title": " Шумораи 33 - ҳиммати мардона",
+      "FullUrl": "/shater/ghazalsha/sh33"
+    },
+    {
+      "Id": 50716,
+      "Title": " Шумораи 34 - сайди дил",
+      "FullUrl": "/shater/ghazalsha/sh34"
+    },
+    {
+      "Id": 50717,
+      "Title": " Шумораи 35 - бозори сунбул",
+      "FullUrl": "/shater/ghazalsha/sh35"
+    },
+    {
+      "Id": 50718,
+      "Title": " Шумораи 36 - чашми ҳиндӯ",
+      "FullUrl": "/shater/ghazalsha/sh36"
+    },
+    {
+      "Id": 50719,
+      "Title": " Шумораи 37 - моҷарои дил",
+      "FullUrl": "/shater/ghazalsha/sh37"
+    },
+    {
+      "Id": 50720,
+      "Title": " Шумораи 38 - талху ширин",
+      "FullUrl": "/shater/ghazalsha/sh38"
+    },
+    {
+      "Id": 50721,
+      "Title": " Шумораи 39 - муждаи дидор",
+      "FullUrl": "/shater/ghazalsha/sh39"
+    },
+    {
+      "Id": 50722,
+      "Title": " Шумораи 40 - наққоши тақдир",
+      "FullUrl": "/shater/ghazalsha/sh40"
+    },
+    {
+      "Id": 50723,
+      "Title": " Шумораи 41 - нақши ту",
+      "FullUrl": "/shater/ghazalsha/sh41"
+    },
+    {
+      "Id": 50724,
+      "Title": " Шумораи 42 - оташи сина",
+      "FullUrl": "/shater/ghazalsha/sh42"
+    },
+    {
+      "Id": 50725,
+      "Title": " Шумораи 43 - хоби олӯдагон",
+      "FullUrl": "/shater/ghazalsha/sh43"
+    },
+    {
+      "Id": 50726,
+      "Title": " Шумораи 44 - сайди ғарқа дар хӯн",
+      "FullUrl": "/shater/ghazalsha/sh44"
+    },
+    {
+      "Id": 50727,
+      "Title": " Шумораи 45 - нигарон рӯй ӯ",
+      "FullUrl": "/shater/ghazalsha/sh45"
+    },
+    {
+      "Id": 50728,
+      "Title": " Шумораи 46 - зулфу хол",
+      "FullUrl": "/shater/ghazalsha/sh46"
+    },
+    {
+      "Id": 50729,
+      "Title": " Шумораи 47 - иштиёқи ҷамол",
+      "FullUrl": "/shater/ghazalsha/sh47"
+    },
+    {
+      "Id": 50730,
+      "Title": " Шумораи 48 - шефтаи шайдое",
+      "FullUrl": "/shater/ghazalsha/sh48"
+    },
+    {
+      "Id": 50731,
+      "Title": " Шумораи 49 - тавбаи шикастам",
+      "FullUrl": "/shater/ghazalsha/sh49"
+    },
+    {
+      "Id": 50732,
+      "Title": " Шумораи 50 - овозаи ошиқӣ",
+      "FullUrl": "/shater/ghazalsha/sh50"
+    },
+    {
+      "Id": 50733,
+      "Title": " Шумораи 51 - ҳалқаи зулф",
+      "FullUrl": "/shater/ghazalsha/sh51"
+    },
+    {
+      "Id": 50734,
+      "Title": " Шумораи 52 - дилбари фарзона",
+      "FullUrl": "/shater/ghazalsha/sh52"
+    },
+    {
+      "Id": 50735,
+      "Title": " Шумораи 53 - паридан аз ошиёна",
+      "FullUrl": "/shater/ghazalsha/sh53"
+    },
+    {
+      "Id": 50736,
+      "Title": " Шумораи 54 - сархушам",
+      "FullUrl": "/shater/ghazalsha/sh54"
+    },
+    {
+      "Id": 50737,
+      "Title": " Шумораи 55 - шотири ишқ",
+      "FullUrl": "/shater/ghazalsha/sh55"
+    },
+    {
+      "Id": 50738,
+      "Title": " Шумораи 56 - ҳилла",
+      "FullUrl": "/shater/ghazalsha/sh56"
+    },
+    {
+      "Id": 50739,
+      "Title": " Шумораи 57 - ҷоми ҷаҳони байн",
+      "FullUrl": "/shater/ghazalsha/sh57"
+    },
+    {
+      "Id": 50740,
+      "Title": " Шумораи 58 - пардаҳои роз",
+      "FullUrl": "/shater/ghazalsha/sh58"
+    },
+    {
+      "Id": 50741,
+      "Title": " Шумораи 59 - мабдаи бурҳон",
+      "FullUrl": "/shater/ghazalsha/sh59"
+    },
+    {
+      "Id": 50742,
+      "Title": " Шумораи 60 - гавҳар",
+      "FullUrl": "/shater/ghazalsha/sh60"
+    },
+    {
+      "Id": 50743,
+      "Title": " Шумораи 61 - гулгуни қабо , хунини кафан",
+      "FullUrl": "/shater/ghazalsha/sh61"
+    },
+    {
+      "Id": 50744,
+      "Title": " Шумораи 62 - бедили ҳайрон",
+      "FullUrl": "/shater/ghazalsha/sh62"
+    },
+    {
+      "Id": 50745,
+      "Title": " Шумораи 63 - рақиб",
+      "FullUrl": "/shater/ghazalsha/sh63"
+    },
+    {
+      "Id": 50746,
+      "Title": " Шумораи 64 - забунии дил",
+      "FullUrl": "/shater/ghazalsha/sh64"
+    },
+    {
+      "Id": 50747,
+      "Title": " Шумораи 65 - тамошо",
+      "FullUrl": "/shater/ghazalsha/sh65"
+    },
+    {
+      "Id": 50748,
+      "Title": " Шумораи 66 - ояи раҳмат",
+      "FullUrl": "/shater/ghazalsha/sh66"
+    },
+    {
+      "Id": 50749,
+      "Title": " Шумораи 67 - таманно",
+      "FullUrl": "/shater/ghazalsha/sh67"
+    },
+    {
+      "Id": 50750,
+      "Title": " Шумораи 68 - нукта ба нукта , мӯ ба мӯ",
+      "FullUrl": "/shater/ghazalsha/sh68"
+    },
+    {
+      "Id": 50751,
+      "Title": " Шумораи 69 - хаёли ту",
+      "FullUrl": "/shater/ghazalsha/sh69"
+    },
+    {
+      "Id": 50752,
+      "Title": " Шумораи 70 - гиреҳи мор ба мор",
+      "FullUrl": "/shater/ghazalsha/sh70"
+    },
+    {
+      "Id": 50753,
+      "Title": " Шумораи 71 - дақиқа , дақиқа",
+      "FullUrl": "/shater/ghazalsha/sh71"
+    },
+    {
+      "Id": 50754,
+      "Title": " Шумораи 72 - зулфу шона",
+      "FullUrl": "/shater/ghazalsha/sh72"
+    },
+    {
+      "Id": 50755,
+      "Title": " Шумораи 73 - гули шаби бӯ",
+      "FullUrl": "/shater/ghazalsha/sh73"
+    },
+    {
+      "Id": 50756,
+      "Title": " Шумораи 74 - боз , дил май барӣ",
+      "FullUrl": "/shater/ghazalsha/sh74"
+    },
+    {
+      "Id": 50757,
+      "Title": " Шумораи 75 - ватани ту",
+      "FullUrl": "/shater/ghazalsha/sh75"
+    }
+  ]
+}

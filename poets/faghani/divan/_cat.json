@@ -1,0 +1,45 @@
+{
+  "Id": 2482,
+  "PoetId": 115,
+  "ParentId": 2481,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/faghani/divan",
+  "ChildCats": [
+    {
+      "Id": 2483,
+      "Title": " ғазалиёт",
+      "FullUrl": "/faghani/divan/ghazal"
+    },
+    {
+      "Id": 2484,
+      "Title": " қасоид",
+      "FullUrl": "/faghani/divan/ghaside"
+    },
+    {
+      "Id": 2485,
+      "Title": " таркибот",
+      "FullUrl": "/faghani/divan/tarkib"
+    },
+    {
+      "Id": 2486,
+      "Title": " мақтаот",
+      "FullUrl": "/faghani/divan/ghete"
+    },
+    {
+      "Id": 2487,
+      "Title": " рубоиёт",
+      "FullUrl": "/faghani/divan/robaee"
+    },
+    {
+      "Id": 2488,
+      "Title": " Рубоиёти мустазод",
+      "FullUrl": "/faghani/divan/mostazad"
+    },
+    {
+      "Id": 2489,
+      "Title": " муфрадот",
+      "FullUrl": "/faghani/divan/mofradat"
+    }
+  ],
+  "Poems": []
+}

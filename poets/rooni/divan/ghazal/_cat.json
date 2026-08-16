@@ -1,0 +1,25 @@
+{
+  "Id": 2457,
+  "PoetId": 110,
+  "ParentId": 2453,
+  "TajikTitle": " ғазалиёт",
+  "FullUrl": "/rooni/divan/ghazal",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 95643,
+      "Title": " Шумораи 1",
+      "FullUrl": "/rooni/divan/ghazal/sh1"
+    },
+    {
+      "Id": 95644,
+      "Title": " Шумораи 2",
+      "FullUrl": "/rooni/divan/ghazal/sh2"
+    },
+    {
+      "Id": 95645,
+      "Title": " Шумораи 3",
+      "FullUrl": "/rooni/divan/ghazal/sh3"
+    }
+  ]
+}

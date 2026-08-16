@@ -1,0 +1,14 @@
+{
+  "Id": 2435,
+  "PoetId": 107,
+  "TajikTitle": " Ҷамоли аддӣни Абдурразоқ",
+  "FullUrl": "/jamal",
+  "ChildCats": [
+    {
+      "Id": 2436,
+      "Title": " Девони ашъор",
+      "FullUrl": "/jamal/divan"
+    }
+  ],
+  "Poems": []
+}

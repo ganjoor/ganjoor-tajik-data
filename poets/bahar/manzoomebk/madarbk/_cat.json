@@ -1,0 +1,50 @@
+{
+  "Id": 1847,
+  "PoetId": 27,
+  "ParentId": 1842,
+  "TajikTitle": " Дили модар",
+  "FullUrl": "/bahar/manzoomebk/madarbk",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 51900,
+      "Title": " Дили модар",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh1"
+    },
+    {
+      "Id": 51901,
+      "Title": " арӯсӣ",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh2"
+    },
+    {
+      "Id": 51902,
+      "Title": " Шикваи арӯс аз модари шавҳар !",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh3"
+    },
+    {
+      "Id": 51903,
+      "Title": " Водии алсбоъ",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh4"
+    },
+    {
+      "Id": 51904,
+      "Title": " Афкандани модар ба водии алсбоъ",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh5"
+    },
+    {
+      "Id": 51905,
+      "Title": " Дидори савории зи пери зол дар беша",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh6"
+    },
+    {
+      "Id": 51906,
+      "Title": " Бонги ҳотиф",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh7"
+    },
+    {
+      "Id": 51907,
+      "Title": " хотима",
+      "FullUrl": "/bahar/manzoomebk/madarbk/sh8"
+    }
+  ]
+}

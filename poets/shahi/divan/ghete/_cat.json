@@ -1,0 +1,45 @@
+{
+  "Id": 2408,
+  "PoetId": 103,
+  "ParentId": 2406,
+  "TajikTitle": " қатаъот",
+  "FullUrl": "/shahi/divan/ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 92108,
+      "Title": " Шумораи 1",
+      "FullUrl": "/shahi/divan/ghete/sh1"
+    },
+    {
+      "Id": 92109,
+      "Title": " Шумораи 7 - вақте дар маҷлиси яке аз салотин ӯро фурудасти ҷамъӣ нишонда анд",
+      "FullUrl": "/shahi/divan/ghete/sh2"
+    },
+    {
+      "Id": 92110,
+      "Title": " Шумораи 2",
+      "FullUrl": "/shahi/divan/ghete/sh3"
+    },
+    {
+      "Id": 92111,
+      "Title": " Шумораи 6",
+      "FullUrl": "/shahi/divan/ghete/sh4"
+    },
+    {
+      "Id": 92112,
+      "Title": " Шумораи 3",
+      "FullUrl": "/shahi/divan/ghete/sh5"
+    },
+    {
+      "Id": 92113,
+      "Title": " Шумораи 4",
+      "FullUrl": "/shahi/divan/ghete/sh6"
+    },
+    {
+      "Id": 92114,
+      "Title": " Шумораи 5",
+      "FullUrl": "/shahi/divan/ghete/sh7"
+    }
+  ]
+}

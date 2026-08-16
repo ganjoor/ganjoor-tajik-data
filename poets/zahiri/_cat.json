@@ -1,0 +1,14 @@
+{
+  "Id": 3158,
+  "PoetId": 192,
+  "TajikTitle": " Заҳӣрии самарқандӣ",
+  "FullUrl": "/zahiri",
+  "ChildCats": [
+    {
+      "Id": 3159,
+      "Title": " Синдбоднома",
+      "FullUrl": "/zahiri/sendbad"
+    }
+  ],
+  "Poems": []
+}

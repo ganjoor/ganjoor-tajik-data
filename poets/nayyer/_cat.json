@@ -1,0 +1,34 @@
+{
+  "Id": 2203,
+  "PoetId": 79,
+  "TajikTitle": " Нири табризӣ",
+  "FullUrl": "/nayyer",
+  "ChildCats": [
+    {
+      "Id": 2204,
+      "Title": " Оташкадаи нир ( ашъори ошӯроӣ )",
+      "FullUrl": "/nayyer/atashkadehn"
+    },
+    {
+      "Id": 2205,
+      "Title": " Лолии манзӯма",
+      "FullUrl": "/nayyer/laali-manzoome"
+    },
+    {
+      "Id": 2206,
+      "Title": " ғазалиёт",
+      "FullUrl": "/nayyer/ghazal-nt"
+    },
+    {
+      "Id": 2207,
+      "Title": " рубоиёт",
+      "FullUrl": "/nayyer/robaee-nt"
+    },
+    {
+      "Id": 2208,
+      "Title": " Соири ашъор",
+      "FullUrl": "/nayyer/sayer-nt"
+    }
+  ],
+  "Poems": []
+}

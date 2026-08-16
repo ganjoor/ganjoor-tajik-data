@@ -1,0 +1,555 @@
+{
+  "Id": 1673,
+  "PoetId": 7,
+  "ParentId": 1665,
+  "TajikTitle": " Боби ҳаштум дар одоби суҳбат",
+  "FullUrl": "/saadi/golestan/gbab8",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 41473,
+      "Title": " Ҳикмати шумораи 1",
+      "FullUrl": "/saadi/golestan/gbab8/sh1"
+    },
+    {
+      "Id": 41474,
+      "Title": " Ҳикмати шумораи 2",
+      "FullUrl": "/saadi/golestan/gbab8/sh2"
+    },
+    {
+      "Id": 41475,
+      "Title": " Ҳикмати шумораи 3",
+      "FullUrl": "/saadi/golestan/gbab8/sh3"
+    },
+    {
+      "Id": 41476,
+      "Title": " Ҳикмати шумораи 4",
+      "FullUrl": "/saadi/golestan/gbab8/sh4"
+    },
+    {
+      "Id": 41477,
+      "Title": " Ҳикмати шумораи 5",
+      "FullUrl": "/saadi/golestan/gbab8/sh5"
+    },
+    {
+      "Id": 41478,
+      "Title": " Ҳикмати шумораи 6",
+      "FullUrl": "/saadi/golestan/gbab8/sh6"
+    },
+    {
+      "Id": 41479,
+      "Title": " Ҳикмати шумораи 7",
+      "FullUrl": "/saadi/golestan/gbab8/sh7"
+    },
+    {
+      "Id": 41480,
+      "Title": " Ҳикмати шумораи 8",
+      "FullUrl": "/saadi/golestan/gbab8/sh8"
+    },
+    {
+      "Id": 41481,
+      "Title": " Ҳикмати шумораи 9",
+      "FullUrl": "/saadi/golestan/gbab8/sh9"
+    },
+    {
+      "Id": 41482,
+      "Title": " Ҳикмати шумораи 10",
+      "FullUrl": "/saadi/golestan/gbab8/sh10"
+    },
+    {
+      "Id": 41483,
+      "Title": " Ҳикмати шумораи 11",
+      "FullUrl": "/saadi/golestan/gbab8/sh11"
+    },
+    {
+      "Id": 41484,
+      "Title": " Ҳикмати шумораи 12",
+      "FullUrl": "/saadi/golestan/gbab8/sh12"
+    },
+    {
+      "Id": 41485,
+      "Title": " Ҳикмати шумораи 13",
+      "FullUrl": "/saadi/golestan/gbab8/sh13"
+    },
+    {
+      "Id": 41486,
+      "Title": " Ҳикмати шумораи 14",
+      "FullUrl": "/saadi/golestan/gbab8/sh14"
+    },
+    {
+      "Id": 41488,
+      "Title": " Ҳикмати шумораи 15",
+      "FullUrl": "/saadi/golestan/gbab8/sh15"
+    },
+    {
+      "Id": 41489,
+      "Title": " Ҳикмати шумораи 16",
+      "FullUrl": "/saadi/golestan/gbab8/sh16"
+    },
+    {
+      "Id": 41490,
+      "Title": " Ҳикмати шумораи 17",
+      "FullUrl": "/saadi/golestan/gbab8/sh17"
+    },
+    {
+      "Id": 41491,
+      "Title": " Ҳикмати шумораи 18",
+      "FullUrl": "/saadi/golestan/gbab8/sh18"
+    },
+    {
+      "Id": 41492,
+      "Title": " Ҳикмати шумораи 19",
+      "FullUrl": "/saadi/golestan/gbab8/sh19"
+    },
+    {
+      "Id": 41493,
+      "Title": " Ҳикмати шумораи 20",
+      "FullUrl": "/saadi/golestan/gbab8/sh20"
+    },
+    {
+      "Id": 41494,
+      "Title": " Ҳикмати шумораи 21",
+      "FullUrl": "/saadi/golestan/gbab8/sh21"
+    },
+    {
+      "Id": 41496,
+      "Title": " Ҳикмати шумораи 22",
+      "FullUrl": "/saadi/golestan/gbab8/sh22"
+    },
+    {
+      "Id": 41497,
+      "Title": " Ҳикмати шумораи 23",
+      "FullUrl": "/saadi/golestan/gbab8/sh23"
+    },
+    {
+      "Id": 41498,
+      "Title": " Ҳикмати шумораи 24",
+      "FullUrl": "/saadi/golestan/gbab8/sh24"
+    },
+    {
+      "Id": 41499,
+      "Title": " Ҳикмати шумораи 25",
+      "FullUrl": "/saadi/golestan/gbab8/sh25"
+    },
+    {
+      "Id": 41500,
+      "Title": " Ҳикмати шумораи 26",
+      "FullUrl": "/saadi/golestan/gbab8/sh26"
+    },
+    {
+      "Id": 41502,
+      "Title": " Ҳикмати шумораи 27",
+      "FullUrl": "/saadi/golestan/gbab8/sh27"
+    },
+    {
+      "Id": 41503,
+      "Title": " Ҳикмати шумораи 28",
+      "FullUrl": "/saadi/golestan/gbab8/sh28"
+    },
+    {
+      "Id": 41504,
+      "Title": " Ҳикмати шумораи 29",
+      "FullUrl": "/saadi/golestan/gbab8/sh29"
+    },
+    {
+      "Id": 41505,
+      "Title": " Ҳикмати шумораи 30",
+      "FullUrl": "/saadi/golestan/gbab8/sh30"
+    },
+    {
+      "Id": 41506,
+      "Title": " Ҳикмати шумораи 31",
+      "FullUrl": "/saadi/golestan/gbab8/sh31"
+    },
+    {
+      "Id": 41507,
+      "Title": " Ҳикмати шумораи 32",
+      "FullUrl": "/saadi/golestan/gbab8/sh32"
+    },
+    {
+      "Id": 41508,
+      "Title": " Ҳикмати шумораи 33",
+      "FullUrl": "/saadi/golestan/gbab8/sh33"
+    },
+    {
+      "Id": 41509,
+      "Title": " Ҳикмати шумораи 34",
+      "FullUrl": "/saadi/golestan/gbab8/sh34"
+    },
+    {
+      "Id": 41510,
+      "Title": " Ҳикмати шумораи 35",
+      "FullUrl": "/saadi/golestan/gbab8/sh35"
+    },
+    {
+      "Id": 41511,
+      "Title": " Ҳикмати шумораи 36",
+      "FullUrl": "/saadi/golestan/gbab8/sh36"
+    },
+    {
+      "Id": 41512,
+      "Title": " Ҳикмати шумораи 37",
+      "FullUrl": "/saadi/golestan/gbab8/sh37"
+    },
+    {
+      "Id": 41513,
+      "Title": " Ҳикмати шумораи 38",
+      "FullUrl": "/saadi/golestan/gbab8/sh38"
+    },
+    {
+      "Id": 41514,
+      "Title": " Ҳикмати шумораи 39",
+      "FullUrl": "/saadi/golestan/gbab8/sh39"
+    },
+    {
+      "Id": 41515,
+      "Title": " Ҳикмати шумораи 40",
+      "FullUrl": "/saadi/golestan/gbab8/sh40"
+    },
+    {
+      "Id": 41516,
+      "Title": " Ҳикмати шумораи 41",
+      "FullUrl": "/saadi/golestan/gbab8/sh41"
+    },
+    {
+      "Id": 41517,
+      "Title": " Ҳикмати шумораи 42",
+      "FullUrl": "/saadi/golestan/gbab8/sh42"
+    },
+    {
+      "Id": 41518,
+      "Title": " Ҳикмати шумораи 43",
+      "FullUrl": "/saadi/golestan/gbab8/sh43"
+    },
+    {
+      "Id": 41519,
+      "Title": " Ҳикмати шумораи 44",
+      "FullUrl": "/saadi/golestan/gbab8/sh44"
+    },
+    {
+      "Id": 41520,
+      "Title": " Ҳикмати шумораи 45",
+      "FullUrl": "/saadi/golestan/gbab8/sh45"
+    },
+    {
+      "Id": 41521,
+      "Title": " Ҳикмати шумораи 46",
+      "FullUrl": "/saadi/golestan/gbab8/sh46"
+    },
+    {
+      "Id": 41522,
+      "Title": " Ҳикмати шумораи 47",
+      "FullUrl": "/saadi/golestan/gbab8/sh47"
+    },
+    {
+      "Id": 41523,
+      "Title": " Ҳикмати шумораи 48",
+      "FullUrl": "/saadi/golestan/gbab8/sh48"
+    },
+    {
+      "Id": 41524,
+      "Title": " Ҳикмати шумораи 49",
+      "FullUrl": "/saadi/golestan/gbab8/sh49"
+    },
+    {
+      "Id": 41525,
+      "Title": " Ҳикмати шумораи 50",
+      "FullUrl": "/saadi/golestan/gbab8/sh50"
+    },
+    {
+      "Id": 41526,
+      "Title": " Ҳикмати шумораи 51",
+      "FullUrl": "/saadi/golestan/gbab8/sh51"
+    },
+    {
+      "Id": 41527,
+      "Title": " Ҳикмати шумораи 52",
+      "FullUrl": "/saadi/golestan/gbab8/sh52"
+    },
+    {
+      "Id": 41528,
+      "Title": " Ҳикмати шумораи 53",
+      "FullUrl": "/saadi/golestan/gbab8/sh53"
+    },
+    {
+      "Id": 41529,
+      "Title": " Ҳикмати шумораи 54",
+      "FullUrl": "/saadi/golestan/gbab8/sh54"
+    },
+    {
+      "Id": 41530,
+      "Title": " Ҳикмати шумораи 55",
+      "FullUrl": "/saadi/golestan/gbab8/sh55"
+    },
+    {
+      "Id": 41531,
+      "Title": " Ҳикмати шумораи 56",
+      "FullUrl": "/saadi/golestan/gbab8/sh56"
+    },
+    {
+      "Id": 41532,
+      "Title": " Ҳикмати шумораи 57",
+      "FullUrl": "/saadi/golestan/gbab8/sh57"
+    },
+    {
+      "Id": 41533,
+      "Title": " Ҳикмати шумораи 58",
+      "FullUrl": "/saadi/golestan/gbab8/sh58"
+    },
+    {
+      "Id": 41534,
+      "Title": " Ҳикмати шумораи 59",
+      "FullUrl": "/saadi/golestan/gbab8/sh59"
+    },
+    {
+      "Id": 41535,
+      "Title": " Ҳикмати шумораи 60",
+      "FullUrl": "/saadi/golestan/gbab8/sh60"
+    },
+    {
+      "Id": 41536,
+      "Title": " Ҳикмати шумораи 61",
+      "FullUrl": "/saadi/golestan/gbab8/sh61"
+    },
+    {
+      "Id": 41537,
+      "Title": " Ҳикмати шумораи 62",
+      "FullUrl": "/saadi/golestan/gbab8/sh62"
+    },
+    {
+      "Id": 41538,
+      "Title": " Ҳикмати шумораи 63",
+      "FullUrl": "/saadi/golestan/gbab8/sh63"
+    },
+    {
+      "Id": 41539,
+      "Title": " Ҳикмати шумораи 64",
+      "FullUrl": "/saadi/golestan/gbab8/sh64"
+    },
+    {
+      "Id": 41540,
+      "Title": " Ҳикмати шумораи 65",
+      "FullUrl": "/saadi/golestan/gbab8/sh65"
+    },
+    {
+      "Id": 41541,
+      "Title": " Ҳикмати шумораи 66",
+      "FullUrl": "/saadi/golestan/gbab8/sh66"
+    },
+    {
+      "Id": 41542,
+      "Title": " Ҳикмати шумораи 67",
+      "FullUrl": "/saadi/golestan/gbab8/sh67"
+    },
+    {
+      "Id": 41543,
+      "Title": " Ҳикмати шумораи 68",
+      "FullUrl": "/saadi/golestan/gbab8/sh68"
+    },
+    {
+      "Id": 41544,
+      "Title": " Ҳикмати шумораи 69",
+      "FullUrl": "/saadi/golestan/gbab8/sh69"
+    },
+    {
+      "Id": 41545,
+      "Title": " Ҳикмати шумораи 70",
+      "FullUrl": "/saadi/golestan/gbab8/sh70"
+    },
+    {
+      "Id": 41546,
+      "Title": " Ҳикмати шумораи 71",
+      "FullUrl": "/saadi/golestan/gbab8/sh71"
+    },
+    {
+      "Id": 41547,
+      "Title": " Ҳикмати шумораи 72",
+      "FullUrl": "/saadi/golestan/gbab8/sh72"
+    },
+    {
+      "Id": 41548,
+      "Title": " Ҳикмати шумораи 73",
+      "FullUrl": "/saadi/golestan/gbab8/sh73"
+    },
+    {
+      "Id": 41549,
+      "Title": " Ҳикмати шумораи 74",
+      "FullUrl": "/saadi/golestan/gbab8/sh74"
+    },
+    {
+      "Id": 41550,
+      "Title": " Ҳикмати шумораи 75",
+      "FullUrl": "/saadi/golestan/gbab8/sh75"
+    },
+    {
+      "Id": 41551,
+      "Title": " Ҳикмати шумораи 76",
+      "FullUrl": "/saadi/golestan/gbab8/sh76"
+    },
+    {
+      "Id": 41552,
+      "Title": " Ҳикмати шумораи 77",
+      "FullUrl": "/saadi/golestan/gbab8/sh77"
+    },
+    {
+      "Id": 41553,
+      "Title": " Ҳикмати шумораи 78",
+      "FullUrl": "/saadi/golestan/gbab8/sh78"
+    },
+    {
+      "Id": 41554,
+      "Title": " Ҳикмати шумораи 79",
+      "FullUrl": "/saadi/golestan/gbab8/sh79"
+    },
+    {
+      "Id": 41555,
+      "Title": " Ҳикмати шумораи 80",
+      "FullUrl": "/saadi/golestan/gbab8/sh80"
+    },
+    {
+      "Id": 41556,
+      "Title": " Ҳикмати шумораи 81",
+      "FullUrl": "/saadi/golestan/gbab8/sh81"
+    },
+    {
+      "Id": 41557,
+      "Title": " Ҳикмати шумораи 82",
+      "FullUrl": "/saadi/golestan/gbab8/sh82"
+    },
+    {
+      "Id": 41558,
+      "Title": " Ҳикмати шумораи 83",
+      "FullUrl": "/saadi/golestan/gbab8/sh83"
+    },
+    {
+      "Id": 41559,
+      "Title": " Ҳикмати шумораи 84",
+      "FullUrl": "/saadi/golestan/gbab8/sh84"
+    },
+    {
+      "Id": 41560,
+      "Title": " Ҳикмати шумораи 85",
+      "FullUrl": "/saadi/golestan/gbab8/sh85"
+    },
+    {
+      "Id": 41561,
+      "Title": " Ҳикмати шумораи 86",
+      "FullUrl": "/saadi/golestan/gbab8/sh86"
+    },
+    {
+      "Id": 41562,
+      "Title": " Ҳикмати шумораи 87",
+      "FullUrl": "/saadi/golestan/gbab8/sh87"
+    },
+    {
+      "Id": 41563,
+      "Title": " Ҳикмати шумораи 88",
+      "FullUrl": "/saadi/golestan/gbab8/sh88"
+    },
+    {
+      "Id": 41564,
+      "Title": " Ҳикмати шумораи 89",
+      "FullUrl": "/saadi/golestan/gbab8/sh89"
+    },
+    {
+      "Id": 41565,
+      "Title": " Ҳикмати шумораи 90",
+      "FullUrl": "/saadi/golestan/gbab8/sh90"
+    },
+    {
+      "Id": 41566,
+      "Title": " Ҳикмати шумораи 91",
+      "FullUrl": "/saadi/golestan/gbab8/sh91"
+    },
+    {
+      "Id": 41567,
+      "Title": " Ҳикмати шумораи 92",
+      "FullUrl": "/saadi/golestan/gbab8/sh92"
+    },
+    {
+      "Id": 41568,
+      "Title": " Ҳикмати шумораи 93",
+      "FullUrl": "/saadi/golestan/gbab8/sh93"
+    },
+    {
+      "Id": 41569,
+      "Title": " Ҳикмати шумораи 94",
+      "FullUrl": "/saadi/golestan/gbab8/sh94"
+    },
+    {
+      "Id": 41570,
+      "Title": " Ҳикмати шумораи 95",
+      "FullUrl": "/saadi/golestan/gbab8/sh95"
+    },
+    {
+      "Id": 41571,
+      "Title": " Ҳикмати шумораи 96",
+      "FullUrl": "/saadi/golestan/gbab8/sh96"
+    },
+    {
+      "Id": 41572,
+      "Title": " Ҳикмати шумораи 97",
+      "FullUrl": "/saadi/golestan/gbab8/sh97"
+    },
+    {
+      "Id": 76552,
+      "Title": " Ҳикмати шумораи 98",
+      "FullUrl": "/saadi/golestan/gbab8/sh98"
+    },
+    {
+      "Id": 76553,
+      "Title": " Ҳикмати шумораи 99",
+      "FullUrl": "/saadi/golestan/gbab8/sh99"
+    },
+    {
+      "Id": 76555,
+      "Title": " Ҳикмати шумораи 100",
+      "FullUrl": "/saadi/golestan/gbab8/sh100"
+    },
+    {
+      "Id": 76556,
+      "Title": " Ҳикмати шумораи 101",
+      "FullUrl": "/saadi/golestan/gbab8/sh101"
+    },
+    {
+      "Id": 76557,
+      "Title": " Ҳикмати шумораи 102",
+      "FullUrl": "/saadi/golestan/gbab8/sh102"
+    },
+    {
+      "Id": 76558,
+      "Title": " Ҳикмати шумораи 103",
+      "FullUrl": "/saadi/golestan/gbab8/sh103"
+    },
+    {
+      "Id": 76559,
+      "Title": " Ҳикмати шумораи 104",
+      "FullUrl": "/saadi/golestan/gbab8/sh104"
+    },
+    {
+      "Id": 76560,
+      "Title": " Ҳикмати шумораи 105",
+      "FullUrl": "/saadi/golestan/gbab8/sh105"
+    },
+    {
+      "Id": 78327,
+      "Title": " Ҳикмати шумораи 106",
+      "FullUrl": "/saadi/golestan/gbab8/sh106"
+    },
+    {
+      "Id": 78328,
+      "Title": " Ҳикмати шумораи 107",
+      "FullUrl": "/saadi/golestan/gbab8/sh107"
+    },
+    {
+      "Id": 78329,
+      "Title": " Ҳикмати шумораи 108",
+      "FullUrl": "/saadi/golestan/gbab8/sh108"
+    },
+    {
+      "Id": 78330,
+      "Title": " Хотимаи гулистон",
+      "FullUrl": "/saadi/golestan/gbab8/sh109"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 2004,
+  "PoetId": 60,
+  "ParentId": 1905,
+  "TajikTitle": " 99 - сӯраи азои злзлт ( алзлзол ) - маданӣа",
+  "FullUrl": "/meybodi/kashfol-asrar/s099",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 67852,
+      "Title": " Алнўбаҳи алаввалӣ",
+      "FullUrl": "/meybodi/kashfol-asrar/s099/sh1"
+    },
+    {
+      "Id": 67853,
+      "Title": " Алнўбаҳи ассонӣа",
+      "FullUrl": "/meybodi/kashfol-asrar/s099/sh2"
+    },
+    {
+      "Id": 67854,
+      "Title": " Алнўбаҳи алсолсаҳ",
+      "FullUrl": "/meybodi/kashfol-asrar/s099/sh3"
+    }
+  ]
+}

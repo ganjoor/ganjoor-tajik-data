@@ -1,0 +1,390 @@
+{
+  "Id": 88,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " Подшоҳии хусрави парвиз",
+  "FullUrl": "/ferdousi/shahname/parviz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1836,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/parviz/sh1"
+    },
+    {
+      "Id": 1837,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/parviz/sh2"
+    },
+    {
+      "Id": 1838,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/parviz/sh3"
+    },
+    {
+      "Id": 1839,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/parviz/sh4"
+    },
+    {
+      "Id": 1840,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/parviz/sh5"
+    },
+    {
+      "Id": 1841,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/parviz/sh6"
+    },
+    {
+      "Id": 1842,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/parviz/sh7"
+    },
+    {
+      "Id": 1843,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/parviz/sh8"
+    },
+    {
+      "Id": 1844,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/parviz/sh9"
+    },
+    {
+      "Id": 1845,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/parviz/sh10"
+    },
+    {
+      "Id": 1846,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/parviz/sh11"
+    },
+    {
+      "Id": 1847,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/parviz/sh12"
+    },
+    {
+      "Id": 1848,
+      "Title": " Бахши 13",
+      "FullUrl": "/ferdousi/shahname/parviz/sh13"
+    },
+    {
+      "Id": 1849,
+      "Title": " Бахши 14",
+      "FullUrl": "/ferdousi/shahname/parviz/sh14"
+    },
+    {
+      "Id": 1850,
+      "Title": " Бахши 15",
+      "FullUrl": "/ferdousi/shahname/parviz/sh15"
+    },
+    {
+      "Id": 1851,
+      "Title": " Бахши 16",
+      "FullUrl": "/ferdousi/shahname/parviz/sh16"
+    },
+    {
+      "Id": 1852,
+      "Title": " Бахши 17",
+      "FullUrl": "/ferdousi/shahname/parviz/sh17"
+    },
+    {
+      "Id": 1853,
+      "Title": " Бахши 18",
+      "FullUrl": "/ferdousi/shahname/parviz/sh18"
+    },
+    {
+      "Id": 1854,
+      "Title": " Бахши 19",
+      "FullUrl": "/ferdousi/shahname/parviz/sh19"
+    },
+    {
+      "Id": 1855,
+      "Title": " Бахши 20",
+      "FullUrl": "/ferdousi/shahname/parviz/sh20"
+    },
+    {
+      "Id": 1856,
+      "Title": " Бахши 21",
+      "FullUrl": "/ferdousi/shahname/parviz/sh21"
+    },
+    {
+      "Id": 1857,
+      "Title": " Бахши 22",
+      "FullUrl": "/ferdousi/shahname/parviz/sh22"
+    },
+    {
+      "Id": 1858,
+      "Title": " Бахши 23",
+      "FullUrl": "/ferdousi/shahname/parviz/sh23"
+    },
+    {
+      "Id": 1859,
+      "Title": " Бахши 24",
+      "FullUrl": "/ferdousi/shahname/parviz/sh24"
+    },
+    {
+      "Id": 1860,
+      "Title": " Бахши 25",
+      "FullUrl": "/ferdousi/shahname/parviz/sh25"
+    },
+    {
+      "Id": 1861,
+      "Title": " Бахши 26",
+      "FullUrl": "/ferdousi/shahname/parviz/sh26"
+    },
+    {
+      "Id": 1862,
+      "Title": " Бахши 27",
+      "FullUrl": "/ferdousi/shahname/parviz/sh27"
+    },
+    {
+      "Id": 1863,
+      "Title": " Бахши 28",
+      "FullUrl": "/ferdousi/shahname/parviz/sh28"
+    },
+    {
+      "Id": 1864,
+      "Title": " Бахши 29",
+      "FullUrl": "/ferdousi/shahname/parviz/sh29"
+    },
+    {
+      "Id": 1865,
+      "Title": " Бахши 30",
+      "FullUrl": "/ferdousi/shahname/parviz/sh30"
+    },
+    {
+      "Id": 1866,
+      "Title": " Бахши 31",
+      "FullUrl": "/ferdousi/shahname/parviz/sh31"
+    },
+    {
+      "Id": 1867,
+      "Title": " Бахши 32",
+      "FullUrl": "/ferdousi/shahname/parviz/sh32"
+    },
+    {
+      "Id": 1868,
+      "Title": " Бахши 33",
+      "FullUrl": "/ferdousi/shahname/parviz/sh33"
+    },
+    {
+      "Id": 1869,
+      "Title": " Бахши 34",
+      "FullUrl": "/ferdousi/shahname/parviz/sh34"
+    },
+    {
+      "Id": 1870,
+      "Title": " Бахши 35",
+      "FullUrl": "/ferdousi/shahname/parviz/sh35"
+    },
+    {
+      "Id": 1871,
+      "Title": " Бахши 36",
+      "FullUrl": "/ferdousi/shahname/parviz/sh36"
+    },
+    {
+      "Id": 1872,
+      "Title": " Бахши 37",
+      "FullUrl": "/ferdousi/shahname/parviz/sh37"
+    },
+    {
+      "Id": 1873,
+      "Title": " Бахши 38",
+      "FullUrl": "/ferdousi/shahname/parviz/sh38"
+    },
+    {
+      "Id": 1874,
+      "Title": " Бахши 39",
+      "FullUrl": "/ferdousi/shahname/parviz/sh39"
+    },
+    {
+      "Id": 1875,
+      "Title": " Бахши 40",
+      "FullUrl": "/ferdousi/shahname/parviz/sh40"
+    },
+    {
+      "Id": 1876,
+      "Title": " Бахши 41",
+      "FullUrl": "/ferdousi/shahname/parviz/sh41"
+    },
+    {
+      "Id": 1877,
+      "Title": " Бахши 42",
+      "FullUrl": "/ferdousi/shahname/parviz/sh42"
+    },
+    {
+      "Id": 1878,
+      "Title": " Бахши 43",
+      "FullUrl": "/ferdousi/shahname/parviz/sh43"
+    },
+    {
+      "Id": 1879,
+      "Title": " Бахши 44",
+      "FullUrl": "/ferdousi/shahname/parviz/sh44"
+    },
+    {
+      "Id": 1880,
+      "Title": " Бахши 45",
+      "FullUrl": "/ferdousi/shahname/parviz/sh45"
+    },
+    {
+      "Id": 1881,
+      "Title": " Бахши 46",
+      "FullUrl": "/ferdousi/shahname/parviz/sh46"
+    },
+    {
+      "Id": 1882,
+      "Title": " Бахши 47",
+      "FullUrl": "/ferdousi/shahname/parviz/sh47"
+    },
+    {
+      "Id": 1883,
+      "Title": " Бахши 48",
+      "FullUrl": "/ferdousi/shahname/parviz/sh48"
+    },
+    {
+      "Id": 1884,
+      "Title": " Бахши 49",
+      "FullUrl": "/ferdousi/shahname/parviz/sh49"
+    },
+    {
+      "Id": 1885,
+      "Title": " Бахши 50",
+      "FullUrl": "/ferdousi/shahname/parviz/sh50"
+    },
+    {
+      "Id": 1886,
+      "Title": " Бахши 51",
+      "FullUrl": "/ferdousi/shahname/parviz/sh51"
+    },
+    {
+      "Id": 1887,
+      "Title": " Бахши 52",
+      "FullUrl": "/ferdousi/shahname/parviz/sh52"
+    },
+    {
+      "Id": 1888,
+      "Title": " Бахши 53",
+      "FullUrl": "/ferdousi/shahname/parviz/sh53"
+    },
+    {
+      "Id": 1889,
+      "Title": " Бахши 54",
+      "FullUrl": "/ferdousi/shahname/parviz/sh54"
+    },
+    {
+      "Id": 1890,
+      "Title": " Бахши 55",
+      "FullUrl": "/ferdousi/shahname/parviz/sh55"
+    },
+    {
+      "Id": 1891,
+      "Title": " Бахши 56",
+      "FullUrl": "/ferdousi/shahname/parviz/sh56"
+    },
+    {
+      "Id": 1892,
+      "Title": " Бахши 57",
+      "FullUrl": "/ferdousi/shahname/parviz/sh57"
+    },
+    {
+      "Id": 1893,
+      "Title": " Бахши 58",
+      "FullUrl": "/ferdousi/shahname/parviz/sh58"
+    },
+    {
+      "Id": 1894,
+      "Title": " Бахши 59",
+      "FullUrl": "/ferdousi/shahname/parviz/sh59"
+    },
+    {
+      "Id": 1895,
+      "Title": " Бахши 60",
+      "FullUrl": "/ferdousi/shahname/parviz/sh60"
+    },
+    {
+      "Id": 1896,
+      "Title": " Бахши 61",
+      "FullUrl": "/ferdousi/shahname/parviz/sh61"
+    },
+    {
+      "Id": 1897,
+      "Title": " Бахши 62",
+      "FullUrl": "/ferdousi/shahname/parviz/sh62"
+    },
+    {
+      "Id": 1898,
+      "Title": " Бахши 63",
+      "FullUrl": "/ferdousi/shahname/parviz/sh63"
+    },
+    {
+      "Id": 1899,
+      "Title": " Бахши 64",
+      "FullUrl": "/ferdousi/shahname/parviz/sh64"
+    },
+    {
+      "Id": 1900,
+      "Title": " Бахши 65 - гуфтори андари достони хусраву ширин",
+      "FullUrl": "/ferdousi/shahname/parviz/sh65"
+    },
+    {
+      "Id": 1901,
+      "Title": " Бахши 66",
+      "FullUrl": "/ferdousi/shahname/parviz/sh66"
+    },
+    {
+      "Id": 1902,
+      "Title": " Бахши 67",
+      "FullUrl": "/ferdousi/shahname/parviz/sh67"
+    },
+    {
+      "Id": 1903,
+      "Title": " Бахши 68",
+      "FullUrl": "/ferdousi/shahname/parviz/sh68"
+    },
+    {
+      "Id": 1904,
+      "Title": " Бахши 69",
+      "FullUrl": "/ferdousi/shahname/parviz/sh69"
+    },
+    {
+      "Id": 1905,
+      "Title": " Бахши 70",
+      "FullUrl": "/ferdousi/shahname/parviz/sh70"
+    },
+    {
+      "Id": 1906,
+      "Title": " Бахши 71",
+      "FullUrl": "/ferdousi/shahname/parviz/sh71"
+    },
+    {
+      "Id": 1907,
+      "Title": " Бахши 72",
+      "FullUrl": "/ferdousi/shahname/parviz/sh72"
+    },
+    {
+      "Id": 1908,
+      "Title": " Бахши 73",
+      "FullUrl": "/ferdousi/shahname/parviz/sh73"
+    },
+    {
+      "Id": 1909,
+      "Title": " Бахши 74",
+      "FullUrl": "/ferdousi/shahname/parviz/sh74"
+    },
+    {
+      "Id": 1910,
+      "Title": " Бахши 75",
+      "FullUrl": "/ferdousi/shahname/parviz/sh75"
+    },
+    {
+      "Id": 1911,
+      "Title": " Бахши 76",
+      "FullUrl": "/ferdousi/shahname/parviz/sh76"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Id": 2640,
+  "PoetId": 136,
+  "ParentId": 2639,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/amagh/divan",
+  "ChildCats": [
+    {
+      "Id": 2641,
+      "Title": " қасоид",
+      "FullUrl": "/amagh/divan/ghaside"
+    },
+    {
+      "Id": 2642,
+      "Title": " рубоиёт",
+      "FullUrl": "/amagh/divan/robaee"
+    },
+    {
+      "Id": 2643,
+      "Title": " Мақтаоту ашъори пароканда",
+      "FullUrl": "/amagh/divan/digar"
+    }
+  ],
+  "Poems": []
+}

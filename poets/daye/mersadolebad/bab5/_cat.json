@@ -1,0 +1,55 @@
+{
+  "Id": 2403,
+  "PoetId": 102,
+  "ParentId": 2397,
+  "TajikTitle": " Боби панҷум",
+  "FullUrl": "/daye/mersadolebad/bab5",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 91901,
+      "Title": " Боби панҷум дар баёни сулӯки тавоифи мухталиф",
+      "FullUrl": "/daye/mersadolebad/bab5/sh1"
+    },
+    {
+      "Id": 91902,
+      "Title": " Фасли дувум",
+      "FullUrl": "/daye/mersadolebad/bab5/sh2"
+    },
+    {
+      "Id": 91903,
+      "Title": " Фасли сим",
+      "FullUrl": "/daye/mersadolebad/bab5/sh3"
+    },
+    {
+      "Id": 91904,
+      "Title": " Фасли чаҳорум",
+      "FullUrl": "/daye/mersadolebad/bab5/sh4"
+    },
+    {
+      "Id": 91905,
+      "Title": " Фасли панҷум",
+      "FullUrl": "/daye/mersadolebad/bab5/sh5"
+    },
+    {
+      "Id": 91906,
+      "Title": " Фасли шашум",
+      "FullUrl": "/daye/mersadolebad/bab5/sh6"
+    },
+    {
+      "Id": 91907,
+      "Title": " Фасли ҳафтум",
+      "FullUrl": "/daye/mersadolebad/bab5/sh7"
+    },
+    {
+      "Id": 91908,
+      "Title": " Фасли ҳаштум",
+      "FullUrl": "/daye/mersadolebad/bab5/sh8"
+    },
+    {
+      "Id": 91909,
+      "Title": " Хотимаи таҳрири дувуми мирсоди алъбод",
+      "FullUrl": "/daye/mersadolebad/bab5/sh9"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "Id": 39,
+  "PoetId": 4,
+  "ParentId": 33,
+  "TajikTitle": " заҳҳок",
+  "FullUrl": "/ferdousi/shahname/zahak",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 1346,
+      "Title": " Бахши 1",
+      "FullUrl": "/ferdousi/shahname/zahak/sh1"
+    },
+    {
+      "Id": 1347,
+      "Title": " Бахши 2",
+      "FullUrl": "/ferdousi/shahname/zahak/sh2"
+    },
+    {
+      "Id": 1348,
+      "Title": " Бахши 3",
+      "FullUrl": "/ferdousi/shahname/zahak/sh3"
+    },
+    {
+      "Id": 1349,
+      "Title": " Бахши 4",
+      "FullUrl": "/ferdousi/shahname/zahak/sh4"
+    },
+    {
+      "Id": 1350,
+      "Title": " Бахши 5",
+      "FullUrl": "/ferdousi/shahname/zahak/sh5"
+    },
+    {
+      "Id": 1351,
+      "Title": " Бахши 6",
+      "FullUrl": "/ferdousi/shahname/zahak/sh6"
+    },
+    {
+      "Id": 1352,
+      "Title": " Бахши 7",
+      "FullUrl": "/ferdousi/shahname/zahak/sh7"
+    },
+    {
+      "Id": 1353,
+      "Title": " Бахши 8",
+      "FullUrl": "/ferdousi/shahname/zahak/sh8"
+    },
+    {
+      "Id": 1354,
+      "Title": " Бахши 9",
+      "FullUrl": "/ferdousi/shahname/zahak/sh9"
+    },
+    {
+      "Id": 1355,
+      "Title": " Бахши 10",
+      "FullUrl": "/ferdousi/shahname/zahak/sh10"
+    },
+    {
+      "Id": 1356,
+      "Title": " Бахши 11",
+      "FullUrl": "/ferdousi/shahname/zahak/sh11"
+    },
+    {
+      "Id": 1357,
+      "Title": " Бахши 12",
+      "FullUrl": "/ferdousi/shahname/zahak/sh12"
+    }
+  ]
+}

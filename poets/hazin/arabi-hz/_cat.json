@@ -1,0 +1,35 @@
+{
+  "Id": 2175,
+  "PoetId": 76,
+  "ParentId": 2169,
+  "TajikTitle": " Ашъори арабӣ",
+  "FullUrl": "/hazin/arabi-hz",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 83506,
+      "Title": " Шумораи 1",
+      "FullUrl": "/hazin/arabi-hz/sh1"
+    },
+    {
+      "Id": 83507,
+      "Title": " Шумораи 2",
+      "FullUrl": "/hazin/arabi-hz/sh2"
+    },
+    {
+      "Id": 83508,
+      "Title": " Шумораи 3",
+      "FullUrl": "/hazin/arabi-hz/sh3"
+    },
+    {
+      "Id": 83509,
+      "Title": " Шумораи 4",
+      "FullUrl": "/hazin/arabi-hz/sh4"
+    },
+    {
+      "Id": 83510,
+      "Title": " Шумораи 5",
+      "FullUrl": "/hazin/arabi-hz/sh5"
+    }
+  ]
+}

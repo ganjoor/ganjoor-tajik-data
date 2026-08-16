@@ -1,0 +1,40 @@
+{
+  "Id": 2735,
+  "PoetId": 147,
+  "ParentId": 2733,
+  "TajikTitle": " Рустами нома",
+  "FullUrl": "/adib/divan/manzoome/rostamname",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 118540,
+      "Title": " Бахши 1 - гуфтор дар аиқозу танбеҳ ғифлат задагон",
+      "FullUrl": "/adib/divan/manzoome/rostamname/sh1"
+    },
+    {
+      "Id": 118541,
+      "Title": " Бахши 2 - барангехтан эрониён баҷанг душман",
+      "FullUrl": "/adib/divan/manzoome/rostamname/sh2"
+    },
+    {
+      "Id": 118542,
+      "Title": " Бахши 3 - хоҳиши симурғ аз рустам барои паёми бурдан ба баҳмани шоҳ",
+      "FullUrl": "/adib/divan/manzoome/rostamname/sh3"
+    },
+    {
+      "Id": 118543,
+      "Title": " Бахши 4 - овардани рустами пайғоми симурғро назд баҳмани шоҳи пӯри Исфандиёр",
+      "FullUrl": "/adib/divan/manzoome/rostamname/sh4"
+    },
+    {
+      "Id": 118544,
+      "Title": " Бахши 5 - дар хашм шудани баҳмани шоҳ ба рустаму посухи рустам бар вай",
+      "FullUrl": "/adib/divan/manzoome/rostamname/sh5"
+    },
+    {
+      "Id": 118545,
+      "Title": " Бахши 6 - бори дигари посухи баҳман ба рустаму пӯзиш аз гуфтори бад",
+      "FullUrl": "/adib/divan/manzoome/rostamname/sh6"
+    }
+  ]
+}

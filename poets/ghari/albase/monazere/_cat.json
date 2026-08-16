@@ -1,0 +1,40 @@
+{
+  "Id": 2974,
+  "PoetId": 169,
+  "ParentId": 2966,
+  "TajikTitle": " Мунозираи таому либос",
+  "FullUrl": "/ghari/albase/monazere",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 130093,
+      "Title": " Бахши 1",
+      "FullUrl": "/ghari/albase/monazere/sh1"
+    },
+    {
+      "Id": 130094,
+      "Title": " Бахши 2 - сифати хоб дидану ҳаммом",
+      "FullUrl": "/ghari/albase/monazere/sh2"
+    },
+    {
+      "Id": 130095,
+      "Title": " Бахши 3 - рисолаи авсофи шуъаро",
+      "FullUrl": "/ghari/albase/monazere/sh3"
+    },
+    {
+      "Id": 130096,
+      "Title": " Бахши 4 - қиссаи дузди рахтро бишинав",
+      "FullUrl": "/ghari/albase/monazere/sh4"
+    },
+    {
+      "Id": 130097,
+      "Title": " Бахши 5 - мактубӣ ки суф бо сФўти ботлси бонусрати бхти абёрии қаламии фармӯда дар либоси соҳиби албаса",
+      "FullUrl": "/ghari/albase/monazere/sh5"
+    },
+    {
+      "Id": 130098,
+      "Title": " Бахши 6 - арза доштӣ ки ҷаноби зебои улёи ҷиҳат вазифа карда",
+      "FullUrl": "/ghari/albase/monazere/sh6"
+    }
+  ]
+}

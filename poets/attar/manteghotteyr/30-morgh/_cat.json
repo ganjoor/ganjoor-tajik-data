@@ -1,0 +1,40 @@
+{
+  "Id": 186,
+  "PoetId": 9,
+  "ParentId": 156,
+  "TajikTitle": " Сӣ мурғ дар пешгоҳи симурғ",
+  "FullUrl": "/attar/manteghotteyr/30-morgh",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 12051,
+      "Title": " Сӣ мурғ дар пешгоҳи симурғ",
+      "FullUrl": "/attar/manteghotteyr/30-morgh/sh1"
+    },
+    {
+      "Id": 12052,
+      "Title": " Гуфта маҷнӯн ки дашноми Лайлиро бар офарини ҳамаи олам тарҷеҳ медод",
+      "FullUrl": "/attar/manteghotteyr/30-morgh/sh2"
+    },
+    {
+      "Id": 12053,
+      "Title": " Посухи парвона ба парандагон ки ӯро аз сӯхтан манъ ме карданд",
+      "FullUrl": "/attar/manteghotteyr/30-morgh/sh3"
+    },
+    {
+      "Id": 12054,
+      "Title": " Ҳикояти хаттӣ ки бародарони Юсуфи ҳангоми фуруш ӯ доданд",
+      "FullUrl": "/attar/manteghotteyr/30-morgh/sh4"
+    },
+    {
+      "Id": 12055,
+      "Title": " Сухани ошиқӣ ки бар хокистар ҳаллоҷ нишаст",
+      "FullUrl": "/attar/manteghotteyr/30-morgh/sh5"
+    },
+    {
+      "Id": 12056,
+      "Title": " . . .",
+      "FullUrl": "/attar/manteghotteyr/30-morgh/sh6"
+    }
+  ]
+}

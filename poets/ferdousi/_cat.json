@@ -1,0 +1,14 @@
+{
+  "Id": 32,
+  "PoetId": 4,
+  "TajikTitle": " Фирдавсӣ",
+  "FullUrl": "/ferdousi",
+  "ChildCats": [
+    {
+      "Id": 33,
+      "Title": " шоҳнома",
+      "FullUrl": "/ferdousi/shahname"
+    }
+  ],
+  "Poems": []
+}

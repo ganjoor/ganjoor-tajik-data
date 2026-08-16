@@ -1,0 +1,40 @@
+{
+  "Id": 2691,
+  "PoetId": 143,
+  "ParentId": 2687,
+  "TajikTitle": " таркибот",
+  "FullUrl": "/akhsikati/divan/tarkib",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 116120,
+      "Title": " Шумораи 1 - мадҳи султони Арсалони туғрул",
+      "FullUrl": "/akhsikati/divan/tarkib/sh1"
+    },
+    {
+      "Id": 116121,
+      "Title": " Шумораи 2 - мадҳи султони Музаффариддӣни қизили Арсалон",
+      "FullUrl": "/akhsikati/divan/tarkib/sh2"
+    },
+    {
+      "Id": 116122,
+      "Title": " Шумораи 3 - мадҳ",
+      "FullUrl": "/akhsikati/divan/tarkib/sh3"
+    },
+    {
+      "Id": 116123,
+      "Title": " Шумораи 4 - мадҳи фахриддини ърбшоаҳи подшоҳи кҳстон",
+      "FullUrl": "/akhsikati/divan/tarkib/sh4"
+    },
+    {
+      "Id": 116124,
+      "Title": " Шумораи 5 - таъассуф аз даргузашт садри аҷалу супурдани се писар ӯ баҳоуддӣн - ҷамоли аддӣн - ҳисоми аддӣн ба султони алби Арсалони ғозӣ",
+      "FullUrl": "/akhsikati/divan/tarkib/sh5"
+    },
+    {
+      "Id": 116125,
+      "Title": " Шумораи 6",
+      "FullUrl": "/akhsikati/divan/tarkib/sh6"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Id": 229,
+  "PoetId": 16,
+  "ParentId": 228,
+  "TajikTitle": " Девони ашъор",
+  "FullUrl": "/khaghani/divankh",
+  "ChildCats": [
+    {
+      "Id": 230,
+      "Title": " ғазалиёт",
+      "FullUrl": "/khaghani/divankh/ghazalkh"
+    },
+    {
+      "Id": 231,
+      "Title": " қасоид",
+      "FullUrl": "/khaghani/divankh/ghasidekh"
+    },
+    {
+      "Id": 232,
+      "Title": " рубоиёт",
+      "FullUrl": "/khaghani/divankh/robaeekh"
+    },
+    {
+      "Id": 233,
+      "Title": " қатаъот",
+      "FullUrl": "/khaghani/divankh/ghetekh"
+    },
+    {
+      "Id": 234,
+      "Title": " тарҷеъот",
+      "FullUrl": "/khaghani/divankh/tarjeeatkh"
+    },
+    {
+      "Id": 235,
+      "Title": " таркибот",
+      "FullUrl": "/khaghani/divankh/tarkibatkh"
+    },
+    {
+      "Id": 236,
+      "Title": " Қасоиду қатаъоти арабӣ",
+      "FullUrl": "/khaghani/divankh/arabikh"
+    }
+  ],
+  "Poems": []
+}

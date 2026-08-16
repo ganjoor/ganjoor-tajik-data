@@ -1,0 +1,405 @@
+{
+  "Id": 218,
+  "PoetId": 14,
+  "ParentId": 217,
+  "TajikTitle": " Қасоиду қатаъот",
+  "FullUrl": "/manoochehri/divanm/ghaside-ghete",
+  "ChildCats": [],
+  "Poems": [
+    {
+      "Id": 14180,
+      "Title": " Шумораи 1 - дар сифати баҳору мадҳи Абулҳасан",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh1"
+    },
+    {
+      "Id": 14181,
+      "Title": " Шумораи 2",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh2"
+    },
+    {
+      "Id": 14182,
+      "Title": " Шумораи 3",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh3"
+    },
+    {
+      "Id": 14183,
+      "Title": " Шумораи 4",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh4"
+    },
+    {
+      "Id": 14184,
+      "Title": " Шумораи 5",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh5"
+    },
+    {
+      "Id": 14185,
+      "Title": " Шумораи 6",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh6"
+    },
+    {
+      "Id": 14186,
+      "Title": " Шумораи 7",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh7"
+    },
+    {
+      "Id": 14187,
+      "Title": " Шумораи 8",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh8"
+    },
+    {
+      "Id": 14188,
+      "Title": " Шумораи 9 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh9"
+    },
+    {
+      "Id": 14189,
+      "Title": " Шумораи 10",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh10"
+    },
+    {
+      "Id": 14190,
+      "Title": " Шумораи 11",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh11"
+    },
+    {
+      "Id": 14191,
+      "Title": " Шумораи 12",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh12"
+    },
+    {
+      "Id": 14192,
+      "Title": " Шумораи 13 - дар васфи хазону мадҳи аҳмдбни Абдуссамади вазири султони масъӯд",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh13"
+    },
+    {
+      "Id": 14193,
+      "Title": " Шумораи 14",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh14"
+    },
+    {
+      "Id": 14194,
+      "Title": " Шумораи 15",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh15"
+    },
+    {
+      "Id": 14195,
+      "Title": " Шумораи 16 - дар васфи наврӯзу мадҳи хоҷаи Абулҳасани бен ҳасан",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh16"
+    },
+    {
+      "Id": 14196,
+      "Title": " Шумораи 17 - дар мадҳи Абуҳарби Бахтиёр",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh17"
+    },
+    {
+      "Id": 14197,
+      "Title": " Шумораи 18",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh18"
+    },
+    {
+      "Id": 14198,
+      "Title": " Шумораи 19",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh19"
+    },
+    {
+      "Id": 14199,
+      "Title": " Шумораи 20 - дар васфи баҳору мадҳи фазли бен Муҳамади ҳусайнӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh20"
+    },
+    {
+      "Id": 14200,
+      "Title": " Шумораи 21 - дар мадҳи хоҷаи Аҳмади вазири султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh21"
+    },
+    {
+      "Id": 14201,
+      "Title": " Шумораи 22 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh22"
+    },
+    {
+      "Id": 14202,
+      "Title": " Шумораи 23 - дар васфи наврӯзу мадҳи хоҷаи аҳмдбни Абдуссамади вазир",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh23"
+    },
+    {
+      "Id": 14203,
+      "Title": " Шумораи 24",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh24"
+    },
+    {
+      "Id": 14204,
+      "Title": " Шумораи 25 - дар васфи баҳору мадҳи хоҷаи тоҳир",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh25"
+    },
+    {
+      "Id": 14205,
+      "Title": " Шумораи 26 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh26"
+    },
+    {
+      "Id": 14206,
+      "Title": " Шумораи 27 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh27"
+    },
+    {
+      "Id": 14207,
+      "Title": " Шумораи 28 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh28"
+    },
+    {
+      "Id": 14208,
+      "Title": " Шумораи 29 - дар васфи баҳору мадҳи хоҷаи алии бен Муҳамад",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh29"
+    },
+    {
+      "Id": 14209,
+      "Title": " Шумораи 30",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh30"
+    },
+    {
+      "Id": 14210,
+      "Title": " Шумораи 31",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh31"
+    },
+    {
+      "Id": 14211,
+      "Title": " Шумораи 32 - дар таҳнияти наврӯзу мадҳи хоҷаи Абулқосими касӣр",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh32"
+    },
+    {
+      "Id": 14212,
+      "Title": " Шумораи 33 - дар васфи баҳору мадҳи шаҳриёр",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh33"
+    },
+    {
+      "Id": 14213,
+      "Title": " Шумораи 34 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh34"
+    },
+    {
+      "Id": 14214,
+      "Title": " Шумораи 35 - дар мадҳи хоҷаи Аҳмади Абдуссамади вазири султони масъӯд",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh35"
+    },
+    {
+      "Id": 14215,
+      "Title": " Шумораи 36 - дар мадҳи хоҷаи абўолъбос",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh36"
+    },
+    {
+      "Id": 14216,
+      "Title": " Шумораи 37 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh37"
+    },
+    {
+      "Id": 14217,
+      "Title": " Шумораи 38 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh38"
+    },
+    {
+      "Id": 14218,
+      "Title": " Шумораи 39 - дар мадҳи аспаҳбуд",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh39"
+    },
+    {
+      "Id": 14219,
+      "Title": " Шумораи 40",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh40"
+    },
+    {
+      "Id": 14220,
+      "Title": " Шумораи 41",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh41"
+    },
+    {
+      "Id": 14221,
+      "Title": " Шумораи 42 - дар мадҳи вазири султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh42"
+    },
+    {
+      "Id": 14222,
+      "Title": " Шумораи 43",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh43"
+    },
+    {
+      "Id": 14223,
+      "Title": " Шумораи 44 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh44"
+    },
+    {
+      "Id": 14224,
+      "Title": " Шумораи 45",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh45"
+    },
+    {
+      "Id": 14225,
+      "Title": " Шумораи 46",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh46"
+    },
+    {
+      "Id": 14226,
+      "Title": " Шумораи 47",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh47"
+    },
+    {
+      "Id": 14227,
+      "Title": " Шумораи 48 - дар мадҳи мнўчҳрбни Қобӯс",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh48"
+    },
+    {
+      "Id": 14228,
+      "Title": " Шумораи 49 - дар васф шароб фармоед",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh49"
+    },
+    {
+      "Id": 14229,
+      "Title": " Шумораи 50 - дар лғзи шамъу мадҳи ҳакими унсурӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh50"
+    },
+    {
+      "Id": 14230,
+      "Title": " Шумораи 51 - дар мадҳи алии бен Муҳамад",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh51"
+    },
+    {
+      "Id": 14231,
+      "Title": " Шумораи 52 - дар шикоят аз ҳасудону душманон худ ме фармоед",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh52"
+    },
+    {
+      "Id": 14232,
+      "Title": " Шумораи 53",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh53"
+    },
+    {
+      "Id": 14233,
+      "Title": " Шумораи 54 - дар мадҳи шаҳриёр",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh54"
+    },
+    {
+      "Id": 14234,
+      "Title": " Шумораи 55 - дар шукргузории иду мадҳи хоҷаи Муҳамад",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh55"
+    },
+    {
+      "Id": 14235,
+      "Title": " Шумораи 56 - дар васфи ҷашни меҳргону мадҳи Абуҳарби Бахтиёр",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh56"
+    },
+    {
+      "Id": 14236,
+      "Title": " Шумораи 57",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh57"
+    },
+    {
+      "Id": 14237,
+      "Title": " Шумораи 58",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh58"
+    },
+    {
+      "Id": 14238,
+      "Title": " Шумораи 59 - дар мадҳи хоҷаи тоҳир",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh59"
+    },
+    {
+      "Id": 14239,
+      "Title": " Шумораи 60 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh60"
+    },
+    {
+      "Id": 14240,
+      "Title": " Шумораи 61 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh61"
+    },
+    {
+      "Id": 14241,
+      "Title": " Шумораи 62 - дар васфи наврӯзу мадҳ ( малики Муҳамад ) қасрӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh62"
+    },
+    {
+      "Id": 14242,
+      "Title": " Шумораи 63 - дар мадҳи шайхи алъмид ( Абусаҳли зўзнӣ )",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh63"
+    },
+    {
+      "Id": 14243,
+      "Title": " Шумораи 64 - дар санъат « ҷамъу тақсим » ва мадҳ фармоед",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh64"
+    },
+    {
+      "Id": 14244,
+      "Title": " Шумораи 65",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh65"
+    },
+    {
+      "Id": 14245,
+      "Title": " Шумораи 66 - дар мадҳи Абулҳасани бен алии бен Мӯсо",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh66"
+    },
+    {
+      "Id": 14246,
+      "Title": " Шумораи 67 - дар шарҳи шикоят",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh67"
+    },
+    {
+      "Id": 14247,
+      "Title": " Шумораи 68 - дар мадҳи фазли бен Муҳамади ҳусайнӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh68"
+    },
+    {
+      "Id": 14248,
+      "Title": " Шумораи 69",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh69"
+    },
+    {
+      "Id": 14249,
+      "Title": " Шумораи 70 - дар васфи баҳору мадҳи абӯи ҳарби Бахтиёри Муҳамад",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh70"
+    },
+    {
+      "Id": 14250,
+      "Title": " Шумораи 71 - дрмдҳи алии бен умрон",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh71"
+    },
+    {
+      "Id": 14251,
+      "Title": " Шумораи 72 - дар мадҳи Абулҳасани умронӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh72"
+    },
+    {
+      "Id": 14252,
+      "Title": " Шумораи 73 - дар мадҳи хоҷаи Абусаҳли зўзнӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh73"
+    },
+    {
+      "Id": 14253,
+      "Title": " Шумораи 74 - дар мадҳи фазли бен Муҳамади ҳусайнӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh74"
+    },
+    {
+      "Id": 14254,
+      "Title": " Шумораи 75 - дар васфи асбу мадҳи шаҳриёр",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh75"
+    },
+    {
+      "Id": 14255,
+      "Title": " Шумораи 76 - дар васфи баҳору мадҳи миркомгор",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh76"
+    },
+    {
+      "Id": 14256,
+      "Title": " Шумораи 77 - дар мадҳи султони масъӯди ғазнавӣ",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh77"
+    },
+    {
+      "Id": 14257,
+      "Title": " Шумораи 78",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh78"
+    },
+    {
+      "Id": 14258,
+      "Title": " Шумораи 79",
+      "FullUrl": "/manoochehri/divanm/ghaside-ghete/sh79"
+    }
+  ]
+}
