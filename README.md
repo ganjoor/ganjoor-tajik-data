@@ -1,5 +1,8 @@
 # ganjoor-tajik-data
 
+**[▶ Live demo](https://ganjoor.github.io/tjmini/)** — Мини-Ганҷур, a minimal reading app built
+on this data, running client-side in your browser with no server of its own.
+
 Cyrillic Tajik transliteration/translation overlay for [Ganjoor](https://ganjoor.net)'s poetry
 content. This is a **separate, sparser** data set from
 [ganjoor-data](https://github.com/ganjoor/ganjoor-data) — Tajik coverage only exists for some
@@ -11,7 +14,7 @@ poet/category/poem). This repo carries only the Tajik title/text; for metre, rhy
 structure, and sections, fetch the same id/path from `ganjoor-data` and merge verses by `vOrder`.
 
 Currently tracks **195 poets** / **127057 poems** with Tajik
-content, generated 2026-08-16T12:58:55.2930672Z.
+content, generated 2026-08-16T15:32:37.8888688Z.
 
 ## Where do I start?
 
